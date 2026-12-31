@@ -1,0 +1,266 @@
+/* New York budget flows, spending trends and breakdowns. */
+
+/* Budget flows */
+#budget {
+  scroll-margin-top: 140px;
+}
+#flow {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+#flow text {
+  fill: var(--ink);
+  font-size: 13.5px;
+  dominant-baseline: central;
+}
+#flow .n {
+  font-weight: 600;
+}
+#flow .v {
+  fill: var(--mute);
+}
+#flow .a .v {
+  fill: var(--ink);
+}
+#flow .a .halo {
+  stroke-width: 5px;
+  stroke-opacity: 0.8;
+}
+#flow .big {
+  font-size: 15px;
+  font-weight: 700;
+}
+#flow .halo {
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+}
+#flow g[role='button'] {
+  cursor: pointer;
+}
+#flow path {
+  transition: opacity 0.18s;
+}
+#flow.hot path:not(.on),
+#flow.hot .nd:not(.on) {
+  opacity: 0.16;
+}
+#flow .nd {
+  transition: opacity 0.18s;
+}
+
+/* Budget figures */
+.fig {
+  font-size: 44px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  margin-top: 12px;
+}
+
+/* Mayoral terms on bar charts */
+.yrs.mk,
+#trend.mk,
+.tr.mk,
+.nph .tk {
+  position: relative;
+  isolation: isolate;
+}
+.tr.mk {
+  padding-top: 18px;
+}
+.tr .nm u {
+  bottom: 22px;
+}
+.nph {
+  display: grid;
+  gap: 12px;
+  height: 18px;
+  margin-bottom: 2px;
+}
+.nph .nm u {
+  display: none;
+}
+.nph .tk {
+  display: block;
+}
+.gh .tk {
+  position: relative;
+  isolation: isolate;
+  display: block;
+}
+.gh .tk .nm {
+  inset: 0 6px;
+}
+.gh .tk .nm u {
+  bottom: 0;
+}
+.nm {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  font-size: 13px;
+  line-height: 16px;
+  color: var(--mute);
+  text-align: left;
+  font-weight: 400;
+}
+.nm u {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 1px solid var(--mute);
+  opacity: 0.7;
+}
+.nm em {
+  position: absolute;
+  top: 0;
+  font-style: normal;
+  white-space: nowrap;
+  background: none !important;
+  box-shadow: none !important;
+  border-radius: 0;
+  margin: 0 !important;
+  display: block;
+  height: auto !important;
+}
+.yrs .nm u {
+  bottom: 25px;
+}
+#trend .nm u {
+  bottom: 24px;
+}
+.nm em.l {
+  padding-left: 5px;
+}
+.nm em.f {
+  padding-right: 5px;
+}
+.yrs.mk {
+  padding-top: 20px;
+}
+#trend.mk {
+  padding-top: 44px;
+}
+@media (min-width: 1081px) {
+  .lead .yrs.mk {
+    padding-top: 0;
+  }
+}
+
+/* Spending by year */
+#trend {
+  display: grid;
+  grid-template-columns: repeat(11, minmax(0, 1fr));
+  gap: 4px;
+  align-items: end;
+  margin-top: auto;
+  padding-top: 24px;
+  font-size: 13px;
+  color: var(--mute);
+  text-align: center;
+}
+#trend i {
+  display: block;
+  border-radius: 4px 4px 0 0;
+  opacity: 0.32;
+  margin: 3px 0 6px;
+  min-height: 1px;
+}
+#trend .on {
+  color: var(--ink);
+  font-weight: 700;
+}
+#trend .on i {
+  opacity: 1;
+}
+#trend b {
+  display: none;
+}
+#trend .on b {
+  display: block;
+  margin-inline: -14px;
+  font-weight: inherit;
+}
+
+/* Breakdown rows */
+.row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 3px 14px;
+  padding: 9px 0 10px;
+  border-top: 1px solid var(--line);
+}
+.row span:nth-child(2) {
+  color: var(--mute);
+  text-align: right;
+}
+.row b {
+  color: var(--ink);
+  font-weight: 600;
+}
+.row small {
+  color: var(--mute);
+  font-size: 13px;
+}
+.row .t {
+  grid-column: 1/-1;
+  height: 6px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--mute) 13%, transparent);
+}
+.row .t i {
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+}
+.row .t.two {
+  display: flex;
+  gap: 1px;
+  height: 12px;
+  background: none;
+  box-shadow: none !important;
+}
+.row .t.two i {
+  height: 12px;
+  border-radius: 2px;
+}
+
+/* Spending changes */
+.mv {
+  display: grid;
+  grid-template-columns: minmax(0, 150px) minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  min-height: 39px;
+  border-top: 1px solid var(--line);
+}
+.mv button {
+  all: unset;
+  cursor: pointer;
+  font-weight: 500;
+  line-height: 1.2;
+  padding: 5px 0;
+}
+.mv button:hover {
+  text-decoration: underline;
+}
+.mv div {
+  position: relative;
+  height: 38px;
+}
+.mv i {
+  position: absolute;
+  top: 10px;
+  height: 18px;
+  border-radius: 3px;
+}
+.mv span {
+  position: absolute;
+  top: 8px;
+  white-space: nowrap;
+}

@@ -1,0 +1,311 @@
+/* Homelessness and shelter capacity in one city. */
+
+/* Shelter counts */
+.ch-t {
+  grid-column: span 4;
+}
+.ch-c {
+  grid-column: span 8;
+}
+@media (max-width: 1080px) {
+  .ch-t,
+  .ch-c {
+    grid-column: 1/-1;
+  }
+}
+.ch-cv {
+  font-size: 14px;
+  margin: 0;
+  opacity: 0.75;
+}
+.ch-sv {
+  display: block;
+  width: 100%;
+  height: 300px;
+  flex: 1 0 300px;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.ch-sv text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.ch-sv .ch-g {
+  stroke: var(--line);
+}
+.ch-sv .ch-e {
+  font-weight: 600;
+  font-size: 14px;
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+@media (max-width: 640px) {
+  .ch-sv {
+    height: 240px;
+    flex-basis: 240px;
+  }
+}
+
+/* City rankings */
+.ch-sl {
+  display: flex;
+  flex-direction: column;
+}
+.ch-s {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr) 84px;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+.ch-s > span:first-child {
+  font-weight: 600;
+}
+.ch-rk {
+  text-align: right;
+  color: var(--mute);
+}
+.ch-sv2 {
+  display: block;
+  width: 100%;
+  height: 40px;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.ch-sv2 text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.ch-sv2 .ch-e {
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+@media (max-width: 640px) {
+  .ch-s {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 8px;
+    padding-top: 8px;
+  }
+  .ch-s > svg {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+}
+
+/* Year picker */
+#ct .ch-y.yrs {
+  grid-template-columns: repeat(19, minmax(0, 1fr));
+  gap: 3px;
+}
+#ct .ch-y.yrs button:disabled {
+  cursor: default;
+}
+.ch-t .ch-cv {
+  margin-top: 4px;
+}
+
+/* Responsive layout */
+@media (min-width: 1081px) {
+  #ct .ch-y.yrs button {
+    height: 180px;
+  }
+}
+
+/* Mayoral terms */
+.ch-mw {
+  position: relative;
+}
+.ch-my {
+  position: absolute;
+  inset: 0 0 22px;
+  pointer-events: none;
+  color: color-mix(in srgb, currentColor 62%, transparent);
+  font-size: 14px;
+}
+.ch-my i {
+  position: absolute;
+  font-style: normal;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.ch-my b {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  background: color-mix(in srgb, currentColor 40%, transparent);
+}
+.ch-sv .myn,
+.ch-ms .myn,
+.ch-bd .myn,
+.ch-fd .myn {
+  font-weight: 400;
+}
+
+/* Housing outcomes */
+.ch-oc {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px 32px;
+}
+@media (max-width: 1080px) {
+  .ch-oc {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 560px) {
+  .ch-oc {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.ch-m {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.ch-mh {
+  font-weight: 600;
+}
+.ch-mv {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  margin: 2px 0 8px;
+}
+.ch-mv b {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.ch-mv b + b {
+  font-size: 17px;
+  letter-spacing: 0;
+}
+.ch-mv span {
+  color: var(--mute);
+}
+.ch-ms {
+  display: block;
+  width: 100%;
+  height: 118px;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.ch-ms text {
+  fill: var(--mute);
+}
+
+/* Groups within the homeless population */
+.ch-r {
+  display: grid;
+  grid-template-columns: minmax(0, 150px) minmax(60px, 1fr) 72px 84px 60px;
+  gap: 10px;
+  align-items: center;
+  min-height: 52px;
+  border-top: 1px solid var(--line);
+}
+.ch-r > :nth-child(n + 3) {
+  text-align: right;
+}
+.ch-r b {
+  font-weight: 600;
+}
+.ch-r small {
+  display: block;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.25;
+  font-weight: 400;
+}
+.ch-n {
+  font-variant-numeric: tabular-nums;
+}
+.ch-rows {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.ch-rows > .ch-r {
+  flex: 1;
+}
+.ch-r.ch-h {
+  min-height: 30px;
+  border: 0;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.2;
+  align-items: end;
+}
+.ch-mn {
+  position: relative;
+  display: block;
+  text-align: left !important;
+}
+.ch-mn i {
+  position: absolute;
+  font-style: normal;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.ch-sp {
+  overflow: visible;
+  display: block;
+  width: 100%;
+  height: 32px;
+  touch-action: pan-y;
+}
+
+/* Beds and funding */
+.ch-bd,
+.ch-fd {
+  display: block;
+  width: 100%;
+  flex: 1 0 auto;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.ch-bd text,
+.ch-fd text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.ch-bd .ch-g,
+.ch-fd .ch-g {
+  stroke: var(--line);
+}
+.ch-bd .ch-e,
+.ch-fd .ch-e {
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.card > .key + .ch-bd {
+  margin-top: 8px;
+}
+.ch-fact {
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.ch-fact strong {
+  font-weight: 600;
+}
+@media (max-width: 640px) {
+  .ch-r {
+    grid-template-columns: minmax(0, 1fr) 64px 78px 52px;
+    gap: 8px;
+  }
+  .ch-r > .ch-sp,
+  .ch-r.ch-h > :nth-child(2) {
+    display: none;
+  }
+}

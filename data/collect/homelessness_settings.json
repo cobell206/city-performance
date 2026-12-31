@@ -1,0 +1,822 @@
+{
+  "oklahoma-city": {
+    "coc": "OK-502",
+    "state": "40",
+    "notes": {
+      "2006": "HUD dates this count to 2005 but the outside count changed from 52 to 133.",
+      "2013": "Page 7 of the 2016 report gives the city count.",
+      "2016": "Page 7 of the 2016 report gives the city count. HUD’s Profile confirms the total."
+    },
+    "local": {
+      "2013": [
+        820,
+        249,
+        293,
+        1362,
+        null
+      ],
+      "2016": [
+        963,
+        241,
+        307,
+        1511,
+        "1/28/2016"
+      ]
+    },
+    "source": "https://www.okc.gov/files/assets/city/v/1/key-to-home/documents/2016pointintimereport.pdf#page=7"
+  },
+  "washington": {
+    "coc": "DC-500",
+    "state": "11",
+    "notes": {
+      "2013": "The district presentation gives the outside count. The District strategic plan gives the total.",
+      "2016": "The district’s count report gives the shelter breakdown. HUD’s Profile confirms the total."
+    },
+    "local": {
+      "2013": [
+        null,
+        null,
+        512,
+        6865,
+        null
+      ],
+      "2016": [
+        6259,
+        1773,
+        318,
+        8350,
+        "1/28/2016"
+      ]
+    },
+    "source": [
+      "https://ich.dc.gov/sites/default/files/dc/sites/ich/publication/attachments/2014PointInTime%20Data.pdf#page=7",
+      "https://ich.dc.gov/sites/default/files/dc/sites/ich/page_content/attachments/PLN_ICH%20Strategic%20Plan_4-28-15%20Text%20PDF%20for%20website.pdf#page=10",
+      "https://ich.dc.gov/sites/default/files/dc/sites/ich/event_content/attachments/HNDOUT%20_2016%20PIT%20Count%20_2016%2005.pdf#page=1"
+    ]
+  },
+  "el-paso": {
+    "coc": "TX-603",
+    "state": "48",
+    "counties": [
+      "48141"
+    ],
+    "notes": {
+      "2005": "HUD’s inventory reports only transitional beds this year. The population count includes other shelters.",
+      "2013": "No HUD population report or matching profile is available. The local street survey does not give a comparable total.",
+      "2018": "The same outside count appears in several groups."
+    }
+  },
+  "las-vegas": {
+    "coc": "NV-500",
+    "state": "32",
+    "counties": [
+      "32003"
+    ],
+    "notes": {
+      "2006": "Subpopulation figures differ.",
+      "2025": "Southern Nevada lists only a housing inventory for 2025."
+    }
+  },
+  "boston": {
+    "coc": "MA-500",
+    "state": "25",
+    "notes": {
+      "2013": "Boston’s Health of Boston table 2.49 cites HUD’s dashboard total only.",
+      "2014": "The count took place in December 2013.",
+      "2016": "Boston’s CoC application gives 900 transitional and 22 Safe Haven, combined here."
+    },
+    "local": {
+      "2013": [
+        null,
+        null,
+        null,
+        5881,
+        null
+      ],
+      "2016": [
+        5151,
+        922,
+        167,
+        6240,
+        "1/27/2016"
+      ]
+    },
+    "source": [
+      "https://www.boston.gov/sites/default/files/file/2021/03/Appendix_Tables_HOB16.pdf#page=26",
+      "https://www.boston.gov/sites/default/files/file/document_files/2016/09/ma-500_coc_application_final_09142016.pdf#page=36"
+    ]
+  },
+  "detroit": {
+    "coc": "MI-501",
+    "state": "26",
+    "additional_places": [
+      "Hamtramck city",
+      "Highland Park city"
+    ],
+    "notes": {
+      "2025": "Detroit did not conduct an outside count in 2025.",
+      "2009": "HUD’s outside count falls from 13,324 in 2007 to 262. The report gives no reason for the change.",
+      "2014": "The city chart shows 2,473 sheltered. HUD adds 282 outside.",
+      "2023": "HUD says no outside survey took place. The city chart shows 1,280 sheltered. HUD adds 202 outside.",
+      "2016": "The local summary confirms the total and date. No emergency and transitional split.",
+      "2013": "Neither a HUD population report nor a matching profile is available. There is no comparable local total."
+    },
+    "local": {
+      "2016": [
+        null,
+        null,
+        193,
+        2335,
+        "1/27/2016"
+      ]
+    },
+    "source": "https://www.handetroit.org/s/2016-Summary-PIT-report-FINAL.pdf"
+  },
+  "louisville": {
+    "coc": "KY-501",
+    "state": "21",
+    "counties": [
+      "21111"
+    ],
+    "place": "Louisville/Jefferson County metro government (balance)",
+    "local": {
+      "2013": [
+        null,
+        null,
+        null,
+        1465,
+        "1/30/2013"
+      ],
+      "2016": [
+        573,
+        431,
+        112,
+        1116,
+        "1/27/2016"
+      ]
+    },
+    "notes": {
+      "2013": "The city reports 1,465. Its 1,383 sheltered and 63 outside sum to 1,446, so the split is blank.",
+      "2014": "The city reports 1,260. HUD reports 1,316 with the same outside count.",
+      "2016": "The local application confirms HUD’s total and gives the shelter split.",
+      "2015": "The 2016 press release gives 1,466 for 2015. The local application and HUD agree on 1,161."
+    },
+    "source": [
+      "https://louisvilleky.gov/sites/default/files/migration/missing-files/public_notices_federal_plans_and_project_compliance/2013actionplanamende.pdf#page=61",
+      "https://www.louhomeless.org/wp-content/uploads/2016/09/FY16-Full-Application.pdf#page=35"
+    ]
+  },
+  "portland": {
+    "coc": "OR-501",
+    "state": "41",
+    "counties": [
+      "41051"
+    ],
+    "local": {
+      "2013": [
+        974,
+        1572,
+        1895,
+        4441,
+        "1/30/2013"
+      ]
+    },
+    "notes": {
+      "2013": "Multnomah County report. HUD reclassified some transitional housing as rapid rehousing since 2011."
+    },
+    "source": "https://hsd.multco.us/wp-content/uploads/2023/05/2013-PIT-Report.pdf"
+  },
+  "memphis": {
+    "coc": "TN-501",
+    "state": "47",
+    "counties": [
+      "47157"
+    ],
+    "notes": {
+      "2025": "The local report shows 632, including 47 outside. HUD reports 626, including 42 outside.",
+      "2013": "Neither a HUD population report nor a matching profile is available. There is no comparable local total."
+    }
+  },
+  "baltimore": {
+    "coc": "MD-501",
+    "state": "24",
+    "local": {
+      "2013": [
+        null,
+        null,
+        295,
+        2638,
+        null
+      ],
+      "2016": [
+        1011,
+        1377,
+        337,
+        2725,
+        "1/31/2016"
+      ]
+    },
+    "notes": {
+      "2013": "Baltimore’s 2015 presentation gives the 2013 total and the change in the outside count. No shelter split.",
+      "2016": "City application gives the sheltered count date and reports 1,357 transitional and 20 Safe Haven, combined here."
+    },
+    "source": [
+      "https://homeless.baltimorecity.gov/sites/default/files/2015%20PIT-HIC%20Results%20Webinar.pdf#page=21",
+      "https://homeless.baltimorecity.gov/sites/default/files/CoC%20Application%20-%20FINAL.pdf#page=34"
+    ]
+  },
+  "milwaukee": {
+    "coc": "WI-501",
+    "state": "55",
+    "counties": [
+      "55079"
+    ],
+    "local": {
+      "2013": [
+        null,
+        null,
+        null,
+        1442,
+        null
+      ]
+    },
+    "notes": {
+      "2013": "The Milwaukee County budget chart gives only the total.",
+      "2024": "The city plan reports 1,189. Its categories sum to 1,178. HUD reports 885. The difference is unresolved.",
+      "2016": "The HUD profile gives sheltered and outside totals without a shelter breakdown or count date. The county chart reports 1,451 versus HUD’s 1,415."
+    },
+    "source": "https://county.milwaukee.gov/files/county/administrative-services/PSB/BudgetsCopy-1/2018-BudgetCopy-1/2018-Adopted-BudgetCopy-1/2018AdoptedBudget-FrontPagesCopy-1.pdf#page=10"
+  },
+  "albuquerque": {
+    "coc": "NM-500",
+    "state": "35",
+    "local": {
+      "2013": [
+        null,
+        null,
+        144,
+        1171,
+        null
+      ]
+    },
+    "notes": {
+      "2013": "City plan table 28 gives 1,027 sheltered and 144 outside.",
+      "2011": "The city plan reports 1,671, including 387 outside. HUD reports 1,639 with the same outside count."
+    },
+    "source": "https://www.cabq.gov/health-housing-homelessness/documents/albuquerque-consolidated-plan-2018-2022.pdf/%40%40download/file/Albuquerque%20Consolidated%20Plan%202018-2022%20-%20Revised%208-2-2018.pdf#page=98"
+  },
+  "fresno": {
+    "coc": "CA-514",
+    "state": "06",
+    "counties": [
+      "06019",
+      "06039"
+    ],
+    "local": {
+      "2013": [
+        184,
+        410,
+        2537,
+        3131,
+        null
+      ],
+      "2016": [
+        232,
+        220,
+        1431,
+        1883,
+        null
+      ]
+    },
+    "notes": {
+      "2010": "The local series reports 4,971, including 3,140 outside. HUD reports 4,288, including 2,457 outside.",
+      "2012": "The local series uses an average for the outside count. HUD repeats 2011.",
+      "2013": "The local historical table gives the Fresno-Madera count.",
+      "2016": "The local historical table gives the shelter split. HUD’s Profile confirms the total.",
+      "2021": "The pandemic exemption allowed a count of sheltered people only. The local series estimates the outside count from 2020 and 2022.",
+      "2006": "HUD prints zero outside. The total equals the sheltered count.",
+      "2025": "The local report confirms 3,042 outside.",
+      "2024": "The area conducted no new outside count. HUD repeats the 2023 figure."
+    },
+    "source": "https://www.maderacounty.com/home/showpublisheddocument/35568/638296913393530000#page=12"
+  },
+  "tucson": {
+    "coc": "AZ-501",
+    "state": "04",
+    "notes": {
+      "2013": "No HUD report is available. The local charts do not establish an exact count.",
+      "2014": "The city plan gives 3,116 people including 714 outside. HUD gives 2,179 including 467 outside. The difference is unresolved.",
+      "2021": "Pandemic exemption. Sheltered only.",
+      "2022": "The street count was canceled. The outside estimate uses service records.",
+      "2023": "Street surveys resumed. Teams could count people they saw without interviewing them. Compare street counts from 2023.",
+      "2025": "Teams added Ajo and Catalina. The local summary dates the count one day later than HUD.",
+      "2010": "The city plan gives 3,571 including 1,561 outside. HUD gives 3,643 including 1,704 outside."
+    },
+    "counties": [
+      "04019"
+    ]
+  },
+  "sacramento": {
+    "coc": "CA-503",
+    "state": "06",
+    "notes": {
+      "2013": "City and county slides give 1,752 sheltered and 786 outside.",
+      "2019": "The county changed how it counted between 2017 and 2019. Compare full surveys from 2019. The local chart gives 5,570 against HUD’s 5,561.",
+      "2023": "The county last surveyed outside in 2022.",
+      "2025": "The county last surveyed outside in 2024. The comparison uses the 2024 and 2025 shelter counts."
+    },
+    "counties": [
+      "06067"
+    ],
+    "local": {
+      "2013": [
+        null,
+        null,
+        786,
+        2538,
+        null
+      ]
+    },
+    "source": "https://sacramentostepsforward.org/wp-content/uploads/2020/01/HEAP_HHAP-PP-Slides_Final.pdf#page=5"
+  },
+  "atlanta": {
+    "coc": "GA-500",
+    "state": "13",
+    "notes": {
+      "2012": "The city says it skipped the 2012 count.",
+      "2013": "The city’s historical chart gives the total for the transition year. The chart does not establish the shelter breakdown or outside count.",
+      "2014": "HUD now identifies Atlanta alone. Compare city counts from 2014.",
+      "2024": "Teams followed up at partner sites after the count night.",
+      "2005": "The former area included Fulton and DeKalb counties. Compare city counts from 2014.",
+      "2007": "HUD’s area also included Roswell.",
+      "2011": "The city’s historical chart gives 6,131 for the earlier regional area. HUD reports 6,805."
+    },
+    "local": {
+      "2013": [
+        null,
+        null,
+        null,
+        5987,
+        null
+      ]
+    },
+    "source": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/1164/636632168375130000#page=9"
+  },
+  "kansas-city": {
+    "coc": "MO-604",
+    "state": "29",
+    "notes": {
+      "2006": "HUD dates this count to 2005 but reports more people in transitional housing.",
+      "2013": "No HUD population report or comparable local total is available.",
+      "2015": "HUD identifies Jackson County, Missouri. The workbook lists Wyandotte County separately.",
+      "2016": "HUD Profile gives the total and outside count. The workbook still lists the two counties separately.",
+      "2017": "Compare the two-county counts from 2017. Earlier HUD reports identify Jackson County alone.",
+      "2021": "HUD’s Profile gives only the 1,099 sheltered. The population report includes 476 outside.",
+      "2022": "The count took place in March.",
+      "2005": "The earlier HUD area covered Jackson County, Missouri. Compare the two-county counts from 2017.",
+      "2024": "The coalition added volunteer training and a committee to remove duplicates."
+    },
+    "counties": [
+      "29095",
+      "20209"
+    ],
+    "spm_codes": {
+      "2015": "MO-604M",
+      "2016": "MO-604M",
+      "2017": "MO-604M",
+      "2018": "MO-604M",
+      "2019": "MO-604M",
+      "2020": "MO-604M",
+      "2021": "MO-604M",
+      "2022": "MO-604M"
+    }
+  },
+  "raleigh": {
+    "coc": "NC-507",
+    "state": "37",
+    "notes": {
+      "2013": "No HUD population report or comparable local total is available.",
+      "2021": "HUD’s Profile gives only the 439 sheltered. The population report includes 473 outside.",
+      "2022": "HUD gives 1,534. Wake County’s later chart gives 1,326. Both show 1,160 outside. The figures do not explain the increase.",
+      "2025": "Wake County’s preliminary total was 1,258. HUD gives 1,127. Both counted 287 outside. Teams surveyed known locations and the county reported gaps in earlier counts.",
+      "2023": "HUD gives 916. Wake County’s later chart gives 677. Both show 463 outside."
+    },
+    "counties": [
+      "37183"
+    ]
+  },
+  "colorado-springs": {
+    "coc": "CO-504",
+    "state": "08",
+    "notes": {
+      "2013": "The Pikes Peak regional table gives the HUD count.",
+      "2016": "Pikes Peak regional table gives the shelter split. HUD’s Profile confirms the total.",
+      "2022": "The pandemic delayed the count to February.",
+      "2023": "Teams added encampments they previously missed and returned to January. Compare outside counts from 2023.",
+      "2024": "The local report dates the count one day later than HUD. Both report 1,146 people."
+    },
+    "counties": [
+      "08041"
+    ],
+    "local": {
+      "2013": [
+        477,
+        464,
+        230,
+        1171,
+        null
+      ],
+      "2016": [
+        591,
+        400,
+        311,
+        1302,
+        null
+      ]
+    },
+    "source": "https://www.ppchp.org/wp-content/uploads/2021/08/PIT-HIC-ComparisonCharts-2011-thru-2021.pdf#page=1"
+  },
+  "miami": {
+    "coc": "FL-600",
+    "state": "12",
+    "notes": {
+      "2013": "The Homeless Trust’s revised January count gives 2,963 sheltered and 839 outside.",
+      "2021": "HUD’s Profile gives only the 2,332 sheltered. The population report includes 892 outside.",
+      "2025": "The county count includes Miami Beach and other cities. The Homeless Trust confirms 858 outside.",
+      "2006": "The HUD figures match the local July count of 4,709. The local January count was 5,015.",
+      "2022": "HUD reports 3,276. The Homeless Trust gives 3,440. Both report 970 outside. Teams kept the block-by-block count but switched to service records for demographic estimates."
+    },
+    "counties": [
+      "12086"
+    ],
+    "local": {
+      "2013": [
+        null,
+        null,
+        839,
+        3802,
+        null
+      ]
+    },
+    "source": "https://www.homelesstrust.org/resources-homeless/library/2025-jan-point-in-time-count.pdf#page=2"
+  },
+  "omaha": {
+    "coc": "NE-501",
+    "state": "31",
+    "notes": {
+      "2005": "No HUD population report, inventory or award report is available.",
+      "2013": "The Omaha and Council Bluffs plan reports 1,459 sheltered and 17 outside.",
+      "2021": "HUD’s Profile gives only the 1,096 sheltered. The population report includes 94 outside.",
+      "2010": "The local plan gives 1,426. HUD gives 1,429. Both show 94 outside."
+    },
+    "counties": [
+      "31055",
+      "31153",
+      "19155"
+    ],
+    "local": {
+      "2013": [
+        null,
+        null,
+        17,
+        1476,
+        null
+      ]
+    },
+    "source": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2026-0025.pdf#page=13"
+  },
+  "virginia-beach": {
+    "coc": "VA-503",
+    "state": "51",
+    "notes": {
+      "2016": "The state confirms 389 people, including 50 outside. The city’s later article puts 389 in 2015, when HUD counted 419.",
+      "2021": "HUD’s Profile shows only 317 sheltered. The population report also lists 31 outside.",
+      "2025": "Teams canvass the city, including the Boardwalk, woods and parking lots."
+    },
+    "source": "https://virginiabeach.gov/connect/blog/virginia-beach-point-in-time-count"
+  },
+  "long-beach": {
+    "coc": "CA-606",
+    "state": "06",
+    "notes": {
+      "2006": "The overall count and shelter split match 2005. The chronic count changed from 1,029 to 1,056.",
+      "2011": "The city’s housing plan lists 4,290 people. HUD lists 3,164. The difference remains unexplained.",
+      "2013": "The city’s housing plan lists 4,387 people. HUD lists 2,847, including 1,879 outside. The difference remains unexplained.",
+      "2019": "The city switched from a two-year cycle to annual counts. Compare annual surveys from 2019, excluding the 2021 shelter-only count.",
+      "2025": "Long Beach counts separately from the rest of Los Angeles County."
+    },
+    "source": "https://www.hcd.ca.gov/housing-elements/docs/long_beach_5th_draft103013.pdf#page=36"
+  },
+  "oakland": {
+    "coc": "CA-502",
+    "state": "06",
+    "notes": {
+      "2017": "The county replaced estimates based on service users with a street survey. The street counts are comparable from 2017.",
+      "2019": "The county refined estimates for people in tents and vehicles and changed the youth survey.",
+      "2024": "Each jurisdiction organized its own teams. The county counted 6,343 people outside.",
+      "2025": "The county surveys people outside every two years. HUD combines the 2024 outside count with 2,919 sheltered in 2025."
+    },
+    "source": "https://homelessness.acgov.org/homelessness-assets/docs/news/PIT-Count-Full-Report-Press-Release_12.09.24.pdf",
+    "counties": [
+      "06001"
+    ]
+  },
+  "minneapolis": {
+    "coc": "MN-500",
+    "state": "27",
+    "notes": {
+      "2025": "The county’s preliminary count agrees with HUD. It includes 427 outside and 2,651 sheltered across Hennepin County."
+    },
+    "source": "https://www.hennepin.us/-/media/hennepinus/residents/human-services/docs/PIT_count_infographic_062025.pdf?hash=D25C77D3DAED0F90EF47B89639FFE6BF&rev=dbbb2987d98647a3acee9bd7e343db66",
+    "counties": [
+      "27053"
+    ]
+  },
+  "bakersfield": {
+    "coc": "CA-604",
+    "state": "06",
+    "notes": {
+      "2013": "Kern County began counting annually after a two-year cycle.",
+      "2021": "The county estimated the outside count from service records during COVID. HUD’s Profile shows only 569 sheltered. The local report confirms 2,150 overall.",
+      "2023": "The county reports consistent methods for 2023–2025.",
+      "2025": "The county counted 1,398 outside, including 1,185 in Bakersfield and Oildale together. Teams revisited rural areas and river encampments on two additional days."
+    },
+    "source": "https://bkrhc.org/wp-content/uploads/2025/07/2025-PIT-Count-Report-Kern-County-_Updated-07.21.25.pdf",
+    "counties": [
+      "06029"
+    ]
+  },
+  "tulsa": {
+    "coc": "OK-501",
+    "state": "40",
+    "notes": {
+      "2021": "Outreach teams surveyed known locations over several days under COVID rules. HUD’s Profile shows only 756 sheltered. The population report adds 287 outside.",
+      "2023": "Teams stopped using paper surveys and mapped locations in advance. The local agency reports only minor changes from 2022.",
+      "2025": "The county count includes other cities and excludes the parts of Tulsa outside Tulsa County."
+    },
+    "source": "https://www.housingsolutionstulsa.org/wp-content/uploads/2023/09/09-22-23-FY23-OK-501-CoC-Application-Preview-2.pdf#page=26",
+    "counties": [
+      "40143"
+    ]
+  },
+  "tampa": {
+    "coc": "FL-501",
+    "state": "12",
+    "notes": {
+      "2006": "The overall count and shelter split match 2005. HUD swapped the individual and family figures between reports. The reports disagree on the household breakdown.",
+      "2013": "The county switched from biennial to annual surveys. The outside count fell from 6,447 in 2011 to 944 in 2013. The figures do not explain the decline.",
+      "2025": "The county usually counts in February to avoid Tampa’s Gasparilla celebration."
+    },
+    "source": "https://www.thhi.org/homeless-pit-counts",
+    "counties": [
+      "12057"
+    ]
+  },
+  "new-york": {
+    "standard_notes": false,
+    "coc": "NY-600",
+    "counties": [
+      "36005",
+      "36047",
+      "36061",
+      "36081",
+      "36085"
+    ],
+    "notes": {
+      "2012": "HUD’s 2012 footnote places Safe Haven in transitional housing.",
+      "2022": "Emergency shelter counts fell and then rose. News reports described large numbers of asylum seekers in shelters in 2023–25.",
+      "2023": "The emergency shelter count rose from 55,677 to 81,108. News reports described asylum seekers arriving during the same period.",
+      "2024": "The emergency shelter count rose more than 60% from 2023 to 132,892. News reports described asylum seekers using shelters during that period.",
+      "2025": "HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007
+  },
+  "los-angeles": {
+    "standard_notes": false,
+    "coc": "CA-600",
+    "counties": [
+      "06037"
+    ],
+    "notes": {
+      "2012": "The outside count of 17,740 matches 2011. HUD allows counts every other year. The records do not establish whether a new count took place.",
+      "2014": "The outside count of 22,590 matches 2013. The records do not establish whether a new count took place.",
+      "2025": "News reports said wildfires delayed the January count until February 18–20, 2025. The area excludes Pasadena, Glendale and Long Beach. HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007,
+    "exclude_places": [
+      "Glendale city",
+      "Long Beach city",
+      "Pasadena city"
+    ]
+  },
+  "chicago": {
+    "standard_notes": false,
+    "coc": "IL-510",
+    "counties": [],
+    "notes": {
+      "2012": "The outside count of 1,722 matches 2011. The records do not establish whether a new count took place.",
+      "2018": "From 2017 the emergency shelter count rose from 1,368 to 3,111 and transitional housing fell from 2,728 to 982. The total fell from 5,657 to 5,450. HUD’s files do not document a classification change.",
+      "2024": "The 2024 count included 16,211 people in emergency shelters out of 18,836 overall. The city report and WTTW described newly arrived migrants as about 80% of people in shelters. The total fell to 7,452 in 2025.",
+      "2025": "HUD moved Safe Haven to emergency shelter."
+    },
+    "first_year": 2007,
+    "state": "17"
+  },
+  "houston": {
+    "standard_notes": false,
+    "coc": "TX-700",
+    "counties": [
+      "48201",
+      "48157",
+      "48339"
+    ],
+    "notes": {
+      "2010": "HUD used 2009 figures for areas without a 2010 outside count. The January 22, 2010 report repeats the 2009 outside count of 2,119.",
+      "2012": "The Coalition for the Homeless reported more staging areas and outreach teams and wider coverage in Fort Bend in 2013. The 2011 and 2012 outside counts of 4,418 and 3,824 differ in coverage from later counts.",
+      "2015": "The area is listed as \"Houston, Pasadena/Harris, Fort Bend Counties\".",
+      "2017": "The 2017 file adds Conroe and Montgomery County to the area name. The 2016 file is missing, so the year of the change is unknown.",
+      "2019": "The outside count of 1,614 matches 2018. The records do not establish whether a new count took place.",
+      "2025": "HUD moved Safe Haven to emergency shelter."
+    },
+    "first_year": 2007
+  },
+  "phoenix": {
+    "standard_notes": false,
+    "coc": "AZ-502",
+    "counties": [
+      "04013"
+    ],
+    "notes": {
+      "2012": "The outside count of 1,749 matches 2011. The records do not establish whether a new count took place.",
+      "2022": "The outside count rose from 3,767 in 2020 to 5,029. There was no outside count in 2021. The reports document no change in method.",
+      "2025": "The outside count rose 28% from 4,076 to 5,207. The sheltered count fell 16%. In an Arizona PBS interview, the regional association reported losing federal funding for about 1,000 shelter beds. No change to the counting method was documented for 2025. HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007
+  },
+  "philadelphia": {
+    "standard_notes": false,
+    "coc": "PA-500",
+    "counties": [
+      "42101"
+    ],
+    "notes": {
+      "2025": "HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007
+  },
+  "san-antonio": {
+    "standard_notes": false,
+    "coc": "TX-500",
+    "counties": [
+      "48029"
+    ],
+    "notes": {
+      "2022": "The count took place on March 1, 2022, later than the usual late January date.",
+      "2025": "HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007
+  },
+  "san-diego": {
+    "standard_notes": false,
+    "coc": "CA-601",
+    "counties": [
+      "06073"
+    ],
+    "notes": {
+      "2011": "The outside count rose from 2,049 to 5,456. The name changed from “San Diego CITY” in 2010 to “San Diego City and County CoC” in 2011. The file does not document a boundary change.",
+      "2025": "HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007
+  },
+  "dallas": {
+    "standard_notes": false,
+    "coc": "TX-600",
+    "counties": [
+      "48113",
+      "48085"
+    ],
+    "notes": {
+      "2017": "The outside count rose from 363 to 1,087. KERA and the Dallas Morning News reported in 2017 that the count included DeSoto, Mesquite, Grand Prairie and Anna for the first time. Counts through 2015 cover a different area.",
+      "2025": "Housing Forward and ICA reported the same 2025 total of 3,541, with 2,504 sheltered and 1,037 outside. The January 30 outside count fell 5% from 2024. The report says household type became mandatory in 2025. HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007
+  },
+  "fort-worth": {
+    "standard_notes": false,
+    "coc": "TX-601",
+    "counties": [
+      "48439"
+    ],
+    "notes": {
+      "2012": "The outside count of 136 matches 2011. The records do not establish whether a new count took place.",
+      "2022": "The outside count of 479 matches 2021. The records do not establish whether a new count took place.",
+      "2023": "The outside count more than doubled to 1,088. News reports described this as the first count since pandemic assistance ended. The records do not establish whether the 2022 figure repeated an earlier count.",
+      "2025": "HUD moved Safe Haven from transitional housing to emergency shelter. The two categories differ from 2024, but the total is unaffected."
+    },
+    "first_year": 2007
+  },
+  "seattle": {
+    "standard_notes": false,
+    "coc": "WA-500",
+    "counties": [
+      "53033"
+    ],
+    "notes": {
+      "2022": "The count took place on March 1, 2022, later than usual.",
+      "2023": "HUD says WA-500 skipped the outside count in 2023. The total includes the 2022 outside count of 7,685.",
+      "2025": "Every row in the HUD file repeats the 2024 outside count of 9,810. Washington Commerce reported in 2025 that King County conducts full outside counts only in even years."
+    },
+    "first_year": 2007
+  },
+  "jacksonville": {
+    "standard_notes": true,
+    "coc": "FL-510",
+    "counties": [
+      "12031",
+      "12019"
+    ],
+    "notes": {},
+    "first_year": 2007
+  },
+  "austin": {
+    "standard_notes": true,
+    "coc": "TX-503",
+    "counties": [
+      "48453"
+    ],
+    "notes": {},
+    "first_year": 2007
+  },
+  "san-jose": {
+    "standard_notes": true,
+    "coc": "CA-500",
+    "counties": [
+      "06085"
+    ],
+    "notes": {},
+    "first_year": 2007
+  },
+  "charlotte": {
+    "standard_notes": true,
+    "coc": "NC-505",
+    "counties": [
+      "37119"
+    ],
+    "notes": {},
+    "first_year": 2007
+  },
+  "columbus": {
+    "standard_notes": true,
+    "coc": "OH-503",
+    "counties": [
+      "39049"
+    ],
+    "notes": {},
+    "first_year": 2007
+  },
+  "indianapolis": {
+    "standard_notes": true,
+    "coc": "IN-503",
+    "counties": [
+      "18097"
+    ],
+    "notes": {},
+    "first_year": 2007
+  },
+  "san-francisco": {
+    "standard_notes": true,
+    "coc": "CA-501",
+    "counties": [
+      "06075"
+    ],
+    "notes": {},
+    "first_year": 2007
+  },
+  "denver": {
+    "standard_notes": true,
+    "coc": "CO-503",
+    "counties": [
+      "08001",
+      "08005",
+      "08013",
+      "08014",
+      "08031",
+      "08035",
+      "08059"
+    ],
+    "notes": {},
+    "first_year": 2007,
+    "profile_beds": [
+      "2015"
+    ]
+  },
+  "nashville": {
+    "standard_notes": true,
+    "coc": "TN-504",
+    "counties": [
+      "47037"
+    ],
+    "notes": {},
+    "first_year": 2007
+  }
+}

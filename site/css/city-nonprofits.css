@@ -1,0 +1,307 @@
+/* Government payments to nonprofits in one city. */
+
+/* Payments by purpose */
+#ct .cn-tn {
+  font-size: 14px;
+  margin: 0;
+  opacity: 0.75;
+}
+#cn-pur button {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 116px;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  min-height: 42px;
+  border-top: 1px solid var(--line);
+}
+#cn-pur button:hover {
+  background: var(--soft);
+}
+#cn-pur button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+#cn-pur button > span:last-child {
+  text-align: right;
+  color: var(--mute);
+  white-space: nowrap;
+}
+#cn-pur button > span b {
+  color: var(--ink);
+  font-weight: 600;
+}
+#cn-pur .sb {
+  display: flex;
+  height: 16px;
+  gap: 1px;
+}
+#cn-pur .sb i {
+  background: var(--edu);
+  border-radius: 2px;
+  background-image: var(--sheen);
+}
+#cn-pur.f button:not([aria-pressed='true']) i {
+  background: var(--mute);
+  opacity: 0.25;
+}
+#cn-pur [aria-pressed='true'] {
+  font-weight: 700;
+}
+
+/* Organization list */
+#cn-list {
+  margin: 0 -20px;
+}
+#cn-list .hd,
+#cn-list button.o {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 92px 84px 150px;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 20px;
+}
+#cn-list.cn-hy .hd,
+#cn-list.cn-hy button.o {
+  grid-template-columns: minmax(0, 1fr) 88px 80px 80px 140px;
+}
+#cn-list button.o {
+  all: unset;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 92px 84px 150px;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 20px;
+  width: 100%;
+  cursor: pointer;
+  border-top: 1px solid var(--line);
+  min-height: 56px;
+}
+#cn-list.cn-hy button.o {
+  grid-template-columns: minmax(0, 1fr) 88px 80px 80px 140px;
+}
+#cn-list .o:hover {
+  background: var(--soft);
+}
+#cn-list .o[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--edu) 11%, var(--card));
+}
+#cn-list .o:focus-visible {
+  outline-offset: -3px;
+  outline: 2px solid var(--ink);
+}
+#cn-list b {
+  display: block;
+  font-weight: 600;
+  line-height: 1.3;
+}
+#cn-list small {
+  display: block;
+  color: var(--mute);
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#cn-list .o > span:not(:first-child),
+#cn-list .hd > *:not(:first-child) {
+  text-align: right;
+}
+#cn-list .hd {
+  color: var(--mute);
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+#cn-list .hd button {
+  all: unset;
+  cursor: pointer;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  text-align: right;
+  line-height: 1.2;
+}
+#cn-list .hd button:first-child {
+  justify-content: flex-start;
+}
+#cn-list .hd button:hover,
+#cn-list .hd [aria-pressed='true'] {
+  color: var(--ink);
+  font-weight: 600;
+}
+#cn-list .hd button:focus-visible {
+  outline: 2px solid var(--ink);
+}
+#cn-list .up b,
+#cn-up b {
+  font-weight: 600;
+  color: color-mix(in srgb, var(--hea) 86%, var(--ink));
+}
+#cn-up {
+  margin: 0 0 10px;
+}
+#cn-org {
+  box-shadow: var(--e2);
+}
+#cn-org h2 {
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+#cn-org h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 22px 0 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+#cn-org h3 span {
+  font-weight: 400;
+  color: var(--mute);
+  text-align: right;
+}
+#cn-org .cn-f {
+  margin-top: 0;
+}
+
+/* Salary scatter plot */
+#cn-dots {
+  display: block;
+  width: 100%;
+  height: clamp(360px, 36vw, 480px);
+  overflow: visible;
+  touch-action: manipulation;
+}
+#cn-dots text {
+  fill: var(--mute);
+  font-size: 13px;
+}
+#cn-dots .l {
+  fill: var(--ink);
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+#cn-dots line {
+  stroke: var(--line);
+}
+#cn-dots circle {
+  cursor: pointer;
+  stroke: var(--card);
+  stroke-width: 1;
+  filter: drop-shadow(0 1px 1.5px light-dark(#1a1f2e38, #0009));
+}
+
+/* Responsive lists */
+@media (min-width: 1081px) {
+  #cn-pur button {
+    grid-template-columns: minmax(0, 198px) minmax(0, 1fr) 116px;
+  }
+}
+@media (max-width: 1080px) {
+  .cn-t,
+  .cn-p {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 640px) {
+  #cn-pur button {
+    grid-template-columns: minmax(0, 118px) minmax(0, 1fr) 108px;
+    gap: 8px;
+    min-height: 46px;
+    font-size: 14px;
+  }
+  #ct .find {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #ct .find label select {
+    flex: 1;
+  }
+  #cn-list {
+    margin: 0 -16px;
+  }
+  #cn-list .hd,
+  #cn-list button.o,
+  #cn-list.cn-hy .hd,
+  #cn-list.cn-hy button.o {
+    grid-template-columns: minmax(0, 1fr) 84px 96px;
+    gap: 10px;
+    padding-inline: 16px;
+  }
+  #cn-list .cn-u,
+  #cn-list .cn-y,
+  #cn-list .cn-t2,
+  #cn-list .hd button.cn-u,
+  #cn-list .hd button.cn-y,
+  #cn-list .hd button.cn-t2 {
+    display: none;
+  }
+  #cn-list.cn-by-u .cn-u,
+  #cn-list.cn-by-y .cn-y,
+  #cn-list.cn-by-t .cn-t2 {
+    display: block;
+  }
+  #cn-list.cn-by-u .hd button.cn-u,
+  #cn-list.cn-by-y .hd button.cn-y,
+  #cn-list.cn-by-t .hd button.cn-t2 {
+    display: inline-flex;
+  }
+}
+#ct .cn-t b {
+  margin-top: 22px;
+}
+.cn-t > div:first-child p {
+  margin-top: 10px;
+}
+.cn-t > div:first-child .cn-tn {
+  margin-top: 4px;
+}
+
+/* Organization details */
+#cn-org .cn-f {
+  margin: 14px 0 0;
+}
+
+/* Headline figures */
+.cn-tr {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+.cn-tr div + div {
+  border-left: 1px solid color-mix(in srgb, var(--bg) 26%, transparent);
+  padding-left: 20px;
+}
+.cn-tr strong {
+  display: block;
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+.cn-tr span {
+  font-size: 14px;
+  opacity: 0.75;
+}
+@media (max-width: 400px) {
+  .cn-tr strong {
+    font-size: 26px;
+  }
+  .cn-tr div + div {
+    padding-left: 12px;
+  }
+}
+#cn-org .tr .cn-part i {
+  opacity: 0.55;
+  background-image: repeating-linear-gradient(45deg, transparent 0 4px, #fff6 4px 7px);
+}

@@ -1,0 +1,322 @@
+/* School spending and test scores in one city. */
+
+/* Score charts */
+.cs-ln {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.cs-ln text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.cs-ln .my {
+  stroke: var(--mute);
+}
+.cs-ln .myn {
+  fill: var(--mute);
+}
+.cs-ln .cs-at {
+  font-size: 14px;
+}
+.cs-ln .cs-nm,
+.cs-ln .cs-me {
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+.cs-ln .cs-nm {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.cs-ln .cs-me {
+  font-weight: 700;
+}
+.cs-sw {
+  margin-left: auto;
+}
+#ct .cs-ln:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+/* Card layout */
+.cs-t,
+.cs-w4 {
+  grid-column: span 4;
+}
+.cs-w8 {
+  grid-column: span 8;
+}
+.cs-w6 {
+  grid-column: span 6;
+}
+.cs-box {
+  position: relative;
+  flex: 1 1 auto;
+}
+.cs-box > svg {
+  position: absolute;
+  inset: 0 0 auto;
+}
+.cs-b1 {
+  min-height: 280px;
+}
+.cs-b2 {
+  min-height: 230px;
+}
+.cs-b3 {
+  min-height: 340px;
+}
+.cs-h3 .hd2 {
+  margin-bottom: 8px;
+}
+.cs-h3 .cs-sw {
+  min-height: 44px;
+}
+@media (min-width: 901px) {
+  .cs-h3 .cs-sw {
+    margin-block: -10px;
+  }
+}
+@media (max-width: 1080px) {
+  .cs-t {
+    grid-column: span 2;
+  }
+  .cs-w8 {
+    grid-column: span 4;
+  }
+  .cs-w4 {
+    grid-column: span 2;
+  }
+  .cs-w6 {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 900px) {
+  .cs-t,
+  .cs-w8 {
+    grid-column: 1/-1;
+  }
+  .cs-h3 {
+    grid-column: span 3;
+  }
+}
+@media (max-width: 700px) {
+  .cs-h3 {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 640px) {
+  .cs-b1,
+  .cs-b3 {
+    min-height: 300px;
+  }
+}
+/* Headline scores */
+.cs-t b {
+  margin-top: 22px;
+}
+.big .cs-ld {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 16px;
+  opacity: 1;
+}
+.cs-ld span,
+.cs-pb span {
+  color: color-mix(in srgb, var(--bg) 78%, transparent);
+}
+.cs-ld strong {
+  color: var(--bg);
+  font-size: 19px;
+  font-weight: 600;
+}
+.cs-pb {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.cs-pb,
+.big .cs-nt {
+  border-top: 1px solid color-mix(in srgb, var(--bg) 26%, transparent);
+  padding-top: 14px;
+}
+.cs-pb strong {
+  display: block;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.cs-pb span {
+  display: block;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.big .cs-nt {
+  margin: 0;
+  opacity: 1;
+  color: color-mix(in srgb, var(--bg) 78%, transparent);
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  .cs-t {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: end;
+  }
+  .cs-pb,
+  .big .cs-nt {
+    border-top: 0;
+  }
+}
+/* Subjects and city rankings */
+.cs-hs {
+  margin-bottom: 6px;
+}
+.cs-sl {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.cs-sl > div {
+  flex: 1 0 auto;
+}
+.cs-q {
+  display: grid;
+  grid-template-columns: 114px minmax(0, 1fr) 40px 74px 52px;
+  gap: 10px;
+  align-items: center;
+  min-height: 54px;
+  border-top: 1px solid var(--line);
+}
+.cs-q.cs-h {
+  border-top: 0;
+  min-height: 0;
+  align-items: end;
+  font-size: 14px;
+}
+.cs-q.cs-h .cs-n {
+  text-align: right;
+  color: var(--mute);
+  font-size: 14px;
+  white-space: nowrap;
+}
+.cs-q.cs-h .cs-sh {
+  height: 0;
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.cs-ql {
+  font-weight: 600;
+}
+.cs-sp {
+  display: block;
+  width: 100%;
+  height: 44px;
+  overflow: visible;
+}
+.cs-sp .my {
+  stroke-width: 1;
+}
+.cs-n {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.cs-n b {
+  font-weight: 600;
+  font-size: 17px;
+}
+.cs-n small {
+  display: none;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.25;
+}
+@media (max-width: 640px) {
+  .cs-q.cs-h {
+    display: none;
+  }
+  .cs-q {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px 10px;
+    padding: 12px 0;
+  }
+  .cs-ql {
+    grid-column: 1/-1;
+  }
+  .cs-q .cs-sp {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .cs-q .cs-n {
+    text-align: left;
+  }
+  .cs-q .cs-n small {
+    display: block;
+  }
+  .cs-n:last-child {
+    text-align: right;
+  }
+}
+.cs-s {
+  display: grid;
+  grid-template-columns: 172px minmax(0, 1fr) 78px;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 3px 0;
+}
+.cs-s > span:first-child {
+  font-weight: 600;
+}
+.cs-s small {
+  display: block;
+  font-weight: 400;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.25;
+}
+.cs-rk {
+  text-align: right;
+  color: var(--mute);
+}
+.cs-sv {
+  display: block;
+  width: 100%;
+  height: 48px;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.cs-sv text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.cs-sv .e {
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+@media (max-width: 640px) {
+  .cs-s {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 12px;
+  }
+  .cs-s .cs-sv {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .cs-rk {
+    grid-row: 1;
+    grid-column: 2;
+  }
+}

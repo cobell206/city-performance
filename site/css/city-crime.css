@@ -1,0 +1,243 @@
+/* Crime reports and police staffing in one city. */
+
+/* Year picker */
+#ct .cc-y.yrs {
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  gap: 3px;
+}
+#ct .cc-y.yrs button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+@media (min-width: 1081px) {
+  #ct .cc-y.yrs button {
+    height: 268px;
+  }
+}
+
+/* Crime reports */
+.cc-r {
+  display: grid;
+  grid-template-columns: minmax(0, 140px) minmax(60px, 1fr) 54px 72px 72px 82px;
+  gap: 10px;
+  align-items: center;
+  min-height: 52px;
+  border-top: 1px solid var(--line);
+}
+.cc-r > :nth-child(n + 3) {
+  text-align: right;
+}
+.cc-r b {
+  font-weight: 600;
+}
+.cc-r small {
+  display: block;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.25;
+}
+.cc-rows {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.cc-rows > .cc-r {
+  flex: 1;
+}
+.cc-r.cc-h {
+  min-height: 30px;
+  border: 0;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.2;
+  align-items: end;
+}
+.cc-r.cc-ax {
+  min-height: 24px;
+}
+.cc-r .cc-n {
+  font-variant-numeric: tabular-nums;
+}
+.cc-sp {
+  overflow: visible;
+  display: block;
+  width: 100%;
+  height: 32px;
+  touch-action: pan-y;
+}
+.cc-mn {
+  position: relative;
+  display: block;
+  text-align: left !important;
+}
+.cc-mn i {
+  position: absolute;
+  font-style: normal;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.cc-mw {
+  position: relative;
+  padding-top: 26px;
+}
+.cc-my {
+  position: absolute;
+  inset: 0 0 22px;
+  pointer-events: none;
+  color: var(--mute);
+  font-size: 14px;
+}
+.cc-my i {
+  position: absolute;
+  font-style: normal;
+  white-space: nowrap;
+  line-height: 1.2;
+}
+.cc-my b {
+  position: absolute;
+  bottom: 0;
+  width: 1px;
+  background: var(--mute);
+}
+.cc-yx {
+  position: relative;
+  display: block;
+  height: 20px;
+}
+.cc-yx i {
+  position: absolute;
+  top: 0;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--mute);
+  transform: translateX(-50%);
+}
+.cc-yx i:first-child {
+  transform: none;
+}
+.cc-yx i:last-child {
+  transform: translateX(-100%);
+}
+.cc-k {
+  margin: -4px 0 8px;
+  font-size: 14px;
+}
+.cc-k i {
+  height: 3px;
+  width: 24px;
+  vertical-align: middle;
+  background: var(--mute);
+  opacity: 0.4;
+}
+
+/* Crime rates */
+.cc-lc {
+  display: block;
+  width: 100%;
+  height: 270px;
+  flex: none;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.cc-lc text {
+  font-size: 13px;
+  fill: var(--mute);
+}
+.cc-lc .gl {
+  stroke: var(--line);
+}
+.cc-lc .my {
+  stroke: var(--mute);
+}
+.cc-lc .xl {
+  stroke: var(--mute);
+  stroke-dasharray: 3 3;
+}
+.cc-lc .e {
+  font-weight: 600;
+  font-size: 14px;
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+/* City rankings */
+.cc-sl {
+  display: flex;
+  flex-direction: column;
+}
+.cc-s {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr) 84px;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+.cc-s > span:first-child {
+  font-weight: 600;
+}
+.cc-rk {
+  text-align: right;
+  color: var(--mute);
+}
+.cc-sv {
+  display: block;
+  width: 100%;
+  height: 40px;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.cc-sv text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.cc-sv .cc-e {
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+
+/* Narrow screens */
+@media (max-width: 640px) {
+  .cc-rows > .cc-r {
+    flex: 1 0 auto;
+    padding-block: 4px;
+  }
+  .cc-r {
+    grid-template-columns: minmax(0, 1fr) 54px 66px 78px;
+    gap: 8px;
+  }
+  .cc-r > .cc-sp,
+  .cc-r > .cc-f,
+  .cc-r.cc-h > :nth-child(2),
+  .cc-r.cc-ax {
+    display: none;
+  }
+  .cc-s {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 8px;
+    padding-top: 8px;
+  }
+  .cc-s > svg {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .cc-lc {
+    height: 230px;
+    flex-basis: 230px;
+  }
+}
+.cc-s small {
+  color: var(--mute);
+  font-weight: 400;
+  font-size: 14px;
+}
+.cc-m26 {
+  display: block;
+  font-style: normal;
+  margin-bottom: 3px;
+}

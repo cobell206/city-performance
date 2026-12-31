@@ -1,0 +1,28 @@
+import './router.js';
+import './lib/ui.js';
+import './lib/motion.js';
+import './city/budget.js';
+import './city/homelessness.js';
+import './city/crime.js';
+import './city/costs.js';
+import './city/jail.js';
+import './city/nonprofits.js';
+import './city/schools.js';
+import './compare.js';
+import './lib/sources.js';
+import './new-york/mayors.js';
+import './new-york/stats.js';
+import './new-york/budget.js';
+import './new-york/nonprofits.js';
+import './new-york/homelessness.js';
+import './new-york/costs.js';
+import './new-york/court-animation.js';
+import './new-york/crime.js';
+import './new-york/rearrests.js';
+import './new-york/judges.js';
+import { chartMotion } from './lib/ui.js';
+import { startRouter } from './router.js';
+
+startRouter();
+addEventListener('hashchange', chartMotion.open);
+chartMotion.open();

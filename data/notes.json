@@ -1,0 +1,810 @@
+{
+  "new-york": {
+    "crime": {
+      "replacements": "2021"
+    },
+    "jail": {
+      "text": "These are the city’s own jails, run by the Department of Correction; from 2016 the figures are the state’s count for the city."
+    },
+    "schools": {
+      "charter": "Charter schools are not counted: New York’s results cover district schools only.",
+      "spending": " New York’s Costs page uses the city’s own figure and a later year, so it differs."
+    },
+    "costs": {
+      "pay": " City workers here include school staff."
+    },
+    "homelessness": {
+      "text": "Totals include asylum seekers in shelters, which drove the 2023 to 2024 rise."
+    }
+  },
+  "los-angeles": {
+    "crime": {
+      "replacements": "2021"
+    },
+    "jail": {
+      "text": "The county’s own figures leave out people on alternatives to custody; the payment-program figures ran 7 to 9% above the federal survey in 2009 and 2010 and 13% above the state’s count for 2011."
+    },
+    "schools": {
+      "charter": "Charter schools count only when the district runs them. In 2019 Los Angeles’s results left out its affiliated charters (8% of the grade 4 math sample in 2017, none in 2019, 3% in 2024), so 2019 is not like the other years."
+    },
+    "costs": {
+      "school": " The series starts in 2019, when the way students are counted changed, so earlier years are left out."
+    },
+    "homelessness": {
+      "count": " It was in February in 2025."
+    }
+  },
+  "chicago": {
+    "crime": {
+      "replacements": "2021, and murders and aggravated assaults from 2022 to 2025",
+      "ytd": "Its 2026 rape change is blank because its 2025 and 2026 counts come from different sources."
+    },
+    "jail": {
+      "text": "Cook County’s average to 2018 counts people inside the jail walls; later years are one day at the end of June, and people on home monitoring are not counted."
+    },
+    "schools": {
+      "charter": "Charter schools count: they were 1% of the grade 4 math sample in 2003 and 16% in 2024, so the students tested have changed."
+    },
+    "costs": {
+      "workers": "A missing row in City workers means another government runs that service, such as Chicago’s parks. "
+    },
+    "homelessness": {
+      "text": "Totals include asylum seekers in shelters, which drove the 2023 to 2024 rise."
+    },
+    "nonprofits": {
+      "year": 2025,
+      "period": "calendar 2025",
+      "source": "the Chicago data portal",
+      "partial": 2026,
+      "partialNote": "Chicago’s 2026 bar is a partial year."
+    }
+  },
+  "houston": {
+    "jail": {
+      "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people held in other counties’ jails, about 1,400 to 1,600 from Harris County."
+    }
+  },
+  "phoenix": {
+    "costs": {
+      "school": " This city has no main district, so its figure is an average of the districts based there.",
+      "transit": " The train price is Valley Metro Rail’s, not the bus agency’s."
+    },
+    "nonprofits": {
+      "year": 2026,
+      "period": "fiscal 2026, ending June",
+      "source": "Phoenix City Checkbook",
+      "partialNote": "Chicago’s 2026 bar is a partial year."
+    }
+  },
+  "philadelphia": {
+    "crime": {
+      "replacements": "2019",
+      "shooting": ", and start in 2015"
+    },
+    "jail": {
+      "text": "Philadelphia’s last official yearly average is 2014; the 2019 and 2020 dots are one day."
+    },
+    "schools": {
+      "charter": "Charter schools are not counted: the results cover district schools only."
+    }
+  },
+  "san-antonio": {
+    "jail": {
+      "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people the county sends to other counties’ jails."
+    }
+  },
+  "san-diego": {
+    "crime": {
+      "replacements": "robberies in 2025",
+      "ytd": "Its 2026 murders and robberies are left out because official sources disagree or its 2025 figures are incomplete."
+    },
+    "schools": {
+      "charter": "Charter schools were counted through 2007 (up to 6% of the grade 4 math sample) and not from 2009, when the rule changed."
+    },
+    "costs": {
+      "school": " The series starts in 2019, when the way students are counted changed, so earlier years are left out. The Census Bureau’s summary table repeats Chicago’s 2024 figure for San Diego by mistake, so San Diego’s is worked out from the district file."
+    }
+  },
+  "dallas": {
+    "jail": {
+      "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people the county sends to other counties’ jails."
+    },
+    "nonprofits": {
+      "year": 2026,
+      "period": "fiscal 2026, ending September",
+      "source": "Dallas open data",
+      "partialNote": "Chicago’s 2026 bar is a partial year."
+    }
+  },
+  "fort-worth": {
+    "jail": {
+      "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people the county sends to other counties’ jails."
+    },
+    "schools": {
+      "charter": "Charter schools are not counted: the results cover district schools only."
+    },
+    "nonprofits": {
+      "year": 2026,
+      "period": "fiscal 2026, ending September",
+      "source": "the Fort Worth finance department registers",
+      "partialNote": "Chicago’s 2026 bar is a partial year."
+    }
+  },
+  "jacksonville": {
+    "crime": {
+      "source": "Jacksonville’s figures come from the FBI’s yearly tables through 2019 and, for some crimes, from the Sheriff’s Office’s own feed since. It switched to incident-based reporting in 2021, so changes since 2019 partly reflect the new counting.",
+      "ytd": "There are no comparable figures for 2020 or before 2010."
+    },
+    "schools": {
+      "charter": "Charter schools count: they were 5% of the grade 4 math sample in 2015 and 19% in 2024, so the students tested have changed."
+    },
+    "costs": {
+      "pay": " Pay before 2023 is missing because the Census Bureau filled it in from old returns. Pay for 2024 and 2025 is the Census Bureau’s estimate from the 2023 return, so every job rises by the same 11%."
+    }
+  },
+  "austin": {
+    "jail": {
+      "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people the county sends to other counties’ jails."
+    }
+  },
+  "san-jose": {
+    "crime": {
+      "source": "The 2021 figures come from the California Department of Justice, not the police.",
+      "ytd": "Its police changed how they record crime in April 2023, which explains most of the jump in assaults that year."
+    },
+    "costs": {
+      "school": " This city has no main district, so its figure is an average of the districts based there. The series starts in 2019, when the way students are counted changed, so earlier years are left out.",
+      "pay": " Pay is left out because the payroll figures this city reported to the Census Bureau look wrong."
+    },
+    "homelessness": {
+      "text": "San Jose changed its counting method in 2025, so the 2025 count is not fully comparable with earlier years."
+    }
+  },
+  "charlotte": {
+    "schools": {
+      "charter": "Charter schools are not counted: the results cover district schools only."
+    }
+  },
+  "columbus": {
+    "crime": {
+      "replacements": "aggravated assaults in 2025",
+      "ytd": "The city said in 2024 that about a decade of its reports never reached the FBI, so its earlier counts, assaults above all, are probably too low."
+    },
+    "jail": {
+      "text": "No official yearly figure after 2010 was found for Columbus; the dots are single days."
+    },
+    "costs": {
+      "school": " The series starts in 2022, when payments to other school systems stopped being subtracted, so earlier years are left out."
+    }
+  },
+  "indianapolis": {
+    "crime": {
+      "officers": "Indianapolis has no police officer figures from 2018 on, because the FBI figure is about a fifth above the department’s own counts. Its officer chart ends in 2017 and it is left out of the officer comparison.",
+      "ytd": "Its 2025 assaults are blank because the last months are incomplete. Its 2026 comparison uses the police department’s own counts.",
+      "excludeOfficers": true
+    },
+    "jail": {
+      "text": "Federal figures after 2010 may sit too high: for Indianapolis they ran from 16% under to 21% over the federal survey in 2006 to 2010."
+    },
+    "costs": {
+      "school": " This city has no main district, so its figure is an average of the districts based there."
+    }
+  },
+  "san-francisco": {
+    "crime": {
+      "source": "The 2021 figures come from the California Department of Justice, not the police.",
+      "ytd": "Its 2026 comparison uses police reports, and leaves out crimes where official sources disagree."
+    },
+    "costs": {
+      "school": " The series starts in 2019, when the way students are counted changed, so earlier years are left out.",
+      "pay": " The police row includes sworn staff outside the police department (3,045 against about 1,880 police officers)."
+    }
+  },
+  "seattle": {
+    "crime": {
+      "ytd": "Its 2026 comparison uses police reports for both years, which run later than the FBI’s and count some crimes differently, so it can’t be set against the FBI’s 2025 count."
+    },
+    "jail": {
+      "text": "King County’s figures count secure detention only; home detention is left out."
+    },
+    "costs": {
+      "transit": " The train price is Sound Transit’s (with Tacoma Link), not the bus agency’s."
+    }
+  },
+  "denver": {
+    "schools": {
+      "charter": "Charter schools count: they were 6% of the grade 4 math sample in 2017 and 19% in 2024, so the students tested have changed."
+    },
+    "homelessness": {
+      "text": "The 2024 shelter count includes about 4,300 newly arrived migrants."
+    }
+  },
+  "nashville": {
+    "crime": {
+      "replacements": "murders in 2025",
+      "ytd": "Its 2026 murders are missing in the FBI file."
+    },
+    "jail": {
+      "text": "Nashville’s own figures include its privately run jail, which the federal payment-program figures leave out; those are not used."
+    },
+    "costs": {
+      "pay": " City workers here include school staff."
+    }
+  },
+  "_": {
+    "budget": "Cities differ in what they run themselves. Indianapolis, Nashville and Jacksonville also serve small towns outside the city, so their figures run a little high. Charlotte’s hospital authority and Columbus’s housing authority are left out, and New York and San Francisco keep the transit they run themselves."
+  },
+  "oklahoma-city": {
+    "jail": {
+      "text": "Oklahoma County’s jail covers only one of the four counties that Oklahoma City spans, and the last yearly average is from 2018, before the jail trust took over in 2020."
+    },
+    "costs": {
+      "school": " The city spans about two dozen school districts; this is its largest, Oklahoma City Public Schools.",
+      "pay": " Police pay for 2018 and 2022 is left out: the Census Bureau filled in one and the other is an unexplained spike. The payroll counts more police officers (1,285 in March 2025) than the FBI figure on the Crime page (1,108 in October)."
+    },
+    "homelessness": {
+      "text": "The 2021 count covers people in shelters only."
+    },
+    "crime": {
+      "source": "The FBI’s rape counts for 2024 and 2025 are well above the ones the police report elsewhere (512 against 333 in 2025), and the reason for the difference is unknown."
+    }
+  },
+  "washington": {
+    "jail": {
+      "text": "The District’s figures cover its own correctional facilities, while the federal Bureau of Prisons holds people serving felony sentences."
+    },
+    "crime": {
+      "source": "The police changed how they record crime in August 2021, so 2021 shows murders only, and changes since 2019 partly reflect the new counting, most of all for assaults. The FBI’s counts of robbery, assault and burglary run well above the police department’s own totals, which use the District’s legal definitions. Murders in 2021 and 2025 are the police department’s.",
+      "ytd": "Its 2026 robberies and burglaries are left out because the FBI’s counts fall while the police department’s own do not."
+    },
+    "schools": {
+      "charter": "Charter schools, which teach almost half of public school students in Washington, are not counted from 2009. Child poverty covers all children aged 5 to 17 in the District, whichever school they attend."
+    },
+    "costs": {
+      "school": " This is DC Public Schools; charter schools are separate.",
+      "pay": " City workers include school staff and jobs a state would do. The police row counts 3,907 sworn staff, about a fifth more than the police department reports, and the reason for the difference is unknown.",
+      "transit": " The bus and train prices are for the whole region’s Metro system."
+    }
+  },
+  "el-paso": {
+    "jail": {
+      "text": "The 2020 dot is a June count and the 2024 and 2025 dots count people in the downtown jail and annex on July 1, excluding people sent to other counties."
+    },
+    "crime": {
+      "source": "The 2020 murder count is the city’s and the state’s (28); the FBI has 23.",
+      "ytd": "Its 2026 murders are left out: police reported 27 homicides through September and the FBI 15 murders."
+    },
+    "costs": {
+      "school": " The city has several school districts; this is its largest, El Paso Independent."
+    },
+    "homelessness": {
+      "text": "The 2021 count covers people in shelters only."
+    }
+  },
+  "las-vegas": {
+    "jail": {
+      "text": "The figures cover the police-run Clark County Detention Center, excluding the city’s separate jail, and the police averages for 2009 and 2010 run higher than the federal survey for those years."
+    },
+    "crime": {
+      "source": "Figures are for the Las Vegas Metropolitan Police Department, which covers the city, the Strip and the rest of unincorporated Clark County. Rates use the 1.7 million people it serves, not the city’s 680,000, and don’t count visitors.",
+      "ytd": "Its 2026 figures come from the police department’s public records for both years. They hold fewer assaults than the FBI’s and don’t list rape separately.",
+      "officers": "Las Vegas officer figures are left out for 2007, 2015 to 2017 and 2020 to 2022, when they jump by a fifth or more; jail officers seem to be counted in some years."
+    },
+    "schools": {
+      "charter": "The results are for the Clark County School District, which covers the whole county and joined the city test in 2017."
+    },
+    "costs": {
+      "school": " The district covers all of Clark County. Its spending rose 28% in 2024, most of it for teaching, the year a new teacher contract took effect.",
+      "pay": " There is no police pay: the regional police department is not on the city’s payroll."
+    },
+    "homelessness": {
+      "text": "The count covers Clark County, including the Strip. The federal total for 2025 repeats the 2024 count of people outside, so 2024 is shown."
+    }
+  },
+  "boston": {
+    "jail": {
+      "text": "Suffolk County’s state-funded system counts both Nashua Street Jail, which holds people awaiting trial, and South Bay House of Correction, which holds people serving sentences and some awaiting trial."
+    },
+    "crime": {
+      "source": "Murders and car thefts from 2014 are the Boston police’s own year-end counts; the FBI’s car thefts run lower, by a quarter in 2025. The FBI counts about a fifth more aggravated assaults than the police do.",
+      "ytd": "Its 2026 murders and car thefts are left out because the police and the FBI disagree."
+    },
+    "costs": {
+      "pay": " City workers here include school staff.",
+      "transit": " The bus and train prices are for the MBTA, which serves the whole region."
+    },
+    "homelessness": {
+      "text": "Boston counts in December or January. The city’s own totals for 2009 to 2013 run higher than the federal ones used here."
+    }
+  },
+  "detroit": {
+    "crime": {
+      "text": "Police reported assaults rising through May 2026, while federal figures fell through September."
+    },
+    "jail": {
+      "text": "Claims for federal payments from 2010 may count people differently from the earlier survey."
+    },
+    "homelessness": {
+      "text": "The 2007 estimate is doubtful, so outside counts and totals start in 2009. The 2025 report repeats the 2024 outside count."
+    },
+    "schools": {
+      "text": "Tests start in 2019 after the district took back schools and exclude charter schools."
+    },
+    "costs": {
+      "school": " Spending starts in 2018 after schools returned to the new district.",
+      "pay": " Earlier pay figures look unreliable, so pay starts in 2024."
+    },
+    "nonprofits": {
+      "text": "The $91.8 million in health fees is excluded because the Area Agency on Aging did not identify the payers."
+    }
+  },
+  "louisville": {
+    "crime": {
+      "text": "Police counts from 2017 cover all but assault and rape, and rates use the population served. The 2026 comparisons use federal figures, with murder blank because September shows zero."
+    },
+    "jail": {
+      "text": "The June 2025 dot shows one day because the yearly report repeats 2024."
+    },
+    "schools": {
+      "text": "The district covers all of Jefferson County."
+    },
+    "costs": {
+      "pay": " The county payroll counts more officers than the federal reports."
+    },
+    "nonprofits": {
+      "text": "Seven Counties Services includes $62.9 million from Medicare and Medicaid and $51.4 million in government contracts."
+    },
+    "budget": {
+      "text": "The county serves the whole county, but the population excludes cities with their own governments. Sewer costs count once through the district."
+    }
+  },
+  "portland": {
+    "crime": {
+      "text": "Federal reports cover only three months in 2015. The 2026 burglary decline through September turned into a rise in October."
+    },
+    "jail": {
+      "text": "The figures cover Multnomah County, one of three counties Portland spans."
+    },
+    "homelessness": {
+      "text": "Multnomah County added 5,090 people from service records to the 1,822 counted outside in 2025. Earlier counts are not comparable.",
+      "why": "The county added people from service records in 2025."
+    },
+    "costs": {
+      "transit": " The bus and train prices cover the region.",
+      "pay": " Pay is left out in 2021 and 2022."
+    },
+    "nonprofits": {
+      "text": "Morrison’s $7.9 million in fees is excluded because it mixed public and private payments."
+    }
+  },
+  "memphis": {
+    "crime": {
+      "text": "Police count roughly half as many aggravated assaults as federal reports. Memphis would still rank first if that count were halved."
+    },
+    "jail": {
+      "text": "The county added its correctional center in 2014, so earlier figures may count fewer people."
+    },
+    "homelessness": {
+      "text": "The local count found 47 people outside in 2025 and the federal count found 42."
+    },
+    "schools": {
+      "text": "The district took the city test from 2017 to 2022 and skipped 2024."
+    },
+    "costs": {
+      "school": " Spending starts in 2015, after six suburbs left the district.",
+      "pay": " Pay for all city workers is left out in 2023 and 2024."
+    },
+    "nonprofits": {
+      "text": "The total includes $2.68 million for education at Circles of Success because it is a public charter school."
+    }
+  },
+  "baltimore": {
+    "crime": {
+      "text": "Police counts fill 2021 and cover robbery and burglary through 2025. Federal figures supply 2026 comparisons, with rape blank because police show the opposite trend."
+    },
+    "jail": {
+      "text": "Maryland added another state facility in 2021, so comparisons start then."
+    },
+    "homelessness": {
+      "count": " In 2025 the city counted over two nights and counted each person only once."
+    },
+    "schools": {
+      "text": "Charter schools made up 28% of the fourth-grade math sample in 2024. The share from low-income families rose from 58% in 2019 to 77% in 2024."
+    },
+    "costs": {
+      "pay": " Citywide pay is blank from 2017. The March 2025 payroll lists 2,546 officers against 2,051 in October."
+    },
+    "nonprofits": {
+      "text": "Maryland Legal Aid reported no employees despite $17 million in wages. The Maryland School for the Blind’s figure includes $28.8 million from the state."
+    }
+  },
+  "milwaukee": {
+    "crime": {
+      "text": "Police counts cover robbery, assault and both kinds of theft from 2011, with assaults blank in 2007–10. March and April 2026 are incomplete and the first two months are unchecked."
+    },
+    "jail": {
+      "text": "The figures include the former House of Correction, with no verified total after 2022."
+    },
+    "homelessness": {
+      "text": "The federal count was 885 in 2024 and the city reported 1,189."
+    },
+    "schools": {
+      "text": "Charter schools made up 14% of the fourth-grade math sample in 2024. There is no score for 2015."
+    },
+    "costs": {
+      "transit": " The county bus figures leave out the city streetcar."
+    },
+    "nonprofits": {
+      "text": "La Causa’s figure includes $5.23 million for its charter school. Private school vouchers are left out."
+    }
+  },
+  "albuquerque": {
+    "crime": {
+      "text": "The murder row counts police homicide victims from 2018. Other rows and 2026 comparisons use federal figures."
+    },
+    "jail": {
+      "text": "The detention center counted fewer people in 2016–19 than the county reported for federal payments."
+    },
+    "schools": {
+      "text": "The district spans parts of two counties. Charter schools made up 7% of the fourth-grade math sample in 2024."
+    },
+    "costs": {
+      "pay": " The city payroll counts 1,259 police officers in March 2025 and the federal count gives 966 in October."
+    },
+    "nonprofits": {
+      "text": "The Area Indian Health Board’s latest return covers 2021."
+    }
+  },
+  "fresno": {
+    "crime": {
+      "text": "Police fill 2019 after federal reporting stopped in October. Police counted 74 homicides against 73 federal murders in 2021 and reported a 16% fall in rape in 2026 against 41% federally."
+    },
+    "jail": {
+      "text": "The county’s figures show a much sharper drop in 2010 than its claims for federal payments."
+    },
+    "schools": {
+      "text": "The district took the city test through 2019 and skipped 2022 and 2024."
+    },
+    "homelessness": {
+      "text": "The federal outside counts for 2010 and 2012 repeat the previous year, and local totals differ."
+    },
+    "nonprofits": {
+      "text": "Central Valley Regional Center reported $668 million in grants and similar payments to others."
+    }
+  },
+  "tucson": {
+    "crime": {
+      "text": "Arizona fills 2021–23 and, with the city, supplies theft counts for 2006–12. The 2025 reports are incomplete, so the 2026 comparisons are also omitted."
+    },
+    "homelessness": {
+      "text": "Street counts resumed in 2023 after a 2022 estimate from service records. Teams added Ajo and Catalina in 2025.",
+      "why": "Street counts resumed in 2023."
+    },
+    "jail": {
+      "text": "Comparable calendar years start in 2023."
+    },
+    "costs": {
+      "district": true,
+      "pay": " Police pay is blank from 2020. In 2024 the March payroll listed 1,244 officers against 732 in October and 802 in December."
+    },
+    "nonprofits": {
+      "text": "El Rio reported $289 million in patient fees without saying how much came from public programs."
+    }
+  },
+  "sacramento": {
+    "crime": {
+      "text": "California fills 2021. In 2025 police reported an 11% drop in aggravated assaults to 2,448 while federal figures rose 2% to 2,799."
+    },
+    "homelessness": {
+      "text": "The county changed its count before the 2019 survey. The 2025 report repeats the 2024 outside count.",
+      "why": "The county changed its count before the 2019 survey."
+    },
+    "jail": {
+      "text": "The county counts both the Main Jail downtown and the Rio Cosumnes Correctional Center in Elk Grove."
+    },
+    "schools": {
+      "text": "Spending starts in 2019, when California began reporting many charter schools separately."
+    },
+    "costs": {
+      "school": " Spending starts in 2019, when California began reporting many charter schools separately.",
+      "pay": " Pay for all city workers is blank in 2017 and 2018.",
+      "district": true
+    }
+  },
+  "atlanta": {
+    "crime": {
+      "text": "Police counts fill 2019 and 2020, including homicides in the murder row. Police and federal figures disagree on the direction of rape in 2026.",
+      "homicides": true
+    },
+    "homelessness": {
+      "text": "The count covers Atlanta alone from 2014."
+    },
+    "jail": {
+      "text": "The figures cover Fulton County’s jail and exclude Atlanta’s detention center and DeKalb County. The 2024 one-day count is excluded because its coverage is unknown."
+    },
+    "schools": {
+      "text": "Spending starts in 2019 after Atlanta added the Emory area."
+    },
+    "costs": {
+      "pay": " Police pay is blank in 2025, when the March payroll listed 1,571 officers and the October count gave 1,817.",
+      "school": " Spending starts in 2019, the first full year after Atlanta added the Emory area.",
+      "district": true
+    }
+  },
+  "kansas-city": {
+    "crime": {
+      "source": "Police counted 3,712 aggravated assault reports in 2025 and federal figures count 5,574 victims. The 2026 rape trend reverses if sodomy and assault with an object are included."
+    },
+    "homelessness": {
+      "text": "The two-county count starts in 2017. Earlier housing results are blank because the number leaving fell from 113,651 to 1,555 in one year."
+    },
+    "jail": {
+      "text": "The jail figures cover Jackson County only."
+    },
+    "schools": {
+      "text": "Independent charter schools accounted for about half the district area’s attendance in 2021."
+    },
+    "costs": {
+      "district": true,
+      "transit": " The streetcar reports separately."
+    },
+    "nonprofits": {
+      "text": "Alphapointe includes federal sales. Cornerstones of Care identified $2.2 million for public school placements."
+    }
+  },
+  "mesa": {
+    "crime": {
+      "text": "In 2017 police counted 19 murders and the federal report gave 23."
+    },
+    "homelessness": {
+      "text": "Mesa and Phoenix share the Maricopa County count. The count ranks once under Phoenix and enters the median once."
+    },
+    "jail": {
+      "text": "Mesa and Phoenix share Maricopa County’s jail figures. The figures rank once under Phoenix and enter the median once."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Valley Metro’s figures exclude Phoenix buses and Valley Metro trains."
+    },
+    "nonprofits": {
+      "text": "American Leadership Academy’s total includes $135.6 million in public school funding."
+    }
+  },
+  "raleigh": {
+    "crime": {
+      "source": "North Carolina fills 2014–18.",
+      "burglary": "Police counted 1,158 home and business burglaries in 2025, down from 1,200, while federal figures rose from 1,363 to 1,529."
+    },
+    "homelessness": {
+      "text": "Wake County says earlier counts likely missed people. Both reports counted 287 outside in 2025, but the county’s early total was 1,258 against 1,127 federally.",
+      "why": "Wake County says earlier counts likely missed people."
+    },
+    "jail": {
+      "text": "Wake County’s average fell to 933 in 2014 for unclear reasons. The latest average is from 2023."
+    },
+    "costs": {
+      "pay": " Police pay is blank in 2023.",
+      "district": true
+    }
+  },
+  "colorado-springs": {
+    "crime": {
+      "text": "Federal theft counts stay in use because police counted 30% fewer in 2025 and showed the opposite trend in 2026. The rape trend depends on which offenses are included."
+    },
+    "homelessness": {
+      "text": "Teams added previously missed camps in 2023.",
+      "why": "Teams added previously missed camps in 2023."
+    },
+    "jail": {
+      "text": "The figures cover all of El Paso County, Colorado."
+    },
+    "costs": {
+      "pay": " The city payroll includes utilities. Pay is missing for most jobs in 2017.",
+      "district": true
+    },
+    "nonprofits": {
+      "text": "The total includes the Classical Academy’s $40 million for its charter program because it listed service charges separately."
+    }
+  },
+  "miami": {
+    "crime": {
+      "text": "Police counts cover 2020–25, including homicides in the murder row, because federal reports missed 2021 and part of 2022. The April 2026 assault count looks incomplete.",
+      "homicides": true
+    },
+    "homelessness": {
+      "text": "Street counts continued in 2022, when the county began using service records to estimate the makeup of the homeless population."
+    },
+    "jail": {
+      "text": "Miami-Dade County switched to years ending in September in 2015."
+    },
+    "schools": {
+      "text": "The district and the national city test cover all of Miami-Dade County."
+    },
+    "costs": {
+      "transit": " The transit agency serves Miami-Dade County.",
+      "pay": " Most pay figures are missing in 2017, 2019, 2020 and 2022.",
+      "district": true
+    },
+    "nonprofits": {
+      "text": "The total excludes $3.4 million in Care Resource fees that mixed Medicaid with other payments."
+    }
+  },
+  "omaha": {
+    "crime": {
+      "text": "Police counted 29 homicide victims in 2023, the only full-year figure found for 2021 or 2023. The 2024 officer rate is blank because both staff counts repeated 2023.",
+      "homicides": true
+    },
+    "homelessness": {
+      "text": "The count covers Douglas and Sarpy counties in Nebraska and Pottawattamie County in Iowa."
+    },
+    "jail": {
+      "text": "County averages from 2011 exclude house arrest and day reporting."
+    },
+    "schools": {
+      "text": "Spending starts in 2019 after Nebraska changed its accounting rules."
+    },
+    "costs": {
+      "school": " Spending starts in 2019 after Nebraska changed its accounting rules.",
+      "district": true
+    },
+    "nonprofits": {
+      "text": "Mosaic Senior Services named Medicaid as its main payer but gave no breakdown of its $23 million in program revenue."
+    }
+  },
+  "virginia-beach": {
+    "crime": {
+      "text": "Federal murders stayed at 15 in 2024 and 2025, while police homicides rose from 13 to 15. The 2026 theft trends disagree."
+    },
+    "costs": {
+      "district": true,
+      "pay": " City workers include school staff. Police pay is shown only in 2017 and 2022, when the officer counts agreed closely."
+    },
+    "jail": {
+      "city": true,
+      "text": "The state counted 1,282 people on average in 2020, compared with 1,422 in the federal claim."
+    },
+    "nonprofits": {
+      "text": "Hampton Roads Soccer Council reported $9.26 million in grants against $1.35 million in expenses."
+    }
+  },
+  "long-beach": {
+    "crime": {
+      "text": "California supplies all six counts in 2021 and both theft counts from 2020 through 2025. The 2026 rape trend depends on which offenses are included."
+    },
+    "homelessness": {
+      "text": "The federal count rose from 1,894 in 2019 to 3,652 in 2025. The county’s later report gives 3,595 for 2025."
+    },
+    "jail": {
+      "text": "Long Beach and Los Angeles share Los Angeles County’s jail figures. The figures rank once under Los Angeles and enter the median once."
+    },
+    "schools": {
+      "text": "The district also serves Lakewood, Signal Hill and Avalon. Spending starts in 2019, when California began reporting charter schools separately."
+    },
+    "costs": {
+      "district": true,
+      "school": " Spending starts in 2019, when California began reporting charter schools separately.",
+      "pay": " The citywide average ends in 2023 because much of the later pay was estimated."
+    },
+    "nonprofits": {
+      "text": "The Children’s Clinic gave no breakdown of who paid its $31 million in patient revenue."
+    }
+  },
+  "oakland": {
+    "budget": {
+      "debt": "The federal figures combine water and sewer borrowing, so debt is left out."
+    },
+    "crime": {
+      "noMonths": true,
+      "text": "Police counted 2,980 assaults in 2025 against 4,432 victims in the state figures shown here. No federal figures were sent for 2026."
+    },
+    "homelessness": {
+      "text": "The county changed its street survey in 2024. The 2025 outside count repeats 2024, so only the shelter count is shown for 2025.",
+      "why": "Alameda County changed how it organized the street count in 2024."
+    },
+    "jail": {
+      "text": "Alameda County closed Oakland’s Glenn Dyer jail in 2019. The figures from 2022 cover Santa Rita Jail."
+    },
+    "schools": {
+      "text": "Spending starts in 2019, when California began reporting charter schools separately."
+    },
+    "costs": {
+      "district": true,
+      "school": " Spending starts in 2019, when California began reporting charter schools separately.",
+      "pay": " Police pay rose to $247,667 in 2024 amid heavy overtime."
+    },
+    "nonprofits": {
+      "text": "The California Association of Food Banks did not say how much of its $107 million in reimbursements came from the state."
+    }
+  },
+  "minneapolis": {
+    "crime": {
+      "text": "Police count incidents and federal figures count offenses. In 2025 police listed 888 robberies and 2,352 aggravated assaults against 1,078 and 2,749 federally."
+    },
+    "jail": {
+      "text": "Hennepin County’s figures for 2019 through 2023 combine facilities. The earlier federal claims may cover a different group of people."
+    },
+    "costs": {
+      "district": true,
+      "pay": " Only 2019 and 2020 have reliable pay figures.",
+      "workers": "The Census Bureau projected 2025 staffing from other governments, so the table is omitted."
+    }
+  },
+  "bakersfield": {
+    "crime": {
+      "text": "Federal figures show 2,086 violent crimes including rape in 2025, against 1,868 locally. California supplies the six missing counts for 2021."
+    },
+    "homelessness": {
+      "multiDay": true,
+      "why": "Kern County used the same method from 2023 through 2025.",
+      "text": "Kern County surveyed people outside over three days in 2024 and 2025. The 2021 estimate used service records."
+    },
+    "schools": {
+      "text": "Spending and child poverty cover 14 districts, including Kern High. The budget uses nine districts."
+    },
+    "costs": {
+      "district": true,
+      "school": " Spending starts in 2019, when California began reporting charter schools separately.",
+      "transit": " Trips for disabled riders fell from 196,023 to 110,782 in 2025."
+    }
+  },
+  "tulsa": {
+    "crime": {
+      "noComparison": true,
+      "text": "Police investigated 47 homicide cases in 2025, while the federal count shows 26 murders. Police changed how they record offenses, so all 2026 comparisons are omitted."
+    },
+    "homelessness": {
+      "text": "The count excludes parts of Tulsa outside Tulsa County. Teams stopped using paper surveys in 2023.",
+      "why": "Teams stopped using paper surveys in 2023."
+    },
+    "jail": {
+      "text": "The last verified average for Tulsa County is from 2023."
+    },
+    "schools": {
+      "text": "Union and Jenks also serve parts of Tulsa."
+    },
+    "costs": {
+      "district": true,
+      "school": " Union and Jenks also serve parts of the city."
+    },
+    "nonprofits": {
+      "text": "Grand Lake gave no breakdown of who paid its $195 million in professional fees."
+    }
+  },
+  "tampa": {
+    "crime": {
+      "text": "January and May 2025 look incomplete, so only murders are shown for 2025. The comparison also skips March 2026."
+    },
+    "homelessness": {
+      "text": "The outside count fell from 6,447 in 2011 to 944 in 2013, when annual surveys began.",
+      "why": "Hillsborough County began annual surveys in 2013.",
+      "count": " Tampa counted in February in 2025."
+    },
+    "jail": {
+      "text": "The county switched to calendar years in 2020. That year’s average of 2,408 was well below the previous year’s 3,054."
+    },
+    "schools": {
+      "text": "The district and the national city test cover all of Hillsborough County."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "aurora": {
+    "crime": {
+      "text": "The 2025 police survey lists 31 homicides and 1,901 aggravated assaults against 36 murders and 2,429 assaults federally. The 2026 theft trends disagree."
+    },
+    "homelessness": {
+      "text": "Aurora shares Denver’s count, ranked once under Denver and counted once in the median. The 2025 fall reflects temporary migrant shelters counted in 2024."
+    },
+    "jail": {
+      "text": "Aurora spans Arapahoe, Adams and Douglas counties in Colorado. Only Arapahoe County’s jail is counted."
+    },
+    "schools": {
+      "text": "Cherry Creek schools also serve much of Aurora."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Aurora and Denver share the same regional transit service."
+    }
+  }
+}

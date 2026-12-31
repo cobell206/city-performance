@@ -1,0 +1,433 @@
+/* Budget and spending per resident in one city. */
+
+/* Headline card */
+.cm-s6 {
+  grid-column: span 6;
+}
+.cm-col {
+  grid-column: span 6;
+  display: grid;
+  gap: 14px;
+  grid-template-rows: auto 1fr;
+}
+@media (max-width: 1080px) {
+  .cm-s6,
+  .cm-col {
+    grid-column: 1/-1;
+  }
+}
+.cm-big.lead {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+@media (max-width: 1080px) {
+  .cm-big.lead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.cm-big .ly {
+  gap: 14px;
+}
+.cm-big.lead .yrs {
+  grid-template-columns: repeat(var(--n, 17), minmax(0, 1fr));
+  gap: 3px;
+}
+.cm-big.lead .yrs button {
+  align-items: center;
+  white-space: nowrap;
+}
+.cm-big.lead .yrs i {
+  align-self: stretch;
+}
+.cm-big.lead .yrs button.cm-on {
+  color: var(--ink);
+  font-weight: 700;
+}
+.cm-big.lead .yrs button.cm-on i {
+  background-color: var(--ink);
+}
+.cm-big.lead .yrs button.base {
+  color: var(--ink);
+}
+.cm-big.lead .yrs button.base i {
+  background: none;
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+.cm-big .yrs button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+@media (min-width: 1081px) {
+  .cm-big.lead .ly {
+    align-self: stretch;
+  }
+  .cm-yw {
+    flex: 1;
+    position: relative;
+    min-height: 190px;
+  }
+  .cm-big.lead .yrs {
+    position: absolute;
+    inset: 0;
+    margin-top: 0;
+  }
+  .cm-big.lead .yrs button {
+    height: auto;
+  }
+}
+.cm-r {
+  display: grid;
+  grid-template-columns: minmax(0, 172px) minmax(48px, 1fr) 62px 62px 62px;
+  gap: 10px;
+  align-items: center;
+  min-height: 47px;
+  border-top: 1px solid var(--line);
+}
+@media (min-width: 1081px) {
+  .cm-s6 .cm-r,
+  .cm-col .cm-r {
+    grid-template-columns: minmax(0, 172px) minmax(48px, 1fr) 62px 62px 56px;
+  }
+}
+@media (max-width: 1080px) {
+  .cm-r {
+    grid-template-columns: minmax(0, 190px) minmax(60px, 1fr) 66px 80px 84px;
+    gap: 12px;
+  }
+}
+
+/* Spending rows */
+.cm-r > :nth-child(n + 3) {
+  text-align: right;
+}
+.cm-r b {
+  font-weight: 600;
+}
+.cm-r .tl {
+  display: block;
+  width: 100%;
+  height: 32px;
+}
+.cm-r .nw {
+  font-variant-numeric: tabular-nums;
+}
+.cm-r.cm-t {
+  font-weight: 600;
+  border-top: 2px solid var(--line);
+}
+.cm-r.h {
+  min-height: 30px;
+  border: 0;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.2;
+}
+.cm-r.h span:nth-child(2) {
+  text-align: left;
+}
+.cm-r.cm-ax {
+  min-height: 24px;
+}
+.cm-r.cm-ax .yx {
+  grid-column: 2;
+  position: relative;
+  display: block;
+  height: 20px;
+}
+.cm-r.cm-ax .yx i {
+  position: absolute;
+  top: 0;
+  font-style: normal;
+  font-size: 14px;
+  color: var(--mute);
+  transform: translateX(-50%);
+}
+.cm-r.cm-ax .yx i:first-child {
+  transform: none;
+}
+.cm-r.cm-ax .yx i:last-child {
+  transform: translateX(-100%);
+}
+.cm-nm {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.cm-sq {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  margin-right: 10px;
+  flex: none;
+}
+
+/* Debt per resident */
+.cm-debt {
+  justify-content: flex-start;
+}
+.cm-dn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 22px;
+  margin-bottom: 10px;
+}
+.cm-dn b {
+  font-size: clamp(34px, 3.4vw, 46px);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-right: 6px;
+}
+.cm-dn strong {
+  font-weight: 600;
+}
+.cm-debt .tl {
+  display: block;
+  width: 100%;
+  flex: 1;
+  min-height: 64px;
+  height: 84px;
+}
+
+/* Spending changes */
+.cm-mv {
+  display: grid;
+  grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  min-height: 39px;
+  border-top: 1px solid var(--line);
+}
+.cm-mb {
+  position: relative;
+  height: 38px;
+}
+.cm-mb .in {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+.cm-mb i {
+  position: absolute;
+  top: 10px;
+  height: 18px;
+  border-radius: 3px;
+}
+.cm-mb em {
+  position: absolute;
+  top: 8px;
+  font-style: normal;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.cm-mb em[style*='calc'] {
+}
+.cm-no {
+  color: var(--mute);
+  margin: 6px 0 0;
+}
+
+/* Budget flows */
+.cm-flow {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.cm-flow text {
+  fill: var(--ink);
+  font-size: 13.5px;
+  dominant-baseline: central;
+}
+.cm-flow .n {
+  font-weight: 600;
+}
+.cm-flow .v {
+  fill: var(--mute);
+}
+.cm-flow .halo {
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+}
+.cm-flow g[role='button'] {
+  cursor: pointer;
+  outline: none;
+}
+.cm-flow g[role='button']:focus-visible rect:first-child {
+  stroke: var(--ink);
+  stroke-width: 2px;
+}
+.cm-flow path {
+  transition: opacity 0.18s;
+}
+.cm-flow .nd {
+  transition: opacity 0.18s;
+}
+.cm-flow.hot path:not(.on),
+.cm-flow.hot .nd:not(.on) {
+  opacity: 0.16;
+}
+
+/* Flow details */
+.cm-gv {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.cm-gv:empty {
+  display: none;
+}
+.cm-gr {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  align-items: baseline;
+}
+.cm-gr b {
+  font-weight: 600;
+}
+.cm-gb {
+  grid-column: 1/-1;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--line);
+}
+.cm-gb i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--gov);
+}
+
+/* City rankings */
+.cm-sl {
+  display: flex;
+  flex-direction: column;
+}
+.cm-s {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr) 84px;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+.cm-s > span:first-child {
+  font-weight: 600;
+}
+.cm-rk {
+  text-align: right;
+  color: var(--mute);
+}
+.cm-sv {
+  display: block;
+  width: 100%;
+  height: 40px;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.cm-sv text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.cm-sv .cm-e {
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+@media (max-width: 640px) {
+  .cm-r,
+  .cm-s6 .cm-r,
+  .cm-col .cm-r {
+    grid-template-columns: minmax(0, 1fr) 66px 70px 56px;
+    gap: 8px;
+  }
+  .cm-r.h span {
+    white-space: nowrap;
+  }
+  .cm-r .tl,
+  .cm-r.h span:nth-child(2),
+  .cm-r.cm-ax {
+    display: none;
+  }
+  .cm-debt .tl {
+    display: block;
+  }
+  .cm-flow text {
+    font-size: 13px;
+  }
+  .cm-mv {
+    grid-template-columns: minmax(0, 96px) minmax(0, 1fr);
+    gap: 8px;
+  }
+  .cm-mv > span {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+  .cm-s {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 8px;
+    padding-top: 8px;
+  }
+  .cm-s > svg {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+}
+
+/* Mayoral terms */
+.cm-ml {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.cm-ml .my {
+  stroke-width: 1;
+}
+.cm-yw {
+  position: relative;
+  padding-top: var(--mt, 0px);
+}
+@media (min-width: 1081px) {
+  .cm-big.lead .yrs {
+    inset: var(--mt, 0px) 0 0 0;
+  }
+}
+.cm-mn {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+.cm-mr {
+  min-height: 0;
+  gap: 10px;
+}
+.cm-mr .cm-mn {
+  grid-column: 2;
+}
+.cm-mr:has(.cm-mn[style*='height: 0']) {
+  display: none;
+}
+.cm-debt .cm-mn {
+  margin-top: 4px;
+}
+@media (max-width: 640px) {
+  .cm-mr {
+    display: none;
+  }
+}
+
+.cm-big.lead .yrs button.cm-dbt i {
+  opacity: 0.4;
+}
+[data-why] {
+  cursor: help;
+}

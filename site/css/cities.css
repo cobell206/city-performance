@@ -1,0 +1,121 @@
+/* City navigation and page controls. */
+
+/* City menu and tabs */
+.top {
+  position: sticky;
+  top: 10px;
+  z-index: 8;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 18px;
+  width: fit-content;
+  max-width: 100%;
+}
+.top nav {
+  position: static;
+  margin: 0;
+}
+.top select {
+  flex: none;
+  min-height: 54px;
+  border-radius: 28px;
+  padding: 0 34px 0 18px;
+  font-weight: 600;
+  background-color: light-dark(#ffffffc7, #232428cc);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%2385868c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5'/%3E%3C/svg%3E");
+  backdrop-filter: blur(18px) saturate(1.5);
+  border: 1px solid light-dark(#d3d5da, #35363b);
+  box-shadow: var(--e1);
+}
+
+/* Page controls */
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 6px 18px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 54px;
+  margin: 0 0 18px auto;
+  padding: 4px 5px 4px 18px;
+  border-radius: 28px;
+  background: light-dark(#ffffffc7, #232428cc);
+  backdrop-filter: blur(18px) saturate(1.5);
+  border: 1px solid light-dark(#d3d5da, #35363b);
+  box-shadow: var(--e1);
+  position: relative;
+  z-index: 7;
+}
+.tools label {
+  white-space: nowrap;
+  min-height: 44px;
+}
+.tools:not(:has(.pb)) {
+  padding-right: 18px;
+}
+.tools select {
+  border-radius: 22px;
+  min-height: 40px;
+}
+.tools .pb {
+  width: 44px;
+  height: 44px;
+}
+.tools .sh {
+  display: none;
+}
+
+/* Responsive navigation */
+@media (max-width: 1400px) {
+  .tools:has(.pb) .lo {
+    display: none;
+  }
+  .tools:has(.pb) .sh {
+    display: inline;
+  }
+}
+@media (min-width: 1081px) {
+  .tools {
+    position: sticky;
+    top: 10px;
+    margin-top: -72px;
+  }
+}
+@media (min-width: 1081px) and (max-width: 1400px) {
+  .top nav a {
+    padding: 0 11px;
+  }
+}
+@media (max-width: 640px) {
+  .tools {
+    width: 100%;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+  .tools:not(:has(.pb)) {
+    width: fit-content;
+    margin-left: 0;
+  }
+}
+@media (max-width: 640px) {
+  .top {
+    display: contents;
+  }
+  .top nav {
+    position: sticky;
+    top: 10px;
+    margin-bottom: 18px;
+  }
+  .top select {
+    min-height: 46px;
+    margin-bottom: 10px;
+  }
+}
+
+/* Rank labels */
+.ck-rk,
+.cc-rk,
+.ch-rk {
+  color: var(--mute);
+}

@@ -1,0 +1,178 @@
+/* New York crime reports, police calls and arrests. */
+
+/* Crime and police calls */
+.cr {
+  display: grid;
+  grid-template-columns: minmax(0, 124px) minmax(60px, 1fr) 66px 74px 74px;
+  gap: 12px;
+  align-items: center;
+  min-height: 47px;
+  border-top: 1px solid var(--line);
+}
+.cr.cc {
+  grid-template-columns: minmax(0, 96px) minmax(60px, 1fr) 66px 74px 74px;
+  min-height: 52px;
+}
+.cr > :nth-child(n + 3) {
+  text-align: right;
+}
+.cr b {
+  font-weight: 600;
+}
+.cr small {
+  display: block;
+  color: var(--mute);
+  font-size: 12.5px;
+  line-height: 1.25;
+}
+.mn {
+  position: relative;
+  height: 18px;
+  container-type: inline-size;
+  text-align: left !important;
+}
+.mn i {
+  position: absolute;
+  top: 0;
+  font-style: normal;
+  white-space: nowrap;
+}
+.mn i[style^='left']:not([style='left:0.0%']) {
+  padding-left: 5px;
+}
+.mn em {
+  display: none;
+  font-style: normal;
+}
+.yx {
+  position: relative;
+  height: 18px;
+  container-type: inline-size;
+}
+.yx i {
+  position: absolute;
+  top: 0;
+  font-style: normal;
+  transform: translateX(-50%);
+}
+.yx i:first-child {
+  transform: none;
+}
+.yx i:last-child {
+  transform: translateX(-100%);
+}
+.cr.ch0.yr {
+  min-height: 24px;
+}
+@container (max-width:195px) {
+  .mn i {
+    display: none;
+  }
+}
+@container (max-width:175px) {
+  .yx i:not(:first-child, :last-child) {
+    display: none;
+  }
+}
+.mn .hi {
+  top: -15px;
+}
+.my .hi {
+  position: relative;
+}
+.my .hi span {
+  position: absolute;
+  right: 0;
+  top: -17px;
+}
+.mw {
+  position: relative;
+  padding-top: 24px;
+}
+.my {
+  position: absolute;
+  inset: 0 0 22px;
+  display: grid;
+  grid-template-columns: repeat(21, minmax(0, 1fr));
+  gap: 3px;
+  pointer-events: none;
+  font-size: 13px;
+  color: var(--mute);
+}
+.my i {
+  font-style: normal;
+  white-space: nowrap;
+}
+.my i + i {
+  border-left: 1px solid var(--mute);
+  margin-left: -2px;
+  padding-left: 5px;
+}
+.cr.ch0 {
+  min-height: 30px;
+  border: 0;
+  color: var(--mute);
+  font-size: 13px;
+}
+.cr.ch0 span:nth-child(2) {
+  text-align: left;
+}
+.cr .tl {
+  display: block;
+  width: 100%;
+  height: 32px;
+}
+
+/* Arrests per 100 reports */
+#xa {
+  display: block;
+  width: 100%;
+  height: 290px;
+  flex: 1 0 290px;
+  overflow: visible;
+}
+#xa text {
+  font-size: 13px;
+  fill: var(--mute);
+}
+#xa .grid {
+  stroke: var(--line);
+}
+#xa .e {
+  font-weight: 600;
+  fill: var(--ink);
+}
+#xm .yrs {
+  grid-template-columns: repeat(21, minmax(0, 1fr));
+  gap: 3px;
+}
+@media (min-width: 1081px) {
+  #xm .lead .yrs button {
+    height: 268px;
+  }
+}
+@media (max-width: 640px) {
+  .cr,
+  .cr.cc {
+    grid-template-columns: minmax(0, 1fr) 56px 56px 68px;
+    gap: 10px;
+  }
+  .cr .sf,
+  .cr.ch0 > span:nth-child(5) {
+    display: none;
+  }
+  .mn em {
+    display: block;
+  }
+  .mn i,
+  .cr.yr {
+    display: none;
+  }
+  .my {
+    font-size: 12px;
+  }
+  #xa {
+    height: 240px;
+    flex-basis: 240px;
+  }
+}

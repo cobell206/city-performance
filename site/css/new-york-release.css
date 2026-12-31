@@ -1,0 +1,942 @@
+/* New York release decisions, rearrests and judges. */
+
+/* Release and rearrest */
+.yrs.sev {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.yrs.sev i {
+  background: color-mix(in srgb, var(--soc) 34%, var(--card));
+}
+.yrs.sev button:hover i {
+  background: color-mix(in srgb, var(--soc) 60%, var(--card));
+}
+.yrs.sev [aria-pressed='true'] i {
+  background: var(--soc);
+}
+.jyl {
+  margin: 12px 0 6px;
+}
+#jy {
+  padding-top: 0;
+  margin-top: 0;
+}
+#jy button {
+  height: 92px;
+  font-size: 14px;
+}
+#jy .nm em {
+  display: none;
+}
+.pair {
+  justify-content: space-between;
+  gap: 20px;
+}
+.pair h2 {
+  font-size: 17px;
+  line-height: 1.3;
+}
+.pair b {
+  font-size: clamp(52px, 5.2vw, 74px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+}
+
+/* Rearrest rates */
+#rl,
+#ol {
+  display: block;
+  width: 100%;
+  flex: 1 0 190px;
+  height: 190px;
+  overflow: visible;
+}
+#ol {
+  flex-basis: 260px;
+  height: 260px;
+}
+:is(#rl, #ol) text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+:is(#rl, #ol) .e {
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--ink);
+}
+:is(#rl, #ol) line {
+  stroke: var(--line);
+}
+
+/* Release decisions */
+.dr {
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.dr:last-child {
+  padding-bottom: 0;
+}
+.dr p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.dr p span {
+  color: var(--mute);
+}
+.dr p span {
+  white-space: nowrap;
+  flex: none;
+}
+.ds {
+  display: flex;
+  gap: 2px;
+  height: 26px;
+}
+.ds i {
+  border-radius: 3px;
+  font-style: normal;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding-left: 7px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* Rearrests by past record */
+.hr {
+  display: grid;
+  grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  min-height: 44px;
+  border-top: 1px solid var(--line);
+}
+.pt {
+  position: relative;
+  height: 28px;
+}
+.pt::before {
+  content: '';
+  position: absolute;
+  inset: 13px 0 auto;
+  height: 2px;
+  background: var(--line);
+}
+.pt i {
+  position: absolute;
+  top: 11px;
+  height: 6px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--mute) 40%, var(--card));
+}
+.pt u {
+  position: absolute;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  margin-left: -8px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--card);
+}
+.pt b {
+  position: absolute;
+  top: 3px;
+  font-weight: 600;
+  line-height: 22px;
+  background: var(--card);
+  padding: 0 4px;
+}
+@media (max-width: 1080px) {
+  .hr {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+    padding: 9px 0 10px;
+  }
+}
+
+/* Released cases and open cases */
+#rr > .sect:first-child {
+  margin-top: 0;
+}
+#rr .key {
+  font-size: 14px;
+  gap: 2px 14px;
+}
+#cl {
+  grid-column: span 9;
+  grid-row: span 2;
+}
+#rq {
+  grid-row: span 2;
+}
+#rr :is(.big, .pair) {
+  gap: 12px;
+}
+#rr :is(.big, .pair) b {
+  font-size: clamp(52px, 4.8vw, 68px);
+}
+#rr .pt b {
+  font-size: 15px;
+}
+#rr :is(#js, #jd, #rt, #ge) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+#rr :is(#js, #jd) .ds i {
+  font-size: 14px;
+  padding-left: 5px;
+}
+#jd p span {
+  white-space: normal;
+  flex: initial;
+  text-align: right;
+  font-size: 14px;
+  line-height: 20px;
+}
+#js .dr {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#rr :is(.dr, .jr) b {
+  font-weight: 600;
+}
+#rr .jr {
+  padding-block: 7px;
+}
+#rr .rg {
+  margin-top: 2px;
+}
+#rr #ge .jr:last-child {
+  padding-bottom: 0;
+}
+#oa {
+  padding: 0;
+  overflow: hidden;
+}
+#rr #ot {
+  margin: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+#rr #ot > :first-child {
+  border-top: 0;
+}
+#rr #ot > * {
+  grid-template-columns: minmax(0, 170px) 80px 80px minmax(0, 1fr) 44px;
+  gap: 14px;
+}
+#ot button {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: grid;
+  align-items: center;
+  padding: 0 20px;
+  min-height: 44px;
+  flex: 1;
+  border-top: 1px solid var(--line);
+}
+#ot button:hover {
+  background: var(--soft);
+}
+#ot [aria-pressed='true'] {
+  background: color-mix(in srgb, var(--soc) 11%, var(--card));
+}
+#ot button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -3px;
+}
+#jt {
+  --r: 54px;
+  --h: 39px;
+  min-height: calc(var(--h) + 10 * var(--r));
+}
+@media (max-width: 1250px) {
+  #jt {
+    --r: 58px;
+  }
+}
+@media (min-width: 1081px) and (max-width: 1199px), (max-width: 700px) {
+  #rr :is(.jh, #jt button.o) {
+    grid-template-columns: minmax(0, 1fr) 56px 62px 126px;
+  }
+}
+#rr #jt > button.o {
+  height: var(--r);
+  padding-block: 4px;
+}
+#rr #jt small {
+  font-size: 14px;
+  line-height: 1.25;
+}
+
+/* Judge pagination and details */
+.jpg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 -20px -8px;
+  padding: 12px 20px 0;
+  border-top: 1px solid var(--line);
+  color: var(--mute);
+}
+.jpg span {
+  margin-right: auto;
+}
+.pb[aria-disabled='true'] {
+  opacity: 0.35;
+  cursor: default;
+}
+#jb {
+  grid-template-rows: 1fr auto;
+}
+#jb .card {
+  padding-block: 18px 20px;
+}
+#gd .jr {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#rr .nt {
+  font-size: 14px;
+}
+
+/* Rearrest layout */
+@media (max-width: 1080px) {
+  #cl {
+    grid-column: 1/-1;
+    grid-row: auto;
+  }
+  #rq,
+  #rp,
+  #rs,
+  #oa,
+  #ox {
+    grid-column: span 3;
+  }
+  #rr :is(.big, .pair) {
+    min-height: 150px;
+  }
+  #rr .pt {
+    margin-left: 54px;
+  }
+  #rr .pt::before {
+    left: -54px;
+  }
+  #rd {
+    grid-column: 1/-1;
+  }
+  #jb {
+    grid-template: none/1fr 1fr;
+  }
+  #rr #ot > * {
+    grid-template-columns: minmax(0, 1fr) 72px 76px minmax(24px, 0.45fr) 40px;
+    gap: 12px;
+  }
+}
+@media (max-width: 880px) {
+  #oa,
+  #ox {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 640px) {
+  #rq,
+  #rp,
+  #rs {
+    grid-column: 1/-1;
+    grid-row: auto;
+  }
+  #rr :is(.big, .pair) {
+    grid-column: span 3;
+    min-height: 0;
+  }
+  #rr .yy {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  #rr .yy label {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+  #rr .yy select {
+    max-width: none;
+  }
+  #jb {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #rr #ot > * {
+    grid-template-columns: minmax(0, 1fr) 66px 68px 40px;
+    gap: 8px;
+    padding-inline: 16px;
+  }
+  #jt {
+    --r: 68px;
+    --h: 58px;
+  }
+  #rr :is(.jh, #jt button.o) {
+    grid-template-columns: minmax(0, 1fr) 56px 44px;
+    gap: 8px;
+  }
+  #rr .jf {
+    grid-template-columns: 128px minmax(0, 1fr);
+  }
+  .jf select {
+    padding-inline: 8px;
+  }
+  .jpg {
+    margin: 0 -16px -8px;
+    padding: 12px 16px 0;
+  }
+}
+@media (max-width: 380px) {
+  #jt {
+    --r: 76px;
+  }
+  #rr #jt > button.o {
+    padding-block: 0;
+  }
+}
+
+/* Court animation */
+#cl figure {
+  margin: 0;
+  position: relative;
+  height: 352px;
+}
+#cl canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#cl {
+  padding-block: 12px 10px;
+  position: relative;
+}
+#cl .hd2 {
+  position: absolute;
+  right: 20px;
+  top: 14px;
+  z-index: 1;
+  margin: 0;
+}
+
+/* Playback and pagination buttons */
+.pb {
+  all: unset;
+  box-sizing: border-box;
+  cursor: pointer;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  color: var(--ink);
+}
+.pb:hover {
+  opacity: 0.8;
+}
+.pb:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+.pb[aria-label='Play'],
+.pb[aria-label='Pause'] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.pb[aria-label='Pause']::before {
+  content: '';
+  width: 5px;
+  height: 14px;
+  border-inline: 4px solid currentColor;
+  border-radius: 1px;
+  box-sizing: content-box;
+}
+.pb[aria-label='Play']::before {
+  content: '';
+  border: 8px solid transparent;
+  border-left: 13px solid currentColor;
+  border-right: 0;
+  margin-left: 4px;
+}
+
+/* Court labels */
+.pbs {
+  display: flex;
+  gap: 6px;
+}
+.cl-key {
+  color: var(--mute);
+  font-size: 14px;
+}
+.cs {
+  position: absolute;
+  display: grid;
+  grid-template: 'l l' 'n p' / max-content 1fr;
+  justify-content: start;
+  align-items: baseline;
+  column-gap: 8px;
+  line-height: 1.25;
+  color: var(--mute);
+  font-size: 15px;
+  white-space: nowrap;
+}
+.cs span {
+  grid-area: l;
+}
+.cs b {
+  grid-area: n;
+  font-weight: 600;
+  color: var(--ink);
+  font-size: clamp(26px, 2.35vw, 32px);
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+.cs em {
+  grid-area: p;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 17px;
+}
+.cl-other,
+.cl-out {
+  font-size: 14px;
+}
+.cl-other b,
+.cl-out b {
+  font-size: 21px;
+  color: var(--mute);
+}
+.cl-other em,
+.cl-out em {
+  font-size: 15px;
+}
+.cl-in,
+.cl-released,
+.cl-out {
+  bottom: calc(100% - 114px);
+}
+.cl-in {
+  left: 1%;
+}
+.cl-held {
+  left: 53%;
+  top: 6px;
+}
+.cl-other {
+  left: 53%;
+  top: 66px;
+}
+.cl-other br {
+  display: none;
+}
+.cl-released {
+  left: 77.5%;
+  transform: translateX(-50%);
+}
+.cl-out {
+  right: 0;
+  max-width: 17%;
+  white-space: normal;
+  line-height: 1.15;
+  text-align: right;
+  justify-content: end;
+  grid-template: 'l' 'n';
+}
+.cl-result {
+  position: absolute;
+  left: 60%;
+  top: 240px;
+  width: 44%;
+  max-width: 500px;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  line-height: 1.25;
+}
+.cl-result h3 {
+  margin: 0;
+  font-size: clamp(16px, 1.4vw, 19px);
+  font-weight: 600;
+  text-wrap: balance;
+}
+.cl-rate {
+  display: block;
+  margin-top: 4px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.055em;
+  font-size: clamp(72px, 6.6vw, 92px);
+  color: var(--edu);
+}
+@media (max-width: 760px) {
+  #cl .hd2 {
+    position: static;
+    margin-bottom: 9px;
+    flex-wrap: nowrap;
+  }
+  .cl-other br {
+    display: block;
+  }
+  .cl-in,
+  .cl-released,
+  .cl-out {
+    bottom: auto;
+  }
+  .cl-out {
+    max-width: none;
+    text-align: left;
+    justify-content: start;
+  }
+  .cl-in {
+    left: 0;
+    top: 6px;
+  }
+  .cl-held {
+    left: 0;
+    top: 184px;
+  }
+  .cl-other {
+    left: 0;
+    top: 292px;
+  }
+  .cl-released {
+    left: 0;
+    top: 382px;
+    transform: none;
+  }
+  .cl-out {
+    left: 0;
+    right: auto;
+    top: 514px;
+  }
+  .cl-held,
+  .cl-released {
+    grid-template: 'l p' 'n n' / max-content 1fr;
+  }
+  .cl-result {
+    left: 66.5%;
+    top: 316px;
+    width: 46%;
+  }
+  #cl figure {
+    height: 612px;
+  }
+  #cl .cl-out {
+    top: 496px;
+  }
+}
+@media (max-width: 560px) {
+  .cl-out,
+  .cl-other {
+    grid-template: 'l' 'n' 'p'/1fr;
+    width: 30%;
+    white-space: normal;
+  }
+  .cl-rate {
+    font-size: 17vw;
+  }
+  .cl-result h3 {
+    font-size: 15px;
+  }
+}
+@media (max-width: 410px) {
+  .cl-in b,
+  .cl-released b {
+    font-size: 22px;
+  }
+  .cl-result h3 {
+    font-size: 14px;
+  }
+}
+
+/* Judge search */
+.jf {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.jh,
+#jt button.o {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 62px 70px 190px;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 20px;
+}
+
+/* New arrests by charge */
+#ot {
+  margin: 0 -20px -18px;
+  font-variant-numeric: tabular-nums;
+}
+#ot > div {
+  display: grid;
+  grid-template-columns: minmax(0, 190px) 90px 90px minmax(0, 1fr) 44px;
+  gap: 14px;
+  align-items: center;
+  padding: 9px 20px;
+  border-top: 1px solid var(--line);
+}
+#ot .oh {
+  color: var(--mute);
+  background: var(--soft);
+  font-size: 14px;
+}
+#ot span:nth-child(2),
+#ot span:nth-child(3),
+#ot span:last-child {
+  text-align: right;
+}
+#ot .oh span:nth-child(4) {
+  grid-column: 4/-1;
+  text-align: left;
+}
+#ot b {
+  font-weight: 600;
+}
+.ob {
+  height: 12px;
+  border-radius: 3px;
+  background: color-mix(in srgb, var(--mute) 13%, transparent);
+}
+.ob i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: var(--soc);
+}
+@media (max-width: 640px) {
+  #ot {
+    margin: 0 -16px -18px;
+  }
+  #ot > div {
+    grid-template-columns: minmax(0, 1fr) 62px 74px 44px;
+    gap: 8px;
+    padding: 9px 16px;
+  }
+  #ot .ob {
+    display: none;
+  }
+  #ot .oh span:nth-child(4) {
+    grid-column: auto;
+    text-align: right;
+  }
+}
+
+/* Judge rankings */
+#jt {
+  margin: 0 -20px;
+}
+.jh {
+  color: var(--mute);
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.jh span:not(:first-child),
+#jt .o > span:not(:first-child) {
+  text-align: right;
+}
+#jt button.o {
+  all: unset;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 62px 70px 190px;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 20px;
+  width: 100%;
+  cursor: pointer;
+  border-top: 1px solid var(--line);
+  min-height: 52px;
+}
+#jt .o:hover {
+  background: var(--soft);
+}
+#jt .o[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--edu) 11%, var(--card));
+}
+#jt .o:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -3px;
+}
+#jt b {
+  display: block;
+  font-weight: 600;
+  line-height: 1.3;
+}
+#jt small {
+  display: block;
+  color: var(--mute);
+  font-size: 13px;
+}
+.dg {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 50px;
+  gap: 8px;
+  align-items: center;
+}
+.dg div {
+  position: relative;
+  height: 16px;
+  border-left: 0;
+}
+.dg div::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -6px;
+  bottom: -6px;
+  width: 1px;
+  background: var(--mute);
+  opacity: 0.5;
+}
+.dg i {
+  position: absolute;
+  top: 0;
+  height: 16px;
+  border-radius: 2px;
+}
+.dg b {
+  font-variant-numeric: tabular-nums;
+}
+.ch i {
+  background: var(--mute) !important;
+  opacity: 0.35;
+}
+.ch b {
+  font-weight: 400 !important;
+  color: var(--mute);
+}
+
+/* Rates and likely ranges */
+.jr {
+  border-top: 1px solid var(--line);
+  padding: 11px 0;
+}
+.jr:last-child {
+  padding-bottom: 0;
+}
+.jr p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.jr p span {
+  color: var(--mute);
+  text-align: right;
+  white-space: nowrap;
+  flex: none;
+}
+.stack .jr b {
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+.ud {
+  font-style: normal;
+  font-weight: 600;
+}
+.ud svg {
+  width: 10px;
+  height: 10px;
+  margin-right: 5px;
+}
+.rg {
+  position: relative;
+  height: 20px;
+  margin-top: 5px;
+}
+.rg::before {
+  content: '';
+  position: absolute;
+  inset: 9px 0 auto;
+  height: 2px;
+  background: var(--line);
+}
+.rg i {
+  position: absolute;
+  top: 6px;
+  height: 8px;
+  border-radius: 4px;
+  opacity: 0.4;
+}
+.rg u {
+  position: absolute;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--card);
+}
+.rg s {
+  position: absolute;
+  top: 0;
+  width: 2px;
+  height: 20px;
+  margin-left: -1px;
+  background: var(--ink);
+}
+
+/* Chart markers */
+.key .dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+.key .tick {
+  width: 2px;
+  height: 14px;
+  background: var(--ink);
+  vertical-align: middle;
+  border-radius: 0;
+}
+@media (max-width: 640px) {
+  .jf {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .jf input {
+    grid-column: 1/-1;
+  }
+  .jf select {
+    width: 100%;
+  }
+  #jt {
+    margin: 0 -16px;
+  }
+  .jh,
+  #jt button.o {
+    grid-template-columns: minmax(0, 1fr) 62px 54px;
+    gap: 10px;
+    padding-inline: 16px;
+  }
+  #jt .hm,
+  .jh .hm {
+    display: none;
+  }
+  .dg {
+    display: block;
+  }
+  .dg div {
+    display: none;
+  }
+}

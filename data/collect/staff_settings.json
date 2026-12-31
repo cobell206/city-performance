@@ -1,0 +1,476 @@
+{
+  "oklahoma-city": {
+    "unit": "37205501500000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2022
+      ],
+      "fire_other": [
+        2022
+      ]
+    }
+  },
+  "washington": {
+    "unit": "09200100100000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "el-paso": {
+    "unit": "44207100200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2015
+      ]
+    }
+  },
+  "las-vegas": {
+    "unit": "29200200200000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "boston": {
+    "unit": "22201300100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "libraries": [
+        2022
+      ],
+      "welfare": [
+        2017
+      ],
+      "housing": [
+        2017
+      ]
+    }
+  },
+  "detroit": {
+    "unit": "23208200400000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2021,
+        2022
+      ],
+      "police_sworn": [
+        2017,
+        2021,
+        2022
+      ],
+      "police_civilian": [
+        2017,
+        2021,
+        2022
+      ],
+      "fire_firefighters": [
+        2017,
+        2021,
+        2022
+      ],
+      "fire_other": [
+        2017,
+        2021,
+        2022
+      ],
+      "parks": [
+        2017,
+        2021,
+        2022
+      ],
+      "streets": [
+        2017,
+        2021,
+        2022
+      ],
+      "sewerage": [
+        2017,
+        2021,
+        2022
+      ],
+      "solid_waste": [
+        2017,
+        2021,
+        2022
+      ],
+      "water": [
+        2017,
+        2021,
+        2022
+      ],
+      "transit": [
+        2017,
+        2021,
+        2022
+      ],
+      "libraries": [
+        2017,
+        2021,
+        2022
+      ],
+      "finance_admin": [
+        2017,
+        2021,
+        2022
+      ],
+      "judicial_legal": [
+        2017,
+        2021,
+        2022
+      ],
+      "health": [
+        2017,
+        2021,
+        2022
+      ],
+      "airports": [
+        2017,
+        2021,
+        2022
+      ]
+    },
+    "start": 2018
+  },
+  "louisville": {
+    "unit": "18205601400000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "fire_firefighters": [
+        2017
+      ],
+      "solid_waste": [
+        2017,
+        2018
+      ],
+      "streets": [
+        2018
+      ],
+      "fire_other": [
+        2021
+      ]
+    }
+  },
+  "portland": {
+    "unit": "38202600300000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "memphis": {
+    "unit": "43207900500000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013
+      ],
+      "judicial_legal": [
+        2017
+      ]
+    },
+    "start": 2015
+  },
+  "baltimore": {
+    "unit": "21200400100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "welfare": [
+        2023
+      ]
+    }
+  },
+  "milwaukee": {
+    "unit": "50204100900000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "fire_other": [
+        2014
+      ]
+    }
+  },
+  "albuquerque": {
+    "unit": "32200100100000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "fresno": {
+    "unit": "05201000500000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "tucson": {
+    "unit": "03201000200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2015,
+        2016,
+        2024
+      ],
+      "police_sworn": [
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  },
+  "sacramento": {
+    "unit": "05203400500000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2017,
+        2018
+      ]
+    }
+  },
+  "atlanta": {
+    "unit": "11206000200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2015
+      ],
+      "police_sworn": [
+        2025
+      ]
+    }
+  },
+  "kansas-city": {
+    "unit": "26204800600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "*": [
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "solid_waste": [
+        2020
+      ]
+    }
+  },
+  "mesa": {
+    "unit": "03200700800000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013
+      ]
+    }
+  },
+  "raleigh": {
+    "unit": "34209200800000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2023
+      ]
+    }
+  },
+  "colorado-springs": {
+    "unit": "06202100200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ]
+    }
+  },
+  "miami": {
+    "unit": "10201301300000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2015,
+        2016
+      ],
+      "corrections": [
+        2025
+      ]
+    }
+  },
+  "omaha": {
+    "unit": "28202800400000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "virginia-beach": {
+    "unit": "47213200100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  },
+  "long-beach": {
+    "unit": "05201902600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2025
+      ],
+      "housing": [
+        2023
+      ]
+    }
+  },
+  "oakland": {
+    "unit": "05200100900000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "minneapolis": {
+    "unit": "24202702000000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2016
+      ]
+    }
+  },
+  "bakersfield": {
+    "unit": "05201500100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2023
+      ],
+      "streets": [
+        2014
+      ],
+      "sewerage": [
+        2025
+      ],
+      "housing": [
+        2025
+      ]
+    }
+  },
+  "tulsa": {
+    "unit": "37207201000000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "transit": [
+        2024
+      ],
+      "judicial_legal": [
+        2022
+      ],
+      "housing": [
+        2014
+      ]
+    }
+  },
+  "tampa": {
+    "unit": "10202900300000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_civilian": [
+        2017
+      ],
+      "housing": [
+        2017
+      ]
+    }
+  },
+  "aurora": {
+    "unit": "06200350100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2023
+      ],
+      "fire_firefighters": [
+        2023
+      ],
+      "solid_waste": [
+        2015,
+        2019
+      ]
+    }
+  },
+  "new-york": {
+    "unit": "33203100100000"
+  },
+  "los-angeles": {
+    "unit": "05201902700000"
+  },
+  "chicago": {
+    "unit": "14201601600000"
+  },
+  "houston": {
+    "unit": "44210100800000"
+  },
+  "phoenix": {
+    "unit": "03200701000000"
+  },
+  "philadelphia": {
+    "unit": "39205100100000"
+  },
+  "san-antonio": {
+    "unit": "44201501000000"
+  },
+  "san-diego": {
+    "unit": "05203701000000"
+  },
+  "dallas": {
+    "unit": "44205700700000"
+  },
+  "fort-worth": {
+    "unit": "44222001100000"
+  },
+  "seattle": {
+    "unit": "48201702100000"
+  },
+  "jacksonville": {
+    "unit": "10201600300000"
+  },
+  "austin": {
+    "unit": "44222700100000"
+  },
+  "san-jose": {
+    "unit": "05204301200000"
+  },
+  "charlotte": {
+    "unit": "34206000100000"
+  },
+  "columbus": {
+    "unit": "36202500300000"
+  },
+  "indianapolis": {
+    "unit": "15204900800000"
+  },
+  "san-francisco": {
+    "unit": "05203800100000"
+  },
+  "denver": {
+    "unit": "06201600100000"
+  },
+  "nashville": {
+    "unit": "43201900300000"
+  }
+}

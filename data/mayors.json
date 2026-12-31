@@ -1,0 +1,318 @@
+{
+  "los-angeles": [
+    ["Villaraigosa, Antonio", "2005-07-01"],
+    ["Garcetti, Eric", "2013-07-01"],
+    ["Bass, Karen", "2022-12-12"],
+    ["Raman, Nithya", "2026-12-14"]
+  ],
+  "chicago": [
+    ["Daley, Richard M.", "1989-04-24"],
+    ["Emanuel, Rahm", "2011-05-16"],
+    ["Lightfoot, Lori", "2019-05-20"],
+    ["Johnson, Brandon", "2023-05-15"]
+  ],
+  "houston": [
+    ["White, Bill", "2004-01-02"],
+    ["Parker, Annise", "2010-01-02"],
+    ["Turner, Sylvester", "2016-01-02"],
+    ["Whitmire, John", "2024-01-01"]
+  ],
+  "phoenix": [
+    ["Gordon, Phil", "2004-01-02"],
+    ["Stanton, Greg", "2012-01-03"],
+    ["Williams, Thelda (interim)", "2018-05-29"],
+    ["Gallego, Kate", "2019-03-21"]
+  ],
+  "philadelphia": [
+    ["Street, John F.", "2004-01-05"],
+    ["Nutter, Michael", "2008-01-07"],
+    ["Kenney, Jim", "2016-01-04"],
+    ["Parker, Cherelle", "2024-01-01"]
+  ],
+  "san-antonio": [
+    ["Hardberger, Phil", "2005-06-07"],
+    ["Castro, Julian", "2009-06-01"],
+    ["Taylor, Ivy (interim, council-appointed)", "2014-07-22"],
+    ["Nirenberg, Ron", "2017-06-21"],
+    ["Ortiz Jones, Gina", "2025-06-18"]
+  ],
+  "san-diego": [
+    ["Sanders, Jerry", "2005-12-05"],
+    ["Filner, Bob", "2012-12-03"],
+    ["Gloria, Todd (interim)", "2013-08-30"],
+    ["Faulconer, Kevin", "2014-03-03"],
+    ["Gloria, Todd", "2020-12-10"]
+  ],
+  "dallas": [
+    ["Miller, Laura", "2002-02-20"],
+    ["Leppert, Tom", "2007-06-25"],
+    ["Caraway, Dwaine (acting)", "2011-02-26"],
+    ["Rawlings, Mike", "2011-06-27"],
+    ["Johnson, Eric", "2019-06-17"]
+  ],
+  "fort-worth": [
+    ["Moncrief, Mike", "2003-05-20"],
+    ["Price, Betsy", "2011-07-12"],
+    ["Parker, Mattie", "2021-06-15"]
+  ],
+  "seattle": [
+    ["Nickels, Greg", "2002-01-01"],
+    ["McGinn, Mike", "2010-01-01"],
+    ["Murray, Ed", "2014-01-01"],
+    ["Burgess, Tim (interim)", "2017-09-18"],
+    ["Durkan, Jenny", "2017-11-28"],
+    ["Harrell, Bruce", "2022-01-01"],
+    ["Wilson, Katie", "2026-01-01"]
+  ],
+  "jacksonville": [
+    ["Peyton, John", "2003-07-01"],
+    ["Brown, Alvin", "2011-07-01"],
+    ["Curry, Lenny", "2015-07-01"],
+    ["Deegan, Donna", "2023-07-01"]
+  ],
+  "austin": [
+    ["Wynn, Will", "2003-06-16"],
+    ["Leffingwell, Lee", "2009-06-22"],
+    ["Adler, Steve", "2015-01-06"],
+    ["Watson, Kirk", "2023-01-06"]
+  ],
+  "san-jose": [
+    ["Gonzales, Ron", "1999-01-01"],
+    ["Reed, Chuck", "2007-01-09"],
+    ["Liccardo, Sam", "2015-01-01"],
+    ["Mahan, Matt", "2023-01-01"]
+  ],
+  "charlotte": [
+    ["McCrory, Pat", "1995-12-04"],
+    ["Foxx, Anthony", "2009-12-07"],
+    ["Kinsey, Patsy (interim, council-appointed)", "2013-07-01"],
+    ["Cannon, Patrick", "2013-12-02"],
+    ["Clodfelter, Dan (council-appointed)", "2014-04-09"],
+    ["Roberts, Jennifer", "2015-12-07"],
+    ["Lyles, Vi", "2017-12-04"],
+    ["Harrington, Rob (interim, council-appointed)", "2026-07-01"]
+  ],
+  "columbus": [
+    ["Coleman, Michael", "2000-01-01"],
+    ["Ginther, Andrew", "2016-01-01"]
+  ],
+  "indianapolis": [
+    ["Peterson, Bart", "2000-01-01"],
+    ["Ballard, Greg", "2008-01-01"],
+    ["Hogsett, Joe", "2016-01-01"]
+  ],
+  "san-francisco": [
+    ["Newsom, Gavin", "2004-01-08"],
+    ["Lee, Ed (interim, then elected)", "2011-01-11"],
+    ["Farrell, Mark (interim)", "2018-01-23"],
+    ["Breed, London", "2018-07-11"],
+    ["Lurie, Daniel", "2025-01-08"]
+  ],
+  "denver": [
+    ["Hickenlooper, John", "2003-07-21"],
+    ["Vidal, Bill (interim)", "2011-01-12"],
+    ["Hancock, Michael", "2011-07-18"],
+    ["Johnston, Mike", "2023-07-17"]
+  ],
+  "nashville": [
+    ["Purcell, Bill", "1999-09-01"],
+    ["Dean, Karl", "2007-09-21"],
+    ["Barry, Megan", "2015-09-25"],
+    ["Briley, David (acting, then mayor)", "2018-03-06"],
+    ["Cooper, John", "2019-09-28"],
+    ["O'Connell, Freddie", "2023-09-25"]
+  ],
+  "oklahoma-city": [
+    ["Humphreys, Kirk", "1998-04-14"],
+    ["Liebmann, Guy (acting, council-appointed)", "2003-11-03"],
+    ["Cornett, Mick", "2004-03-02"],
+    ["Holt, David", "2018-04-10"]
+  ],
+  "washington": [
+    ["Williams, Anthony A.", "1999-01-02"],
+    ["Fenty, Adrian M.", "2007-01-02"],
+    ["Gray, Vincent C.", "2011-01-02"],
+    ["Bowser, Muriel", "2015-01-02"]
+  ],
+  "el-paso": [
+    ["Caballero, Raymond", "2001-06-09"],
+    ["Wardy, Joe", "2003-06-10"],
+    ["Cook, John", "2005-06-14"],
+    ["Leeser, Oscar", "2013-06-23"],
+    ["Margo, Dee", "2017-06-27"],
+    ["Leeser, Oscar", "2021-01-05"],
+    ["Johnson, Renard U.", "2025-01-06"]
+  ],
+  "las-vegas": [
+    ["Goodman, Oscar B.", "1999-06-28"],
+    ["Goodman, Carolyn G.", "2011-07-06"],
+    ["Berkley, Shelley", "2024-12-04"]
+  ],
+  "boston": [
+    ["Menino, Thomas M. (acting, then elected)", "1993-07-12"],
+    ["Walsh, Martin J.", "2014-01-06"],
+    ["Janey, Kim (acting)", "2021-03-22"],
+    ["Wu, Michelle", "2021-11-16"]
+  ],
+  "detroit": [
+    ["Kilpatrick, Kwame", "2002-01-01"],
+    ["Milton, Kandia (acting)", "2008-08-07"],
+    ["Kilpatrick, Kwame (resumed duties)", "2008-08-08"],
+    ["Cockrel Jr., Kenneth (interim)", "2008-09-19"],
+    ["Bing, Dave", "2009-05-11"],
+    ["Duggan, Mike", "2014-01-01"],
+    ["Sheffield, Mary", "2026-01-01"]
+  ],
+  "louisville": [
+    ["Abramson, Jerry", "2003-01-06"],
+    ["Fischer, Greg", "2011-01-03"],
+    ["Greenberg, Craig", "2023-01-02"]
+  ],
+  "portland": [
+    ["Katz, Vera", "1993-01-01"],
+    ["Potter, Tom", "2005-01-01"],
+    ["Adams, Sam", "2009-01-01"],
+    ["Hales, Charlie", "2013-01-01"],
+    ["Wheeler, Ted", "2017-01-01"],
+    ["Wilson, Keith", "2025-01-01"]
+  ],
+  "memphis": [
+    ["Herenton, Willie W.", "1992-01-01"],
+    ["Lowery, Myron (mayor pro tempore)", "2009-07-31"],
+    ["Wharton Jr., A C", "2009-10-26"],
+    ["Strickland, Jim", "2016-01-01"],
+    ["Young, Paul", "2024-01-01"]
+  ],
+  "baltimore": [
+    ["O'Malley, Martin", "1999-12-07"],
+    ["Dixon, Sheila", "2007-01-18"],
+    ["Rawlings-Blake, Stephanie", "2010-02-04"],
+    ["Pugh, Catherine", "2016-12-06"],
+    ["Young, Bernard C. (Jack) (acting, then mayor)", "2019-04-02"],
+    ["Scott, Brandon", "2020-12-08"]
+  ],
+  "milwaukee": [
+    ["Norquist, John", "1988-04-18"],
+    ["Pratt, Marvin (acting)", "2004-01-01"],
+    ["Barrett, Tom", "2004-04-20"],
+    ["Johnson, Cavalier (Chevy) (acting, then elected)", "2021-12-22"]
+  ],
+  "albuquerque": [
+    ["Chávez, Martin", "2001-12-01"],
+    ["Berry, Richard J.", "2009-12-01"],
+    ["Keller, Tim", "2017-12-01"]
+  ],
+  "fresno": [
+    ["Autry, Alan", "2001-01-02"],
+    ["Swearengin, Ashley", "2009-01-06"],
+    ["Brand, Lee", "2017-01-03"],
+    ["Dyer, Jerry", "2021-01-05"]
+  ],
+  "tucson": [
+    ["Walkup, Robert E.", "1999-12-06"],
+    ["Rothschild, Jonathan", "2011-12-05"],
+    ["Romero, Regina", "2019-12-02"]
+  ],
+  "sacramento": [
+    ["Fargo, Heather", "2000-11-27"],
+    ["Johnson, Kevin", "2008-12-02"],
+    ["Steinberg, Darrell", "2016-12-13"],
+    ["McCarty, Kevin", "2024-12-10"]
+  ],
+  "atlanta": [
+    ["Franklin, Shirley", "2002-01-07"],
+    ["Reed, Kasim", "2010-01-04"],
+    ["Bottoms, Keisha Lance", "2018-01-02"],
+    ["Dickens, Andre", "2022-01-03"]
+  ],
+  "kansas-city": [
+    ["Barnes, Kay", "1999-04-10"],
+    ["Funkhouser, Mark", "2007-05-01"],
+    ["James, Sly", "2011-05-01"],
+    ["Lucas, Quinton", "2019-08-01"]
+  ],
+  "mesa": [
+    ["Hawker, Keno", "2000-06-05"],
+    ["Smith, Scott", "2008-06-02"],
+    ["Finter, Alex (interim)", "2014-04-16"],
+    ["Giles, John", "2014-09-18"],
+    ["Freeman, Mark", "2025-01-07"]
+  ],
+  "raleigh": [
+    ["Meeker, Charles", "2001-12-03"],
+    ["McFarlane, Nancy", "2011-12-05"],
+    ["Baldwin, Mary-Ann", "2019-12-02"],
+    ["Cowell, Janet", "2024-12-02"]
+  ],
+  "colorado-springs": [
+    ["Makepeace, Mary Lou", "1997-04-04"],
+    ["Rivera, Lionel", "2003-04-17"],
+    ["Bach, Steve", "2011-06-07"],
+    ["Suthers, John", "2015-06-02"],
+    ["Mobolade, Yemi", "2023-06-06"]
+  ],
+  "miami": [
+    ["Díaz, Manny", "2001-11-17"],
+    ["Regalado, Tomás", "2009-11-11"],
+    ["Suarez, Francis", "2017-11-15"],
+    ["Higgins, Eileen", "2025-12-18"]
+  ],
+  "omaha": [
+    ["Fahey, Mike", "2001-06-10"],
+    ["Suttle, Jim", "2009-06-08"],
+    ["Stothert, Jean", "2013-06-10"],
+    ["Ewing, John Jr.", "2025-06-09"]
+  ],
+  "virginia-beach": [
+    ["Oberndorf, Meyera E.", "1988-07-01"],
+    ["Sessoms, William D. Jr.", "2009-01-01"],
+    ["Jones, Louis R. (acting)", "2018-05-01"],
+    ["Dyer, Robert M.", "2018-11-20"]
+  ],
+  "long-beach": [
+    ["O’Neill, Beverly", "1994-07-19"],
+    ["Foster, Bob", "2006-07-18"],
+    ["Garcia, Robert", "2014-07-15"],
+    ["Richardson, Rex", "2022-12-20"]
+  ],
+  "oakland": [
+    ["Brown, Jerry", "1999-01-04"],
+    ["Dellums, Ron", "2007-01-08"],
+    ["Quan, Jean", "2011-01-03"],
+    ["Schaaf, Libby", "2015-01-05"],
+    ["Thao, Sheng", "2023-01-09"],
+    ["Fortunato Bas, Nikki (interim)", "2024-12-17"],
+    ["Jenkins, Kevin (interim)", "2025-01-06"],
+    ["Lee, Barbara", "2025-05-20"]
+  ],
+  "minneapolis": [
+    ["Rybak, R.T.", "2002-01-02"],
+    ["Hodges, Betsy", "2014-01-02"],
+    ["Frey, Jacob", "2018-01-02"]
+  ],
+  "bakersfield": [
+    ["Hall, Harvey L.", "2001-01-02"],
+    ["Goh, Karen", "2017-01-03"]
+  ],
+  "tulsa": [
+    ["LaFortune, Bill", "2002-04-01"],
+    ["Taylor, Kathy", "2006-04-10"],
+    ["Bartlett, Dewey F. Jr.", "2009-12-07"],
+    ["Bynum, G.T.", "2016-12-05"],
+    ["Nichols, Monroe IV", "2024-12-02"]
+  ],
+  "tampa": [
+    ["Greco, Dick", "1995-04-01"],
+    ["Iorio, Pam", "2003-04-01"],
+    ["Buckhorn, Bob", "2011-04-01"],
+    ["Castor, Jane", "2019-05-01"]
+  ],
+  "aurora": [
+    ["Tauer, Paul E.", "1987-11-04"],
+    ["Tauer, Edward J.", "2003-11-05"],
+    ["Hogan, Stephen D.", "2011-11-14"],
+    ["Berzins, Marsha (acting)", "2018-05-13"],
+    ["LeGare, Bob (appointed)", "2018-06-25"],
+    ["Coffman, Mike", "2019-12-02"]
+  ]
+}

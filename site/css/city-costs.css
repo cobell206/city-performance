@@ -1,0 +1,337 @@
+/* Service prices and staffing in one city. */
+
+/* Year picker */
+.ck-big.lead .yrs {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 3px;
+}
+.ck-yw {
+  position: relative;
+  padding-top: var(--mt, 0px);
+}
+.ck-ml {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.ck-ml .my {
+  stroke-width: 1;
+}
+.ck-big.lead .yrs button {
+  align-items: center;
+  white-space: nowrap;
+}
+.ck-big.lead .yrs i {
+  align-self: stretch;
+}
+.ck-big.lead .yrs button:disabled {
+  cursor: default;
+}
+.ck-big.lead .yrs button.ck-on {
+  color: var(--ink);
+  font-weight: 700;
+}
+.ck-big.lead .yrs button.ck-on i {
+  background-color: var(--ink);
+}
+.ck-big .yrs button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.ck-big .yrs button span {
+  margin-top: 0;
+}
+@media (min-width: 1081px) {
+  .ck-big.lead .ly {
+    align-self: stretch;
+  }
+  .ck-yw {
+    flex: 1;
+    position: relative;
+    min-height: 190px;
+  }
+  .ck-big.lead .yrs {
+    position: absolute;
+    inset: var(--mt, 0px) 0 0 0;
+    margin-top: 0;
+  }
+  .ck-big.lead .yrs button {
+    height: auto;
+  }
+}
+
+/* Prices by service */
+.ck-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.ck-cards > div {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.ck-cards .gp {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+.ck-cards .ck-r {
+  flex: 1 0 auto;
+}
+@media (max-width: 1080px) {
+  .ck-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.ck-gh,
+.ck-r {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) 104px minmax(80px, 1.2fr) 58px 84px;
+  gap: 10px;
+  align-items: center;
+  padding: 11px 20px;
+}
+.ck-r {
+  border-top: 1px solid var(--line);
+}
+.ck-gh {
+  padding-block: 9px 7px;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.2;
+}
+.ck-gh span:nth-child(n + 4) {
+  text-align: right;
+}
+.ck-r b {
+  display: block;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.ck-r small {
+  display: block;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.3;
+}
+.ck-r .gp1 {
+  font-size: 21px;
+  letter-spacing: -0.02em;
+}
+.ck-n {
+  text-align: right;
+}
+.ck-n b {
+  font-weight: 500;
+}
+.ck-n small {
+  display: none;
+}
+.ck-g {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  overflow: visible;
+}
+@media (max-width: 640px) {
+  .ck-gh {
+    display: none;
+  }
+  .ck-r {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 8px 12px;
+    padding: 14px 16px;
+  }
+  .ck-r > span:nth-child(2) {
+    text-align: right;
+  }
+  .ck-r .ck-g {
+    grid-column: 1/-1;
+  }
+  .ck-n {
+    text-align: left;
+  }
+  .ck-n:last-child {
+    text-align: right;
+  }
+  .ck-n small {
+    display: block;
+  }
+}
+
+/* All figures */
+.ck-t th {
+  white-space: normal;
+}
+.ck-t {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.ck-t th,
+.ck-t td {
+  padding: 10px 12px;
+  border-top: 1px solid var(--line);
+  text-align: right;
+  font-size: 15px;
+  vertical-align: baseline;
+}
+.ck-t thead th {
+  border-top: 0;
+  color: var(--mute);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.25;
+  vertical-align: bottom;
+}
+.ck-t th:first-child {
+  width: 28%;
+  text-align: left;
+  padding-left: 0;
+  font-weight: 500;
+}
+.ck-t td:last-child,
+.ck-t thead th:last-child {
+  padding-right: 0;
+}
+.ck-t .ck-all th,
+.ck-t .ck-all td {
+  font-weight: 700;
+}
+@media (max-width: 640px) {
+  .ck-t thead {
+    display: none;
+  }
+  .ck-t,
+  .ck-t tbody,
+  .ck-t tr {
+    display: block;
+  }
+  .ck-t tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px 12px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+  }
+  .ck-t th,
+  .ck-t td {
+    border: 0;
+    padding: 0;
+    text-align: left;
+  }
+  .ck-t th {
+    grid-column: 1/-1;
+    font-size: 16px;
+  }
+  .ck-t td::before {
+    content: attr(data-l);
+    display: block;
+    color: var(--mute);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.25;
+  }
+  .ck-t td {
+    font-size: 16px;
+    padding-bottom: 6px;
+  }
+}
+
+/* City rankings */
+.ck-sl {
+  display: flex;
+  flex-direction: column;
+}
+.ck-s {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr) 90px;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 4px 0;
+}
+.ck-s > span:first-child {
+  font-weight: 600;
+}
+.ck-s small {
+  display: block;
+  font-weight: 400;
+  color: var(--mute);
+  font-size: 14px;
+  line-height: 1.25;
+}
+.ck-rk {
+  text-align: right;
+}
+.ck-sv {
+  display: block;
+  width: 100%;
+  height: 48px;
+  overflow: visible;
+  touch-action: pan-y;
+}
+.ck-sv text {
+  font-size: 14px;
+  fill: var(--mute);
+}
+.ck-sv .e {
+  font-weight: 600;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: var(--card);
+  stroke-width: 4px;
+  stroke-linejoin: round;
+}
+@media (max-width: 640px) {
+  .ck-s {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0 12px;
+  }
+  .ck-s .ck-sv {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .ck-rk {
+    grid-row: 1;
+    grid-column: 2;
+  }
+}
+.ck-g line.my {
+  stroke-width: 1;
+}
+@media (max-width: 1080px) {
+  .ck-big.lead {
+    grid-column: 1/-1;
+  }
+}
+.ck-tw {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 40px;
+}
+.ck-t th:first-child {
+  width: 34%;
+}
+@media (max-width: 1080px) {
+  .ck-tw {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ck-t2 thead {
+    display: none;
+  }
+  .ck-t th:first-child {
+    width: 28%;
+  }
+}
+.ck-r.ck-no > span:last-child {
+  grid-column: 2/-1;
+  color: var(--mute);
+  text-align: right;
+}

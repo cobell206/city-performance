@@ -1,0 +1,22 @@
+{
+  "street_source": "NYC DHS HOPE 2026 results, page 5",
+  "street": {
+    "2016": 2794,
+    "2017": 3892,
+    "2018": 3675,
+    "2019": 3588,
+    "2020": 3857,
+    "2021": 2376,
+    "2022": 3439,
+    "2023": 4042,
+    "2024": 4140,
+    "2025": 4504,
+    "2026": 4991
+  },
+  "asylum_source": "NYC Council, July 2026 Asylum Seekers Terms and Conditions report, page 4",
+  "asylum": {
+    "date": "2026-07",
+    "dhs": 25169,
+    "all": 26523
+  }
+}

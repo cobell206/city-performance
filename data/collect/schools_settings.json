@@ -1,0 +1,455 @@
+{
+  "oklahoma-city": {
+    "ids": [
+      "4022770"
+    ],
+    "msa": "36420"
+  },
+  "washington": {
+    "ids": [
+      "1100030"
+    ],
+    "msa": "47900"
+  },
+  "el-paso": {
+    "ids": [
+      "4818300"
+    ],
+    "msa": "21340"
+  },
+  "las-vegas": {
+    "ids": [
+      "3200060"
+    ],
+    "msa": "29820"
+  },
+  "boston": {
+    "ids": [
+      "2502790"
+    ],
+    "msa": "14460"
+  },
+  "detroit": {
+    "ids": [
+      "2601103"
+    ],
+    "msa": "19820",
+    "start": 2019
+  },
+  "louisville": {
+    "ids": [
+      "2102990"
+    ],
+    "msa": "31140"
+  },
+  "portland": {
+    "ids": [
+      "4110040"
+    ],
+    "msa": "38900"
+  },
+  "memphis": {
+    "ids": [
+      "4700148"
+    ],
+    "msa": "32820",
+    "start": 2015
+  },
+  "baltimore": {
+    "ids": [
+      "2400090"
+    ],
+    "msa": "12580"
+  },
+  "milwaukee": {
+    "ids": [
+      "5509600"
+    ],
+    "msa": "33340"
+  },
+  "albuquerque": {
+    "ids": [
+      "3500060"
+    ],
+    "msa": "10740"
+  },
+  "fresno": {
+    "ids": [
+      "0614550"
+    ],
+    "msa": "23420"
+  },
+  "tucson": {
+    "ids": [
+      "0408800"
+    ],
+    "msa": "46060",
+    "directory": {
+      "year": 2024,
+      "enrollment": 40316,
+      "teachers_fte": 2715.28,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=0408800&details=1"
+    }
+  },
+  "sacramento": {
+    "ids": [
+      "0633840"
+    ],
+    "msa": "40900",
+    "directory": {
+      "year": 2024,
+      "enrollment": 37913,
+      "teachers_fte": 1720.22,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=0633840&Search=2"
+    }
+  },
+  "atlanta": {
+    "ids": [
+      "1300120"
+    ],
+    "msa": "12060",
+    "directory": {
+      "year": 2024,
+      "enrollment": 49945,
+      "teachers_fte": 4111.9,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?DistrictID=1300120&ID2=1300120&Search=2&details=1"
+    }
+  },
+  "kansas-city": {
+    "ids": [
+      "2916400"
+    ],
+    "msa": "28140",
+    "directory": {
+      "year": 2024,
+      "enrollment": 15079,
+      "teachers_fte": 1123.28,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=2916400"
+    }
+  },
+  "mesa": {
+    "ids": [
+      "0404970"
+    ],
+    "msa": "38060",
+    "directory": {
+      "year": 2024,
+      "enrollment": 55821,
+      "teachers_fte": 3056.45,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=0404970&details=1"
+    }
+  },
+  "raleigh": {
+    "ids": [
+      "3704720"
+    ],
+    "msa": "39580",
+    "directory": {
+      "year": 2024,
+      "enrollment": 163325,
+      "teachers_fte": 10648.61,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=3704720&Search=2&details="
+    }
+  },
+  "colorado-springs": {
+    "ids": [
+      "0803060"
+    ],
+    "msa": "17820",
+    "directory": {
+      "year": 2024,
+      "enrollment": 22227,
+      "teachers_fte": 1491.31,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=0803060"
+    }
+  },
+  "miami": {
+    "ids": [
+      "1200390"
+    ],
+    "msa": "33100",
+    "directory": {
+      "year": 2024,
+      "enrollment": 333233,
+      "teachers_fte": 17139,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?DistrictID=1200390&ID2=1200390&Search=2&details="
+    }
+  },
+  "omaha": {
+    "ids": [
+      "3174820"
+    ],
+    "msa": "36540",
+    "directory": {
+      "year": 2024,
+      "enrollment": 52524,
+      "teachers_fte": 3145.96,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=3174820"
+    }
+  },
+  "virginia-beach": {
+    "ids": [
+      "5103840"
+    ],
+    "msa": "47260",
+    "directory": {
+      "year": 2024,
+      "enrollment": 64731,
+      "teachers_fte": 4519.33,
+      "source": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2425_l_1a_073025.zip"
+    }
+  },
+  "long-beach": {
+    "ids": [
+      "0622500"
+    ],
+    "msa": "31080",
+    "directory": {
+      "year": 2024,
+      "enrollment": 62644,
+      "teachers_fte": 2647.07,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?DistrictID=0622500&ID2=0622500&Search=2&details="
+    }
+  },
+  "oakland": {
+    "ids": [
+      "0628050"
+    ],
+    "msa": "41860",
+    "directory": {
+      "year": 2024,
+      "enrollment": 33838,
+      "teachers_fte": 1798.39,
+      "source": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2425_l_1a_073025.zip"
+    }
+  },
+  "minneapolis": {
+    "ids": [
+      "2721240"
+    ],
+    "msa": "33460",
+    "directory": {
+      "year": 2024,
+      "enrollment": 29928,
+      "teachers_fte": 2507.84,
+      "source": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2425_l_1a_073025.zip"
+    }
+  },
+  "bakersfield": {
+    "ids": [
+      "0603630",
+      "0604260",
+      "0606390",
+      "0611940",
+      "0613290",
+      "0614700",
+      "0616050",
+      "0619540",
+      "0620730",
+      "0627450",
+      "0632710",
+      "0633480",
+      "0637890",
+      "0641130"
+    ],
+    "msa": "12540",
+    "directory": {
+      "year": 2025,
+      "enrollment": 124299,
+      "teachers_fte": 5682.49,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "tulsa": {
+    "ids": [
+      "4030240"
+    ],
+    "msa": "46140",
+    "directory": {
+      "year": 2024,
+      "enrollment": 33617,
+      "teachers_fte": 1854.07,
+      "source": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2425_l_1a_073025.zip"
+    }
+  },
+  "tampa": {
+    "ids": [
+      "1200870"
+    ],
+    "msa": "45300",
+    "directory": {
+      "year": 2024,
+      "enrollment": 220360,
+      "teachers_fte": 11163.12,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2=1200870&details=1"
+    }
+  },
+  "aurora": {
+    "ids": [
+      "0802340"
+    ],
+    "msa": "19740",
+    "directory": {
+      "year": 2024,
+      "enrollment": 38702,
+      "teachers_fte": 2338.35,
+      "source": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_059_2425_l_1a_073025.zip"
+    }
+  },
+  "new-york": {
+    "ids": [
+      "3620580"
+    ],
+    "msa": "35620"
+  },
+  "los-angeles": {
+    "ids": [
+      "0622710"
+    ],
+    "msa": "31080"
+  },
+  "chicago": {
+    "ids": [
+      "1709930"
+    ],
+    "msa": "16980"
+  },
+  "houston": {
+    "ids": [
+      "4823640"
+    ],
+    "msa": "26420"
+  },
+  "phoenix": {
+    "ids": [
+      "0400600",
+      "0401050",
+      "0401680",
+      "0402430",
+      "0403060",
+      "0403960",
+      "0404500",
+      "0405400",
+      "0405670",
+      "0405930",
+      "0406210",
+      "0406300",
+      "0406330",
+      "0407020",
+      "0407080",
+      "0407750",
+      "0409390"
+    ],
+    "msa": "38060"
+  },
+  "philadelphia": {
+    "ids": [
+      "4218990"
+    ],
+    "msa": "37980"
+  },
+  "san-antonio": {
+    "ids": [
+      "4838730"
+    ],
+    "msa": "41700"
+  },
+  "san-diego": {
+    "ids": [
+      "0634320"
+    ],
+    "msa": "41740"
+  },
+  "dallas": {
+    "ids": [
+      "4816230"
+    ],
+    "msa": "19100"
+  },
+  "fort-worth": {
+    "ids": [
+      "4819700"
+    ],
+    "msa": "19100"
+  },
+  "jacksonville": {
+    "ids": [
+      "1200480"
+    ],
+    "msa": "27260"
+  },
+  "austin": {
+    "ids": [
+      "4808940"
+    ],
+    "msa": "12420"
+  },
+  "san-jose": {
+    "ids": [
+      "0602310",
+      "0604800",
+      "0607140",
+      "0607230",
+      "0611820",
+      "0613140",
+      "0614370",
+      "0625770",
+      "0626400",
+      "0627810",
+      "0628680",
+      "0634590",
+      "0640320"
+    ],
+    "msa": "41940"
+  },
+  "charlotte": {
+    "ids": [
+      "3702970"
+    ],
+    "msa": "16740"
+  },
+  "columbus": {
+    "ids": [
+      "3904380"
+    ],
+    "msa": "18140"
+  },
+  "indianapolis": {
+    "ids": [
+      "1802640",
+      "1803750",
+      "1804770",
+      "1805670",
+      "1808820",
+      "1808910",
+      "1812360",
+      "1812720",
+      "1812810"
+    ],
+    "msa": "26900"
+  },
+  "san-francisco": {
+    "ids": [
+      "0634410"
+    ],
+    "msa": "41860"
+  },
+  "seattle": {
+    "ids": [
+      "5307710"
+    ],
+    "msa": "42660"
+  },
+  "denver": {
+    "ids": [
+      "0803360"
+    ],
+    "msa": "19740"
+  },
+  "nashville": {
+    "ids": [
+      "4703180"
+    ],
+    "msa": "34980"
+  }
+}

@@ -1,0 +1,46 @@
+/* Animated chart values and reduced motion. */
+
+/* Salary dots */
+#dots.settling circle {
+  filter: none;
+}
+
+/* Animated numbers */
+.motion-number,
+.motion-number > span {
+  color: inherit !important;
+  font: inherit !important;
+  letter-spacing: inherit !important;
+  display: inline-block !important;
+}
+.motion-number {
+  position: relative;
+  white-space: nowrap;
+}
+.motion-number > span {
+  opacity: 0;
+}
+.motion-number::after {
+  content: attr(data-value);
+  position: absolute;
+  right: 0;
+  top: 0;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.big .motion-number::after,
+.stack .card > b .motion-number::after,
+.fig .motion-number::after,
+.gp1 .motion-number::after {
+  left: 0;
+  right: auto;
+}
+
+/* Print and reduced motion */
+@media print, (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

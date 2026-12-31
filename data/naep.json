@@ -1,0 +1,2279 @@
+{
+  "districts": {
+    "new-york": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 226.36, "se": 1.06, "basic": 67.2, "proficient": 21.2},
+          "math8": {"score": 265.77, "se": 1.68, "basic": 53.7, "proficient": 20.2},
+          "read4": {"score": 209.88, "se": 1.39, "basic": 52.6, "proficient": 21.7},
+          "read8": {"score": 251.79, "se": 1.76, "basic": 61.8, "proficient": 21.8},
+          "avg": 238.45,
+          "se": 0.75
+        },
+        "2005": {
+          "math4": {"score": 230.55, "se": 1.1, "basic": 72.9, "proficient": 25.6},
+          "math8": {"score": 266.54, "se": 1.64, "basic": 54.1, "proficient": 20.1},
+          "read4": {"score": 212.89, "se": 1.52, "basic": 56.9, "proficient": 22.3},
+          "read8": {"score": 251.14, "se": 1.62, "basic": 60.7, "proficient": 19.8},
+          "avg": 240.28,
+          "se": 0.74
+        },
+        "2007": {
+          "math4": {"score": 236.03, "se": 1.3, "basic": 78.6, "proficient": 33.8},
+          "math8": {"score": 269.61, "se": 1.78, "basic": 57.5, "proficient": 21.6},
+          "read4": {"score": 212.95, "se": 1.09, "basic": 57.0, "proficient": 24.6},
+          "read8": {"score": 249.2, "se": 1.94, "basic": 59.1, "proficient": 20.1},
+          "avg": 241.95,
+          "se": 0.78
+        },
+        "2009": {
+          "math4": {"score": 237.47, "se": 1.03, "basic": 79.2, "proficient": 35.4},
+          "math8": {"score": 272.78, "se": 1.55, "basic": 60.3, "proficient": 25.7},
+          "read4": {"score": 216.8, "se": 1.37, "basic": 61.8, "proficient": 28.6},
+          "read8": {"score": 252.45, "se": 1.36, "basic": 62.2, "proficient": 21.1},
+          "avg": 244.88,
+          "se": 0.67
+        },
+        "2011": {
+          "math4": {"score": 234.46, "se": 1.19, "basic": 75.6, "proficient": 32.1},
+          "math8": {"score": 272.08, "se": 1.56, "basic": 59.4, "proficient": 23.6},
+          "read4": {"score": 216.39, "se": 1.18, "basic": 61.1, "proficient": 28.7},
+          "read8": {"score": 254.37, "se": 1.84, "basic": 64.7, "proficient": 23.8},
+          "avg": 244.32,
+          "se": 0.73
+        },
+        "2013": {
+          "math4": {"score": 235.84, "se": 1.1, "basic": 77.4, "proficient": 34.1},
+          "math8": {"score": 273.62, "se": 1.13, "basic": 61.3, "proficient": 25.1},
+          "read4": {"score": 216.27, "se": 1.44, "basic": 61.6, "proficient": 28.0},
+          "read8": {"score": 256.43, "se": 1.18, "basic": 67.3, "proficient": 25.0},
+          "avg": 245.54,
+          "se": 0.61
+        },
+        "2015": {
+          "math4": {"score": 231.03, "se": 0.95, "basic": 73.1, "proficient": 26.4},
+          "math8": {"score": 275.36, "se": 2.14, "basic": 62.2, "proficient": 27.3},
+          "read4": {"score": 214.01, "se": 1.53, "basic": 59.2, "proficient": 25.9},
+          "read8": {"score": 257.74, "se": 1.7, "basic": 67.4, "proficient": 26.6},
+          "avg": 244.53,
+          "se": 0.82
+        },
+        "2017": {
+          "math4": {"score": 229.22, "se": 1.01, "basic": 68.8, "proficient": 27.9},
+          "math8": {"score": 274.84, "se": 1.85, "basic": 60.0, "proficient": 28.2},
+          "read4": {"score": 214.38, "se": 1.3, "basic": 60.3, "proficient": 28.5},
+          "read8": {"score": 257.97, "se": 1.65, "basic": 66.9, "proficient": 27.6},
+          "avg": 244.1,
+          "se": 0.74
+        },
+        "2019": {
+          "math4": {"score": 230.82, "se": 1.28, "basic": 68.7, "proficient": 31.6},
+          "math8": {"score": 272.94, "se": 1.61, "basic": 57.7, "proficient": 26.8},
+          "read4": {"score": 212.03, "se": 1.49, "basic": 57.2, "proficient": 27.1},
+          "read8": {"score": 254.41, "se": 1.42, "basic": 62.8, "proficient": 26.4},
+          "avg": 242.55,
+          "se": 0.73
+        },
+        "2022": {
+          "math4": {"score": 221.92, "se": 1.68, "basic": 59.6, "proficient": 22.9},
+          "math8": {"score": 268.9, "se": 1.58, "basic": 52.3, "proficient": 24.9},
+          "read4": {"score": 210.88, "se": 1.48, "basic": 54.0, "proficient": 26.2},
+          "read8": {"score": 255.16, "se": 1.94, "basic": 62.8, "proficient": 27.5},
+          "avg": 239.21,
+          "se": 0.84
+        },
+        "2024": {
+          "math4": {"score": 230.07, "se": 1.87, "basic": 66.8, "proficient": 33.4},
+          "math8": {"score": 267.06, "se": 2.41, "basic": 51.4, "proficient": 23.3},
+          "read4": {"score": 209.13, "se": 2.05, "basic": 53.8, "proficient": 28.1},
+          "read8": {"score": 254.11, "se": 2.26, "basic": 61.7, "proficient": 28.9},
+          "avg": 240.09,
+          "se": 1.08
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 221.64, "not": 254.33},
+        "math8": {"disadvantaged": 262.34, "not": 285.54},
+        "read4": {"disadvantaged": 198.59, "not": 235.24},
+        "read8": {"disadvantaged": 248.18, "not": 274.87}
+      }
+    },
+    "los-angeles": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 215.8, "se": 1.09, "basic": 51.8, "proficient": 13.0},
+          "math8": {"score": 245.08, "se": 1.19, "basic": 32.3, "proficient": 7.2},
+          "read4": {"score": 193.53, "se": 1.5, "basic": 35.4, "proficient": 10.8},
+          "read8": {"score": 234.32, "se": 1.5, "basic": 42.9, "proficient": 10.7},
+          "avg": 222.18,
+          "se": 0.67
+        },
+        "2005": {
+          "math4": {"score": 220.22, "se": 0.94, "basic": 57.7, "proficient": 18.3},
+          "math8": {"score": 250.36, "se": 1.34, "basic": 37.8, "proficient": 10.5},
+          "read4": {"score": 195.54, "se": 1.04, "basic": 36.9, "proficient": 14.1},
+          "read8": {"score": 239.5, "se": 1.33, "basic": 47.1, "proficient": 12.6},
+          "avg": 226.41,
+          "se": 0.59
+        },
+        "2007": {
+          "math4": {"score": 220.91, "se": 0.93, "basic": 60.0, "proficient": 19.1},
+          "math8": {"score": 257.35, "se": 1.05, "basic": 44.5, "proficient": 14.0},
+          "read4": {"score": 195.75, "se": 1.3, "basic": 39.1, "proficient": 12.5},
+          "read8": {"score": 240.39, "se": 0.96, "basic": 49.5, "proficient": 12.4},
+          "avg": 228.6,
+          "se": 0.53
+        },
+        "2009": {
+          "math4": {"score": 221.88, "se": 1.16, "basic": 61.1, "proficient": 19.2},
+          "math8": {"score": 258.43, "se": 0.98, "basic": 45.7, "proficient": 13.4},
+          "read4": {"score": 197.41, "se": 1.14, "basic": 40.5, "proficient": 12.6},
+          "read8": {"score": 243.78, "se": 1.07, "basic": 54.2, "proficient": 15.0},
+          "avg": 230.38,
+          "se": 0.54
+        },
+        "2011": {
+          "math4": {"score": 223.24, "se": 0.81, "basic": 62.9, "proficient": 19.8},
+          "math8": {"score": 260.75, "se": 1.34, "basic": 48.6, "proficient": 15.9},
+          "read4": {"score": 200.62, "se": 1.23, "basic": 44.9, "proficient": 14.8},
+          "read8": {"score": 246.14, "se": 1.13, "basic": 55.7, "proficient": 16.4},
+          "avg": 232.69,
+          "se": 0.57
+        },
+        "2013": {
+          "math4": {"score": 228.46, "se": 1.33, "basic": 69.2, "proficient": 25.3},
+          "math8": {"score": 264.31, "se": 1.5, "basic": 54.1, "proficient": 18.1},
+          "read4": {"score": 204.85, "se": 1.6, "basic": 50.3, "proficient": 18.7},
+          "read8": {"score": 249.8, "se": 1.36, "basic": 60.3, "proficient": 18.8},
+          "avg": 236.86,
+          "se": 0.73
+        },
+        "2015": {
+          "math4": {"score": 224.18, "se": 1.38, "basic": 64.3, "proficient": 21.7},
+          "math8": {"score": 263.48, "se": 1.61, "basic": 51.7, "proficient": 15.5},
+          "read4": {"score": 204.43, "se": 1.82, "basic": 50.3, "proficient": 21.0},
+          "read8": {"score": 250.9, "se": 1.42, "basic": 62.4, "proficient": 19.6},
+          "avg": 235.75,
+          "se": 0.78
+        },
+        "2017": {
+          "math4": {"score": 223.14, "se": 1.2, "basic": 61.4, "proficient": 21.7},
+          "math8": {"score": 266.82, "se": 0.97, "basic": 53.2, "proficient": 20.3},
+          "read4": {"score": 207.48, "se": 1.46, "basic": 53.4, "proficient": 23.1},
+          "read8": {"score": 254.3, "se": 0.99, "basic": 65.1, "proficient": 22.7},
+          "avg": 237.94,
+          "se": 0.59
+        },
+        "2019": {
+          "math4": {"score": 223.63, "se": 1.17, "basic": 63.4, "proficient": 20.2},
+          "math8": {"score": 260.67, "se": 1.15, "basic": 47.2, "proficient": 15.8},
+          "read4": {"score": 204.91, "se": 1.41, "basic": 50.7, "proficient": 20.0},
+          "read8": {"score": 247.88, "se": 0.96, "basic": 57.5, "proficient": 18.1},
+          "avg": 234.27,
+          "se": 0.59
+        },
+        "2022": {
+          "math4": {"score": 219.91, "se": 1.28, "basic": 56.0, "proficient": 19.6},
+          "math8": {"score": 262.4, "se": 1.6, "basic": 48.6, "proficient": 17.2},
+          "read4": {"score": 207.11, "se": 1.73, "basic": 51.7, "proficient": 24.8},
+          "read8": {"score": 257.28, "se": 1.24, "basic": 66.7, "proficient": 28.1},
+          "avg": 236.67,
+          "se": 0.74
+        },
+        "2024": {
+          "math4": {"score": 225.95, "se": 1.31, "basic": 64.7, "proficient": 27.2},
+          "math8": {"score": 259.67, "se": 1.61, "basic": 46.4, "proficient": 18.4},
+          "read4": {"score": 206.48, "se": 1.79, "basic": 50.1, "proficient": 24.8},
+          "read8": {"score": 248.71, "se": 1.82, "basic": 58.1, "proficient": 21.5},
+          "avg": 235.2,
+          "se": 0.82
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 219.49, "not": 253.74},
+        "math8": {"disadvantaged": 251.27, "not": 292.43},
+        "read4": {"disadvantaged": 197.75, "not": 241.31},
+        "read8": {"disadvantaged": 242.9, "not": 273.23}
+      }
+    },
+    "chicago": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 214.0, "se": 1.15, "basic": 50.2, "proficient": 9.7},
+          "math8": {"score": 254.41, "se": 1.49, "basic": 41.7, "proficient": 9.0},
+          "read4": {"score": 197.81, "se": 1.4, "basic": 39.9, "proficient": 13.8},
+          "read8": {"score": 248.36, "se": 1.3, "basic": 58.6, "proficient": 14.6},
+          "avg": 228.65,
+          "se": 0.67
+        },
+        "2005": {
+          "math4": {"score": 215.52, "se": 1.66, "basic": 51.7, "proficient": 13.3},
+          "math8": {"score": 258.09, "se": 1.37, "basic": 45.1, "proficient": 11.2},
+          "read4": {"score": 198.45, "se": 2.06, "basic": 40.4, "proficient": 13.6},
+          "read8": {"score": 249.21, "se": 1.25, "basic": 59.7, "proficient": 17.3},
+          "avg": 230.32,
+          "se": 0.81
+        },
+        "2007": {
+          "math4": {"score": 219.55, "se": 1.0, "basic": 57.8, "proficient": 16.4},
+          "math8": {"score": 260.41, "se": 1.85, "basic": 49.1, "proficient": 12.8},
+          "read4": {"score": 200.51, "se": 1.49, "basic": 43.5, "proficient": 15.6},
+          "read8": {"score": 249.61, "se": 1.48, "basic": 61.1, "proficient": 17.3},
+          "avg": 232.52,
+          "se": 0.74
+        },
+        "2009": {
+          "math4": {"score": 221.88, "se": 1.15, "basic": 61.9, "proficient": 17.9},
+          "math8": {"score": 263.61, "se": 1.43, "basic": 51.4, "proficient": 15.5},
+          "read4": {"score": 202.18, "se": 1.49, "basic": 45.4, "proficient": 16.1},
+          "read8": {"score": 249.14, "se": 1.55, "basic": 59.7, "proficient": 16.9},
+          "avg": 234.2,
+          "se": 0.71
+        },
+        "2011": {
+          "math4": {"score": 223.76, "se": 0.92, "basic": 64.0, "proficient": 20.3},
+          "math8": {"score": 270.36, "se": 1.03, "basic": 59.7, "proficient": 20.0},
+          "read4": {"score": 203.27, "se": 1.25, "basic": 48.1, "proficient": 17.6},
+          "read8": {"score": 252.84, "se": 1.09, "basic": 64.0, "proficient": 20.6},
+          "avg": 237.56,
+          "se": 0.54
+        },
+        "2013": {
+          "math4": {"score": 230.5, "se": 1.26, "basic": 69.7, "proficient": 27.9},
+          "math8": {"score": 268.87, "se": 1.03, "basic": 57.3, "proficient": 20.0},
+          "read4": {"score": 206.15, "se": 1.61, "basic": 51.0, "proficient": 20.3},
+          "read8": {"score": 253.5, "se": 1.05, "basic": 64.3, "proficient": 20.7},
+          "avg": 239.75,
+          "se": 0.63
+        },
+        "2015": {
+          "math4": {"score": 231.94, "se": 1.18, "basic": 71.3, "proficient": 30.1},
+          "math8": {"score": 274.88, "se": 2.36, "basic": 62.4, "proficient": 25.2},
+          "read4": {"score": 213.04, "se": 1.38, "basic": 57.7, "proficient": 26.8},
+          "read8": {"score": 256.6, "se": 1.81, "basic": 66.9, "proficient": 23.9},
+          "avg": 244.12,
+          "se": 0.87
+        },
+        "2017": {
+          "math4": {"score": 231.81, "se": 1.13, "basic": 72.1, "proficient": 29.9},
+          "math8": {"score": 275.63, "se": 1.57, "basic": 61.9, "proficient": 26.5},
+          "read4": {"score": 211.26, "se": 1.43, "basic": 55.7, "proficient": 26.6},
+          "read8": {"score": 258.88, "se": 1.3, "basic": 69.8, "proficient": 26.7},
+          "avg": 244.39,
+          "se": 0.68
+        },
+        "2019": {
+          "math4": {"score": 232.49, "se": 1.23, "basic": 72.2, "proficient": 31.3},
+          "math8": {"score": 275.26, "se": 1.56, "basic": 62.3, "proficient": 27.2},
+          "read4": {"score": 208.45, "se": 1.39, "basic": 53.5, "proficient": 24.2},
+          "read8": {"score": 252.86, "se": 1.35, "basic": 63.7, "proficient": 23.2},
+          "avg": 242.26,
+          "se": 0.69
+        },
+        "2022": {
+          "math4": {"score": 222.2, "se": 1.45, "basic": 59.4, "proficient": 20.4},
+          "math8": {"score": 263.03, "se": 1.37, "basic": 49.2, "proficient": 15.8},
+          "read4": {"score": 205.2, "se": 2.07, "basic": 48.8, "proficient": 22.2},
+          "read8": {"score": 251.44, "se": 1.32, "basic": 60.7, "proficient": 21.0},
+          "avg": 235.47,
+          "se": 0.79
+        },
+        "2024": {
+          "math4": {"score": 223.36, "se": 1.38, "basic": 59.8, "proficient": 24.0},
+          "math8": {"score": 265.2, "se": 2.01, "basic": 49.5, "proficient": 20.6},
+          "read4": {"score": 202.94, "se": 1.95, "basic": 47.3, "proficient": 23.3},
+          "read8": {"score": 254.81, "se": 1.88, "basic": 62.8, "proficient": 26.8},
+          "avg": 236.58,
+          "se": 0.91
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 215.72, "not": 250.41},
+        "math8": {"disadvantaged": 257.3, "not": 295.31},
+        "read4": {"disadvantaged": 193.86, "not": 233.62},
+        "read8": {"disadvantaged": 247.61, "not": 278.83}
+      }
+    },
+    "houston": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 226.95, "se": 1.5, "basic": 69.5, "proficient": 18.1},
+          "math8": {"score": 263.98, "se": 1.08, "basic": 52.0, "proficient": 12.3},
+          "read4": {"score": 206.57, "se": 1.81, "basic": 48.4, "proficient": 17.6},
+          "read8": {"score": 245.84, "se": 0.96, "basic": 54.9, "proficient": 14.0},
+          "avg": 235.84,
+          "se": 0.69
+        },
+        "2005": {
+          "math4": {"score": 233.17, "se": 1.35, "basic": 77.3, "proficient": 26.4},
+          "math8": {"score": 267.26, "se": 0.97, "basic": 57.6, "proficient": 16.1},
+          "read4": {"score": 210.56, "se": 1.9, "basic": 52.3, "proficient": 21.2},
+          "read8": {"score": 248.1, "se": 0.8, "basic": 59.1, "proficient": 16.7},
+          "avg": 239.77,
+          "se": 0.66
+        },
+        "2007": {
+          "math4": {"score": 234.24, "se": 1.08, "basic": 79.7, "proficient": 27.6},
+          "math8": {"score": 273.47, "se": 1.2, "basic": 64.8, "proficient": 20.8},
+          "read4": {"score": 205.55, "se": 1.17, "basic": 48.9, "proficient": 16.8},
+          "read8": {"score": 251.78, "se": 1.42, "basic": 63.0, "proficient": 17.9},
+          "avg": 241.26,
+          "se": 0.61
+        },
+        "2009": {
+          "math4": {"score": 235.79, "se": 1.25, "basic": 81.9, "proficient": 30.0},
+          "math8": {"score": 276.87, "se": 1.22, "basic": 69.2, "proficient": 24.3},
+          "read4": {"score": 211.39, "se": 1.7, "basic": 55.2, "proficient": 19.5},
+          "read8": {"score": 251.86, "se": 1.2, "basic": 64.2, "proficient": 18.4},
+          "avg": 243.98,
+          "se": 0.68
+        },
+        "2011": {
+          "math4": {"score": 237.04, "se": 0.83, "basic": 82.2, "proficient": 32.1},
+          "math8": {"score": 279.32, "se": 0.96, "basic": 71.9, "proficient": 26.6},
+          "read4": {"score": 213.04, "se": 1.57, "basic": 56.7, "proficient": 23.8},
+          "read8": {"score": 252.49, "se": 0.86, "basic": 64.2, "proficient": 17.5},
+          "avg": 245.47,
+          "se": 0.55
+        },
+        "2013": {
+          "math4": {"score": 235.9, "se": 1.11, "basic": 79.5, "proficient": 31.7},
+          "math8": {"score": 280.49, "se": 1.1, "basic": 71.7, "proficient": 28.0},
+          "read4": {"score": 207.86, "se": 1.31, "basic": 51.5, "proficient": 19.1},
+          "read8": {"score": 252.19, "se": 1.25, "basic": 63.3, "proficient": 18.8},
+          "avg": 244.11,
+          "se": 0.6
+        },
+        "2015": {
+          "math4": {"score": 238.71, "se": 1.38, "basic": 80.1, "proficient": 35.6},
+          "math8": {"score": 276.48, "se": 1.35, "basic": 65.0, "proficient": 26.6},
+          "read4": {"score": 209.55, "se": 1.94, "basic": 54.0, "proficient": 23.4},
+          "read8": {"score": 251.63, "se": 1.77, "basic": 60.8, "proficient": 20.2},
+          "avg": 244.09,
+          "se": 0.81
+        },
+        "2017": {
+          "math4": {"score": 235.25, "se": 1.06, "basic": 76.6, "proficient": 32.0},
+          "math8": {"score": 273.46, "se": 0.96, "basic": 59.9, "proficient": 23.7},
+          "read4": {"score": 205.31, "se": 1.7, "basic": 48.8, "proficient": 19.6},
+          "read8": {"score": 249.17, "se": 1.02, "basic": 59.1, "proficient": 18.2},
+          "avg": 240.8,
+          "se": 0.61
+        },
+        "2019": {
+          "math4": {"score": 235.33, "se": 1.09, "basic": 77.0, "proficient": 31.3},
+          "math8": {"score": 274.07, "se": 1.06, "basic": 60.9, "proficient": 25.3},
+          "read4": {"score": 204.13, "se": 1.52, "basic": 47.0, "proficient": 18.9},
+          "read8": {"score": 248.67, "se": 1.52, "basic": 58.8, "proficient": 18.5},
+          "avg": 240.55,
+          "se": 0.66
+        },
+        "2022": {
+          "math4": {"score": 225.89, "se": 1.31, "basic": 63.0, "proficient": 24.0},
+          "math8": {"score": 264.67, "se": 1.24, "basic": 49.8, "proficient": 18.1},
+          "read4": {"score": 202.54, "se": 1.76, "basic": 44.3, "proficient": 19.5},
+          "read8": {"score": 246.68, "se": 1.56, "basic": 55.6, "proficient": 17.8},
+          "avg": 234.94,
+          "se": 0.74
+        },
+        "2024": {
+          "math4": {"score": 233.08, "se": 1.49, "basic": 71.0, "proficient": 32.4},
+          "math8": {"score": 264.3, "se": 1.22, "basic": 49.4, "proficient": 20.3},
+          "read4": {"score": 205.91, "se": 2.25, "basic": 49.1, "proficient": 22.9},
+          "read8": {"score": 246.95, "se": 1.4, "basic": 55.6, "proficient": 20.5},
+          "avg": 237.56,
+          "se": 0.82
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 226.44, "not": 263.78},
+        "math8": {"disadvantaged": 256.03, "not": 296.11},
+        "read4": {"disadvantaged": 197.71, "not": 238.9},
+        "read8": {"disadvantaged": 240.2, "not": 272.02}
+      }
+    },
+    "philadelphia": {
+      "scores": {
+        "2009": {
+          "math4": {"score": 221.56, "se": 1.41, "basic": 60.8, "proficient": 16.2},
+          "math8": {"score": 264.56, "se": 2.03, "basic": 52.2, "proficient": 16.6},
+          "read4": {"score": 195.05, "se": 1.82, "basic": 39.3, "proficient": 11.0},
+          "read8": {"score": 247.03, "se": 2.51, "basic": 55.6, "proficient": 15.0},
+          "avg": 232.05,
+          "se": 0.99
+        },
+        "2011": {
+          "math4": {"score": 225.31, "se": 1.2, "basic": 65.9, "proficient": 19.8},
+          "math8": {"score": 264.92, "se": 2.04, "basic": 52.2, "proficient": 17.8},
+          "read4": {"score": 198.75, "se": 1.83, "basic": 42.7, "proficient": 13.4},
+          "read8": {"score": 246.77, "se": 1.52, "basic": 56.3, "proficient": 16.4},
+          "avg": 233.94,
+          "se": 0.84
+        },
+        "2013": {
+          "math4": {"score": 223.38, "se": 1.47, "basic": 62.5, "proficient": 19.0},
+          "math8": {"score": 266.46, "se": 1.7, "basic": 54.1, "proficient": 19.3},
+          "read4": {"score": 199.93, "se": 1.67, "basic": 43.9, "proficient": 14.2},
+          "read8": {"score": 248.51, "se": 1.8, "basic": 57.7, "proficient": 16.3},
+          "avg": 234.57,
+          "se": 0.83
+        },
+        "2015": {
+          "math4": {"score": 217.45, "se": 1.9, "basic": 54.3, "proficient": 14.5},
+          "math8": {"score": 267.09, "se": 1.92, "basic": 53.4, "proficient": 19.6},
+          "read4": {"score": 200.53, "se": 2.18, "basic": 44.2, "proficient": 13.9},
+          "read8": {"score": 248.4, "se": 2.02, "basic": 58.2, "proficient": 16.0},
+          "avg": 233.37,
+          "se": 1.0
+        },
+        "2017": {
+          "math4": {"score": 214.33, "se": 1.25, "basic": 49.2, "proficient": 15.6},
+          "math8": {"score": 260.26, "se": 1.89, "basic": 44.6, "proficient": 16.2},
+          "read4": {"score": 197.39, "se": 2.15, "basic": 40.5, "proficient": 16.7},
+          "read8": {"score": 248.37, "se": 1.88, "basic": 57.0, "proficient": 19.8},
+          "avg": 230.09,
+          "se": 0.91
+        },
+        "2019": {
+          "math4": {"score": 217.15, "se": 1.73, "basic": 52.4, "proficient": 18.4},
+          "math8": {"score": 256.43, "se": 1.72, "basic": 41.0, "proficient": 16.2},
+          "read4": {"score": 196.89, "se": 2.23, "basic": 40.5, "proficient": 17.4},
+          "read8": {"score": 242.87, "se": 1.59, "basic": 51.8, "proficient": 16.6},
+          "avg": 228.34,
+          "se": 0.92
+        },
+        "2022": {
+          "math4": {"score": 209.03, "se": 1.83, "basic": 41.5, "proficient": 13.3},
+          "math8": {"score": 252.35, "se": 2.61, "basic": 35.2, "proficient": 12.9},
+          "read4": {"score": 194.89, "se": 2.61, "basic": 37.6, "proficient": 14.8},
+          "read8": {"score": 241.79, "se": 2.2, "basic": 50.0, "proficient": 17.4},
+          "avg": 224.51,
+          "se": 1.17
+        },
+        "2024": {
+          "math4": {"score": 216.36, "se": 1.76, "basic": 51.7, "proficient": 18.8},
+          "math8": {"score": 252.2, "se": 2.62, "basic": 37.7, "proficient": 14.9},
+          "read4": {"score": 194.53, "se": 2.41, "basic": 39.2, "proficient": 17.2},
+          "read8": {"score": 241.72, "se": 2.07, "basic": 50.2, "proficient": 18.4},
+          "avg": 226.2,
+          "se": 1.12
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 212.9, "not": 230.68},
+        "math8": {"disadvantaged": 247.23, "not": 272.05},
+        "read4": {"disadvantaged": 190.78, "not": 211.92},
+        "read8": {"disadvantaged": 237.32, "not": 256.71}
+      }
+    },
+    "san-diego": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 225.99, "se": 1.01, "basic": 66.4, "proficient": 20.1},
+          "math8": {"score": 264.2, "se": 1.18, "basic": 52.9, "proficient": 18.2},
+          "read4": {"score": 207.77, "se": 1.98, "basic": 51.4, "proficient": 22.1},
+          "read8": {"score": 250.0, "se": 1.39, "basic": 59.7, "proficient": 19.6},
+          "avg": 236.99,
+          "se": 0.72
+        },
+        "2005": {
+          "math4": {"score": 232.43, "se": 1.16, "basic": 74.0, "proficient": 29.0},
+          "math8": {"score": 270.33, "se": 1.46, "basic": 60.8, "proficient": 22.0},
+          "read4": {"score": 207.6, "se": 1.75, "basic": 51.1, "proficient": 21.5},
+          "read8": {"score": 253.37, "se": 1.34, "basic": 62.9, "proficient": 23.3},
+          "avg": 240.93,
+          "se": 0.72
+        },
+        "2007": {
+          "math4": {"score": 233.93, "se": 1.45, "basic": 74.5, "proficient": 35.0},
+          "math8": {"score": 272.43, "se": 1.4, "basic": 61.5, "proficient": 24.2},
+          "read4": {"score": 209.96, "se": 1.84, "basic": 54.9, "proficient": 25.1},
+          "read8": {"score": 249.96, "se": 1.2, "basic": 60.1, "proficient": 22.6},
+          "avg": 241.57,
+          "se": 0.75
+        },
+        "2009": {
+          "math4": {"score": 236.27, "se": 1.64, "basic": 77.2, "proficient": 36.2},
+          "math8": {"score": 280.09, "se": 2.04, "basic": 68.4, "proficient": 32.2},
+          "read4": {"score": 212.83, "se": 2.14, "basic": 59.2, "proficient": 28.5},
+          "read8": {"score": 254.42, "se": 2.81, "basic": 65.0, "proficient": 24.6},
+          "avg": 245.9,
+          "se": 1.1
+        },
+        "2011": {
+          "math4": {"score": 238.94, "se": 1.29, "basic": 79.6, "proficient": 39.2},
+          "math8": {"score": 278.48, "se": 1.74, "basic": 65.9, "proficient": 31.3},
+          "read4": {"score": 215.41, "se": 1.67, "basic": 60.7, "proficient": 31.0},
+          "read8": {"score": 256.04, "se": 2.05, "basic": 67.9, "proficient": 27.1},
+          "avg": 247.22,
+          "se": 0.85
+        },
+        "2013": {
+          "math4": {"score": 240.88, "se": 1.19, "basic": 80.9, "proficient": 42.3},
+          "math8": {"score": 276.89, "se": 1.36, "basic": 65.4, "proficient": 31.3},
+          "read4": {"score": 217.77, "se": 1.62, "basic": 63.6, "proficient": 32.9},
+          "read8": {"score": 259.58, "se": 1.51, "basic": 70.2, "proficient": 28.9},
+          "avg": 248.78,
+          "se": 0.71
+        },
+        "2015": {
+          "math4": {"score": 232.76, "se": 1.47, "basic": 72.9, "proficient": 30.6},
+          "math8": {"score": 280.4, "se": 1.63, "basic": 69.7, "proficient": 32.1},
+          "read4": {"score": 215.91, "se": 2.02, "basic": 61.3, "proficient": 30.5},
+          "read8": {"score": 261.74, "se": 1.98, "basic": 72.8, "proficient": 32.2},
+          "avg": 247.7,
+          "se": 0.9
+        },
+        "2017": {
+          "math4": {"score": 237.45, "se": 1.34, "basic": 76.2, "proficient": 37.3},
+          "math8": {"score": 282.81, "se": 1.44, "basic": 67.6, "proficient": 35.7},
+          "read4": {"score": 221.68, "se": 1.61, "basic": 66.0, "proficient": 37.1},
+          "read8": {"score": 264.33, "se": 1.15, "basic": 73.7, "proficient": 35.3},
+          "avg": 251.57,
+          "se": 0.7
+        },
+        "2019": {
+          "math4": {"score": 240.23, "se": 1.34, "basic": 79.1, "proficient": 41.9},
+          "math8": {"score": 282.61, "se": 1.34, "basic": 67.4, "proficient": 34.8},
+          "read4": {"score": 222.57, "se": 1.76, "basic": 67.4, "proficient": 37.4},
+          "read8": {"score": 265.6, "se": 1.78, "basic": 75.0, "proficient": 36.5},
+          "avg": 252.75,
+          "se": 0.78
+        },
+        "2022": {
+          "math4": {"score": 232.03, "se": 1.95, "basic": 69.5, "proficient": 33.5},
+          "math8": {"score": 274.36, "se": 1.5, "basic": 59.6, "proficient": 28.5},
+          "read4": {"score": 221.52, "se": 2.22, "basic": 66.3, "proficient": 37.1},
+          "read8": {"score": 263.57, "se": 1.68, "basic": 70.8, "proficient": 34.4},
+          "avg": 247.87,
+          "se": 0.93
+        },
+        "2024": {
+          "math4": {"score": 238.64, "se": 1.36, "basic": 76.4, "proficient": 41.4},
+          "math8": {"score": 274.79, "se": 1.28, "basic": 60.9, "proficient": 31.0},
+          "read4": {"score": 223.38, "se": 2.05, "basic": 67.1, "proficient": 39.4},
+          "read8": {"score": 263.33, "se": 1.71, "basic": 70.9, "proficient": 36.8},
+          "avg": 250.03,
+          "se": 0.81
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 226.77, "not": 257.65},
+        "math8": {"disadvantaged": 256.42, "not": 298.55},
+        "read4": {"disadvantaged": 210.06, "not": 241.64},
+        "read8": {"disadvantaged": 250.68, "not": 280.84}
+      }
+    },
+    "dallas": {
+      "scores": {
+        "2011": {
+          "math4": {"score": 232.83, "se": 1.29, "basic": 79.3, "proficient": 25.0},
+          "math8": {"score": 274.27, "se": 0.95, "basic": 64.0, "proficient": 22.1},
+          "read4": {"score": 203.69, "se": 1.65, "basic": 45.8, "proficient": 13.8},
+          "read8": {"score": 247.58, "se": 0.95, "basic": 58.3, "proficient": 13.2},
+          "avg": 239.59,
+          "se": 0.62
+        },
+        "2013": {
+          "math4": {"score": 234.22, "se": 1.01, "basic": 77.7, "proficient": 30.3},
+          "math8": {"score": 274.62, "se": 0.99, "basic": 66.6, "proficient": 22.5},
+          "read4": {"score": 204.65, "se": 1.35, "basic": 49.0, "proficient": 16.4},
+          "read8": {"score": 251.32, "se": 1.32, "basic": 63.4, "proficient": 15.5},
+          "avg": 241.2,
+          "se": 0.59
+        },
+        "2015": {
+          "math4": {"score": 237.92, "se": 1.32, "basic": 81.8, "proficient": 34.4},
+          "math8": {"score": 270.87, "se": 1.29, "basic": 59.8, "proficient": 20.2},
+          "read4": {"score": 204.02, "se": 1.89, "basic": 46.7, "proficient": 16.8},
+          "read8": {"score": 249.59, "se": 1.3, "basic": 60.4, "proficient": 16.9},
+          "avg": 240.6,
+          "se": 0.74
+        },
+        "2017": {
+          "math4": {"score": 233.77, "se": 1.13, "basic": 76.7, "proficient": 30.7},
+          "math8": {"score": 268.19, "se": 1.29, "basic": 54.1, "proficient": 19.6},
+          "read4": {"score": 201.1, "se": 2.04, "basic": 45.0, "proficient": 14.8},
+          "read8": {"score": 246.4, "se": 1.29, "basic": 56.2, "proficient": 15.3},
+          "avg": 237.37,
+          "se": 0.74
+        },
+        "2019": {
+          "math4": {"score": 234.9, "se": 1.26, "basic": 76.3, "proficient": 32.5},
+          "math8": {"score": 264.41, "se": 1.29, "basic": 52.2, "proficient": 15.2},
+          "read4": {"score": 202.71, "se": 2.1, "basic": 45.9, "proficient": 18.3},
+          "read8": {"score": 241.78, "se": 1.18, "basic": 50.8, "proficient": 12.7},
+          "avg": 235.95,
+          "se": 0.75
+        },
+        "2022": {
+          "math4": {"score": 231.47, "se": 1.5, "basic": 72.1, "proficient": 28.3},
+          "math8": {"score": 260.35, "se": 1.11, "basic": 46.6, "proficient": 12.3},
+          "read4": {"score": 202.61, "se": 2.15, "basic": 44.1, "proficient": 18.3},
+          "read8": {"score": 241.4, "se": 1.71, "basic": 48.9, "proficient": 12.3},
+          "avg": 233.96,
+          "se": 0.83
+        },
+        "2024": {
+          "math4": {"score": 233.08, "se": 2.01, "basic": 74.3, "proficient": 32.6},
+          "math8": {"score": 259.34, "se": 2.36, "basic": 47.5, "proficient": 14.5},
+          "read4": {"score": 202.0, "se": 2.52, "basic": 46.5, "proficient": 19.7},
+          "read8": {"score": 244.17, "se": 2.33, "basic": 52.7, "proficient": 17.8},
+          "avg": 234.65,
+          "se": 1.16
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 229.94, "not": 253.99},
+        "math8": {"disadvantaged": 256.61, "not": 276.41},
+        "read4": {"disadvantaged": 197.23, "not": 232.59},
+        "read8": {"disadvantaged": 240.25, "not": 272.12}
+      }
+    },
+    "fort-worth": {
+      "scores": {
+        "2017": {
+          "math4": {"score": 230.47, "se": 1.1, "basic": 71.8, "proficient": 26.4},
+          "math8": {"score": 268.5, "se": 1.21, "basic": 56.5, "proficient": 18.8},
+          "read4": {"score": 205.89, "se": 1.9, "basic": 50.2, "proficient": 19.2},
+          "read8": {"score": 248.22, "se": 1.27, "basic": 58.8, "proficient": 16.4},
+          "avg": 238.27,
+          "se": 0.7
+        },
+        "2019": {
+          "math4": {"score": 233.02, "se": 1.05, "basic": 75.2, "proficient": 29.3},
+          "math8": {"score": 264.97, "se": 1.28, "basic": 51.3, "proficient": 18.1},
+          "read4": {"score": 204.04, "se": 1.51, "basic": 48.1, "proficient": 19.3},
+          "read8": {"score": 242.52, "se": 1.58, "basic": 52.1, "proficient": 14.4},
+          "avg": 236.14,
+          "se": 0.69
+        },
+        "2022": {
+          "math4": {"score": 225.92, "se": 1.18, "basic": 65.3, "proficient": 22.7},
+          "math8": {"score": 258.97, "se": 1.25, "basic": 43.8, "proficient": 10.9},
+          "read4": {"score": 200.47, "se": 1.66, "basic": 43.2, "proficient": 15.9},
+          "read8": {"score": 241.97, "se": 1.49, "basic": 49.3, "proficient": 12.5},
+          "avg": 231.83,
+          "se": 0.7
+        },
+        "2024": {
+          "math4": {"score": 225.73, "se": 1.4, "basic": 64.6, "proficient": 24.5},
+          "math8": {"score": 252.21, "se": 1.26, "basic": 37.1, "proficient": 11.4},
+          "read4": {"score": 198.2, "se": 1.9, "basic": 41.7, "proficient": 16.0},
+          "read8": {"score": 237.91, "se": 1.44, "basic": 46.9, "proficient": 11.5},
+          "avg": 228.51,
+          "se": 0.76
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 222.72, "not": 246.86},
+        "math8": {"disadvantaged": 246.45, "not": 276.38},
+        "read4": {"disadvantaged": 194.82, "not": 218.2},
+        "read8": {"disadvantaged": 234.19, "not": 255.88}
+      }
+    },
+    "jacksonville": {
+      "scores": {
+        "2015": {
+          "math4": {"score": 242.8, "se": 1.34, "basic": 86.1, "proficient": 41.1},
+          "math8": {"score": 274.53, "se": 1.05, "basic": 64.2, "proficient": 22.0},
+          "read4": {"score": 225.27, "se": 1.48, "basic": 72.9, "proficient": 34.6},
+          "read8": {"score": 263.8, "se": 1.37, "basic": 74.7, "proficient": 30.6},
+          "avg": 251.6,
+          "se": 0.66
+        },
+        "2017": {
+          "math4": {"score": 247.5, "se": 1.23, "basic": 88.4, "proficient": 48.7},
+          "math8": {"score": 275.5, "se": 1.24, "basic": 63.0, "proficient": 24.4},
+          "read4": {"score": 225.62, "se": 1.14, "basic": 71.6, "proficient": 37.5},
+          "read8": {"score": 263.19, "se": 1.19, "basic": 73.8, "proficient": 30.8},
+          "avg": 252.95,
+          "se": 0.6
+        },
+        "2019": {
+          "math4": {"score": 244.15, "se": 1.5, "basic": 85.7, "proficient": 44.7},
+          "math8": {"score": 274.12, "se": 1.34, "basic": 61.8, "proficient": 24.7},
+          "read4": {"score": 221.92, "se": 1.91, "basic": 67.3, "proficient": 35.0},
+          "read8": {"score": 257.78, "se": 1.33, "basic": 67.1, "proficient": 25.6},
+          "avg": 249.49,
+          "se": 0.77
+        },
+        "2022": {
+          "math4": {"score": 236.83, "se": 1.92, "basic": 75.8, "proficient": 36.9},
+          "math8": {"score": 269.2, "se": 1.54, "basic": 54.3, "proficient": 22.1},
+          "read4": {"score": 214.61, "se": 2.44, "basic": 59.5, "proficient": 29.4},
+          "read8": {"score": 257.94, "se": 1.45, "basic": 66.4, "proficient": 27.4},
+          "avg": 244.65,
+          "se": 0.94
+        },
+        "2024": {
+          "math4": {"score": 236.17, "se": 1.41, "basic": 76.3, "proficient": 35.4},
+          "math8": {"score": 261.06, "se": 1.67, "basic": 46.7, "proficient": 18.2},
+          "read4": {"score": 211.06, "se": 1.86, "basic": 54.4, "proficient": 27.3},
+          "read8": {"score": 248.26, "se": 1.32, "basic": 59.1, "proficient": 20.3},
+          "avg": 239.14,
+          "se": 0.79
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 229.98, "not": 243.83},
+        "math8": {"disadvantaged": 250.11, "not": 271.7},
+        "read4": {"disadvantaged": 199.91, "not": 223.75},
+        "read8": {"disadvantaged": 240.52, "not": 255.65}
+      }
+    },
+    "austin": {
+      "scores": {
+        "2005": {
+          "math4": {"score": 241.97, "se": 1.21, "basic": 85.1, "proficient": 40.1},
+          "math8": {"score": 280.75, "se": 1.41, "basic": 68.2, "proficient": 32.7},
+          "read4": {"score": 216.56, "se": 1.19, "basic": 61.0, "proficient": 28.5},
+          "read8": {"score": 256.51, "se": 2.73, "basic": 64.9, "proficient": 27.3},
+          "avg": 248.95,
+          "se": 0.88
+        },
+        "2007": {
+          "math4": {"score": 240.73, "se": 1.17, "basic": 82.6, "proficient": 39.6},
+          "math8": {"score": 282.66, "se": 1.06, "basic": 71.9, "proficient": 33.7},
+          "read4": {"score": 217.68, "se": 2.01, "basic": 61.7, "proficient": 30.5},
+          "read8": {"score": 256.76, "se": 2.02, "basic": 66.1, "proficient": 28.5},
+          "avg": 249.46,
+          "se": 0.81
+        },
+        "2009": {
+          "math4": {"score": 240.46, "se": 1.03, "basic": 83.3, "proficient": 37.9},
+          "math8": {"score": 287.19, "se": 0.94, "basic": 74.8, "proficient": 39.0},
+          "read4": {"score": 220.35, "se": 1.81, "basic": 65.1, "proficient": 32.0},
+          "read8": {"score": 261.07, "se": 1.97, "basic": 71.0, "proficient": 30.1},
+          "avg": 252.27,
+          "se": 0.75
+        },
+        "2011": {
+          "math4": {"score": 245.35, "se": 1.13, "basic": 87.0, "proficient": 45.7},
+          "math8": {"score": 286.93, "se": 1.19, "basic": 74.2, "proficient": 37.9},
+          "read4": {"score": 223.63, "se": 2.32, "basic": 67.6, "proficient": 36.5},
+          "read8": {"score": 261.45, "se": 1.52, "basic": 71.5, "proficient": 30.3},
+          "avg": 254.34,
+          "se": 0.81
+        },
+        "2013": {
+          "math4": {"score": 244.97, "se": 0.89, "basic": 84.9, "proficient": 46.3},
+          "math8": {"score": 284.58, "se": 1.04, "basic": 73.4, "proficient": 35.4},
+          "read4": {"score": 220.81, "se": 1.62, "basic": 65.5, "proficient": 36.3},
+          "read8": {"score": 261.16, "se": 1.42, "basic": 70.5, "proficient": 31.2},
+          "avg": 252.88,
+          "se": 0.64
+        },
+        "2015": {
+          "math4": {"score": 246.14, "se": 1.35, "basic": 85.0, "proficient": 46.7},
+          "math8": {"score": 283.99, "se": 1.26, "basic": 70.2, "proficient": 34.6},
+          "read4": {"score": 220.02, "se": 1.81, "basic": 64.9, "proficient": 35.2},
+          "read8": {"score": 261.49, "se": 1.54, "basic": 69.7, "proficient": 32.6},
+          "avg": 252.91,
+          "se": 0.75
+        },
+        "2017": {
+          "math4": {"score": 243.32, "se": 1.13, "basic": 81.5, "proficient": 44.1},
+          "math8": {"score": 283.36, "se": 1.28, "basic": 68.3, "proficient": 37.6},
+          "read4": {"score": 216.74, "se": 1.7, "basic": 60.1, "proficient": 33.7},
+          "read8": {"score": 262.97, "se": 1.71, "basic": 71.3, "proficient": 35.7},
+          "avg": 251.6,
+          "se": 0.74
+        },
+        "2019": {
+          "math4": {"score": 242.72, "se": 1.04, "basic": 81.2, "proficient": 45.1},
+          "math8": {"score": 282.27, "se": 1.42, "basic": 66.5, "proficient": 35.7},
+          "read4": {"score": 216.56, "se": 1.59, "basic": 61.1, "proficient": 34.1},
+          "read8": {"score": 257.36, "se": 1.46, "basic": 66.9, "proficient": 30.4},
+          "avg": 249.73,
+          "se": 0.7
+        },
+        "2022": {
+          "math4": {"score": 238.64, "se": 1.74, "basic": 75.7, "proficient": 38.7},
+          "math8": {"score": 273.02, "se": 1.36, "basic": 58.8, "proficient": 27.0},
+          "read4": {"score": 220.29, "se": 2.21, "basic": 62.3, "proficient": 36.9},
+          "read8": {"score": 254.5, "se": 1.28, "basic": 63.7, "proficient": 26.5},
+          "avg": 246.61,
+          "se": 0.84
+        },
+        "2024": {
+          "math4": {"score": 242.14, "se": 1.64, "basic": 75.9, "proficient": 46.1},
+          "math8": {"score": 272.57, "se": 1.49, "basic": 57.9, "proficient": 29.0},
+          "read4": {"score": 214.32, "se": 1.95, "basic": 56.9, "proficient": 34.1},
+          "read8": {"score": 253.34, "se": 1.78, "basic": 61.3, "proficient": 30.8},
+          "avg": 245.59,
+          "se": 0.86
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 222.41, "not": 262.04},
+        "math8": {"disadvantaged": 249.7, "not": 294.08},
+        "read4": {"disadvantaged": 191.75, "not": 237.88},
+        "read8": {"disadvantaged": 231.02, "not": 275.1}
+      }
+    },
+    "charlotte": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 241.8, "se": 1.37, "basic": 84.1, "proficient": 41.0},
+          "math8": {"score": 278.68, "se": 1.17, "basic": 67.2, "proficient": 31.7},
+          "read4": {"score": 219.01, "se": 1.76, "basic": 63.8, "proficient": 31.1},
+          "read8": {"score": 261.93, "se": 1.32, "basic": 71.1, "proficient": 30.5},
+          "avg": 250.36,
+          "se": 0.71
+        },
+        "2005": {
+          "math4": {"score": 244.48, "se": 1.23, "basic": 85.6, "proficient": 44.1},
+          "math8": {"score": 280.55, "se": 1.16, "basic": 68.9, "proficient": 33.0},
+          "read4": {"score": 221.49, "se": 1.79, "basic": 65.5, "proficient": 33.2},
+          "read8": {"score": 259.45, "se": 1.35, "basic": 69.3, "proficient": 29.2},
+          "avg": 251.49,
+          "se": 0.7
+        },
+        "2007": {
+          "math4": {"score": 243.85, "se": 1.12, "basic": 85.5, "proficient": 44.2},
+          "math8": {"score": 282.69, "se": 1.2, "basic": 69.6, "proficient": 33.7},
+          "read4": {"score": 222.26, "se": 1.55, "basic": 66.4, "proficient": 35.0},
+          "read8": {"score": 259.62, "se": 1.23, "basic": 69.5, "proficient": 29.2},
+          "avg": 252.1,
+          "se": 0.64
+        },
+        "2009": {
+          "math4": {"score": 244.94, "se": 1.28, "basic": 85.9, "proficient": 44.8},
+          "math8": {"score": 282.5, "se": 0.87, "basic": 71.5, "proficient": 32.6},
+          "read4": {"score": 224.51, "se": 1.63, "basic": 70.5, "proficient": 36.3},
+          "read8": {"score": 259.46, "se": 1.01, "basic": 70.2, "proficient": 27.8},
+          "avg": 252.85,
+          "se": 0.62
+        },
+        "2011": {
+          "math4": {"score": 246.86, "se": 1.1, "basic": 88.0, "proficient": 48.3},
+          "math8": {"score": 285.38, "se": 0.82, "basic": 72.5, "proficient": 36.6},
+          "read4": {"score": 224.19, "se": 1.16, "basic": 70.2, "proficient": 36.0},
+          "read8": {"score": 264.87, "se": 0.86, "basic": 75.3, "proficient": 33.7},
+          "avg": 255.32,
+          "se": 0.5
+        },
+        "2013": {
+          "math4": {"score": 247.35, "se": 1.65, "basic": 87.1, "proficient": 49.8},
+          "math8": {"score": 289.04, "se": 1.15, "basic": 75.3, "proficient": 40.1},
+          "read4": {"score": 226.44, "se": 1.62, "basic": 72.2, "proficient": 40.4},
+          "read8": {"score": 266.43, "se": 1.21, "basic": 75.9, "proficient": 35.8},
+          "avg": 257.31,
+          "se": 0.71
+        },
+        "2015": {
+          "math4": {"score": 247.82, "se": 1.3, "basic": 86.6, "proficient": 51.1},
+          "math8": {"score": 286.23, "se": 1.53, "basic": 71.2, "proficient": 38.8},
+          "read4": {"score": 225.58, "se": 1.61, "basic": 72.1, "proficient": 38.7},
+          "read8": {"score": 262.67, "se": 1.65, "basic": 72.8, "proficient": 33.1},
+          "avg": 255.58,
+          "se": 0.76
+        },
+        "2017": {
+          "math4": {"score": 243.87, "se": 1.12, "basic": 82.2, "proficient": 45.9},
+          "math8": {"score": 287.39, "se": 1.64, "basic": 71.1, "proficient": 41.0},
+          "read4": {"score": 224.89, "se": 1.48, "basic": 69.7, "proficient": 40.0},
+          "read8": {"score": 260.29, "se": 1.4, "basic": 71.4, "proficient": 29.8},
+          "avg": 254.11,
+          "se": 0.71
+        },
+        "2019": {
+          "math4": {"score": 246.21, "se": 0.95, "basic": 85.7, "proficient": 48.8},
+          "math8": {"score": 288.14, "se": 1.42, "basic": 72.4, "proficient": 41.5},
+          "read4": {"score": 224.58, "se": 1.4, "basic": 70.0, "proficient": 38.5},
+          "read8": {"score": 261.48, "se": 1.34, "basic": 70.9, "proficient": 32.1},
+          "avg": 255.1,
+          "se": 0.65
+        },
+        "2022": {
+          "math4": {"score": 233.51, "se": 1.44, "basic": 70.8, "proficient": 34.5},
+          "math8": {"score": 277.62, "se": 1.37, "basic": 64.3, "proficient": 29.5},
+          "read4": {"score": 214.94, "se": 2.01, "basic": 58.7, "proficient": 32.8},
+          "read8": {"score": 257.68, "se": 1.6, "basic": 67.3, "proficient": 29.0},
+          "avg": 245.94,
+          "se": 0.81
+        },
+        "2024": {
+          "math4": {"score": 240.14, "se": 1.98, "basic": 75.3, "proficient": 42.7},
+          "math8": {"score": 275.17, "se": 1.86, "basic": 58.5, "proficient": 32.0},
+          "read4": {"score": 213.53, "se": 2.11, "basic": 57.8, "proficient": 31.1},
+          "read8": {"score": 253.6, "se": 1.34, "basic": 63.0, "proficient": 26.8},
+          "avg": 245.61,
+          "se": 0.92
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 229.78, "not": 251.87},
+        "math8": {"disadvantaged": 260.8, "not": 289.7},
+        "read4": {"disadvantaged": 200.3, "not": 227.74},
+        "read8": {"disadvantaged": 243.35, "not": 263.19}
+      }
+    },
+    "denver": {
+      "scores": {
+        "2017": {
+          "math4": {"score": 228.87, "se": 1.5, "basic": 65.4, "proficient": 28.0},
+          "math8": {"score": 271.58, "se": 1.39, "basic": 57.9, "proficient": 25.5},
+          "read4": {"score": 213.9, "se": 1.72, "basic": 57.1, "proficient": 28.5},
+          "read8": {"score": 258.41, "se": 1.3, "basic": 66.8, "proficient": 29.1},
+          "avg": 243.19,
+          "se": 0.74
+        },
+        "2019": {
+          "math4": {"score": 234.73, "se": 1.31, "basic": 70.9, "proficient": 34.6},
+          "math8": {"score": 275.31, "se": 1.15, "basic": 61.6, "proficient": 28.7},
+          "read4": {"score": 216.88, "se": 1.92, "basic": 59.3, "proficient": 31.8},
+          "read8": {"score": 256.67, "se": 1.36, "basic": 63.9, "proficient": 29.2},
+          "avg": 245.9,
+          "se": 0.73
+        },
+        "2022": {
+          "math4": {"score": 227.03, "se": 1.98, "basic": 62.0, "proficient": 27.6},
+          "math8": {"score": 264.58, "se": 1.75, "basic": 51.4, "proficient": 21.6},
+          "read4": {"score": 212.17, "se": 2.08, "basic": 53.7, "proficient": 29.1},
+          "read8": {"score": 254.83, "se": 1.76, "basic": 62.5, "proficient": 28.3},
+          "avg": 239.65,
+          "se": 0.95
+        },
+        "2024": {
+          "math4": {"score": 232.38, "se": 1.88, "basic": 66.7, "proficient": 35.9},
+          "math8": {"score": 263.85, "se": 2.46, "basic": 49.4, "proficient": 24.0},
+          "read4": {"score": 215.64, "se": 1.82, "basic": 58.0, "proficient": 33.2},
+          "read8": {"score": 257.58, "se": 2.15, "basic": 65.4, "proficient": 30.7},
+          "avg": 242.36,
+          "se": 1.05
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 217.57, "not": 258.97},
+        "math8": {"disadvantaged": 247.29, "not": 293.96},
+        "read4": {"disadvantaged": 201.22, "not": 243.21},
+        "read8": {"disadvantaged": 244.72, "not": 282.96}
+      }
+    },
+    "washington": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 204.92, "se": 0.66, "basic": 36.4, "proficient": 7.1},
+          "math8": {"score": 243.06, "se": 0.79, "basic": 29.4, "proficient": 5.9},
+          "read4": {"score": 188.37, "se": 0.86, "basic": 31.0, "proficient": 10.4},
+          "read8": {"score": 238.7, "se": 0.75, "basic": 47.1, "proficient": 10.4},
+          "avg": 218.76,
+          "se": 0.38
+        },
+        "2005": {
+          "math4": {"score": 211.12, "se": 0.76, "basic": 44.6, "proficient": 9.6},
+          "math8": {"score": 245.22, "se": 0.86, "basic": 30.7, "proficient": 6.9},
+          "read4": {"score": 190.79, "se": 0.98, "basic": 33.0, "proficient": 11.2},
+          "read8": {"score": 238.2, "se": 0.87, "basic": 45.0, "proficient": 11.7},
+          "avg": 221.33,
+          "se": 0.44
+        },
+        "2007": {
+          "math4": {"score": 213.7, "se": 0.81, "basic": 49.3, "proficient": 13.5},
+          "math8": {"score": 248.2, "se": 0.91, "basic": 34.1, "proficient": 8.0},
+          "read4": {"score": 197.09, "se": 0.85, "basic": 38.7, "proficient": 13.8},
+          "read8": {"score": 240.79, "se": 0.75, "basic": 47.9, "proficient": 12.1},
+          "avg": 224.94,
+          "se": 0.42
+        },
+        "2009": {
+          "math4": {"score": 219.99, "se": 0.78, "basic": 56.8, "proficient": 18.5},
+          "math8": {"score": 251.06, "se": 1.35, "basic": 38.5, "proficient": 12.1},
+          "read4": {"score": 203.48, "se": 1.24, "basic": 45.6, "proficient": 18.4},
+          "read8": {"score": 240.3, "se": 1.51, "basic": 48.3, "proficient": 14.5},
+          "avg": 228.71,
+          "se": 0.62
+        },
+        "2011": {
+          "math4": {"score": 221.82, "se": 0.95, "basic": 58.6, "proficient": 23.3},
+          "math8": {"score": 255.5, "se": 0.89, "basic": 41.9, "proficient": 15.1},
+          "read4": {"score": 201.02, "se": 1.02, "basic": 43.9, "proficient": 20.2},
+          "read8": {"score": 236.88, "se": 1.2, "basic": 45.8, "proficient": 15.3},
+          "avg": 228.81,
+          "se": 0.51
+        },
+        "2013": {
+          "math4": {"score": 228.61, "se": 0.78, "basic": 64.5, "proficient": 29.7},
+          "math8": {"score": 260.29, "se": 1.3, "basic": 46.8, "proficient": 16.8},
+          "read4": {"score": 205.73, "se": 1.17, "basic": 49.5, "proficient": 24.9},
+          "read8": {"score": 244.59, "se": 1.27, "basic": 52.6, "proficient": 17.6},
+          "avg": 234.81,
+          "se": 0.57
+        },
+        "2015": {
+          "math4": {"score": 232.21, "se": 0.85, "basic": 68.4, "proficient": 33.0},
+          "math8": {"score": 258.37, "se": 1.35, "basic": 45.7, "proficient": 17.4},
+          "read4": {"score": 213.9, "se": 1.03, "basic": 56.2, "proficient": 30.1},
+          "read8": {"score": 244.71, "se": 1.38, "basic": 51.7, "proficient": 18.9},
+          "avg": 237.3,
+          "se": 0.59
+        },
+        "2017": {
+          "math4": {"score": 230.8, "se": 0.85, "basic": 66.7, "proficient": 31.5},
+          "math8": {"score": 261.97, "se": 1.28, "basic": 47.2, "proficient": 20.1},
+          "read4": {"score": 213.0, "se": 0.92, "basic": 55.4, "proficient": 29.1},
+          "read8": {"score": 245.51, "se": 1.49, "basic": 53.0, "proficient": 21.5},
+          "avg": 237.82,
+          "se": 0.58
+        },
+        "2019": {
+          "math4": {"score": 235.28, "se": 0.75, "basic": 72.8, "proficient": 35.6},
+          "math8": {"score": 268.59, "se": 1.23, "basic": 53.2, "proficient": 24.3},
+          "read4": {"score": 214.47, "se": 0.93, "basic": 56.5, "proficient": 31.6},
+          "read8": {"score": 250.91, "se": 1.41, "basic": 58.4, "proficient": 25.6},
+          "avg": 242.31,
+          "se": 0.56
+        },
+        "2022": {
+          "math4": {"score": 224.08, "se": 1.51, "basic": 58.0, "proficient": 26.7},
+          "math8": {"score": 256.88, "se": 1.21, "basic": 41.9, "proficient": 16.7},
+          "read4": {"score": 213.51, "se": 1.69, "basic": 55.1, "proficient": 32.4},
+          "read8": {"score": 249.23, "se": 1.39, "basic": 55.9, "proficient": 23.0},
+          "avg": 235.93,
+          "se": 0.73
+        },
+        "2024": {
+          "math4": {"score": 234.49, "se": 1.51, "basic": 66.8, "proficient": 38.5},
+          "math8": {"score": 259.62, "se": 1.36, "basic": 41.7, "proficient": 21.6},
+          "read4": {"score": 215.74, "se": 1.68, "basic": 57.7, "proficient": 35.5},
+          "read8": {"score": 251.75, "se": 1.37, "basic": 57.3, "proficient": 26.8},
+          "avg": 240.4,
+          "se": 0.74
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 208.34, "not": 253.18},
+        "math8": {"disadvantaged": 236.05, "not": 278.2},
+        "read4": {"disadvantaged": 187.77, "not": 235.33},
+        "read8": {"disadvantaged": 235.19, "not": 265.62}
+      }
+    },
+    "las-vegas": {
+      "scores": {
+        "2017": {
+          "math4": {"score": 230.15, "se": 0.97, "basic": 71.8, "proficient": 28.8},
+          "math8": {"score": 272.17, "se": 0.92, "basic": 58.8, "proficient": 25.1},
+          "read4": {"score": 213.38, "se": 1.11, "basic": 59.4, "proficient": 28.6},
+          "read8": {"score": 258.34, "se": 0.84, "basic": 69.7, "proficient": 26.9},
+          "avg": 243.51,
+          "se": 0.48
+        },
+        "2019": {
+          "math4": {"score": 234.5, "se": 1.1, "basic": 75.9, "proficient": 32.8},
+          "math8": {"score": 271.61, "se": 0.97, "basic": 58.8, "proficient": 24.0},
+          "read4": {"score": 216.27, "se": 1.28, "basic": 62.3, "proficient": 29.5},
+          "read8": {"score": 255.97, "se": 0.94, "basic": 66.5, "proficient": 27.1},
+          "avg": 244.59,
+          "se": 0.54
+        },
+        "2022": {
+          "math4": {"score": 225.27, "se": 1.26, "basic": 64.9, "proficient": 24.2},
+          "math8": {"score": 266.77, "se": 1.33, "basic": 53.5, "proficient": 19.3},
+          "read4": {"score": 208.28, "se": 1.64, "basic": 53.7, "proficient": 23.6},
+          "read8": {"score": 256.23, "se": 1.14, "basic": 65.2, "proficient": 27.0},
+          "avg": 239.14,
+          "se": 0.68
+        },
+        "2024": {
+          "math4": {"score": 230.92, "se": 1.54, "basic": 70.1, "proficient": 33.6},
+          "math8": {"score": 261.71, "se": 1.0, "basic": 48.2, "proficient": 19.0},
+          "read4": {"score": 209.9, "se": 1.33, "basic": 55.8, "proficient": 28.0},
+          "read8": {"score": 249.98, "se": 1.27, "basic": 59.3, "proficient": 23.5},
+          "avg": 238.13,
+          "se": 0.65
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 230.83},
+        "math8": {"disadvantaged": 261.71},
+        "read4": {"disadvantaged": 209.7},
+        "read8": {"disadvantaged": 249.98}
+      }
+    },
+    "boston": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 219.79, "se": 1.38, "basic": 58.6, "proficient": 12.3},
+          "math8": {"score": 261.84, "se": 0.95, "basic": 48.0, "proficient": 17.5},
+          "read4": {"score": 205.97, "se": 1.55, "basic": 48.2, "proficient": 15.5},
+          "read8": {"score": 252.42, "se": 1.2, "basic": 61.0, "proficient": 22.0},
+          "avg": 235.0,
+          "se": 0.64
+        },
+        "2005": {
+          "math4": {"score": 229.36, "se": 0.84, "basic": 72.5, "proficient": 22.2},
+          "math8": {"score": 269.92, "se": 1.52, "basic": 58.0, "proficient": 22.5},
+          "read4": {"score": 207.3, "se": 1.31, "basic": 50.6, "proficient": 16.1},
+          "read8": {"score": 253.17, "se": 1.14, "basic": 61.1, "proficient": 23.3},
+          "avg": 239.94,
+          "se": 0.61
+        },
+        "2007": {
+          "math4": {"score": 232.84, "se": 1.14, "basic": 77.0, "proficient": 27.4},
+          "math8": {"score": 276.41, "se": 0.99, "basic": 64.5, "proficient": 26.9},
+          "read4": {"score": 209.92, "se": 1.91, "basic": 53.7, "proficient": 20.2},
+          "read8": {"score": 253.84, "se": 1.62, "basic": 63.1, "proficient": 22.5},
+          "avg": 243.25,
+          "se": 0.73
+        },
+        "2009": {
+          "math4": {"score": 236.23, "se": 0.75, "basic": 80.6, "proficient": 30.6},
+          "math8": {"score": 279.47, "se": 1.31, "basic": 67.3, "proficient": 31.2},
+          "read4": {"score": 215.02, "se": 1.23, "basic": 60.7, "proficient": 23.9},
+          "read8": {"score": 257.32, "se": 1.49, "basic": 67.6, "proficient": 23.5},
+          "avg": 247.01,
+          "se": 0.61
+        },
+        "2011": {
+          "math4": {"score": 237.24, "se": 0.63, "basic": 81.4, "proficient": 32.6},
+          "math8": {"score": 281.62, "se": 0.88, "basic": 68.9, "proficient": 33.6},
+          "read4": {"score": 217.0, "se": 0.79, "basic": 62.4, "proficient": 26.5},
+          "read8": {"score": 254.67, "se": 1.17, "basic": 63.2, "proficient": 24.2},
+          "avg": 247.63,
+          "se": 0.44
+        },
+        "2013": {
+          "math4": {"score": 236.87, "se": 0.77, "basic": 79.9, "proficient": 34.0},
+          "math8": {"score": 283.14, "se": 1.18, "basic": 70.0, "proficient": 35.5},
+          "read4": {"score": 214.4, "se": 1.11, "basic": 60.5, "proficient": 25.8},
+          "read8": {"score": 256.52, "se": 1.01, "basic": 65.6, "proficient": 27.5},
+          "avg": 247.73,
+          "se": 0.51
+        },
+        "2015": {
+          "math4": {"score": 235.53, "se": 1.35, "basic": 77.5, "proficient": 32.8},
+          "math8": {"score": 281.15, "se": 1.18, "basic": 67.0, "proficient": 33.6},
+          "read4": {"score": 219.46, "se": 1.37, "basic": 65.5, "proficient": 29.0},
+          "read8": {"score": 257.87, "se": 1.16, "basic": 66.9, "proficient": 28.0},
+          "avg": 248.5,
+          "se": 0.63
+        },
+        "2017": {
+          "math4": {"score": 233.33, "se": 0.89, "basic": 73.5, "proficient": 30.6},
+          "math8": {"score": 279.68, "se": 1.32, "basic": 63.1, "proficient": 32.8},
+          "read4": {"score": 217.17, "se": 1.36, "basic": 60.4, "proficient": 28.7},
+          "read8": {"score": 261.44, "se": 1.17, "basic": 69.5, "proficient": 31.8},
+          "avg": 247.91,
+          "se": 0.6
+        },
+        "2019": {
+          "math4": {"score": 233.76, "se": 0.89, "basic": 73.3, "proficient": 31.9},
+          "math8": {"score": 278.77, "se": 1.27, "basic": 61.3, "proficient": 34.5},
+          "read4": {"score": 213.81, "se": 1.47, "basic": 57.9, "proficient": 26.8},
+          "read8": {"score": 256.98, "se": 1.55, "basic": 65.5, "proficient": 29.6},
+          "avg": 245.83,
+          "se": 0.66
+        },
+        "2022": {
+          "math4": {"score": 226.81, "se": 1.73, "basic": 63.0, "proficient": 26.4},
+          "math8": {"score": 269.88, "se": 1.49, "basic": 53.8, "proficient": 25.8},
+          "read4": {"score": 210.5, "se": 1.9, "basic": 53.6, "proficient": 26.9},
+          "read8": {"score": 254.86, "se": 1.86, "basic": 61.4, "proficient": 28.1},
+          "avg": 240.51,
+          "se": 0.88
+        },
+        "2024": {
+          "math4": {"score": 232.01, "se": 1.39, "basic": 66.9, "proficient": 32.5},
+          "math8": {"score": 263.58, "se": 1.31, "basic": 48.0, "proficient": 23.7},
+          "read4": {"score": 213.59, "se": 2.0, "basic": 55.9, "proficient": 30.9},
+          "read8": {"score": 249.12, "se": 1.66, "basic": 57.5, "proficient": 25.7},
+          "avg": 239.57,
+          "se": 0.81
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 220.21, "not": 258.94},
+        "math8": {"disadvantaged": 252.33, "not": 294.71},
+        "read4": {"disadvantaged": 200.58, "not": 241.69},
+        "read8": {"disadvantaged": 239.94, "not": 272.84}
+      }
+    },
+    "detroit": {
+      "scores": {
+        "2019": {
+          "math4": {"score": 205.43, "se": 1.25, "basic": 37.5, "proficient": 5.7},
+          "math8": {"score": 243.84, "se": 1.4, "basic": 26.9, "proficient": 4.8},
+          "read4": {"score": 182.57, "se": 1.65, "basic": 23.5, "proficient": 6.6},
+          "read8": {"score": 231.69, "se": 1.62, "basic": 38.9, "proficient": 6.3},
+          "avg": 215.88,
+          "se": 0.74
+        },
+        "2022": {
+          "math4": {"score": 193.78, "se": 1.82, "basic": 23.3, "proficient": 3.2},
+          "math8": {"score": 237.57, "se": 2.1, "basic": 19.8, "proficient": 4.3},
+          "read4": {"score": 176.47, "se": 2.26, "basic": 20.8, "proficient": 5.5},
+          "read8": {"score": 227.09, "se": 1.93, "basic": 32.1, "proficient": 5.3},
+          "avg": 208.73,
+          "se": 1.02
+        },
+        "2024": {
+          "math4": {"score": 199.76, "se": 1.63, "basic": 32.1, "proficient": 6.5},
+          "math8": {"score": 236.5, "se": 1.59, "basic": 19.7, "proficient": 3.9},
+          "read4": {"score": 174.45, "se": 2.21, "basic": 19.9, "proficient": 4.7},
+          "read8": {"score": 229.47, "se": 2.0, "basic": 34.6, "proficient": 6.0},
+          "avg": 210.04,
+          "se": 0.94
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 198.77, "not": 210.44},
+        "math8": {"disadvantaged": 235.12, "not": 246.06},
+        "read4": {"disadvantaged": 174.06, "not": 179.81},
+        "read8": {"disadvantaged": 228.28, "not": 239.93}
+      }
+    },
+    "louisville": {
+      "scores": {
+        "2009": {
+          "math4": {"score": 232.83, "se": 1.63, "basic": 72.3, "proficient": 31.3},
+          "math8": {"score": 271.1, "se": 0.9, "basic": 59.7, "proficient": 22.3},
+          "read4": {"score": 219.43, "se": 1.78, "basic": 63.9, "proficient": 30.2},
+          "read8": {"score": 258.51, "se": 1.04, "basic": 68.3, "proficient": 26.0},
+          "avg": 245.47,
+          "se": 0.69
+        },
+        "2011": {
+          "math4": {"score": 235.24, "se": 0.91, "basic": 77.8, "proficient": 31.8},
+          "math8": {"score": 274.17, "se": 0.99, "basic": 62.5, "proficient": 25.2},
+          "read4": {"score": 222.79, "se": 1.27, "basic": 68.0, "proficient": 34.5},
+          "read8": {"score": 259.69, "se": 1.14, "basic": 69.6, "proficient": 27.3},
+          "avg": 247.97,
+          "se": 0.54
+        },
+        "2013": {
+          "math4": {"score": 233.7, "se": 1.0, "basic": 74.6, "proficient": 33.1},
+          "math8": {"score": 273.46, "se": 1.0, "basic": 61.5, "proficient": 24.9},
+          "read4": {"score": 220.94, "se": 1.23, "basic": 65.6, "proficient": 33.1},
+          "read8": {"score": 260.61, "se": 0.98, "basic": 69.0, "proficient": 29.1},
+          "avg": 247.18,
+          "se": 0.53
+        },
+        "2015": {
+          "math4": {"score": 235.74, "se": 1.48, "basic": 76.9, "proficient": 33.8},
+          "math8": {"score": 271.59, "se": 1.69, "basic": 58.2, "proficient": 25.9},
+          "read4": {"score": 221.95, "se": 1.98, "basic": 67.2, "proficient": 35.6},
+          "read8": {"score": 261.42, "se": 1.76, "basic": 69.9, "proficient": 31.0},
+          "avg": 247.68,
+          "se": 0.87
+        },
+        "2017": {
+          "math4": {"score": 233.31, "se": 1.18, "basic": 71.2, "proficient": 35.1},
+          "math8": {"score": 270.84, "se": 1.11, "basic": 56.6, "proficient": 24.8},
+          "read4": {"score": 220.88, "se": 1.42, "basic": 64.8, "proficient": 35.4},
+          "read8": {"score": 260.57, "se": 1.29, "basic": 68.8, "proficient": 30.4},
+          "avg": 246.4,
+          "se": 0.63
+        },
+        "2019": {
+          "math4": {"score": 232.36, "se": 1.36, "basic": 71.0, "proficient": 33.0},
+          "math8": {"score": 273.33, "se": 1.24, "basic": 61.4, "proficient": 25.7},
+          "read4": {"score": 213.7, "se": 1.56, "basic": 58.1, "proficient": 29.8},
+          "read8": {"score": 257.78, "se": 1.28, "basic": 66.4, "proficient": 30.0},
+          "avg": 244.29,
+          "se": 0.68
+        },
+        "2022": {
+          "math4": {"score": 224.03, "se": 1.58, "basic": 61.0, "proficient": 23.9},
+          "math8": {"score": 262.62, "se": 1.8, "basic": 48.3, "proficient": 17.2},
+          "read4": {"score": 210.3, "se": 1.99, "basic": 54.9, "proficient": 27.6},
+          "read8": {"score": 253.51, "se": 1.53, "basic": 61.6, "proficient": 25.5},
+          "avg": 237.62,
+          "se": 0.87
+        },
+        "2024": {
+          "math4": {"score": 227.64, "se": 1.4, "basic": 66.5, "proficient": 26.8},
+          "math8": {"score": 256.12, "se": 1.89, "basic": 42.3, "proficient": 15.5},
+          "read4": {"score": 209.24, "se": 2.2, "basic": 54.5, "proficient": 26.3},
+          "read8": {"score": 250.27, "se": 1.87, "basic": 57.1, "proficient": 22.9},
+          "avg": 235.82,
+          "se": 0.93
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 219.85, "not": 246.97},
+        "math8": {"disadvantaged": 245.27, "not": 276.15},
+        "read4": {"disadvantaged": 201.34, "not": 230.62},
+        "read8": {"disadvantaged": 241.24, "not": 268.88}
+      }
+    },
+    "memphis": {
+      "scores": {
+        "2017": {
+          "math4": {"score": 224.71, "se": 1.18, "basic": 63.7, "proficient": 20.5},
+          "math8": {"score": 256.8, "se": 1.45, "basic": 42.4, "proficient": 12.2},
+          "read4": {"score": 203.13, "se": 1.4, "basic": 45.3, "proficient": 16.5},
+          "read8": {"score": 247.68, "se": 1.61, "basic": 56.8, "proficient": 17.2},
+          "avg": 233.08,
+          "se": 0.71
+        },
+        "2019": {
+          "math4": {"score": 228.15, "se": 1.51, "basic": 69.0, "proficient": 24.6},
+          "math8": {"score": 265.25, "se": 1.18, "basic": 54.5, "proficient": 16.1},
+          "read4": {"score": 205.26, "se": 1.71, "basic": 48.7, "proficient": 19.4},
+          "read8": {"score": 248.59, "se": 1.42, "basic": 58.5, "proficient": 17.9},
+          "avg": 236.81,
+          "se": 0.73
+        },
+        "2022": {
+          "math4": {"score": 216.37, "se": 1.94, "basic": 53.2, "proficient": 13.2},
+          "math8": {"score": 250.84, "se": 1.34, "basic": 35.4, "proficient": 7.9},
+          "read4": {"score": 197.47, "se": 2.36, "basic": 41.2, "proficient": 15.5},
+          "read8": {"score": 242.22, "se": 1.48, "basic": 50.2, "proficient": 13.1},
+          "avg": 226.72,
+          "se": 0.91
+        }
+      },
+      "income2024": {}
+    },
+    "baltimore": {
+      "scores": {
+        "2009": {
+          "math4": {"score": 222.21, "se": 1.02, "basic": 63.7, "proficient": 12.6},
+          "math8": {"score": 257.08, "se": 1.91, "basic": 43.4, "proficient": 9.9},
+          "read4": {"score": 201.99, "se": 1.69, "basic": 41.7, "proficient": 11.8},
+          "read8": {"score": 244.61, "se": 1.68, "basic": 53.8, "proficient": 10.1},
+          "avg": 231.47,
+          "se": 0.8
+        },
+        "2011": {
+          "math4": {"score": 225.59, "se": 1.08, "basic": 67.9, "proficient": 17.2},
+          "math8": {"score": 261.38, "se": 1.31, "basic": 48.2, "proficient": 13.1},
+          "read4": {"score": 200.5, "se": 1.75, "basic": 39.6, "proficient": 11.0},
+          "read8": {"score": 245.83, "se": 1.62, "basic": 54.3, "proficient": 11.9},
+          "avg": 233.32,
+          "se": 0.73
+        },
+        "2013": {
+          "math4": {"score": 222.87, "se": 1.17, "basic": 62.0, "proficient": 18.9},
+          "math8": {"score": 259.78, "se": 1.96, "basic": 46.3, "proficient": 12.8},
+          "read4": {"score": 204.26, "se": 1.57, "basic": 45.0, "proficient": 14.2},
+          "read8": {"score": 251.77, "se": 1.53, "basic": 61.3, "proficient": 15.7},
+          "avg": 234.67,
+          "se": 0.79
+        },
+        "2015": {
+          "math4": {"score": 214.96, "se": 1.45, "basic": 51.3, "proficient": 12.1},
+          "math8": {"score": 255.24, "se": 1.85, "basic": 40.8, "proficient": 12.0},
+          "read4": {"score": 198.95, "se": 1.68, "basic": 40.2, "proficient": 11.5},
+          "read8": {"score": 243.42, "se": 1.73, "basic": 51.3, "proficient": 12.9},
+          "avg": 228.14,
+          "se": 0.84
+        },
+        "2017": {
+          "math4": {"score": 215.34, "se": 1.2, "basic": 51.8, "proficient": 13.9},
+          "math8": {"score": 255.49, "se": 1.22, "basic": 39.1, "proficient": 10.9},
+          "read4": {"score": 197.37, "se": 1.43, "basic": 38.5, "proficient": 13.3},
+          "read8": {"score": 242.54, "se": 1.3, "basic": 50.1, "proficient": 13.3},
+          "avg": 227.69,
+          "se": 0.65
+        },
+        "2019": {
+          "math4": {"score": 216.49, "se": 1.31, "basic": 52.8, "proficient": 15.1},
+          "math8": {"score": 254.05, "se": 1.5, "basic": 38.9, "proficient": 10.1},
+          "read4": {"score": 192.54, "se": 2.17, "basic": 35.7, "proficient": 12.8},
+          "read8": {"score": 241.23, "se": 1.68, "basic": 50.1, "proficient": 14.8},
+          "avg": 226.08,
+          "se": 0.85
+        },
+        "2022": {
+          "math4": {"score": 201.05, "se": 1.74, "basic": 34.1, "proficient": 7.2},
+          "math8": {"score": 245.28, "se": 1.81, "basic": 28.3, "proficient": 8.1},
+          "read4": {"score": 184.62, "se": 2.55, "basic": 30.4, "proficient": 10.3},
+          "read8": {"score": 240.81, "se": 1.86, "basic": 49.8, "proficient": 14.8},
+          "avg": 217.94,
+          "se": 1.01
+        },
+        "2024": {
+          "math4": {"score": 209.43, "se": 1.68, "basic": 45.1, "proficient": 12.4},
+          "math8": {"score": 245.1, "se": 2.08, "basic": 29.1, "proficient": 9.0},
+          "read4": {"score": 186.22, "se": 2.75, "basic": 30.7, "proficient": 12.7},
+          "read8": {"score": 240.14, "se": 1.89, "basic": 49.4, "proficient": 16.3},
+          "avg": 220.22,
+          "se": 1.07
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 205.92, "not": 220.89},
+        "math8": {"disadvantaged": 238.84, "not": 264.35},
+        "read4": {"disadvantaged": 180.58, "not": 204.54},
+        "read8": {"disadvantaged": 237.37, "not": 248.78}
+      }
+    },
+    "milwaukee": {
+      "scores": {
+        "2009": {
+          "math4": {"score": 219.9, "se": 1.49, "basic": 59.1, "proficient": 15.4},
+          "math8": {"score": 251.36, "se": 1.49, "basic": 36.5, "proficient": 6.6},
+          "read4": {"score": 196.03, "se": 1.99, "basic": 39.2, "proficient": 12.1},
+          "read8": {"score": 241.37, "se": 1.96, "basic": 50.7, "proficient": 11.9},
+          "avg": 227.17,
+          "se": 0.87
+        },
+        "2011": {
+          "math4": {"score": 219.55, "se": 0.95, "basic": 57.8, "proficient": 14.5},
+          "math8": {"score": 254.21, "se": 1.73, "basic": 41.3, "proficient": 9.7},
+          "read4": {"score": 195.49, "se": 1.68, "basic": 38.3, "proficient": 12.9},
+          "read8": {"score": 238.18, "se": 1.56, "basic": 46.5, "proficient": 10.0},
+          "avg": 226.86,
+          "se": 0.76
+        },
+        "2013": {
+          "math4": {"score": 221.45, "se": 1.63, "basic": 60.7, "proficient": 18.3},
+          "math8": {"score": 257.25, "se": 1.44, "basic": 43.8, "proficient": 11.1},
+          "read4": {"score": 198.71, "se": 1.94, "basic": 42.0, "proficient": 15.3},
+          "read8": {"score": 241.54, "se": 1.44, "basic": 50.6, "proficient": 13.2},
+          "avg": 229.74,
+          "se": 0.81
+        },
+        "2017": {
+          "math4": {"score": 215.88, "se": 1.04, "basic": 51.1, "proficient": 15.5},
+          "math8": {"score": 254.24, "se": 1.39, "basic": 39.5, "proficient": 11.6},
+          "read4": {"score": 195.23, "se": 1.63, "basic": 39.8, "proficient": 15.0},
+          "read8": {"score": 244.78, "se": 1.43, "basic": 54.3, "proficient": 15.3},
+          "avg": 227.53,
+          "se": 0.69
+        },
+        "2019": {
+          "math4": {"score": 215.26, "se": 1.31, "basic": 52.4, "proficient": 16.6},
+          "math8": {"score": 252.28, "se": 1.65, "basic": 39.6, "proficient": 10.9},
+          "read4": {"score": 189.57, "se": 2.0, "basic": 35.6, "proficient": 14.3},
+          "read8": {"score": 239.83, "se": 1.9, "basic": 50.0, "proficient": 15.8},
+          "avg": 224.24,
+          "se": 0.87
+        },
+        "2022": {
+          "math4": {"score": 206.06, "se": 1.54, "basic": 40.5, "proficient": 11.1},
+          "math8": {"score": 246.27, "se": 1.75, "basic": 31.9, "proficient": 7.4},
+          "read4": {"score": 187.5, "se": 2.2, "basic": 33.0, "proficient": 11.5},
+          "read8": {"score": 239.05, "se": 1.56, "basic": 47.6, "proficient": 14.4},
+          "avg": 219.72,
+          "se": 0.89
+        },
+        "2024": {
+          "math4": {"score": 205.26, "se": 1.56, "basic": 39.7, "proficient": 12.3},
+          "math8": {"score": 244.42, "se": 2.09, "basic": 29.8, "proficient": 7.6},
+          "read4": {"score": 179.01, "se": 2.24, "basic": 27.1, "proficient": 9.0},
+          "read8": {"score": 239.03, "se": 1.93, "basic": 48.2, "proficient": 15.0},
+          "avg": 216.93,
+          "se": 0.99
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 200.47, "not": 226.49},
+        "math8": {"disadvantaged": 239.61, "not": 263.33},
+        "read4": {"disadvantaged": 174.4, "not": 199.1},
+        "read8": {"disadvantaged": 235.16, "not": 254.22}
+      }
+    },
+    "albuquerque": {
+      "scores": {
+        "2011": {
+          "math4": {"score": 235.44, "se": 1.28, "basic": 75.6, "proficient": 34.0},
+          "math8": {"score": 274.93, "se": 1.02, "basic": 63.4, "proficient": 25.9},
+          "read4": {"score": 208.91, "se": 1.55, "basic": 53.2, "proficient": 23.7},
+          "read8": {"score": 253.88, "se": 1.18, "basic": 64.1, "proficient": 21.5},
+          "avg": 243.29,
+          "se": 0.64
+        },
+        "2013": {
+          "math4": {"score": 234.53, "se": 1.05, "basic": 74.8, "proficient": 33.9},
+          "math8": {"score": 273.77, "se": 1.19, "basic": 61.7, "proficient": 25.5},
+          "read4": {"score": 206.55, "se": 1.52, "basic": 53.8, "proficient": 24.0},
+          "read8": {"score": 255.96, "se": 1.03, "basic": 66.3, "proficient": 23.3},
+          "avg": 242.7,
+          "se": 0.61
+        },
+        "2015": {
+          "math4": {"score": 230.58, "se": 1.15, "basic": 72.5, "proficient": 28.4},
+          "math8": {"score": 270.72, "se": 1.38, "basic": 61.2, "proficient": 21.3},
+          "read4": {"score": 206.89, "se": 1.59, "basic": 53.6, "proficient": 23.8},
+          "read8": {"score": 250.99, "se": 1.24, "basic": 61.6, "proficient": 19.3},
+          "avg": 239.8,
+          "se": 0.68
+        },
+        "2017": {
+          "math4": {"score": 229.83, "se": 1.35, "basic": 68.3, "proficient": 28.9},
+          "math8": {"score": 269.56, "se": 1.24, "basic": 56.6, "proficient": 22.2},
+          "read4": {"score": 206.83, "se": 1.58, "basic": 53.1, "proficient": 24.2},
+          "read8": {"score": 254.79, "se": 1.12, "basic": 63.7, "proficient": 25.4},
+          "avg": 240.25,
+          "se": 0.67
+        },
+        "2019": {
+          "math4": {"score": 229.85, "se": 1.45, "basic": 69.2, "proficient": 29.7},
+          "math8": {"score": 266.8, "se": 1.06, "basic": 54.0, "proficient": 19.7},
+          "read4": {"score": 207.53, "se": 1.59, "basic": 53.7, "proficient": 25.4},
+          "read8": {"score": 249.0, "se": 1.24, "basic": 58.7, "proficient": 22.4},
+          "avg": 238.3,
+          "se": 0.68
+        },
+        "2022": {
+          "math4": {"score": 223.31, "se": 1.52, "basic": 62.2, "proficient": 23.5},
+          "math8": {"score": 260.04, "se": 1.3, "basic": 45.0, "proficient": 17.0},
+          "read4": {"score": 205.06, "se": 2.09, "basic": 50.1, "proficient": 24.7},
+          "read8": {"score": 248.2, "se": 1.39, "basic": 57.9, "proficient": 20.7},
+          "avg": 234.15,
+          "se": 0.8
+        },
+        "2024": {
+          "math4": {"score": 223.2, "se": 1.72, "basic": 59.8, "proficient": 25.6},
+          "math8": {"score": 256.29, "se": 1.26, "basic": 42.1, "proficient": 16.6},
+          "read4": {"score": 200.85, "se": 2.37, "basic": 47.1, "proficient": 23.3},
+          "read8": {"score": 243.87, "se": 1.57, "basic": 54.2, "proficient": 20.1},
+          "avg": 231.05,
+          "se": 0.89
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 212.25, "not": 242.41},
+        "math8": {"disadvantaged": 244.47, "not": 275.81},
+        "read4": {"disadvantaged": 189.31, "not": 223.78},
+        "read8": {"disadvantaged": 234.63, "not": 258.78}
+      }
+    },
+    "fresno": {
+      "scores": {
+        "2009": {
+          "math4": {"score": 218.92, "se": 1.45, "basic": 58.0, "proficient": 14.5},
+          "math8": {"score": 258.33, "se": 1.16, "basic": 45.6, "proficient": 14.5},
+          "read4": {"score": 197.26, "se": 1.69, "basic": 39.9, "proficient": 12.0},
+          "read8": {"score": 239.63, "se": 2.37, "basic": 48.0, "proficient": 11.6},
+          "avg": 228.53,
+          "se": 0.86
+        },
+        "2011": {
+          "math4": {"score": 217.74, "se": 0.89, "basic": 55.8, "proficient": 14.5},
+          "math8": {"score": 256.04, "se": 0.88, "basic": 42.8, "proficient": 13.5},
+          "read4": {"score": 194.25, "se": 2.42, "basic": 37.3, "proficient": 10.5},
+          "read8": {"score": 237.51, "se": 1.78, "basic": 45.2, "proficient": 12.0},
+          "avg": 226.38,
+          "se": 0.81
+        },
+        "2013": {
+          "math4": {"score": 219.69, "se": 1.24, "basic": 58.5, "proficient": 15.4},
+          "math8": {"score": 259.66, "se": 1.45, "basic": 47.7, "proficient": 12.1},
+          "read4": {"score": 195.85, "se": 1.69, "basic": 39.5, "proficient": 13.1},
+          "read8": {"score": 244.57, "se": 1.35, "basic": 54.2, "proficient": 12.9},
+          "avg": 229.94,
+          "se": 0.72
+        },
+        "2015": {
+          "math4": {"score": 217.68, "se": 1.3, "basic": 55.4, "proficient": 14.0},
+          "math8": {"score": 256.87, "se": 1.54, "basic": 43.7, "proficient": 12.5},
+          "read4": {"score": 198.95, "se": 1.65, "basic": 42.2, "proficient": 13.5},
+          "read8": {"score": 241.84, "se": 1.92, "basic": 51.5, "proficient": 12.8},
+          "avg": 228.84,
+          "se": 0.81
+        },
+        "2017": {
+          "math4": {"score": 221.42, "se": 1.18, "basic": 60.1, "proficient": 17.2},
+          "math8": {"score": 254.62, "se": 1.61, "basic": 40.6, "proficient": 10.7},
+          "read4": {"score": 202.95, "se": 1.75, "basic": 47.2, "proficient": 17.9},
+          "read8": {"score": 244.04, "se": 1.9, "basic": 53.1, "proficient": 14.1},
+          "avg": 230.76,
+          "se": 0.82
+        },
+        "2019": {
+          "math4": {"score": 223.99, "se": 1.16, "basic": 65.5, "proficient": 18.3},
+          "math8": {"score": 253.53, "se": 1.44, "basic": 38.5, "proficient": 10.9},
+          "read4": {"score": 204.13, "se": 1.66, "basic": 47.2, "proficient": 17.4},
+          "read8": {"score": 242.26, "se": 1.87, "basic": 50.5, "proficient": 13.3},
+          "avg": 230.98,
+          "se": 0.78
+        }
+      },
+      "income2024": {}
+    },
+    "atlanta": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 215.73, "se": 1.25, "basic": 50.0, "proficient": 13.2},
+          "math8": {"score": 244.33, "se": 0.97, "basic": 29.7, "proficient": 5.8},
+          "read4": {"score": 196.66, "se": 2.39, "basic": 36.9, "proficient": 14.0},
+          "read8": {"score": 239.53, "se": 1.1, "basic": 47.0, "proficient": 10.8},
+          "avg": 224.06,
+          "se": 0.77
+        },
+        "2005": {
+          "math4": {"score": 220.83, "se": 0.82, "basic": 56.8, "proficient": 16.6},
+          "math8": {"score": 245.08, "se": 1.66, "basic": 31.0, "proficient": 6.7},
+          "read4": {"score": 201.02, "se": 1.3, "basic": 40.9, "proficient": 17.2},
+          "read8": {"score": 239.55, "se": 1.27, "basic": 45.9, "proficient": 12.2},
+          "avg": 226.62,
+          "se": 0.65
+        },
+        "2007": {
+          "math4": {"score": 223.74, "se": 0.95, "basic": 61.1, "proficient": 20.3},
+          "math8": {"score": 256.32, "se": 1.51, "basic": 40.6, "proficient": 11.1},
+          "read4": {"score": 207.2, "se": 1.46, "basic": 47.9, "proficient": 18.4},
+          "read8": {"score": 245.05, "se": 1.39, "basic": 53.0, "proficient": 13.3},
+          "avg": 233.08,
+          "se": 0.67
+        },
+        "2009": {
+          "math4": {"score": 225.35, "se": 0.78, "basic": 63.3, "proficient": 21.3},
+          "math8": {"score": 259.42, "se": 1.6, "basic": 45.7, "proficient": 11.5},
+          "read4": {"score": 209.16, "se": 1.55, "basic": 49.8, "proficient": 22.4},
+          "read8": {"score": 249.84, "se": 1.54, "basic": 60.3, "proficient": 16.7},
+          "avg": 235.94,
+          "se": 0.7
+        },
+        "2011": {
+          "math4": {"score": 228.12, "se": 0.74, "basic": 65.8, "proficient": 24.6},
+          "math8": {"score": 265.91, "se": 1.27, "basic": 53.9, "proficient": 16.2},
+          "read4": {"score": 211.6, "se": 1.43, "basic": 53.5, "proficient": 24.0},
+          "read8": {"score": 252.62, "se": 0.99, "basic": 63.3, "proficient": 17.4},
+          "avg": 239.56,
+          "se": 0.57
+        },
+        "2013": {
+          "math4": {"score": 233.1, "se": 0.73, "basic": 71.7, "proficient": 30.8},
+          "math8": {"score": 266.84, "se": 1.17, "basic": 53.9, "proficient": 17.4},
+          "read4": {"score": 214.28, "se": 1.33, "basic": 56.8, "proficient": 27.5},
+          "read8": {"score": 254.67, "se": 0.98, "basic": 63.5, "proficient": 22.2},
+          "avg": 242.22,
+          "se": 0.54
+        },
+        "2015": {
+          "math4": {"score": 228.09, "se": 1.21, "basic": 64.7, "proficient": 26.0},
+          "math8": {"score": 266.37, "se": 1.19, "basic": 51.3, "proficient": 20.1},
+          "read4": {"score": 212.12, "se": 1.6, "basic": 53.8, "proficient": 26.0},
+          "read8": {"score": 252.46, "se": 1.41, "basic": 61.4, "proficient": 20.4},
+          "avg": 239.76,
+          "se": 0.68
+        },
+        "2017": {
+          "math4": {"score": 231.14, "se": 0.98, "basic": 68.1, "proficient": 29.9},
+          "math8": {"score": 264.87, "se": 1.39, "basic": 48.7, "proficient": 19.4},
+          "read4": {"score": 213.96, "se": 1.78, "basic": 57.0, "proficient": 29.9},
+          "read8": {"score": 254.13, "se": 1.91, "basic": 61.9, "proficient": 23.6},
+          "avg": 241.03,
+          "se": 0.78
+        },
+        "2019": {
+          "math4": {"score": 231.56, "se": 1.08, "basic": 68.8, "proficient": 31.1},
+          "math8": {"score": 268.17, "se": 1.18, "basic": 53.2, "proficient": 20.9},
+          "read4": {"score": 213.6, "se": 1.63, "basic": 55.6, "proficient": 29.5},
+          "read8": {"score": 255.11, "se": 1.45, "basic": 63.4, "proficient": 25.0},
+          "avg": 242.11,
+          "se": 0.68
+        },
+        "2022": {
+          "math4": {"score": 224.46, "se": 1.32, "basic": 58.2, "proficient": 27.2},
+          "math8": {"score": 262.62, "se": 1.58, "basic": 47.8, "proficient": 15.8},
+          "read4": {"score": 205.49, "se": 1.81, "basic": 48.9, "proficient": 25.7},
+          "read8": {"score": 253.67, "se": 2.01, "basic": 60.3, "proficient": 25.4},
+          "avg": 236.56,
+          "se": 0.85
+        },
+        "2024": {
+          "math4": {"score": 230.01, "se": 1.4, "basic": 65.6, "proficient": 32.5},
+          "math8": {"score": 256.26, "se": 1.5, "basic": 41.0, "proficient": 16.0},
+          "read4": {"score": 212.41, "se": 2.13, "basic": 55.0, "proficient": 33.3},
+          "read8": {"score": 251.64, "se": 2.04, "basic": 59.0, "proficient": 24.7},
+          "avg": 237.58,
+          "se": 0.9
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 216.02, "not": 264.14},
+        "math8": {"disadvantaged": 245.04, "not": 290.69},
+        "read4": {"disadvantaged": 195.35, "not": 255.52},
+        "read8": {"disadvantaged": 240.3, "not": 288.47}
+      }
+    },
+    "miami": {
+      "scores": {
+        "2009": {
+          "math4": {"score": 236.34, "se": 1.26, "basic": 80.7, "proficient": 32.7},
+          "math8": {"score": 272.75, "se": 1.07, "basic": 63.6, "proficient": 22.4},
+          "read4": {"score": 221.16, "se": 1.21, "basic": 67.7, "proficient": 31.1},
+          "read8": {"score": 260.69, "se": 1.41, "basic": 72.6, "proficient": 28.5},
+          "avg": 247.74,
+          "se": 0.62
+        },
+        "2011": {
+          "math4": {"score": 235.51, "se": 0.96, "basic": 78.8, "proficient": 32.6},
+          "math8": {"score": 271.75, "se": 1.08, "basic": 61.4, "proficient": 22.4},
+          "read4": {"score": 221.01, "se": 1.48, "basic": 66.8, "proficient": 31.8},
+          "read8": {"score": 259.85, "se": 1.37, "basic": 70.8, "proficient": 27.7},
+          "avg": 247.03,
+          "se": 0.62
+        },
+        "2013": {
+          "math4": {"score": 237.4, "se": 1.09, "basic": 81.4, "proficient": 34.3},
+          "math8": {"score": 273.79, "se": 1.46, "basic": 63.1, "proficient": 24.3},
+          "read4": {"score": 223.11, "se": 1.48, "basic": 70.2, "proficient": 35.0},
+          "read8": {"score": 258.98, "se": 0.99, "basic": 70.6, "proficient": 27.3},
+          "avg": 248.32,
+          "se": 0.64
+        },
+        "2015": {
+          "math4": {"score": 242.1, "se": 1.09, "basic": 85.7, "proficient": 41.3},
+          "math8": {"score": 274.5, "se": 1.79, "basic": 63.9, "proficient": 25.7},
+          "read4": {"score": 226.41, "se": 1.33, "basic": 73.8, "proficient": 38.5},
+          "read8": {"score": 264.62, "se": 1.82, "basic": 77.2, "proficient": 31.7},
+          "avg": 251.91,
+          "se": 0.77
+        },
+        "2017": {
+          "math4": {"score": 244.99, "se": 0.72, "basic": 88.8, "proficient": 45.0},
+          "math8": {"score": 273.6, "se": 1.29, "basic": 61.0, "proficient": 24.2},
+          "read4": {"score": 228.92, "se": 1.21, "basic": 75.8, "proficient": 41.9},
+          "read8": {"score": 261.05, "se": 1.19, "basic": 72.1, "proficient": 29.8},
+          "avg": 252.14,
+          "se": 0.56
+        },
+        "2019": {
+          "math4": {"score": 245.82, "se": 0.83, "basic": 87.3, "proficient": 47.4},
+          "math8": {"score": 276.13, "se": 1.18, "basic": 63.8, "proficient": 27.2},
+          "read4": {"score": 224.78, "se": 1.13, "basic": 70.8, "proficient": 38.0},
+          "read8": {"score": 261.71, "se": 1.24, "basic": 71.2, "proficient": 31.6},
+          "avg": 252.11,
+          "se": 0.55
+        },
+        "2022": {
+          "math4": {"score": 240.55, "se": 1.32, "basic": 82.0, "proficient": 40.1},
+          "math8": {"score": 274.22, "se": 1.35, "basic": 62.7, "proficient": 24.1},
+          "read4": {"score": 224.47, "se": 1.34, "basic": 70.3, "proficient": 38.7},
+          "read8": {"score": 262.07, "se": 1.7, "basic": 72.4, "proficient": 30.9},
+          "avg": 250.33,
+          "se": 0.72
+        },
+        "2024": {
+          "math4": {"score": 246.47, "se": 1.37, "basic": 85.1, "proficient": 49.4},
+          "math8": {"score": 267.76, "se": 1.76, "basic": 54.2, "proficient": 22.2},
+          "read4": {"score": 218.49, "se": 1.89, "basic": 63.3, "proficient": 35.3},
+          "read8": {"score": 255.04, "se": 1.45, "basic": 65.4, "proficient": 27.7},
+          "avg": 246.94,
+          "se": 0.82
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 242.49, "not": 252.76},
+        "math8": {"disadvantaged": 262.44, "not": 276.81},
+        "read4": {"disadvantaged": 213.49, "not": 226.97},
+        "read8": {"disadvantaged": 252.84, "not": 259.4}
+      }
+    },
+    "tampa": {
+      "scores": {
+        "2011": {
+          "math4": {"score": 243.33, "se": 1.13, "basic": 86.2, "proficient": 43.4},
+          "math8": {"score": 282.1, "se": 1.52, "basic": 71.6, "proficient": 32.2},
+          "read4": {"score": 230.83, "se": 1.65, "basic": 77.0, "proficient": 43.8},
+          "read8": {"score": 264.45, "se": 1.47, "basic": 75.2, "proficient": 32.2},
+          "avg": 255.18,
+          "se": 0.73
+        },
+        "2013": {
+          "math4": {"score": 242.8, "se": 0.92, "basic": 85.4, "proficient": 42.6},
+          "math8": {"score": 283.71, "se": 1.14, "basic": 73.4, "proficient": 34.5},
+          "read4": {"score": 227.84, "se": 1.27, "basic": 75.2, "proficient": 39.7},
+          "read8": {"score": 267.12, "se": 1.24, "basic": 77.1, "proficient": 34.9},
+          "avg": 255.37,
+          "se": 0.58
+        },
+        "2015": {
+          "math4": {"score": 243.61, "se": 1.37, "basic": 85.9, "proficient": 42.9},
+          "math8": {"score": 275.62, "se": 1.68, "basic": 64.0, "proficient": 27.2},
+          "read4": {"score": 229.65, "se": 1.94, "basic": 76.2, "proficient": 40.6},
+          "read8": {"score": 261.03, "se": 1.7, "basic": 71.3, "proficient": 28.9},
+          "avg": 252.48,
+          "se": 0.84
+        },
+        "2017": {
+          "math4": {"score": 244.64, "se": 1.29, "basic": 86.1, "proficient": 44.0},
+          "math8": {"score": 277.26, "se": 1.56, "basic": 64.6, "proficient": 28.8},
+          "read4": {"score": 227.23, "se": 1.44, "basic": 73.2, "proficient": 38.4},
+          "read8": {"score": 264.65, "se": 1.29, "basic": 74.2, "proficient": 34.0},
+          "avg": 253.44,
+          "se": 0.7
+        },
+        "2019": {
+          "math4": {"score": 242.23, "se": 1.13, "basic": 84.6, "proficient": 40.8},
+          "math8": {"score": 276.36, "se": 1.58, "basic": 62.8, "proficient": 28.8},
+          "read4": {"score": 223.95, "se": 1.68, "basic": 68.5, "proficient": 37.6},
+          "read8": {"score": 260.53, "se": 1.6, "basic": 68.9, "proficient": 31.0},
+          "avg": 250.77,
+          "se": 0.76
+        },
+        "2022": {
+          "math4": {"score": 240.94, "se": 1.71, "basic": 81.3, "proficient": 40.0},
+          "math8": {"score": 269.31, "se": 1.87, "basic": 55.7, "proficient": 21.8},
+          "read4": {"score": 226.45, "se": 2.32, "basic": 70.2, "proficient": 40.0},
+          "read8": {"score": 258.64, "se": 1.64, "basic": 67.2, "proficient": 28.9},
+          "avg": 248.83,
+          "se": 0.95
+        },
+        "2024": {
+          "math4": {"score": 239.89, "se": 1.93, "basic": 79.2, "proficient": 39.3},
+          "math8": {"score": 266.57, "se": 1.6, "basic": 53.5, "proficient": 20.3},
+          "read4": {"score": 218.62, "se": 2.6, "basic": 62.2, "proficient": 34.9},
+          "read8": {"score": 254.0, "se": 1.49, "basic": 63.5, "proficient": 25.6},
+          "avg": 244.77,
+          "se": 0.98
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 230.77, "not": 251.04},
+        "math8": {"disadvantaged": 253.45, "not": 281.03},
+        "read4": {"disadvantaged": 205.37, "not": 235.47},
+        "read8": {"disadvantaged": 244.93, "not": 263.84}
+      }
+    },
+    "_national": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 233.95, "se": 0.22, "basic": 76.1, "proficient": 31.2},
+          "math8": {"score": 276.12, "se": 0.27, "basic": 66.7, "proficient": 27.3},
+          "read4": {"score": 216.46, "se": 0.27, "basic": 61.6, "proficient": 29.7},
+          "read8": {"score": 261.33, "se": 0.24, "basic": 72.2, "proficient": 30.0},
+          "avg": 246.97,
+          "se": 0.13
+        },
+        "2005": {
+          "math4": {"score": 237.1, "se": 0.16, "basic": 79.5, "proficient": 35.3},
+          "math8": {"score": 277.52, "se": 0.18, "basic": 67.9, "proficient": 28.5},
+          "read4": {"score": 217.3, "se": 0.22, "basic": 62.5, "proficient": 29.8},
+          "read8": {"score": 260.4, "se": 0.19, "basic": 71.0, "proficient": 28.9},
+          "avg": 248.08,
+          "se": 0.09
+        },
+        "2007": {
+          "math4": {"score": 239.06, "se": 0.17, "basic": 81.4, "proficient": 38.6},
+          "math8": {"score": 280.17, "se": 0.25, "basic": 70.2, "proficient": 31.0},
+          "read4": {"score": 219.66, "se": 0.26, "basic": 65.7, "proficient": 31.7},
+          "read8": {"score": 261.01, "se": 0.2, "basic": 72.5, "proficient": 29.2},
+          "avg": 249.97,
+          "se": 0.11
+        },
+        "2009": {
+          "math4": {"score": 239.09, "se": 0.23, "basic": 81.2, "proficient": 38.4},
+          "math8": {"score": 281.67, "se": 0.28, "basic": 71.4, "proficient": 32.6},
+          "read4": {"score": 219.6, "se": 0.29, "basic": 65.6, "proficient": 31.5},
+          "read8": {"score": 262.29, "se": 0.29, "basic": 73.7, "proficient": 30.4},
+          "avg": 250.66,
+          "se": 0.14
+        },
+        "2011": {
+          "math4": {"score": 240.11, "se": 0.22, "basic": 81.9, "proficient": 39.7},
+          "math8": {"score": 282.73, "se": 0.2, "basic": 72.3, "proficient": 33.5},
+          "read4": {"score": 220.03, "se": 0.31, "basic": 66.2, "proficient": 32.4},
+          "read8": {"score": 263.59, "se": 0.23, "basic": 74.7, "proficient": 31.6},
+          "avg": 251.62,
+          "se": 0.12
+        },
+        "2013": {
+          "math4": {"score": 241.18, "se": 0.22, "basic": 82.2, "proficient": 41.3},
+          "math8": {"score": 283.62, "se": 0.24, "basic": 73.1, "proficient": 34.4},
+          "read4": {"score": 220.67, "se": 0.27, "basic": 67.2, "proficient": 34.0},
+          "read8": {"score": 266.02, "se": 0.24, "basic": 76.6, "proficient": 34.3},
+          "avg": 252.87,
+          "se": 0.12
+        },
+        "2015": {
+          "math4": {"score": 239.85, "se": 0.28, "basic": 81.1, "proficient": 39.4},
+          "math8": {"score": 281.28, "se": 0.31, "basic": 70.4, "proficient": 32.1},
+          "read4": {"score": 221.36, "se": 0.38, "basic": 67.8, "proficient": 34.8},
+          "read8": {"score": 263.99, "se": 0.24, "basic": 74.8, "proficient": 32.7},
+          "avg": 251.62,
+          "se": 0.15
+        },
+        "2017": {
+          "math4": {"score": 239.16, "se": 0.24, "basic": 79.0, "proficient": 39.5},
+          "math8": {"score": 281.96, "se": 0.27, "basic": 68.9, "proficient": 33.4},
+          "read4": {"score": 220.81, "se": 0.25, "basic": 66.7, "proficient": 35.4},
+          "read8": {"score": 265.33, "se": 0.28, "basic": 75.3, "proficient": 34.7},
+          "avg": 251.81,
+          "se": 0.13
+        },
+        "2019": {
+          "math4": {"score": 240.0, "se": 0.2, "basic": 80.0, "proficient": 40.4},
+          "math8": {"score": 280.99, "se": 0.26, "basic": 68.0, "proficient": 32.9},
+          "read4": {"score": 219.44, "se": 0.2, "basic": 65.2, "proficient": 34.3},
+          "read8": {"score": 262.0, "se": 0.3, "basic": 71.5, "proficient": 32.4},
+          "avg": 250.61,
+          "se": 0.12
+        },
+        "2022": {
+          "math4": {"score": 234.86, "se": 0.29, "basic": 73.8, "proficient": 35.1},
+          "math8": {"score": 273.13, "se": 0.31, "basic": 60.5, "proficient": 25.5},
+          "read4": {"score": 216.11, "se": 0.36, "basic": 61.2, "proficient": 32.1},
+          "read8": {"score": 259.11, "se": 0.31, "basic": 68.4, "proficient": 29.4},
+          "avg": 245.8,
+          "se": 0.16
+        },
+        "2024": {
+          "math4": {"score": 237.3, "se": 0.29, "basic": 75.6, "proficient": 39.4},
+          "math8": {"score": 272.23, "se": 0.38, "basic": 59.0, "proficient": 26.9},
+          "read4": {"score": 214.27, "se": 0.36, "basic": 59.3, "proficient": 30.5},
+          "read8": {"score": 256.66, "se": 0.36, "basic": 65.8, "proficient": 28.7},
+          "avg": 245.12,
+          "se": 0.17
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 225.89, "not": 251.19},
+        "math8": {"disadvantaged": 257.49, "not": 287.97},
+        "read4": {"disadvantaged": 202.03, "not": 229.2},
+        "read8": {"disadvantaged": 244.64, "not": 269.53}
+      }
+    },
+    "_large_city": {
+      "scores": {
+        "2003": {
+          "math4": {"score": 223.96, "se": 0.79, "basic": 62.8, "proficient": 20.4},
+          "math8": {"score": 261.87, "se": 0.72, "basic": 50.0, "proficient": 16.4},
+          "read4": {"score": 204.33, "se": 0.74, "basic": 47.4, "proficient": 19.4},
+          "read8": {"score": 248.63, "se": 0.71, "basic": 58.3, "proficient": 18.5},
+          "avg": 234.7,
+          "se": 0.37
+        },
+        "2005": {
+          "math4": {"score": 227.56, "se": 0.42, "basic": 67.6, "proficient": 24.3},
+          "math8": {"score": 265.07, "se": 0.58, "basic": 53.1, "proficient": 18.9},
+          "read4": {"score": 205.68, "se": 0.58, "basic": 48.8, "proficient": 19.5},
+          "read8": {"score": 250.25, "se": 0.57, "basic": 59.8, "proficient": 19.9},
+          "avg": 237.14,
+          "se": 0.27
+        },
+        "2007": {
+          "math4": {"score": 229.74, "se": 0.54, "basic": 70.3, "proficient": 27.9},
+          "math8": {"score": 268.65, "se": 0.74, "basic": 56.9, "proficient": 21.5},
+          "read4": {"score": 208.25, "se": 0.67, "basic": 52.6, "proficient": 21.8},
+          "read8": {"score": 249.86, "se": 0.73, "basic": 60.0, "proficient": 19.5},
+          "avg": 239.12,
+          "se": 0.34
+        },
+        "2009": {
+          "math4": {"score": 231.32, "se": 0.49, "basic": 72.0, "proficient": 28.7},
+          "math8": {"score": 271.17, "se": 0.72, "basic": 59.5, "proficient": 23.7},
+          "read4": {"score": 210.04, "se": 0.69, "basic": 54.0, "proficient": 22.7},
+          "read8": {"score": 252.36, "se": 0.53, "basic": 62.9, "proficient": 21.3},
+          "avg": 241.22,
+          "se": 0.31
+        },
+        "2011": {
+          "math4": {"score": 232.89, "se": 0.58, "basic": 74.4, "proficient": 30.0},
+          "math8": {"score": 273.97, "se": 0.67, "basic": 62.6, "proficient": 26.0},
+          "read4": {"score": 210.9, "se": 0.73, "basic": 55.2, "proficient": 23.7},
+          "read8": {"score": 254.58, "se": 0.49, "basic": 65.1, "proficient": 22.8},
+          "avg": 243.09,
+          "se": 0.31
+        },
+        "2013": {
+          "math4": {"score": 234.96, "se": 0.66, "basic": 75.4, "proficient": 33.2},
+          "math8": {"score": 275.52, "se": 0.84, "basic": 64.6, "proficient": 26.9},
+          "read4": {"score": 212.43, "se": 0.65, "basic": 57.3, "proficient": 25.9},
+          "read8": {"score": 257.63, "se": 0.81, "basic": 68.1, "proficient": 25.7},
+          "avg": 245.13,
+          "se": 0.37
+        },
+        "2015": {
+          "math4": {"score": 233.99, "se": 0.57, "basic": 74.7, "proficient": 32.0},
+          "math8": {"score": 273.77, "se": 1.0, "basic": 61.8, "proficient": 25.8},
+          "read4": {"score": 213.63, "se": 0.81, "basic": 59.4, "proficient": 27.3},
+          "read8": {"score": 256.65, "se": 0.89, "basic": 67.2, "proficient": 25.2},
+          "avg": 244.51,
+          "se": 0.42
+        },
+        "2017": {
+          "math4": {"score": 231.52, "se": 0.54, "basic": 70.7, "proficient": 30.6},
+          "math8": {"score": 274.3, "se": 0.65, "basic": 60.9, "proficient": 26.7},
+          "read4": {"score": 213.24, "se": 0.6, "basic": 57.9, "proficient": 27.7},
+          "read8": {"score": 257.97, "se": 0.7, "basic": 68.1, "proficient": 26.9},
+          "avg": 244.26,
+          "se": 0.31
+        },
+        "2019": {
+          "math4": {"score": 234.81, "se": 0.56, "basic": 74.2, "proficient": 34.1},
+          "math8": {"score": 274.23, "se": 0.83, "basic": 60.6, "proficient": 27.3},
+          "read4": {"score": 211.66, "se": 0.59, "basic": 56.6, "proficient": 27.3},
+          "read8": {"score": 254.74, "se": 0.84, "basic": 64.2, "proficient": 26.2},
+          "avg": 243.86,
+          "se": 0.36
+        },
+        "2022": {
+          "math4": {"score": 226.56, "se": 0.67, "basic": 64.4, "proficient": 26.4},
+          "math8": {"score": 266.45, "se": 0.78, "basic": 52.8, "proficient": 20.5},
+          "read4": {"score": 208.94, "se": 0.8, "basic": 53.0, "proficient": 26.1},
+          "read8": {"score": 254.94, "se": 0.78, "basic": 63.9, "proficient": 25.6},
+          "avg": 239.22,
+          "se": 0.38
+        },
+        "2024": {
+          "math4": {"score": 231.05, "se": 0.76, "basic": 68.6, "proficient": 32.8},
+          "math8": {"score": 265.78, "se": 0.82, "basic": 51.7, "proficient": 22.7},
+          "read4": {"score": 208.45, "se": 0.98, "basic": 53.2, "proficient": 26.5},
+          "read8": {"score": 252.37, "se": 0.75, "basic": 61.2, "proficient": 25.6},
+          "avg": 239.41,
+          "se": 0.42
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 222.89, "not": 249.57},
+        "math8": {"disadvantaged": 256.45, "not": 284.42},
+        "read4": {"disadvantaged": 199.25, "not": 229.13},
+        "read8": {"disadvantaged": 244.54, "not": 268.3}
+      }
+    }
+  },
+  "pairs2024": [
+    ["new-york", "los-angeles", true],
+    ["new-york", "chicago", true],
+    ["new-york", "houston", false],
+    ["new-york", "philadelphia", true],
+    ["new-york", "san-diego", true],
+    ["new-york", "dallas", true],
+    ["new-york", "fort-worth", true],
+    ["new-york", "austin", true],
+    ["new-york", "charlotte", true],
+    ["new-york", "denver", false],
+    ["new-york", "jacksonville", false],
+    ["los-angeles", "chicago", false],
+    ["los-angeles", "houston", true],
+    ["los-angeles", "philadelphia", true],
+    ["los-angeles", "san-diego", true],
+    ["los-angeles", "dallas", false],
+    ["los-angeles", "fort-worth", true],
+    ["los-angeles", "austin", true],
+    ["los-angeles", "charlotte", true],
+    ["los-angeles", "denver", true],
+    ["los-angeles", "jacksonville", true],
+    ["chicago", "houston", false],
+    ["chicago", "philadelphia", true],
+    ["chicago", "san-diego", true],
+    ["chicago", "dallas", false],
+    ["chicago", "fort-worth", true],
+    ["chicago", "austin", true],
+    ["chicago", "charlotte", true],
+    ["chicago", "denver", true],
+    ["chicago", "jacksonville", true],
+    ["houston", "philadelphia", true],
+    ["houston", "san-diego", true],
+    ["houston", "dallas", true],
+    ["houston", "fort-worth", true],
+    ["houston", "austin", true],
+    ["houston", "charlotte", true],
+    ["houston", "denver", true],
+    ["houston", "jacksonville", false],
+    ["philadelphia", "san-diego", true],
+    ["philadelphia", "dallas", true],
+    ["philadelphia", "fort-worth", false],
+    ["philadelphia", "austin", true],
+    ["philadelphia", "charlotte", true],
+    ["philadelphia", "denver", true],
+    ["philadelphia", "jacksonville", true],
+    ["san-diego", "dallas", true],
+    ["san-diego", "fort-worth", true],
+    ["san-diego", "austin", true],
+    ["san-diego", "charlotte", true],
+    ["san-diego", "denver", true],
+    ["san-diego", "jacksonville", true],
+    ["dallas", "fort-worth", true],
+    ["dallas", "austin", true],
+    ["dallas", "charlotte", true],
+    ["dallas", "denver", true],
+    ["dallas", "jacksonville", true],
+    ["fort-worth", "austin", true],
+    ["fort-worth", "charlotte", true],
+    ["fort-worth", "denver", true],
+    ["fort-worth", "jacksonville", true],
+    ["austin", "charlotte", false],
+    ["austin", "denver", true],
+    ["austin", "jacksonville", true],
+    ["charlotte", "denver", true],
+    ["charlotte", "jacksonville", true],
+    ["denver", "jacksonville", true],
+    ["new-york", "washington", false],
+    ["new-york", "las-vegas", false],
+    ["new-york", "boston", false],
+    ["los-angeles", "washington", true],
+    ["los-angeles", "las-vegas", true],
+    ["los-angeles", "boston", true],
+    ["chicago", "washington", true],
+    ["chicago", "las-vegas", false],
+    ["chicago", "boston", true],
+    ["houston", "washington", true],
+    ["houston", "las-vegas", false],
+    ["houston", "boston", false],
+    ["philadelphia", "washington", true],
+    ["philadelphia", "las-vegas", true],
+    ["philadelphia", "boston", true],
+    ["san-diego", "washington", true],
+    ["san-diego", "las-vegas", true],
+    ["san-diego", "boston", true],
+    ["dallas", "washington", true],
+    ["dallas", "las-vegas", true],
+    ["dallas", "boston", true],
+    ["fort-worth", "washington", true],
+    ["fort-worth", "las-vegas", true],
+    ["fort-worth", "boston", true],
+    ["austin", "washington", true],
+    ["austin", "las-vegas", true],
+    ["austin", "boston", true],
+    ["charlotte", "washington", true],
+    ["charlotte", "las-vegas", true],
+    ["charlotte", "boston", true],
+    ["denver", "washington", false],
+    ["denver", "las-vegas", true],
+    ["denver", "boston", true],
+    ["jacksonville", "washington", false],
+    ["jacksonville", "las-vegas", false],
+    ["jacksonville", "boston", false],
+    ["washington", "las-vegas", true],
+    ["washington", "boston", false],
+    ["las-vegas", "boston", false],
+    ["new-york", "detroit", true],
+    ["new-york", "louisville", true],
+    ["new-york", "baltimore", true],
+    ["new-york", "milwaukee", true],
+    ["new-york", "albuquerque", true],
+    ["los-angeles", "detroit", true],
+    ["los-angeles", "louisville", false],
+    ["los-angeles", "baltimore", true],
+    ["los-angeles", "milwaukee", true],
+    ["los-angeles", "albuquerque", true],
+    ["chicago", "detroit", true],
+    ["chicago", "louisville", false],
+    ["chicago", "baltimore", true],
+    ["chicago", "milwaukee", true],
+    ["chicago", "albuquerque", true],
+    ["houston", "detroit", true],
+    ["houston", "louisville", false],
+    ["houston", "baltimore", true],
+    ["houston", "milwaukee", true],
+    ["houston", "albuquerque", true],
+    ["philadelphia", "detroit", true],
+    ["philadelphia", "louisville", true],
+    ["philadelphia", "baltimore", true],
+    ["philadelphia", "milwaukee", true],
+    ["philadelphia", "albuquerque", true],
+    ["san-diego", "detroit", true],
+    ["san-diego", "louisville", true],
+    ["san-diego", "baltimore", true],
+    ["san-diego", "milwaukee", true],
+    ["san-diego", "albuquerque", true],
+    ["dallas", "detroit", true],
+    ["dallas", "louisville", false],
+    ["dallas", "baltimore", true],
+    ["dallas", "milwaukee", true],
+    ["dallas", "albuquerque", true],
+    ["fort-worth", "detroit", true],
+    ["fort-worth", "louisville", true],
+    ["fort-worth", "baltimore", true],
+    ["fort-worth", "milwaukee", true],
+    ["fort-worth", "albuquerque", true],
+    ["austin", "detroit", true],
+    ["austin", "louisville", true],
+    ["austin", "baltimore", true],
+    ["austin", "milwaukee", true],
+    ["austin", "albuquerque", true],
+    ["charlotte", "detroit", true],
+    ["charlotte", "louisville", true],
+    ["charlotte", "baltimore", true],
+    ["charlotte", "milwaukee", true],
+    ["charlotte", "albuquerque", true],
+    ["denver", "detroit", true],
+    ["denver", "louisville", true],
+    ["denver", "baltimore", true],
+    ["denver", "milwaukee", true],
+    ["denver", "albuquerque", true],
+    ["jacksonville", "detroit", true],
+    ["jacksonville", "louisville", true],
+    ["jacksonville", "baltimore", true],
+    ["jacksonville", "milwaukee", true],
+    ["jacksonville", "albuquerque", true],
+    ["washington", "detroit", true],
+    ["washington", "louisville", true],
+    ["washington", "baltimore", true],
+    ["washington", "milwaukee", true],
+    ["washington", "albuquerque", true],
+    ["las-vegas", "detroit", true],
+    ["las-vegas", "louisville", true],
+    ["las-vegas", "baltimore", true],
+    ["las-vegas", "milwaukee", true],
+    ["las-vegas", "albuquerque", true],
+    ["boston", "detroit", true],
+    ["boston", "louisville", true],
+    ["boston", "baltimore", true],
+    ["boston", "milwaukee", true],
+    ["boston", "albuquerque", true],
+    ["detroit", "louisville", true],
+    ["detroit", "baltimore", true],
+    ["detroit", "milwaukee", true],
+    ["detroit", "albuquerque", true],
+    ["louisville", "baltimore", true],
+    ["louisville", "milwaukee", true],
+    ["louisville", "albuquerque", true],
+    ["baltimore", "milwaukee", true],
+    ["baltimore", "albuquerque", true],
+    ["milwaukee", "albuquerque", true],
+    ["new-york", "atlanta", false],
+    ["new-york", "miami", true],
+    ["los-angeles", "atlanta", false],
+    ["los-angeles", "miami", true],
+    ["chicago", "atlanta", false],
+    ["chicago", "miami", true],
+    ["houston", "atlanta", false],
+    ["houston", "miami", true],
+    ["philadelphia", "atlanta", true],
+    ["philadelphia", "miami", true],
+    ["san-diego", "atlanta", true],
+    ["san-diego", "miami", true],
+    ["dallas", "atlanta", false],
+    ["dallas", "miami", true],
+    ["fort-worth", "atlanta", true],
+    ["fort-worth", "miami", true],
+    ["austin", "atlanta", true],
+    ["austin", "miami", false],
+    ["charlotte", "atlanta", true],
+    ["charlotte", "miami", false],
+    ["denver", "atlanta", true],
+    ["denver", "miami", true],
+    ["jacksonville", "atlanta", false],
+    ["jacksonville", "miami", true],
+    ["washington", "atlanta", true],
+    ["washington", "miami", true],
+    ["las-vegas", "atlanta", false],
+    ["las-vegas", "miami", true],
+    ["boston", "atlanta", false],
+    ["boston", "miami", true],
+    ["detroit", "atlanta", true],
+    ["detroit", "miami", true],
+    ["louisville", "atlanta", false],
+    ["louisville", "miami", true],
+    ["baltimore", "atlanta", true],
+    ["baltimore", "miami", true],
+    ["milwaukee", "atlanta", true],
+    ["milwaukee", "miami", true],
+    ["albuquerque", "atlanta", true],
+    ["albuquerque", "miami", true],
+    ["atlanta", "miami", true],
+    ["new-york", "tampa", true],
+    ["los-angeles", "tampa", true],
+    ["chicago", "tampa", true],
+    ["houston", "tampa", true],
+    ["philadelphia", "tampa", true],
+    ["san-diego", "tampa", true],
+    ["dallas", "tampa", true],
+    ["fort-worth", "tampa", true],
+    ["austin", "tampa", false],
+    ["charlotte", "tampa", false],
+    ["denver", "tampa", false],
+    ["jacksonville", "tampa", true],
+    ["washington", "tampa", true],
+    ["las-vegas", "tampa", true],
+    ["boston", "tampa", true],
+    ["detroit", "tampa", true],
+    ["louisville", "tampa", true],
+    ["baltimore", "tampa", true],
+    ["milwaukee", "tampa", true],
+    ["albuquerque", "tampa", true],
+    ["atlanta", "tampa", true],
+    ["miami", "tampa", false]
+  ]
+}

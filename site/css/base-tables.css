@@ -1,0 +1,229 @@
+/* Tables, notes and responsive layouts for all cities. */
+
+/* Expandable sections */
+.foot {
+  padding-block: 4px;
+}
+.foot details + details {
+  border-top: 1px solid var(--line);
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border: solid var(--mute);
+  border-width: 0 2px 2px 0;
+  rotate: 45deg;
+  translate: -4px -2px;
+}
+details[open] > summary::after {
+  rotate: 225deg;
+  translate: -4px 2px;
+}
+
+/* Tables */
+.scroll {
+  overflow-x: auto;
+  margin-bottom: 16px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+td,
+th {
+  padding: 8px 10px;
+  border-top: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+th {
+  font-weight: 600;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+  padding-left: 0;
+}
+
+/* Notes */
+.notes {
+  margin: 0 0 18px;
+  padding: 0 0 0 18px;
+  columns: 2;
+  column-gap: 44px;
+  color: var(--mute);
+}
+.notes li {
+  break-inside: avoid;
+  margin-bottom: 7px;
+}
+
+/* Six-column layout */
+@media (max-width: 1080px) {
+  .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .s4 {
+    grid-column: span 3;
+  }
+  .s5,
+  .s7,
+  .s4.w {
+    grid-column: 1/-1;
+  }
+  #org {
+    position: static;
+    max-height: none;
+  }
+}
+
+/* Narrow screens */
+@media (max-width: 640px) {
+  .foot {
+    padding-block: 4px !important;
+  }
+  .sect h2 {
+    flex-basis: 100%;
+  }
+  .yy {
+    gap: 8px 10px;
+  }
+  .yy select {
+    max-width: 128px;
+  }
+  nav {
+    gap: 0;
+    margin-inline: -16px;
+    padding-inline: 10px;
+  }
+  nav a {
+    padding: 0 11px;
+    font-size: 15px;
+  }
+  .card {
+    padding: 16px 16px 18px;
+  }
+  .s3,
+  .s4,
+  .s6 {
+    grid-column: 1/-1;
+  }
+  .stack {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stack.two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .stack b {
+    font-size: 32px;
+  }
+  .big b {
+    font-size: 60px;
+  }
+
+  /* Budget controls and charts */
+  .yrs button {
+    height: 100px;
+    font-size: 13px;
+  }
+  .yrs {
+    gap: 3px;
+  }
+  #flow text {
+    font-size: 13px;
+  }
+  .mv {
+    grid-template-columns: 122px minmax(0, 1fr);
+  }
+
+  /* Nonprofit lists */
+  #npur button,
+  #npur .nph {
+    grid-template-columns: minmax(0, 118px) minmax(0, 1fr) 108px;
+    gap: 8px;
+    min-height: 46px;
+    font-size: 14px;
+  }
+  .find {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .find label select {
+    flex: 1;
+  }
+  #list {
+    margin: 0 -16px;
+  }
+  #list button.o,
+  .hd {
+    grid-template-columns: minmax(0, 1fr) 62px 104px;
+    gap: 10px;
+    padding-inline: 16px;
+  }
+  #list .cg,
+  #list .tx {
+    display: none;
+  }
+  #list.dlt .cg,
+  #list.txs .tx {
+    display: block;
+  }
+  #list.dlt .tp,
+  #list.txs .tp {
+    display: none;
+  }
+
+  /* Notes and shelter spending */
+  .notes {
+    columns: 1;
+  }
+  .wa {
+    gap: 0 7px;
+    font-size: 12.5px;
+  }
+  .wa small {
+    font-size: 12px;
+  }
+  .wp {
+    height: 200px;
+  }
+  .wp u {
+    width: calc(200% + 7px);
+  }
+  .wp b {
+    font-size: 13px;
+    letter-spacing: -0.02em;
+  }
+  .ev .wp b {
+    font-size: 16px;
+  }
+  #wg td {
+    font-size: 14px;
+    letter-spacing: -0.02em;
+  }
+  #wg thead th {
+    font-size: 12px;
+  }
+
+  /* Service cards */
+  #cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .facts b {
+    font-size: 19px;
+  }
+  .facts div {
+    padding: 9px 10px;
+  }
+}

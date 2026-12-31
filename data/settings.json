@@ -1,0 +1,2450 @@
+{
+  "new-york": {
+    "name": "New York",
+    "district": "New York City",
+    "homelessArea": 0,
+    "mayorTerms": [
+      ["Bloomberg", 2002.0],
+      ["de Blasio", 2014.0],
+      ["Adams", 2022.0],
+      ["Mamdani", 2026.0]
+    ],
+    "uncertain": {
+      "items": {
+        "roads": [2022, 2023, 2024]
+      },
+      "note": "From 2022 most street spending is missing from the source.",
+      "order": 7
+    },
+    "definitionChanges": {
+      "admin": 2022,
+      "total": 2022,
+      "roads": 2022,
+      "rev:state": 2022,
+      "rev:total": 2022,
+      "reason": "Street spending is missing and administration and state aid changed in 2022.",
+      "order": 0
+    },
+    "fbiAgency": "NY0303000"
+  },
+  "los-angeles": {
+    "name": "Los Angeles",
+    "district": "Los Angeles Unified",
+    "homelessArea": "Los Angeles County, except Long Beach, Pasadena and Glendale",
+    "firstMayor": ["Hahn", 2001.5],
+    "schoolStart": 2019,
+    "omitYears": [
+      {
+        "series": "para",
+        "years": [2021],
+        "reason": "The 2021 paratransit cost was $411 per trip during the pandemic, compared with $50 in 2022."
+      }
+    ],
+    "fbiAgency": "CA0194200",
+    "reason": "Student counts changed."
+  },
+  "chicago": {
+    "name": "Chicago",
+    "district": "Chicago",
+    "homelessArea": 0,
+    "includeShootings": true,
+    "definitionChanges": {
+      "admin": 2022,
+      "total": 2022,
+      "rev:property": 2022,
+      "rev:total": 2022,
+      "reason": "Administration and property tax coverage changed in 2022.",
+      "order": 1
+    },
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2022": 731,
+          "2023": 632,
+          "2024": 594,
+          "2025": 436
+        },
+        "reason": "FBI murder counts are about a fifth below city counts from 2022. The two sources agreed within 4% through 2020.",
+        "sources": {
+          "2022": "https://data.cityofchicago.org/Public-Safety/Crimes-2001-to-Present/ijzp-q8t2"
+        }
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "RPE",
+        "reason": "The two years use different sources."
+      }
+    ],
+    "fbiAgency": "ILCPD0000"
+  },
+  "houston": {
+    "name": "Houston",
+    "district": "Houston",
+    "homelessArea": "Harris, Fort Bend and Montgomery counties",
+    "firstMayor": ["Brown", 1998.01],
+    "uncertain": {
+      "items": {
+        "total": [2023],
+        "jails": [2023],
+        "police": [2023],
+        "health": [2023],
+        "roads": [2023],
+        "admin": [2023]
+      },
+      "note": "Harris County moved its fiscal year, so its 2023 covers seven months and the total is about $500 a resident too low. The county’s sports authority, about $13 a resident, is left out because the source lacks it before 2012.",
+      "order": 3
+    },
+    "keepFbi": [
+      {
+        "offense": "BUR",
+        "years": [2024],
+        "reason": "The local burglary count is 10% below the FBI count in 2024. Replacing only that year would introduce a dip in the series."
+      }
+    ],
+    "fbiAgency": "TXHPD0000"
+  },
+  "phoenix": {
+    "name": "Phoenix",
+    "district": "17 districts",
+    "homelessArea": "Maricopa County",
+    "poolDistricts": true,
+    "fbiAgency": "AZ0072300"
+  },
+  "philadelphia": {
+    "name": "Philadelphia",
+    "district": "Philadelphia",
+    "homelessArea": 0,
+    "includeShootings": true,
+    "definitionChanges": {
+      "admin": 2022,
+      "total": 2022,
+      "reason": "Administration changed in 2022.",
+      "order": 2
+    },
+    "fbiAgency": "PAPEP0000"
+  },
+  "san-antonio": {
+    "name": "San Antonio",
+    "district": "San Antonio",
+    "homelessArea": "Bexar County",
+    "keepFbi": [
+      {
+        "offense": "ASS",
+        "years": [],
+        "reason": "The city and FBI counts agree for the years with gaps."
+      }
+    ],
+    "fbiAgency": "TXSPD0000"
+  },
+  "san-diego": {
+    "name": "San Diego",
+    "district": "San Diego Unified",
+    "homelessArea": "San Diego County",
+    "firstMayor": ["Murphy", 2000.93],
+    "countStart": 2011,
+    "expectedSchoolCost2024": 21280,
+    "reason": "The count area grew in 2011. The 2024 summary repeats Chicago’s school figure. The district file supplies the local figure. Student counts changed.",
+    "schoolStart": 2019,
+    "uncertain": {
+      "items": {
+        "college": [2019],
+        "total": [2019]
+      },
+      "note": "San Diego’s college district is missing in 2019; its figure that year is halfway between 2018 and 2020.",
+      "order": 4
+    },
+    "omitComparison": [
+      {
+        "offense": "HOM",
+        "reason": "Through June the FBI reported 18 murders and the police chiefs’ survey reported 29."
+      },
+      {
+        "offense": "ROB",
+        "reason": "The 2025 monthly reports are incomplete."
+      }
+    ],
+    "fbiAgency": "CA0371100"
+  },
+  "dallas": {
+    "name": "Dallas",
+    "district": "Dallas",
+    "homelessArea": "Dallas and Collin counties",
+    "fbiAgency": "TXDPD0000"
+  },
+  "fort-worth": {
+    "name": "Fort Worth",
+    "district": "Fort Worth",
+    "homelessArea": "Tarrant County",
+    "fbiAgency": "TX2201200"
+  },
+  "jacksonville": {
+    "name": "Jacksonville",
+    "district": "Duval County",
+    "homelessArea": "Duval, Clay and Nassau counties",
+    "policePopulation2019": 909142,
+    "homelessPopulation": 1409435,
+    "reason": "Older sheriff counts use the 2019 FBI area. The homeless count covers all three counties.",
+    "uncertain": {
+      "items": {
+        "jails": [2020, 2021, 2022, 2023, 2024]
+      },
+      "note": "From 2020 the source counts the jail under police, which the Sheriff’s Office runs.",
+      "order": 2
+    },
+    "definitionChanges": {
+      "admin": 2022,
+      "total": 2022,
+      "police": 2020,
+      "jails": 2020,
+      "reason": "From 2020 the source counts the jail under police, which the Sheriff’s Office runs.",
+      "order": 3
+    },
+    "omitYears": [
+      {
+        "series": "pay",
+        "years": [2017, 2018, 2019, 2020, 2021, 2022],
+        "reason": "Earlier returns contain estimates. Reported police pay doubles in one year."
+      }
+    ],
+    "fbiAgency": "FL0160000"
+  },
+  "austin": {
+    "name": "Austin",
+    "district": "Austin",
+    "homelessArea": "Travis County",
+    "firstMayor": ["Garcia", 2001.86],
+    "uncertain": {
+      "items": {},
+      "note": "The Census Bureau estimated many of the city’s own figures, in 2017 to 2022 and in 2024. Its debt for 2017 to 2021 is left out.",
+      "order": 6
+    },
+    "fbiAgency": "TX2270100"
+  },
+  "san-jose": {
+    "name": "San Jose",
+    "district": "13 districts",
+    "homelessArea": "Santa Clara County",
+    "poolDistricts": true,
+    "schoolStart": 2019,
+    "omitYears": [
+      {
+        "series": "pay",
+        "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+        "reason": "Earlier returns contain estimates. The figures from 2023 onward also lack confirmation."
+      }
+    ],
+    "fbiAgency": "CA0431300",
+    "reason": "Student counts changed."
+  },
+  "charlotte": {
+    "name": "Charlotte",
+    "district": "Charlotte-Mecklenburg",
+    "homelessArea": "Mecklenburg County",
+    "uncertain": {
+      "items": {
+        "jails": [2023, 2024]
+      },
+      "note": "The county jail is mostly missing from the source in 2023 and 2024. The public hospital authority, now a hospital system in several states, is left out.",
+      "order": 1
+    },
+    "fbiAgency": "NC0600100"
+  },
+  "columbus": {
+    "name": "Columbus",
+    "district": "Columbus City",
+    "homelessArea": "Franklin County",
+    "schoolStart": 2022,
+    "uncertain": {
+      "items": {
+        "jails": [2021, 2022, 2023, 2024]
+      },
+      "note": "From 2021 the source counts Franklin County’s jail under police. The city’s debt for 2024 is missing.",
+      "order": 0
+    },
+    "definitionChanges": {
+      "police": 2021,
+      "jails": 2021,
+      "reason": "From 2021 the source counts Franklin County’s jail under police. The city’s debt for 2024 is missing.",
+      "order": 4
+    },
+    "fbiAgency": "OHCOP0000",
+    "reason": "Payments to other school systems stopped being subtracted."
+  },
+  "indianapolis": {
+    "name": "Indianapolis",
+    "district": "9 districts",
+    "homelessArea": "Marion County",
+    "poolDistricts": true,
+    "uncertain": {
+      "items": {
+        "sewers": [2013, 2014, 2015]
+      },
+      "note": "The source has no sewer spending for 2013 to 2015, and the Census Bureau estimated most of the city’s figures from 2022 on.",
+      "order": 5
+    },
+    "definitionChanges": {
+      "total": 2023,
+      "reason": "The source has no sewer spending for 2013 to 2015, and the Census Bureau estimated most of the city’s figures from 2022 on.",
+      "order": 5
+    },
+    "omitYears": [
+      {
+        "series": "officers",
+        "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+        "reason": "The FBI count is about a fifth higher than the local count."
+      }
+    ],
+    "fbiAgency": "INIPD0000"
+  },
+  "san-francisco": {
+    "name": "San Francisco",
+    "district": "San Francisco Unified",
+    "homelessArea": 0,
+    "schoolStart": 2019,
+    "uncertain": {
+      "items": {
+        "housing": [2024]
+      },
+      "note": "Most of the housing authority’s spending is missing in 2024. The city’s own report puts comparable spending well below this figure, mostly in health and administration; the reason isn’t known.",
+      "order": 8
+    },
+    "omitYears": [
+      {
+        "series": "outcomes",
+        "years": [2015, 2016, 2017, 2018, 2019, 2020],
+        "reason": "The reported share of people leaving for housing ranges from 6% to 63%."
+      },
+      {
+        "series": "pay",
+        "years": [2018, 2019],
+        "reason": "Pay falls by a third and then returns to its earlier level."
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "ASS",
+        "reason": "The official sources give different counts."
+      },
+      {
+        "offense": "LAR",
+        "reason": "The official sources give different counts."
+      }
+    ],
+    "fbiAgency": "CA0380100",
+    "reason": "Student counts changed."
+  },
+  "seattle": {
+    "name": "Seattle",
+    "district": "Seattle",
+    "homelessArea": "King County",
+    "localComparison": true,
+    "reason": "Police records run later than the FBI and include murder.",
+    "omitMayors": ["Burgess"],
+    "fbiAgency": "WASPD0000"
+  },
+  "denver": {
+    "name": "Denver",
+    "district": "Denver",
+    "homelessArea": "Denver and six surrounding counties",
+    "keepFbi": [
+      {
+        "offense": "ASS",
+        "years": [],
+        "reason": "Local reports are incomplete. The FBI counts match the local report for 2018 and 2019."
+      }
+    ],
+    "fbiAgency": "CODPD0000"
+  },
+  "nashville": {
+    "name": "Nashville",
+    "district": "Metro Nashville",
+    "homelessArea": "Davidson County",
+    "uncertain": {
+      "items": {},
+      "note": "The source’s debt for the city jumps by half in 2020, far above the city’s own audit, so debt is shown only to 2019. Bonds sold for private borrowers are left out.",
+      "order": 9
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2020, 2021, 2022, 2023, 2024],
+        "reason": "The source’s debt for the city jumps by half in 2020, far above the city’s own audit, so debt is shown only to 2019. Bonds sold for private borrowers are left out."
+      }
+    ],
+    "fbiAgency": "TN0190100"
+  },
+  "oklahoma-city": {
+    "name": "Oklahoma City",
+    "district": "Oklahoma City",
+    "homelessArea": 0,
+    "uncertain": {
+      "items": {
+        "jails": [2012, 2015, 2016, 2021]
+      },
+      "note": "Oklahoma County’s jail costs look incomplete in four years. The city figures include spending by public trusts such as the airport trust.",
+      "order": 10
+    },
+    "definitionChanges": {
+      "rev:sales": 2022,
+      "rev:othertax": 2022,
+      "reason": "Sales and other taxes changed in 2022.",
+      "order": 6
+    },
+    "fbiAgency": "OK0550600"
+  },
+  "washington": {
+    "name": "Washington",
+    "district": "DC Public Schools",
+    "homelessArea": 0,
+    "display": "Washington, DC",
+    "uncertain": {
+      "items": {
+        "admin": [2022],
+        "total": [2022]
+      },
+      "rev": {
+        "state": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      "note": "Washington pays for services a state normally covers, including Medicaid. In 2022 it counted years of future lease payments at once. The source’s debt is about 29% above the District’s own audits, so it is left out. The source also lists some state aid from 2015, though Washington has no state; it is not ranked.",
+      "order": 11
+    },
+    "definitionChanges": {
+      "rev:state": 2015,
+      "reason": "The source lists state aid from 2015 despite no separate state.",
+      "order": 7
+    },
+    "unranked": {
+      "items": ["total", "welfare", "health", "hospitals", "roads", "admin", "rev:total", "rev:federal", "rev:income", "rev:sales", "rev:othertax", "rev:misc"],
+      "note": "Washington is also a state, in effect. Its total and the lines a state usually pays for are shown without a rank."
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+        "reason": "Washington pays for services a state normally covers, including Medicaid. In 2022 it counted years of future lease payments at once. The source’s debt is about 29% above the District’s own audits, so it is left out. The source also lists some state aid from 2015, though Washington has no state; it is not ranked."
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2021": 226,
+          "2025": 127
+        },
+        "reason": "Police count 226 in 2021, when the FBI has five months, and 127 in 2025 against FBI 115.",
+        "sources": {
+          "2021": "https://mpdc.dc.gov/sites/default/files/dc/sites/mpdc/publication/attachments/AR_2021_FINAL_lowres.pdf",
+          "2025": "https://mpdc.dc.gov/dailycrime"
+        }
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "BUR",
+        "reason": "Local reports show steady robbery counts and rising burglary counts. Both FBI counts fall."
+      },
+      {
+        "offense": "ROB",
+        "reason": "Local reports show steady robbery counts and rising burglary counts. Both FBI counts fall."
+      }
+    ],
+    "fbiAgency": "DCMPD0000"
+  },
+  "el-paso": {
+    "name": "El Paso",
+    "district": "El Paso",
+    "homelessArea": "El Paso County",
+    "uncertain": {
+      "items": {
+        "housing": [2019],
+        "total": [2019]
+      },
+      "note": "The housing authority reported a large construction bill in 2019. The amount lacks independent confirmation. Its debt figures are too uncertain to show from 2018 through 2021.",
+      "order": 12
+    },
+    "definitionChanges": {
+      "health": 2009,
+      "reason": "Health coverage changed in 2009.",
+      "order": 8
+    },
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2020": 28
+        },
+        "reason": "The city and state both report 28 cases. The FBI reports 23.",
+        "sources": {
+          "2020": "https://www.elpasotexas.gov/assets/Documents/CoEP/Police/Annual-Reports/2021-Annual-Report.pdf#page=5"
+        }
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "HOM",
+        "reason": "The FBI reports 15 cases and the police chiefs’ survey reports 27."
+      }
+    ],
+    "fbiAgency": "TX0710200"
+  },
+  "las-vegas": {
+    "name": "Las Vegas",
+    "district": "Clark County",
+    "homelessArea": "Clark County",
+    "widerPoliceArea": true,
+    "mayorNames": ["O. Goodman", "C. Goodman"],
+    "reason": "Police cover unincorporated Clark County too. The two Goodmans are husband and wife.",
+    "uncertain": {
+      "items": {
+        "housing": [2010, 2011],
+        "total": [2020]
+      },
+      "note": "The Census estimated the city’s spending in 2020, and housing costs look incomplete in 2010 and 2011. Debt for 2023 and 2024 is left out because the housing authority’s balances look unreliable. The regional police force’s cost is shared out by county population.",
+      "order": 13
+    },
+    "definitionChanges": {
+      "housing": 2010,
+      "reason": "The figures do not establish full housing costs from 2010.",
+      "order": 9
+    },
+    "omitYears": [
+      {
+        "series": "officers",
+        "years": [2007, 2015, 2016, 2017, 2020, 2021, 2022],
+        "reason": "Officer counts rise by at least a fifth and then fall back. The figures do not establish whether they include jail officers."
+      },
+      {
+        "series": "policePayroll",
+        "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+        "reason": "The city payroll covers marshals only. The regional police force has a separate payroll."
+      }
+    ],
+    "fbiAgency": "NV0020100"
+  },
+  "boston": {
+    "name": "Boston",
+    "district": "Boston",
+    "homelessArea": 0,
+    "uncertain": {
+      "items": {
+        "jails": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      "note": "Massachusetts took over the Suffolk County jails during the 2010 budget year. From 2011 the city’s jail and inspection line covers inspections only.",
+      "order": 14
+    },
+    "definitionChanges": {
+      "jails": 2010,
+      "admin": 2022,
+      "reason": "The state took over the jails in 2010. The classification of administration changed in 2022.",
+      "order": 10
+    },
+    "replaceCounts": [
+      {
+        "offense": "MVT",
+        "values": {
+          "2014": 1614,
+          "2015": 1418,
+          "2016": 1352,
+          "2017": 1300,
+          "2018": 1217,
+          "2019": 1137,
+          "2020": 1220,
+          "2021": 1241,
+          "2022": 1315,
+          "2023": 1381,
+          "2024": 1148,
+          "2025": 1202
+        },
+        "reason": "Police year-end counts differ from FBI figures for murders. FBI car theft counts are 5% to 38% lower.",
+        "sources": {
+          "2014": "https://content.boston.gov/sites/default/files/file/2025/03/2024%20Data%20-%20Citywide%20Year%20End%2010%20Year%20Review.pdf",
+          "2025": "https://content.boston.gov/sites/default/files/file/2026/05/BPD%20FY27%20Budget%20Hearing%20Presentation.pdf"
+        }
+      },
+      {
+        "offense": "HOM",
+        "values": {
+          "2014": 52,
+          "2015": 40,
+          "2016": 49,
+          "2017": 57,
+          "2018": 56,
+          "2019": 37,
+          "2020": 56,
+          "2021": 40,
+          "2022": 40,
+          "2023": 37,
+          "2024": 24,
+          "2025": 31
+        },
+        "reason": "Police year-end counts differ from FBI figures for murders. FBI car theft counts are 5% to 38% lower.",
+        "sources": {
+          "2014": "https://content.boston.gov/sites/default/files/file/2025/03/2024%20Data%20-%20Citywide%20Year%20End%2010%20Year%20Review.pdf",
+          "2025": "https://content.boston.gov/sites/default/files/file/2026/05/BPD%20FY27%20Budget%20Hearing%20Presentation.pdf"
+        }
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "HOM",
+        "reason": "The police reports give different counts."
+      },
+      {
+        "offense": "MVT",
+        "reason": "The police reports give different counts."
+      }
+    ],
+    "fbiAgency": "MA0130100"
+  },
+  "detroit": {
+    "name": "Detroit",
+    "homelessArea": "Detroit, Hamtramck and Highland Park",
+    "district": "Detroit Public Schools Community District",
+    "allowZeroMurderMonths": true,
+    "omitMayors": ["Milton"],
+    "mergeConsecutiveTerms": true,
+    "schoolStart": 2018,
+    "povertyStart": 2019,
+    "testStart": 2019,
+    "reason": "Milton served one day. Schools returned to the new district in 2017. Poverty used the old district through 2018. FBI population in 2008 and 2009 exceeds city estimates by 20–24%. The page interpolates rates from 2010.",
+    "uncertain": {
+      "items": {
+        "total": [2006, 2017],
+        "schools": [2006],
+        "interest": [2017],
+        "sewers": [2014],
+        "parks": [2016, 2017, 2018]
+      },
+      "rev": {
+        "total": [2006],
+        "property": [2006, 2017],
+        "state": [2006]
+      },
+      "note": "The school district is missing in 2006 and its interest payments are missing in 2017, when the city also reported unusually high park spending. Debt is blank in 2006, 2016, 2017 and 2024 because figures are missing or disagree with the audits.",
+      "reason": "School spending and interest figures are missing. The sewer series has a gap in 2014. Park construction exceeds audited amounts in 2016–18."
+    },
+    "definitionChanges": {
+      "schools": 2017,
+      "interest": 2017,
+      "reason": "The school district split."
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2006, 2016, 2017, 2024],
+        "reason": "District figures are missing, water operations changed hands and the audits have gaps."
+      },
+      {
+        "series": "pay",
+        "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023],
+        "reason": "Some pay figures are prorated or estimated. Housing and power figures remain for 2017 and 2021–22. The reported power figure remains for 2023."
+      },
+      {
+        "series": "outside",
+        "years": [2005, 2006, 2007, 2008],
+        "reason": "A published study questions the 2007 estimate. Only sheltered counts are included before 2009. [https://www.nhipdata.org/local/upload/file/Has%20Unsheltered%20Homelessness%20really%20decreased.pdf#page=2]"
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "ASS",
+        "reason": "Police counts rose through May. FBI counts fell through November. The periods differ. [https://detroitmi.gov/sites/detroitmi.localhost/files/events/2026-06/260521%20DPD%20Stats.pdf#page=1]"
+      }
+    ],
+    "skipPopulationCheck": [2008, 2009],
+    "payExceptions": {
+      "housing": [2017, 2021, 2022],
+      "electric": [2017, 2021, 2022, 2023]
+    },
+    "fbiAgency": "MI8234900",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "louisville": {
+    "name": "Louisville",
+    "homelessArea": "Jefferson County",
+    "district": "Jefferson County",
+    "allowZeroMurderMonths": true,
+    "widerPoliceArea": true,
+    "reason": "Police serve 691,630 people in 2025, more than the city balance. Rates use the police population.",
+    "uncertain": {
+      "items": {
+        "total": [2013],
+        "police": [2013, 2024],
+        "interest": [2019, 2020, 2021, 2022, 2023, 2024],
+        "college": [2024]
+      },
+      "rev": {
+        "othertax": [2024]
+      },
+      "note": "The city’s 2024 accounts show $30 million for libraries and $200 million for police, where the source shows none and $106 million. Some interest may count twice, so debt is blank from 2020.",
+      "reason": "The 2013 figure is an estimate. Police spending is low and other taxes exceed the audit. The records do not establish whether interest overlaps. The 2024 library and police gaps together are below 4% of total spending."
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2020, 2021, 2022, 2023, 2024],
+        "reason": "The records do not establish whether the balances include debt reported separately by other agencies."
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2017": 100,
+          "2018": 79,
+          "2019": 90,
+          "2020": 159,
+          "2021": 175,
+          "2022": 153,
+          "2023": 132,
+          "2024": 147,
+          "2025": 113
+        },
+        "reason": "In 2025 the FBI reported 83 cases and Louisville police reported 113.",
+        "sources": {
+          "2017": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2017/FeatureServer/0",
+          "2018": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2018_/FeatureServer/0",
+          "2019": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/CRIME_DATA2019/FeatureServer/0",
+          "2020": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_2020/FeatureServer/0",
+          "2021": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2021/FeatureServer/0",
+          "2022": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2022/FeatureServer/0",
+          "2023": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2023/FeatureServer/0",
+          "2024": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crimedata2024/FeatureServer/0",
+          "2025": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2025/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "ROB",
+        "values": {
+          "2017": 1364,
+          "2018": 1117,
+          "2019": 1032,
+          "2020": 1279,
+          "2021": 1312,
+          "2022": 1129,
+          "2023": 1021,
+          "2024": 941,
+          "2025": 765
+        },
+        "reason": "In 2022 the FBI reported 924 cases and Louisville police reported 1,129.",
+        "sources": {
+          "2017": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2017/FeatureServer/0",
+          "2018": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2018_/FeatureServer/0",
+          "2019": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/CRIME_DATA2019/FeatureServer/0",
+          "2020": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_2020/FeatureServer/0",
+          "2021": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2021/FeatureServer/0",
+          "2022": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2022/FeatureServer/0",
+          "2023": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2023/FeatureServer/0",
+          "2024": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crimedata2024/FeatureServer/0",
+          "2025": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2025/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "BUR",
+        "values": {
+          "2017": 5720,
+          "2018": 4767,
+          "2019": 4451,
+          "2020": 5011,
+          "2021": 4274,
+          "2022": 4324,
+          "2023": 3457,
+          "2024": 3500,
+          "2025": 3066
+        },
+        "reason": "In 2022 the FBI reported 3,539 cases and Louisville police reported 4,324.",
+        "sources": {
+          "2017": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2017/FeatureServer/0",
+          "2018": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2018_/FeatureServer/0",
+          "2019": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/CRIME_DATA2019/FeatureServer/0",
+          "2020": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_2020/FeatureServer/0",
+          "2021": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2021/FeatureServer/0",
+          "2022": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2022/FeatureServer/0",
+          "2023": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2023/FeatureServer/0",
+          "2024": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crimedata2024/FeatureServer/0",
+          "2025": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2025/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "LAR",
+        "values": {
+          "2017": 19902,
+          "2018": 20153,
+          "2019": 19512,
+          "2020": 17261,
+          "2021": 16028,
+          "2022": 16172,
+          "2023": 15892,
+          "2024": 16539,
+          "2025": 17173
+        },
+        "reason": "In 2022 the FBI reported 12,470 cases and Louisville police reported 16,172.",
+        "sources": {
+          "2017": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2017/FeatureServer/0",
+          "2018": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2018_/FeatureServer/0",
+          "2019": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/CRIME_DATA2019/FeatureServer/0",
+          "2020": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_2020/FeatureServer/0",
+          "2021": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2021/FeatureServer/0",
+          "2022": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2022/FeatureServer/0",
+          "2023": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2023/FeatureServer/0",
+          "2024": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crimedata2024/FeatureServer/0",
+          "2025": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2025/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "MVT",
+        "values": {
+          "2017": 3995,
+          "2018": 3931,
+          "2019": 4013,
+          "2020": 4647,
+          "2021": 4336,
+          "2022": 4618,
+          "2023": 7100,
+          "2024": 5926,
+          "2025": 4748
+        },
+        "reason": "In 2022 the FBI reported 3,869 cases and Louisville police reported 4,618.",
+        "sources": {
+          "2017": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2017/FeatureServer/0",
+          "2018": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Crime_Data_2018_/FeatureServer/0",
+          "2019": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/CRIME_DATA2019/FeatureServer/0",
+          "2020": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_2020/FeatureServer/0",
+          "2021": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2021/FeatureServer/0",
+          "2022": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Metro_KY_Crime_Data_2022/FeatureServer/0",
+          "2023": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2023/FeatureServer/0",
+          "2024": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crimedata2024/FeatureServer/0",
+          "2025": "https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2025/FeatureServer/0"
+        }
+      }
+    ],
+    "keepFbi": [
+      {
+        "offense": "ASS",
+        "years": [],
+        "reason": "The FBI count is higher in eight of nine years. The difference exceeds 9% in 2017. The sources do not establish a common definition."
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "HOM",
+        "reason": "The FBI reported zero murders in September. From January through September the FBI count fell from 60 to 39 and the police count fell from 88 to 64. [https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/crime_data_2026/FeatureServer/0]"
+      }
+    ],
+    "fbiAgency": "KY0568000",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "portland": {
+    "name": "Portland",
+    "homelessArea": "Multnomah County",
+    "district": "Portland Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {},
+      "note": "Debt is blank in 2024 because the school district’s audit shows $1.8 billion where the Census shows $1.8 million.",
+      "reason": "The Census Bureau reports $1.8 million in school debt. The audit shows $1.8 billion."
+    },
+    "definitionChanges": {
+      "rev:income": 2022,
+      "reason": "New income taxes took effect."
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2024],
+        "reason": "The Census Bureau reports $1.8 million in school debt. The audit shows $1.8 billion."
+      },
+      {
+        "series": "pay",
+        "years": [2021, 2022],
+        "reason": "The payroll figures do not support a reliable pay estimate."
+      },
+      {
+        "series": "HOM",
+        "years": [2015],
+        "reason": "FBI has only three months."
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "BUR",
+        "reason": "The October count of 648 followed 304 in September and reversed the decline. No citywide figure confirms the change. [https://www.portland.gov/police/open-data/reported-crime-data]"
+      }
+    ],
+    "fbiAgency": "OR0260200",
+    "homelessBaseline": 2025,
+    "reason": "The 2025 count adds 5,090 people from service records. Earlier counts used a different method.",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "memphis": {
+    "name": "Memphis",
+    "homelessArea": "Shelby County",
+    "district": "Memphis-Shelby County",
+    "allowZeroMurderMonths": true,
+    "omitMayors": ["Lowery"],
+    "schoolStart": 2015,
+    "povertyStart": 2015,
+    "testStart": 2017,
+    "reason": "Lowery served July 31 to October 26. Six suburbs left the merged school system in 2014–15.",
+    "omitYears": [
+      {
+        "series": "jailDay",
+        "years": [2025],
+        "reason": "January 31 count is 28% above the 2024 average and comes from a different source."
+      },
+      {
+        "series": "debt",
+        "years": [2022, 2023, 2024],
+        "reason": "County debt falls from $934 million to $45 million. City debt exceeds the audited balance."
+      },
+      {
+        "series": "worker",
+        "years": [2023, 2024],
+        "reason": "The payroll figures do not support a reliable pay estimate."
+      },
+      {
+        "series": "pay",
+        "years": [2024],
+        "reason": "Most categories lack figures."
+      }
+    ],
+    "uncertain": {
+      "items": {
+        "interest": [2019, 2022, 2023, 2024]
+      },
+      "rev": {
+        "sales": [2012, 2014, 2015, 2016],
+        "property": [2016, 2017, 2024],
+        "total": [2016, 2017]
+      },
+      "note": "Schools merged in 2013 and six suburbs left in 2014, while the city’s 2024 property tax figure was 28% below its accounts. Debt is blank from 2022 after the county’s figure fell from $934 million to $45 million.",
+      "reason": "Sales tax is missing. Property tax receipts and interest payments by the city or county are low."
+    },
+    "definitionChanges": {
+      "schools": 2014,
+      "total": 2014,
+      "rev:total": 2014,
+      "rev:state": 2014,
+      "reason": "The county took over the schools."
+    },
+    "fbiAgency": "TNMPD0000",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "baltimore": {
+    "name": "Baltimore",
+    "homelessArea": 0,
+    "district": "Baltimore City",
+    "allowZeroMurderMonths": true,
+    "jailBaseline": 2021,
+    "reason": "The addition of a state facility changed coverage. Comparable jail averages start in 2021.",
+    "uncertain": {
+      "items": {
+        "fire": [2023, 2024],
+        "police": [2023, 2024]
+      },
+      "note": "The city figures include schools, and Maryland runs the jail, so the local jail and inspection line covers inspections only. Debt is left out for 2016 through 2021.",
+      "reason": "General and special fund costs exceed reported fire and police costs."
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2016, 2017, 2018, 2019, 2020, 2021],
+        "reason": "The debt balances do not match."
+      },
+      {
+        "series": "worker",
+        "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+        "reason": "The citywide figures do not support a reliable pay estimate."
+      },
+      {
+        "series": "pay",
+        "years": [2022],
+        "reason": "The payroll figures do not support a reliable pay estimate."
+      },
+      {
+        "series": "schoolStaff",
+        "years": [2017, 2025],
+        "reason": "The city payroll excludes both school categories."
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2021": 335
+        },
+        "reason": "The FBI reports cover only July through December. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2021": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/Part1_Crime/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "ROB",
+        "values": {
+          "2021": 3690,
+          "2022": 4280,
+          "2023": 4331,
+          "2024": 4284,
+          "2025": 3096
+        },
+        "reason": "The FBI reports cover half of 2021. FBI counts are 24% to 25% below local counts in 2022–25. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2021": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/Part1_Crime/FeatureServer/0",
+          "2022": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "ASS",
+        "values": {
+          "2021": 5544
+        },
+        "reason": "The FBI reports cover only July through December. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2021": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/Part1_Crime/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "BUR",
+        "values": {
+          "2021": 3457,
+          "2022": 3841,
+          "2023": 3583,
+          "2024": 3336,
+          "2025": 3352
+        },
+        "reason": "The FBI reports cover half of 2021. FBI counts are 11% below local counts in 2024–25. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2021": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/Part1_Crime/FeatureServer/0",
+          "2022": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "LAR",
+        "values": {
+          "2021": 11815
+        },
+        "reason": "The FBI reports cover only July through December. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2021": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/Part1_Crime/FeatureServer/0"
+        }
+      },
+      {
+        "offense": "MVT",
+        "values": {
+          "2021": 3188
+        },
+        "reason": "The FBI reports cover only July through December. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2021": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/Part1_Crime/FeatureServer/0"
+        }
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "RPE",
+        "reason": "Police counts for rape code 11A fell from 155 to 151. Counts for codes 11A through 11C rose from 220 to 225. The FBI count rose from 220 to 221. [https://services1.arcgis.com/UWYHeuuJISiGmgXx/arcgis/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0]"
+      }
+    ],
+    "fbiAgency": "MDBPD0000",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "milwaukee": {
+    "name": "Milwaukee",
+    "homelessArea": "Milwaukee County",
+    "district": "Milwaukee Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "hospitals": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+        "admin": [2013]
+      },
+      "note": "County hospital spending disappears in 2009 and health costs drop sharply in 2018. Debt looks unreliable in 2012 to 2016 and 2023, so those years are blank.",
+      "reason": "County hospital spending disappears in 2009. Central staff falls from $149m to $7.6m in 2013."
+    },
+    "definitionChanges": {
+      "hospitals": 2009,
+      "reason": "The source stops reporting county hospital spending."
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2012, 2013, 2014, 2015, 2016, 2023],
+        "reason": "The debt balances fluctuate sharply."
+      },
+      {
+        "series": "ASS",
+        "years": [2007, 2008, 2009, 2010],
+        "reason": "The FBI count is below the local count. No starting year before 2011 has comparable figures."
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "ROB",
+        "values": {
+          "2011": 3114,
+          "2012": 3125,
+          "2013": 3321,
+          "2014": 3585,
+          "2015": 3778,
+          "2016": 3310,
+          "2017": 2955,
+          "2018": 2321,
+          "2019": 1979,
+          "2020": 2087,
+          "2021": 2078,
+          "2022": 1807,
+          "2023": 1932,
+          "2024": 1965,
+          "2025": 1419
+        },
+        "reason": "The FBI counts are 10% to 13% below police counts in 2022–24. The local series starts where the sources agree within 9% in that year or the preceding year. The January 2, 2026 council release gives citywide counts for 2025. Its 2024 total differs by 0.2%.",
+        "sources": {
+          "2011": "https://city.milwaukee.gov/ImageLibrary/Groups/mpdAuthors/PDFs/AR-2022-11162023.pdf#page=9",
+          "2023": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125",
+          "2025": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/News/2026/District-11/11-District-11-crime-dips-in-2025.pdf#page=2"
+        }
+      },
+      {
+        "offense": "ASS",
+        "values": {
+          "2011": 3298,
+          "2012": 4535,
+          "2013": 4454,
+          "2014": 4922,
+          "2015": 5326,
+          "2016": 5353,
+          "2017": 6103,
+          "2018": 5829,
+          "2019": 5747,
+          "2020": 7235,
+          "2021": 7517,
+          "2022": 7139,
+          "2023": 6909,
+          "2024": 6690,
+          "2025": 5218
+        },
+        "reason": "Police counted 3,298 in 2011 and the FBI counted 3,255. The difference was too large for a switch in 2007–10. FBI counts were lower again in 2022–24. The January 2, 2026 council release gives citywide counts for 2025. Its 2024 total differs by 0.2%.",
+        "sources": {
+          "2011": "https://city.milwaukee.gov/ImageLibrary/Groups/mpdAuthors/PDFs/AR-2022-11162023.pdf#page=9",
+          "2023": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125",
+          "2025": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/News/2026/District-11/11-District-11-crime-dips-in-2025.pdf#page=2"
+        }
+      },
+      {
+        "offense": "LAR",
+        "values": {
+          "2011": 16045,
+          "2012": 14467,
+          "2013": 12987,
+          "2014": 12063,
+          "2015": 10852,
+          "2016": 11088,
+          "2017": 10631,
+          "2018": 8488,
+          "2019": 7989,
+          "2020": 8557,
+          "2021": 10237,
+          "2022": 8741,
+          "2023": 8078,
+          "2024": 7539,
+          "2025": 6815
+        },
+        "reason": "Police counted 21,231 in 2010 and the FBI counted 21,233. Both series fell in 2011. The FBI count was 29% higher in 2012. The January 2, 2026 council release gives citywide counts for 2025. Its 2024 total differs by 0.2%.",
+        "sources": {
+          "2011": "https://city.milwaukee.gov/ImageLibrary/Groups/mpdAuthors/PDFs/AR-2022-11162023.pdf#page=9",
+          "2023": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125",
+          "2025": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/News/2026/District-11/11-District-11-crime-dips-in-2025.pdf#page=2"
+        }
+      },
+      {
+        "offense": "MVT",
+        "values": {
+          "2011": 4547,
+          "2012": 4801,
+          "2013": 4382,
+          "2014": 6654,
+          "2015": 7420,
+          "2016": 6231,
+          "2017": 5502,
+          "2018": 4655,
+          "2019": 3495,
+          "2020": 4508,
+          "2021": 10480,
+          "2022": 8102,
+          "2023": 6276,
+          "2024": 6402,
+          "2025": 5076
+        },
+        "reason": "In 2021 the FBI counted 12,114 and police counted 10,480. The local series starts where the sources agree within 9% in that year or the preceding year. The January 2, 2026 council release gives citywide counts for 2025. Its 2024 total differs by 0.2%.",
+        "sources": {
+          "2011": "https://city.milwaukee.gov/ImageLibrary/Groups/mpdAuthors/PDFs/AR-2022-11162023.pdf#page=9",
+          "2023": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125",
+          "2025": "https://city.milwaukee.gov/ImageLibrary/Groups/ccCouncil/News/2026/District-11/11-District-11-crime-dips-in-2025.pdf#page=2"
+        }
+      }
+    ],
+    "keepFbi": [
+      {
+        "offense": "ASS",
+        "years": [2007, 2008, 2009, 2010],
+        "reason": "The initial difference between sources was too large to switch series."
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "HOM",
+        "reason": "March and April reports are incomplete. Only two months have usable counts. [https://city.milwaukee.gov/mayor/News-Releases/2026/Milwaukee-Safety-Numbers-Show-Most-Serious-Crime-Categories-Continue-Improve]"
+      },
+      {
+        "offense": "RPE",
+        "reason": "March and April reports are incomplete. Only two months have usable counts. [https://city.milwaukee.gov/mayor/News-Releases/2026/Milwaukee-Safety-Numbers-Show-Most-Serious-Crime-Categories-Continue-Improve]"
+      },
+      {
+        "offense": "ROB",
+        "reason": "March and April reports are incomplete. Only two months have usable counts. [https://city.milwaukee.gov/mayor/News-Releases/2026/Milwaukee-Safety-Numbers-Show-Most-Serious-Crime-Categories-Continue-Improve]"
+      },
+      {
+        "offense": "ASS",
+        "reason": "March and April reports are incomplete. Only two months have usable counts. [https://city.milwaukee.gov/mayor/News-Releases/2026/Milwaukee-Safety-Numbers-Show-Most-Serious-Crime-Categories-Continue-Improve]"
+      },
+      {
+        "offense": "BUR",
+        "reason": "March and April reports are incomplete. Only two months have usable counts. [https://city.milwaukee.gov/mayor/News-Releases/2026/Milwaukee-Safety-Numbers-Show-Most-Serious-Crime-Categories-Continue-Improve]"
+      },
+      {
+        "offense": "LAR",
+        "reason": "FBI counts fell through February. The city reported a 2% increase through May. [https://city.milwaukee.gov/mayor/News-Releases/2026/Milwaukee-Safety-Numbers-Show-Most-Serious-Crime-Categories-Continue-Improve]"
+      },
+      {
+        "offense": "MVT",
+        "reason": "March and April reports are incomplete. Only two months have usable counts. [https://city.milwaukee.gov/mayor/News-Releases/2026/Milwaukee-Safety-Numbers-Show-Most-Serious-Crime-Categories-Continue-Improve]"
+      }
+    ],
+    "fbiAgency": "WIMPD0000",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "albuquerque": {
+    "name": "Albuquerque",
+    "homelessArea": 0,
+    "district": "Albuquerque Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "jails": [2007],
+        "roads": [2024]
+      },
+      "note": "Bernalillo County took over the detention center in 2007, and city street spending looks low in 2024. Debt is blank in 2021 and 2024 because the figures disagree with the audits.",
+      "reason": "The county took over the detention center. City street spending in 2024 falls below the audited amount."
+    },
+    "definitionChanges": {
+      "jails": 2008,
+      "reason": "The county took over the detention center."
+    },
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2021, 2024],
+        "reason": "Borrowing exceeds the audited amount even after private bonds are excluded."
+      },
+      {
+        "series": "pay",
+        "years": [2017],
+        "reason": "Most categories lack figures except water and sewers."
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2018": 69,
+          "2019": 80,
+          "2020": 77,
+          "2021": 110,
+          "2022": 121,
+          "2023": 99,
+          "2024": 97,
+          "2025": 65
+        },
+        "reason": "The victim list confirms 65 homicide victims in 2025. The police breakdown gives 98 and the FBI gives 75.",
+        "sources": {
+          "2018": "https://www.cabq.gov/police/documents/apd-violent-crime-stats-2018-2025-1.pdf",
+          "2025": "https://www.cabq.gov/police/crime-statistics/nibrs/nibrs-2024-annual"
+        }
+      }
+    ],
+    "keepFbi": [
+      {
+        "offense": "ASS",
+        "years": [],
+        "reason": "FBI counts are 14% to 21% higher throughout. The definitions differ."
+      }
+    ],
+    "payExceptions": {
+      "water": [2017],
+      "sewerage": [2017]
+    },
+    "fbiAgency": "NM0010100",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "fresno": {
+    "name": "Fresno",
+    "homelessArea": "Fresno and Madera counties",
+    "district": "Fresno Unified",
+    "allowZeroMurderMonths": true,
+    "omitYears": [
+      {
+        "series": "outside",
+        "years": [2006],
+        "reason": "The total equals the sheltered count. The report lists zero people outside."
+      }
+    ],
+    "uncertain": {
+      "items": {
+        "health": [2017, 2018, 2021],
+        "welfare": [2017, 2018, 2021],
+        "jails": [2017, 2018, 2019, 2023, 2024],
+        "police": [2017, 2018, 2019, 2023, 2024],
+        "roads": [2024],
+        "interest": [2024]
+      },
+      "note": "The figures leave out CalViva’s payments for health care. Schools and roads account for most of the 2024 rise, and jail spending rises sharply as police spending falls in 2023.",
+      "reason": "County spending shifts between health and welfare and between jail and police. Airport and district interest differ from audits."
+    },
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2019": 45
+        },
+        "reason": "Federal and state reports end in October. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2019": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3"
+        }
+      },
+      {
+        "offense": "ROB",
+        "values": {
+          "2019": 841
+        },
+        "reason": "Federal and state reports end in October. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2019": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3"
+        }
+      },
+      {
+        "offense": "ASS",
+        "values": {
+          "2019": 1936
+        },
+        "reason": "Federal and state reports end in October. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2019": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3"
+        }
+      },
+      {
+        "offense": "BUR",
+        "values": {
+          "2019": 2745
+        },
+        "reason": "Federal and state reports end in October. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2019": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3"
+        }
+      },
+      {
+        "offense": "LAR",
+        "values": {
+          "2019": 12375
+        },
+        "reason": "Federal and state reports end in October. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2019": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3"
+        }
+      },
+      {
+        "offense": "MVT",
+        "values": {
+          "2019": 2516
+        },
+        "reason": "Federal and state reports end in October. The sources agree within 9% in the preceding year. The annual count covers the missing months.",
+        "sources": {
+          "2019": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3"
+        }
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "RPE",
+        "reason": "The September police survey shows a 16% decline, the FBI 41%. Both show a rise in murders or homicides. [https://majorcitieschiefs.com/wp-content/uploads/2026/11/MCCA-Violent-Crime-Report-2026-and-2025-Jan-to-Sept.pdf#page=2]"
+      }
+    ],
+    "fbiAgency": "CA0100500",
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+  },
+  "tucson": {
+    "name": "Tucson",
+    "fbiAgency": "AZ0100300",
+    "homelessArea": "Pima County",
+    "district": "Tucson Unified",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "total": [2024],
+        "jails": [2021],
+        "police": [2022],
+        "parks": [2022],
+        "interest": [2022]
+      },
+      "note": "Tucson’s 2024 spending falls short of its accounts even after allowing for transit and debt repayments. Debt is blank in 2018–21 because repayments repeat."
+    },
+    "definitionChanges": {
+      "hospitals": 2012
+    },
+    "homelessBaseline": 2023,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2018, 2019, 2020, 2021]
+      },
+      {
+        "series": "worker",
+        "years": [2017, 2018, 2022, 2024]
+      },
+      {
+        "series": "policePay",
+        "years": [2020, 2021, 2022, 2023, 2024, 2025]
+      },
+      {
+        "series": "HOM",
+        "years": [2025]
+      },
+      {
+        "series": "ROB",
+        "years": [2025]
+      },
+      {
+        "series": "ASS",
+        "years": [2025]
+      },
+      {
+        "series": "BUR",
+        "years": [2025]
+      },
+      {
+        "series": "LAR",
+        "years": [2025]
+      },
+      {
+        "series": "MVT",
+        "years": [2025]
+      },
+      {
+        "series": "RPE",
+        "years": [2025]
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "HOM",
+        "reason": "The 2025 reports are incomplete."
+      },
+      {
+        "offense": "ROB",
+        "reason": "The 2025 reports are incomplete."
+      },
+      {
+        "offense": "ASS",
+        "reason": "The 2025 reports are incomplete."
+      },
+      {
+        "offense": "BUR",
+        "reason": "The 2025 reports are incomplete."
+      },
+      {
+        "offense": "LAR",
+        "reason": "The 2025 reports are incomplete."
+      },
+      {
+        "offense": "MVT",
+        "reason": "The 2025 reports are incomplete."
+      },
+      {
+        "offense": "RPE",
+        "reason": "The 2025 reports are incomplete."
+      }
+    ],
+    "expectedSchoolCost2024": 13666,
+    "jailBaseline": 2023,
+    "reason": "The 2025 survey gives 54 preliminary homicides, not a final murder count. Pima County calendar averages start in 2023.",
+    "fillGaps": [
+      {
+        "years": [2006, 2007, 2008, 2009, 2010],
+        "offenses": ["LAR"],
+        "by": "Arizona Department of Public Safety",
+        "title": "Crime in Arizona"
+      },
+      {
+        "years": [2011],
+        "offenses": ["LAR"],
+        "by": "City of Tucson",
+        "title": "Poverty report"
+      },
+      {
+        "years": [2012],
+        "offenses": ["LAR"],
+        "by": "Arizona Department of Public Safety",
+        "title": "Crime in Arizona"
+      },
+      {
+        "years": [2021, 2022, 2023],
+        "offenses": ["HOM"],
+        "by": "Arizona Department of Public Safety",
+        "title": "Violent crimes"
+      },
+      {
+        "years": [2021, 2022, 2023],
+        "offenses": ["ROB", "ASS", "BUR", "LAR", "MVT"],
+        "by": "Arizona Department of Public Safety",
+        "title": "Crime overview"
+      }
+    ]
+  },
+  "sacramento": {
+    "name": "Sacramento",
+    "fbiAgency": "CA0340400",
+    "homelessArea": "Sacramento County",
+    "district": "Sacramento City Unified",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "total": [2006],
+        "housing": [2006, 2008],
+        "sewers": [2006, 2024],
+        "interest": [2018, 2024]
+      },
+      "rev": {
+        "total": [2006],
+        "federal": [2006, 2008],
+        "charges": [2006, 2024]
+      },
+      "note": "Housing and sewer agencies are missing in 2006. After the sewer districts merged in 2024, their reported spending fell sharply and the city’s debt figure exceeded its accounts."
+    },
+    "definitionChanges": {
+      "housing": 2007,
+      "sewers": 2007,
+      "rev:federal": 2007,
+      "rev:charges": 2007
+    },
+    "schoolStart": 2019,
+    "expectedSchoolCost2024": 22771,
+    "homelessBaseline": 2019,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2006, 2008, 2011, 2012, 2015, 2016, 2024]
+      },
+      {
+        "series": "worker",
+        "years": [2017, 2018]
+      },
+      {
+        "series": "outside",
+        "years": [2010, 2012, 2014, 2016, 2018, 2020, 2023, 2025]
+      }
+    ],
+    "reason": "Calendar averages begin in 2011. The 2019 comparison uses the same calendar years.",
+    "fillGaps": [
+      {
+        "years": [2021],
+        "offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"],
+        "by": "California Department of Justice",
+        "title": "Crimes and clearances"
+      }
+    ]
+  },
+  "atlanta": {
+    "name": "Atlanta",
+    "fbiAgency": "GAAPD0000",
+    "homelessArea": 0,
+    "district": "Atlanta Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "total": [2009],
+        "hospitals": [2009],
+        "sewers": [2023, 2024],
+        "interest": [2024],
+        "police": [2024],
+        "fire": [2024]
+      },
+      "rev": {
+        "charges": [2009]
+      },
+      "note": "The hospital authority is missing in 2009. In 2024 the city reported $440 million in interest to the Census Bureau, compared with $324 million in all its accounts."
+    },
+    "schoolStart": 2019,
+    "expectedSchoolCost2024": 26117,
+    "countStart": 2014,
+    "skipPopulationCheck": [2006, 2007, 2008, 2009],
+    "jailBaseline": 2016,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2009, 2024]
+      },
+      {
+        "series": "jailDay",
+        "years": [2024]
+      },
+      {
+        "series": "worker",
+        "years": [2017, 2018, 2020, 2023, 2024]
+      },
+      {
+        "series": "policePay",
+        "years": [2025]
+      },
+      {
+        "series": "RPE",
+        "years": [2019, 2020]
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "RPE",
+        "reason": "Through September the FBI count fell from 103 to 102. The police chiefs’ survey shows an increase from 74 to 88. [https://majorcitieschiefs.com/wp-content/uploads/2026/11/MCCA-Violent-Crime-Report-2026-and-2025-Jan-to-Sept.pdf#page=2]"
+      }
+    ],
+    "reason": "The county series starts in 2016. The 2023 claim covers July 2022 to June 2023. The August 2024 count cannot be matched to the yearly coverage.",
+    "fillGaps": [
+      {
+        "years": [2019, 2020],
+        "offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"],
+        "by": "City of Atlanta",
+        "title": "Police services, annual counts"
+      }
+    ]
+  },
+  "kansas-city": {
+    "name": "Kansas City",
+    "fbiAgency": "MOKPD0000",
+    "homelessArea": "Jackson County, Missouri, and Wyandotte County, Kansas",
+    "district": "Kansas City Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "total": [2012],
+        "admin": [2012],
+        "sewers": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      "rev": {
+        "total": [2012],
+        "misc": [2012]
+      },
+      "note": "Two sets of Census figures disagree on 2012 spending and receipts. Trash costs disappear from the sewer and trash line in 2016."
+    },
+    "definitionChanges": {
+      "admin": 2022,
+      "total": 2022,
+      "sewers": 2016
+    },
+    "schoolStart": 2009,
+    "expectedSchoolCost2024": 19265,
+    "countStart": 2017,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2024]
+      },
+      {
+        "series": "officers",
+        "years": [2020]
+      },
+      {
+        "series": "outcomes",
+        "years": [2015, 2016]
+      },
+      {
+        "series": "returns",
+        "years": [2015, 2016]
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "RPE",
+        "reason": "Through September the police count for rape code 11A rose from 316 to 317. The count for codes 11A through 11C fell from 323 to 319. [https://data.kcmo.org/Crime/KCPD-Crime-Data-2026/f7wj-ckmw]"
+      }
+    ],
+    "reason": "Calendar averages begin in 2008. The earlier housing results have unusually large totals for people leaving."
+  },
+  "mesa": {
+    "name": "Mesa",
+    "fbiAgency": "AZ0071700",
+    "homelessArea": "Maricopa County",
+    "district": "Mesa Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "interest": [2010],
+        "police": [2022],
+        "jails": [2022]
+      },
+      "note": "Maricopa County reports much less for police and more for jails in 2022. The same debt repayments appear three years in a row from 2019."
+    },
+    "shareBoth": "phoenix",
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2010, 2019, 2020, 2021]
+      }
+    ],
+    "expectedSchoolCost2024": 12066
+  },
+  "raleigh": {
+    "name": "Raleigh",
+    "fbiAgency": "NC0920100",
+    "homelessArea": "Wake County",
+    "district": "Wake County",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "federal": [2014]
+      },
+      "note": "Wake County’s federal welfare receipts fell from $52 million to under $1 million in 2014 and recovered the next year."
+    },
+    "homelessBaseline": 2025,
+    "omitYears": [
+      {
+        "series": "officers",
+        "years": [2019]
+      },
+      {
+        "series": "policePay",
+        "years": [2023]
+      },
+      {
+        "series": "RPE",
+        "years": [2017, 2018]
+      }
+    ],
+    "expectedSchoolCost2024": 12279,
+    "fillGaps": [
+      {
+        "years": [2014, 2015, 2016, 2017, 2018],
+        "offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"],
+        "by": "North Carolina State Bureau of Investigation",
+        "title": "Annual crime summary"
+      }
+    ]
+  },
+  "colorado-springs": {
+    "name": "Colorado Springs",
+    "fbiAgency": "CO0210100",
+    "homelessArea": "El Paso County, Colorado",
+    "district": "Colorado Springs District 11",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "total": [2013, 2014],
+        "hospitals": [2013, 2014],
+        "sewers": [2010],
+        "housing": [2015],
+        "interest": [2023]
+      },
+      "rev": {
+        "total": [2013, 2014],
+        "charges": [2013, 2014],
+        "federal": [2015]
+      },
+      "note": "El Paso County, Colorado, stopped listing jail costs separately in 2017. Memorial Hospital’s costs and receipts stayed in the figures through 2014 after its 2012 transfer.",
+      "reason": "El Paso County, Colorado, has no separate jail costs from 2017."
+    },
+    "definitionChanges": {
+      "hospitals": 2015,
+      "total": 2015,
+      "rev:charges": 2015,
+      "rev:total": 2015
+    },
+    "homelessBaseline": 2023,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2021, 2023]
+      },
+      {
+        "series": "worker",
+        "years": [2017]
+      },
+      {
+        "series": "jails",
+        "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "RPE",
+        "reason": "Through November the police count for rape code 11A fell. The count for codes 11A through 11C rose from 524 to 533. [https://policedata.coloradosprings.gov/Crimes/Crime-Level-Data/bc88-hemr]"
+      },
+      {
+        "offense": "LAR",
+        "reason": "Through November the police theft count rose from 7,032 to 8,649. The FBI count fell from 9,877 to 9,309. [https://policedata.coloradosprings.gov/Crimes/Crime-Level-Data/bc88-hemr]"
+      }
+    ],
+    "expectedSchoolCost2024": 17160,
+    "keepFbi": [
+      {
+        "offense": "LAR",
+        "years": [],
+        "reason": "Police thefts run lower in 2025 and move in the opposite direction in 2026."
+      }
+    ]
+  },
+  "miami": {
+    "name": "Miami",
+    "fbiAgency": "FL0130600",
+    "homelessArea": "Miami-Dade County",
+    "district": "Miami-Dade County",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "admin": [2022, 2023, 2024],
+        "jails": [2023, 2024]
+      },
+      "note": "City financial administration was $420 million against $202 million for all general government in the city’s accounts. County jail costs were $349 million against $505 million in its general fund.",
+      "reason": "The two differences together are about 5% of the 2024 total, which stays ranked."
+    },
+    "definitionChanges": {
+      "admin": 2022
+    },
+    "groupsStart": 2022,
+    "annualCountsThrough": 2020,
+    "jailBaseline": 2015,
+    "testStart": 2009,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2022, 2023, 2024]
+      },
+      {
+        "series": "worker",
+        "years": [2017, 2019, 2020, 2022]
+      },
+      {
+        "series": "RPE",
+        "years": [2021, 2022]
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "HOM",
+        "values": {
+          "2020": 61,
+          "2021": 47,
+          "2022": 51,
+          "2023": 32,
+          "2024": 27,
+          "2025": 27
+        },
+        "sources": {
+          "2020": "https://www.miami-police.org/_files/ugd/bda2a3_bbf82d8c7be24319bf4fd10ee23912bf.pdf#page=28"
+        },
+        "reason": "The 2020 sums agree within 3%. The annual police table covers 2021 and the change in reporting in 2022.",
+        "title": "2025 annual report, crime statistics",
+        "publisher": "Miami Police Department"
+      },
+      {
+        "offense": "ROB",
+        "values": {
+          "2020": 610,
+          "2021": 555,
+          "2022": 606,
+          "2023": 549,
+          "2024": 445,
+          "2025": 388
+        },
+        "sources": {
+          "2020": "https://www.miami-police.org/_files/ugd/bda2a3_bbf82d8c7be24319bf4fd10ee23912bf.pdf#page=28"
+        },
+        "reason": "The 2020 sums agree within 3%. The annual police table covers 2021 and the change in reporting in 2022."
+      },
+      {
+        "offense": "ASS",
+        "values": {
+          "2020": 1880,
+          "2021": 1894,
+          "2022": 1845,
+          "2023": 1770,
+          "2024": 1712,
+          "2025": 1349
+        },
+        "sources": {
+          "2020": "https://www.miami-police.org/_files/ugd/bda2a3_bbf82d8c7be24319bf4fd10ee23912bf.pdf#page=28"
+        },
+        "reason": "The 2020 sums agree within 3%. The annual police table covers 2021 and the change in reporting in 2022."
+      },
+      {
+        "offense": "BUR",
+        "values": {
+          "2020": 1453,
+          "2021": 1399,
+          "2022": 1495,
+          "2023": 1342,
+          "2024": 1404,
+          "2025": 1046
+        },
+        "sources": {
+          "2020": "https://www.miami-police.org/_files/ugd/bda2a3_bbf82d8c7be24319bf4fd10ee23912bf.pdf#page=28"
+        },
+        "reason": "The 2020 sums agree within 3%. The annual police table covers 2021 and the change in reporting in 2022."
+      },
+      {
+        "offense": "LAR",
+        "values": {
+          "2020": 10017,
+          "2021": 10240,
+          "2022": 11251,
+          "2023": 11453,
+          "2024": 11370,
+          "2025": 9280
+        },
+        "sources": {
+          "2020": "https://www.miami-police.org/_files/ugd/bda2a3_bbf82d8c7be24319bf4fd10ee23912bf.pdf#page=28"
+        },
+        "reason": "The 2020 sums agree within 3%. The annual police table covers 2021 and the change in reporting in 2022."
+      },
+      {
+        "offense": "MVT",
+        "values": {
+          "2020": 1662,
+          "2021": 1754,
+          "2022": 2018,
+          "2023": 2406,
+          "2024": 2110,
+          "2025": 1222
+        },
+        "sources": {
+          "2020": "https://www.miami-police.org/_files/ugd/bda2a3_bbf82d8c7be24319bf4fd10ee23912bf.pdf#page=28"
+        },
+        "reason": "The 2020 sums agree within 3%. The annual police table covers 2021 and the change in reporting in 2022."
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "ASS",
+        "reason": "The April 2026 count lacks confirmation of full reporting."
+      }
+    ],
+    "reason": "Federal totals were reported in June and December through 2016 and December alone through 2020. Jail years end in September from 2015.",
+    "expectedSchoolCost2024": 13931
+  },
+  "omaha": {
+    "name": "Omaha",
+    "fbiAgency": "NB0280200",
+    "homelessArea": "Douglas and Sarpy counties, Nebraska, and Pottawattamie County, Iowa",
+    "district": "Omaha Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {},
+      "note": "Debt is blank in 2024 because the city and Census Bureau figures differ."
+    },
+    "schoolStart": 2019,
+    "expectedSchoolCost2024": 17744,
+    "jailBaseline": 2011,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2024]
+      },
+      {
+        "series": "RPE",
+        "years": [2021, 2023]
+      },
+      {
+        "series": "outside",
+        "years": [2017]
+      },
+      {
+        "series": "officers",
+        "years": [2024]
+      }
+    ],
+    "reason": "The county series starts in 2011. The two sources disagree in 2010. The 2024 officer and civilian counts repeat 2023.",
+    "fillGaps": [
+      {
+        "years": [2023],
+        "offenses": ["HOM"],
+        "by": "Omaha Police Department",
+        "title": "Nonfatal shootings and homicides"
+      }
+    ]
+  },
+  "virginia-beach": {
+    "name": "Virginia Beach",
+    "fbiAgency": "VA1280000",
+    "homelessArea": 0,
+    "district": "Virginia Beach City Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "interest": [2007, 2017, 2024]
+      },
+      "rev": {
+        "federal": [2024]
+      },
+      "note": "The 2024 federal aid figure falls short of the city’s accounts even before adding school grants. The city’s interest payments also look low."
+    },
+    "expectedSchoolCost2024": 15699,
+    "includeShootings": true,
+    "omitComparison": [
+      {
+        "offense": "LAR"
+      }
+    ],
+    "jailBaseline": 2020,
+    "omitYears": [
+      {
+        "series": "policePay",
+        "years": [2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2023, 2024, 2025]
+      }
+    ],
+    "reason": "The 2020 claim differs from the state average by 11%. The state series begins in 2020."
+  },
+  "long-beach": {
+    "name": "Long Beach",
+    "fbiAgency": "CA0194100",
+    "homelessArea": 0,
+    "district": "Long Beach Unified",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "roads": [2014],
+        "total": [2014],
+        "parks": [2022, 2023, 2024]
+      },
+      "note": "The 2014 road figure includes more harbor construction than the city’s accounts show. From 2022 parks appear to include waterfront and oil costs."
+    },
+    "definitionChanges": {
+      "parks": 2022
+    },
+    "schoolStart": 2019,
+    "expectedSchoolCost2024": 21011,
+    "shareJail": "los-angeles",
+    "fillGaps": [
+      {
+        "years": [2021],
+        "offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"],
+        "by": "California Department of Justice",
+        "title": "Crimes and clearances"
+      }
+    ],
+    "omitYears": [
+      {
+        "series": "RPE",
+        "years": [2021]
+      },
+      {
+        "series": "debt",
+        "years": [2024]
+      },
+      {
+        "series": "worker",
+        "years": [2014, 2015, 2016, 2017, 2025]
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "LAR",
+        "values": {
+          "2020": 7373,
+          "2021": 7153,
+          "2022": 5877,
+          "2023": 7260,
+          "2024": 7977,
+          "2025": 6201
+        },
+        "sources": {
+          "2020": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv"
+        },
+        "title": "Crimes and clearances",
+        "publisher": "California Department of Justice"
+      },
+      {
+        "offense": "MVT",
+        "values": {
+          "2020": 2780,
+          "2021": 3404,
+          "2022": 2579,
+          "2023": 3766,
+          "2024": 4346,
+          "2025": 3245
+        },
+        "sources": {
+          "2020": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv"
+        },
+        "title": "Crimes and clearances",
+        "publisher": "California Department of Justice"
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "RPE"
+      }
+    ],
+    "homelessBaseline": 2019,
+    "reason": "State and federal theft and car theft counts match exactly in 2020. The state series continues through 2025."
+  },
+  "oakland": {
+    "name": "Oakland",
+    "fbiAgency": "CA0010900",
+    "homelessArea": "Alameda County",
+    "district": "Oakland Unified",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "roads": [2006, 2008],
+        "police": [2021],
+        "jails": [2024],
+        "interest": [2023],
+        "housing": [2023, 2024],
+        "total": [2023, 2024]
+      },
+      "rev": {
+        "federal": [2023, 2024],
+        "total": [2023, 2024]
+      },
+      "note": "Federal figures show housing authority spending falling from $1,095 million in 2022 to $336 million in 2023. The authority reported over $1.1 billion in 2023, including work outside Oakland."
+    },
+    "definitionChanges": {
+      "housing": 2012,
+      "rev:federal": 2012,
+      "rev:sales": 2022,
+      "rev:othertax": 2022
+    },
+    "schoolStart": 2019,
+    "expectedSchoolCost2024": 25671,
+    "omitMayors": ["Fortunato Bas"],
+    "fillGaps": [
+      {
+        "years": [2021],
+        "offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"],
+        "by": "California Department of Justice",
+        "title": "Crimes and clearances"
+      }
+    ],
+    "omitYears": [
+      {
+        "series": "RPE",
+        "years": [2021]
+      },
+      {
+        "series": "debt",
+        "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      {
+        "series": "worker",
+        "years": [2023]
+      },
+      {
+        "series": "policePay",
+        "years": [2023]
+      }
+    ],
+    "replaceCounts": [
+      {
+        "offense": "ASS",
+        "values": {
+          "2022": 3329,
+          "2023": 5943,
+          "2024": 5039,
+          "2025": 4432
+        },
+        "sources": {
+          "2022": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv"
+        },
+        "title": "Crimes and clearances",
+        "publisher": "California Department of Justice"
+      },
+      {
+        "offense": "MVT",
+        "values": {
+          "2022": 7697,
+          "2023": 11905,
+          "2024": 9914,
+          "2025": 6431
+        },
+        "sources": {
+          "2022": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv"
+        },
+        "title": "Crimes and clearances",
+        "publisher": "California Department of Justice"
+      }
+    ],
+    "omitComparison": [
+      {
+        "offense": "HOM"
+      },
+      {
+        "offense": "RPE"
+      },
+      {
+        "offense": "ROB"
+      },
+      {
+        "offense": "ASS"
+      },
+      {
+        "offense": "BUR"
+      },
+      {
+        "offense": "LAR"
+      },
+      {
+        "offense": "MVT"
+      }
+    ],
+    "homelessBaseline": 2024,
+    "jailBaseline": 2020,
+    "groupsStart": 2017,
+    "reason": "The first full year after Glenn Dyer closed is 2020. The county changed street survey teams in 2024."
+  },
+  "minneapolis": {
+    "name": "Minneapolis",
+    "fbiAgency": "MN0271100",
+    "homelessArea": "Hennepin County",
+    "district": "Minneapolis Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "jails": [2024]
+      },
+      "rev": {
+        "property": [2021]
+      },
+      "note": "City inspections disappear from the 2024 figures. School bonds alone exceed reported school debt by over $500 million that year."
+    },
+    "expectedSchoolCost2024": 24469,
+    "annualCountsThrough": 2012,
+    "includeShootings": true,
+    "jailBaseline": 2019,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2024]
+      },
+      {
+        "series": "pay",
+        "years": [2013, 2014, 2015, 2016, 2017, 2018, 2021, 2022, 2023, 2024, 2025]
+      }
+    ],
+    "reason": "The state combines facilities from 2019 to 2023. The earlier claims do not establish the same coverage.",
+    "shootingLabel": "Nonfatal shooting victims",
+    "estimatedStaff": true
+  },
+  "bakersfield": {
+    "name": "Bakersfield",
+    "fbiAgency": "CA0150200",
+    "homelessArea": "Kern County",
+    "district": "14 districts including Kern High",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "jails": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019],
+        "roads": [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019],
+        "hospitals": [2017],
+        "fire": [2019, 2020, 2021, 2022, 2023, 2024],
+        "total": [2017]
+      },
+      "rev": {
+        "charges": [2017]
+      },
+      "note": "Construction appears under inspections through 2019 and roads from 2020. Most of Kern County’s fire spending disappears in 2019."
+    },
+    "definitionChanges": {
+      "jails": 2020,
+      "roads": 2020,
+      "fire": 2019
+    },
+    "schoolStart": 2019,
+    "poolDistricts": true,
+    "expectedSchoolCost2024": 18682,
+    "fillGaps": [
+      {
+        "years": [2021],
+        "offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"],
+        "by": "California Department of Justice",
+        "title": "Crimes and clearances"
+      }
+    ],
+    "omitYears": [
+      {
+        "series": "RPE",
+        "years": [2021]
+      },
+      {
+        "series": "debt",
+        "years": [2024]
+      },
+      {
+        "series": "worker",
+        "years": [2023]
+      }
+    ],
+    "homelessBaseline": 2023,
+    "jailBaseline": 2011,
+    "reason": "Kern County reports consistent homeless counts from 2023. The 2010 jail survey and claim differ by 14%."
+  },
+  "tulsa": {
+    "name": "Tulsa",
+    "fbiAgency": "OK0720500",
+    "homelessArea": "Tulsa County",
+    "district": "Tulsa Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "college": [2015, 2016]
+      },
+      "note": "The county’s reported library costs were nearly twice its payments in 2015 and 2016. The figures leave out Tulsa Tech."
+    },
+    "expectedSchoolCost2024": 12703,
+    "omitComparison": [
+      {
+        "offense": "HOM"
+      },
+      {
+        "offense": "RPE"
+      },
+      {
+        "offense": "ROB"
+      },
+      {
+        "offense": "ASS"
+      },
+      {
+        "offense": "BUR"
+      },
+      {
+        "offense": "LAR"
+      },
+      {
+        "offense": "MVT"
+      }
+    ],
+    "homelessBaseline": 2023,
+    "reason": "The sheriff took over in July 2005. Survey teams stopped using paper in 2023."
+  },
+  "tampa": {
+    "name": "Tampa",
+    "fbiAgency": "FL0290200",
+    "homelessArea": "Hillsborough County",
+    "district": "Hillsborough County Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "total": [2006, 2018, 2019, 2020, 2021, 2023],
+        "housing": [2006],
+        "roads": [2006],
+        "interest": [2006],
+        "admin": [2018, 2019, 2020, 2021, 2022, 2023, 2024],
+        "jails": [2023, 2024],
+        "police": [2023, 2024]
+      },
+      "rev": {
+        "total": [2006],
+        "charges": [2006],
+        "federal": [2006],
+        "property": [2018, 2023]
+      },
+      "note": "County jail costs shifted to police in 2023, and city administration exceeds the accounts. The housing authority’s estimated $613 million accounts for $1,485 of the $1,690 per resident in 2024.",
+      "reason": "City administration exceeds the accounts in 2018–24. County police and jail spending changed classification in 2023. The housing estimate is close to earlier returns."
+    },
+    "definitionChanges": {
+      "housing": 2007,
+      "rev:federal": 2007,
+      "admin": 2018,
+      "jails": 2023,
+      "police": 2023
+    },
+    "expectedSchoolCost2024": 11431,
+    "annualCountsThrough": 2020,
+    "testStart": 2011,
+    "homelessBaseline": 2013,
+    "jailBaseline": 2020,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2006, 2024]
+      },
+      {
+        "series": "RPE",
+        "years": [2025]
+      },
+      {
+        "series": "ROB",
+        "years": [2025]
+      },
+      {
+        "series": "ASS",
+        "years": [2025]
+      },
+      {
+        "series": "BUR",
+        "years": [2025]
+      },
+      {
+        "series": "LAR",
+        "years": [2025]
+      },
+      {
+        "series": "MVT",
+        "years": [2025]
+      }
+    ],
+    "reason": "The comparison omits January and May because of gaps in the 2025 reports and March because of gaps in 2026. The police survey confirms 17 homicides.",
+    "comparisonMonths": [2, 4, 6, 7, 8, 9]
+  },
+  "aurora": {
+    "name": "Aurora",
+    "fbiAgency": "CO0010100",
+    "homelessArea": "Denver and six surrounding counties",
+    "district": "Aurora Public Schools",
+    "allowZeroMurderMonths": true,
+    "uncertain": {
+      "items": {
+        "admin": [2023]
+      },
+      "rev": {
+        "property": [2021, 2022]
+      },
+      "note": "The Aerotropolis district is missing in 2023 and reports $120 million the next year. Property tax figures exceed the city’s accounts in 2021 and 2022."
+    },
+    "definitionChanges": {
+      "admin": 2022
+    },
+    "expectedSchoolCost2024": 18657,
+    "includeShootings": true,
+    "omitMayors": ["Berzins"],
+    "shareHomeless": "denver",
+    "omitComparison": [
+      {
+        "offense": "LAR"
+      }
+    ],
+    "jailBaseline": 2015,
+    "omitYears": [
+      {
+        "series": "debt",
+        "years": [2023, 2024]
+      },
+      {
+        "series": "worker",
+        "years": [2023]
+      }
+    ],
+    "reason": "The county calendar averages start in 2015. The shared homeless count covers seven counties.",
+    "shootingLabel": "Confirmed shooting victims",
+    "display": "Aurora, Colorado"
+  }
+}

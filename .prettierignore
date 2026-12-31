@@ -1,0 +1,6 @@
+# Generated or large data
+data/**/*.json
+site/data
+package-lock.json
+# Spaces between inline elements show on the page
+site/index.html

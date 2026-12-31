@@ -1,0 +1,26 @@
+{
+  "name": "city-performance",
+  "version": "1.0.0",
+  "description": "How 50 US cities compare: spending, crime, homelessness, jails, schools, costs and nonprofit funding.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build": "python3 build.py",
+    "test": "node --test --test-concurrency=1 \"tests/*.test.mjs\"",
+    "test:data": "python3 -m unittest discover -s tests -v",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.14.0",
+    "prettier": "3.10.2"
+  }
+}

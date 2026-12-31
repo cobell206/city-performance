@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>How 50 US cities compare</title>
+    <meta name="description"
+      content="Compare spending, crime, homelessness, jail populations, schools, costs and nonprofit funding across 50 US cities. Explore New York’s budget, nonprofit payments and rearrests in detail.">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ededee">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0b">
+    <meta property="og:title" content="How 50 US cities compare">
+    <meta property="og:description"
+      content="Compare spending, crime, homelessness, jail populations, schools, costs and nonprofit funding across 50 US cities. Explore New York’s budget, nonprofit payments and rearrests in detail.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cobell206.github.io/city-performance/">
+    <meta property="og:image" content="https://cobell206.github.io/city-performance/preview.jpg">
+    <meta property="og:image:alt" content="Cities ranked by total spending and by education spending per resident">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/new-york.css">
+    <link rel="stylesheet" href="css/new-york-nonprofits.css">
+    <link rel="stylesheet" href="css/new-york-crime.css">
+    <link rel="stylesheet" href="css/new-york-homelessness.css">
+    <link rel="stylesheet" href="css/new-york-costs.css">
+    <link rel="stylesheet" href="css/new-york-release.css">
+    <link rel="stylesheet" href="css/base-tables.css">
+    <link rel="stylesheet" href="css/motion.css">
+    <link rel="stylesheet" href="css/cities.css">
+    <link rel="stylesheet" href="css/city-budget.css">
+    <link rel="stylesheet" href="css/city-homelessness.css">
+    <link rel="stylesheet" href="css/city-crime.css">
+    <link rel="stylesheet" href="css/city-costs.css">
+    <link rel="stylesheet" href="css/city-jail.css">
+    <link rel="stylesheet" href="css/city-nonprofits.css">
+    <link rel="stylesheet" href="css/city-schools.css">
+    <link rel="stylesheet" href="css/compare.css">
+    <link rel="stylesheet" href="css/sources.css">
+  </head>
+  <body>
+    <main>
+      <div class="top">
+        <select id="city" aria-label="City"></select>
+        <nav aria-label="Views">
+          <a href="#budget" id="tb">Budget</a>
+          <a href="#nonprofits" id="tn">Nonprofits</a>
+          <a href="#homelessness" id="th">Homelessness</a>
+          <a href="#schools" id="ts" hidden>Schools</a>
+          <a href="#cost-per-person" id="tc">Costs</a>
+          <a href="#crime" id="tx">Crime</a>
+          <a href="#release" id="tj">Rearrests</a>
+        </nav>
+      </div>
+      <div class="tools" data-for="budget" role="group" aria-label="Page options" hidden>
+        <label>
+          <span class="lo">Compare with</span>
+          <span class="sh">Since</span>
+          <select id="base"></select>
+        </label>
+        <label>
+          <input type="checkbox" id="real">
+          <span class="lo">Adjust for inflation</span>
+          <span class="sh">Inflation</span>
+        </label>
+        <button class="pb" id="play" aria-label="Play" title="Play every year"></button>
+      </div>
+      <div class="tools" data-for="np" role="group" aria-label="Page options" hidden>
+        <label>
+          <input type="checkbox" id="nreal">
+          <span class="lo">Adjust for inflation</span>
+          <span class="sh">Inflation</span>
+        </label>
+      </div>
+      <div class="tools" id="ctools" role="group" aria-label="Page options" hidden></div>
+
+      <p id="loading" role="status">Loading figures…</p>
+      <noscript><p>This page needs JavaScript to draw its charts.</p></noscript>
+      <div id="budget" class="grid" hidden>
+        <div class="card big s3">
+          <h1 id="h" data-src="ny.budget.total"></h1>
+          <b id="hv"></b>
+        </div>
+        <div class="stack s3">
+          <div class="card">
+            <b id="b1"></b>
+            <span id="b1l"></span>
+          </div>
+          <div class="card">
+            <b id="b2"></b>
+            <span>after inflation</span>
+          </div>
+        </div>
+        <div class="card s6">
+          <div class="hd2">
+            <h2 data-src="ny.budget.total">By fiscal year</h2>
+          </div>
+          <div id="years" class="yrs mk" role="group" aria-label="Fiscal year"></div>
+        </div>
+        <div class="card s12" id="srcsec">
+          <div class="hd2">
+            <h2 data-src="ny.budget.flow">Revenue</h2>
+          </div>
+          <div id="srcs"></div>
+        </div>
+        <div class="card s12">
+          <div class="hd2">
+            <h2 id="fh" data-src="ny.budget.flow">Revenue to spending</h2>
+            <div class="key" id="key"></div>
+            <div class="seg" role="group" aria-label="Group spending">
+              <button id="vA" aria-pressed="true">By agency</button>
+              <button id="vK" aria-pressed="false">By type</button>
+            </div>
+          </div>
+          <svg id="flow" role="group" aria-label="Sankey diagram of the city budget"></svg>
+        </div>
+        <div class="card s4 tint" id="detail" aria-live="polite">
+          <h2 id="dh" data-src="ny.budget.agency"></h2>
+          <div class="fig" id="dn"></div>
+          <p class="aux" id="ds"></p>
+          <div id="trend" class="mk"></div>
+        </div>
+        <div class="card s4 tint" id="rows"></div>
+        <div class="card s4 w">
+          <div class="hd2">
+            <h2 data-src="ny.budget.changes">Biggest changes</h2>
+          </div>
+          <div id="movers"></div>
+        </div>
+        <div class="card s12 foot">
+          <details>
+            <summary>All figures</summary>
+            <div class="scroll">
+              <table id="tab"></table>
+            </div>
+          </details>
+          <details>
+            <summary>Notes and sources</summary>
+            <ul class="notes">
+              <li>Budgets as adopted around July 1. Final spending is usually higher. Payments between city agencies are excluded.</li>
+              <li>Fiscal 2027 includes a $400 million citywide adjustment for prior-year bills. The city’s data file leaves it out, and the <a href="https://comptroller.nyc.gov/reports/comments-on-new-york-citys-fiscal-year-2027-adopted-budget/">Comptroller’s report</a> lists it. It’s in Reserves &amp; other citywide.</li>
+              <li>Pensions and most health insurance are paid centrally, not by agency. Schools and CUNY pay their own health insurance.</li>
+              <li>Debt service depends on prepayments, so a jump isn’t all new borrowing.</li>
+              <li>Public defender contracts are grouped with courts and prosecutors in every year.</li>
+              <li>Inflation is New York metro consumer prices, and adjusted amounts are in fiscal 2027 dollars. Fiscal 2027 uses July to November 2026, so real growth to 2027 may be about 1 point lower than shown. October 2025 was never published and is estimated from the months around it.</li>
+              <li>Sources: NYC Open Data <a href="https://data.cityofnewyork.us/d/mwzb-yiwb">Expense Budget</a> and <a href="https://data.cityofnewyork.us/d/ugzk-a6x4">Revenue Budget</a>, US Bureau of Labor Statistics. Service areas are this page’s grouping.</li>
+              <li>Vertical lines mark when a mayor took office, not cause: the budget, the courts, the state and the federal government decide much of what is shown here.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div id="np" class="grid" hidden>
+        <div class="card big s5 lead">
+          <div>
+            <h1 id="nh" data-src="ny.nonprofits.total">Paid to nonprofits</h1>
+            <b id="nv">–</b>
+            <p id="nl">Loading…</p>
+            <p class="ld">
+              <span><strong id="n1">–</strong> <span id="n1l"></span></span>
+              <span><strong id="n2">–</strong> after inflation</span>
+            </p>
+          </div>
+          <div class="ly">
+            <div id="nyears" class="yrs ten mk" role="group" aria-label="Fiscal year"></div>
+          </div>
+        </div>
+        <div class="card s7">
+          <div class="hd2" style="min-height:44px">
+            <h2 data-src="ny.nonprofits.purpose">By purpose</h2>
+            <div class="key" id="nkey"></div>
+            <button class="btn" id="nclear" hidden>Clear filter</button>
+          </div>
+          <div id="npur" role="group" aria-label="Filter by purpose"></div>
+        </div>
+        <div class="card s7 npl">
+          <div class="hd2">
+            <h2 data-src="ny.nonprofits.orgs">Organizations</h2>
+            <span class="aux" id="nc" role="status"></span>
+          </div>
+          <div class="find">
+            <input type="search" id="npq" aria-label="Search organizations, leaders or contractors"
+              placeholder="Search name, leader or contractor" autocomplete="off">
+            <label>Sort <select id="nps">
+                <option value="c">City money</option>
+                <option value="t">Top salary</option>
+                <option value="u">Tax-funded share</option>
+                <option value="g">Biggest increase</option>
+                <option value="l">Biggest decrease</option>
+                <option value="x">Total spending</option>
+                <option value="s">Staff</option>
+                <option value="n">Name</option>
+              </select>
+            </label>
+          </div>
+          <p class="aux" id="nup"><b>Red</b> salaries are above private-company pay</p>
+          <div id="list"></div>
+          <div class="pgr" id="more"></div>
+        </div>
+        <div class="s5 npo">
+          <div class="card" id="org" tabindex="0" aria-label="Selected organization"></div>
+        </div>
+        <div class="card s12">
+          <div class="hd2">
+            <h2 data-src="ny.nonprofits.salary">Top salary by size of organization</h2>
+            <div class="key">
+              <span><i class="dot" style="background:var(--hea)"></i>Above a private tech CEO</span>
+              <span><i class="dot" style="background:var(--edu)"></i>At or below</span>
+            </div>
+          </div>
+          <svg id="dots" role="img" aria-label="Scatter chart of top salary against yearly spending. The table above has the same figures."></svg>
+        </div>
+        <div class="card s12 foot">
+          <details>
+            <summary>Notes and sources</summary>
+            <ul class="notes">
+              <li>City money is contract payments of $10,000 or more, by fiscal year ending June 30. Payments passed on to subcontractors stay with the group the city paid. Groups must have received at least $100,000 in one year since 2017.</li>
+              <li>Purposes follow the city’s expense codes and paying agency, so a few payments sit under a neighboring purpose. Homeless services in 2026 includes $669 million to the hotel association’s foundation for emergency hotels.</li>
+              <li>Salaries, spending, staff and contractors come from each group’s latest tax return, usually a year or more older than the payments.</li>
+              <li>Top salary is the highest total pay on the return, including benefits, one-time payouts and pay from affiliated organizations. People the return says had already left aren’t counted, though someone who changed jobs is. Where an affiliate pays most of it, the leader usually runs several related groups, so the same salary appears on each one’s return.</li>
+              <li>The private-company line fits a curve through 2025 median salary and bonus for private technology CEOs, $431,250 at $10 million to $99.9 million in revenue and $780,000 at $100 million to $999.9 million, from a <a href="https://chiefexecutive.net/ceo-pay-by-industry-whos-earning-the-most-and-how-it-matters/">survey of 1,551 US companies</a>. Technology pays more than most fields: the same survey’s medians for education, government and nonprofit CEOs are $283,000 and $462,000. The fainter parts of the line are outside the surveyed sizes and less certain.</li>
+              <li>The comparison uses salary and bonus only on both sides. Where a return doesn’t separate them, it uses total taxable pay. Nonprofits are placed by yearly spending. The chart leaves out groups where an affiliate pays some or all of the salary, or where the return is too small for the salary or the city’s payments, because there is nothing fair to compare. Of 605 groups on the chart, 73 are above the line.</li>
+              <li>The salary chart and ranking cover groups that get at least 10% of their spending from the city, so not NYU or most large hospitals. The chart also needs $1 million each in spending and city money, and a salary of $50,000. Dot size is city money. Searching still finds every group.</li>
+              <li>Tax-funded is the share of income from government at any level: grants, plus fees the return labels as public money such as Medicaid, or city payments if larger. City payments are spread evenly over each fiscal year to match the return’s months. Fees that mix public and private money aren’t counted, so the true share can be higher. A dash means no return, or payments that don’t line up with it.</li>
+              <li>Where the money goes is each group’s own spending. Executives are officers, directors and key employees. Some groups file ordinary payroll on the officer line. For those, all staff are shown together. Outside services are fees for work such as security, legal and management. Contractors can add up to more than Outside services. Groups may record a contract under Buildings or Everything else, and returns list contractors by calendar year.</li>
+              <li>Returns list officers and the highest-paid staff only. Some charter networks pay their executives through a separate nonprofit, so the top salary shown can be a teacher’s or principal’s.</li>
+              <li>Payees were matched to IRS records by computer, then reviewed. About $2.8 billion in fiscal 2026 rests on judgment, and a few matches could be wrong. Day cares that couldn’t be confirmed as nonprofits aren’t counted. Some growth is one group taking over another’s programs.</li>
+              <li>Adjusted amounts are in fiscal 2026 dollars, using New York metro consumer prices.</li>
+              <li>Sources: <a href="https://www.checkbooknyc.com">Checkbook NYC</a>, <a href="https://www.irs.gov/charities-non-profits/tax-exempt-organization-search">IRS</a> Form 990. Purposes are this page’s grouping.</li>
+              <li>Vertical lines mark when a mayor took office, not cause: the budget, the courts, the state and the federal government decide much of what is shown here.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div id="hm" class="grid" hidden>
+        <div class="card big s12 trio">
+          <div>
+            <h1 id="hmh" data-src="ny.homelessness.total"></h1>
+            <b id="hmv"></b>
+            <p id="hml"></p>
+          </div>
+          <div>
+            <strong id="hma"></strong>
+            <p id="hmal"></p>
+          </div>
+          <div>
+            <strong id="hms"></strong>
+            <p id="hmsl"></p>
+          </div>
+        </div>
+        <div class="card s6">
+          <div class="hd2">
+            <h2 data-src="ny.homelessness.population">Shelter population</h2>
+            <div class="key" id="hk"></div>
+          </div>
+          <svg id="hc" role="img"></svg>
+        </div>
+        <div class="card s6">
+          <div class="hd2">
+            <h2 data-src="ny.homelessness.flow">Entering shelter and moving to housing</h2>
+            <span class="aux">Families and single adults, by fiscal year</span>
+            <div class="key" style="flex-basis:100%">
+              <span><i style="background:var(--soc);width:12px"></i>Entering shelter</span>
+              <span><i style="background:var(--low);width:12px"></i>Moving to permanent housing</span>
+            </div>
+          </div>
+          <svg id="hf" role="img"></svg>
+        </div>
+        <div class="card s7">
+          <div class="hd2">
+            <h2 data-src="ny.homelessness.address">Last address before shelter</h2>
+            <div class="key" id="hak"></div>
+          </div>
+          <svg id="hd" role="img"></svg>
+        </div>
+        <div class="card s5">
+          <div class="hd2">
+            <h2 data-src="ny.homelessness.asylum">Asylum seekers by country</h2>
+            <span class="aux">June 2025</span>
+          </div>
+          <div class="pie cn">
+            <svg viewBox="0 0 120 120" role="img"
+              aria-label="Pie chart. Venezuela 33%, Ecuador 17%, Colombia 10%, Guinea 7%, Other or unknown 33%">
+              <circle cx="60" cy="60" r="42" fill="none" style="stroke:var(--edu)" stroke-width="30"
+                stroke-dasharray="85.88 263.89" stroke-dashoffset="0.00"
+                transform="rotate(-90 60 60)"/>
+              <circle cx="60" cy="60" r="42" fill="none" style="stroke:var(--saf)" stroke-width="30"
+                stroke-dasharray="43.66 263.89" stroke-dashoffset="-87.08"
+                transform="rotate(-90 60 60)"/>
+              <circle cx="60" cy="60" r="42" fill="none" style="stroke:var(--env)" stroke-width="30"
+                stroke-dasharray="25.19 263.89" stroke-dashoffset="-131.95"
+                transform="rotate(-90 60 60)"/>
+              <circle cx="60" cy="60" r="42" fill="none" style="stroke:var(--ben)" stroke-width="30"
+                stroke-dasharray="17.27 263.89" stroke-dashoffset="-158.34"
+                transform="rotate(-90 60 60)"/>
+              <circle cx="60" cy="60" r="42" fill="none" style="stroke:var(--gov)" stroke-width="30"
+                stroke-dasharray="85.88 263.89" stroke-dashoffset="-176.81"
+                transform="rotate(-90 60 60)"/>
+            </svg>
+            <div>
+              <p>
+                <i style="background:var(--edu)"></i>
+                <span>Venezuela</span>
+                <b>33%</b>
+              </p>
+              <p>
+                <i style="background:var(--saf)"></i>
+                <span>Ecuador</span>
+                <b>17%</b>
+              </p>
+              <p>
+                <i style="background:var(--env)"></i>
+                <span>Colombia</span>
+                <b>10%</b>
+              </p>
+              <p>
+                <i style="background:var(--ben)"></i>
+                <span>Guinea</span>
+                <b>7%</b>
+              </p>
+              <p>
+                <i style="background:var(--gov)"></i>
+                <span>Other or unknown</span>
+                <b>33%</b>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="s12 sect">
+          <h2 data-src="ny.homelessness.cost">Cost of shelter</h2>
+          <div class="yy">
+            <label>
+              <span class="aux">From</span>
+              <select id="ua" aria-label="From year"></select>
+            </label>
+            <label>
+              <span class="aux">to</span>
+              <select id="ub" aria-label="To year"></select>
+            </label>
+          </div>
+          <div class="key">
+            <span><i style="height:0;background:none;border-top:2px dashed var(--mute);border-radius:0;vertical-align:middle"></i>If it had matched inflation</span>
+            <span><i style="background:var(--hea);width:12px"></i>Rose faster</span>
+            <span><i style="background:var(--low);width:12px"></i>Rose slower</span>
+          </div>
+        </div>
+        <div class="card s6">
+          <div class="hd2">
+            <h2 data-src="ny.homelessness.growth">Growth in shelter spending</h2>
+            <span class="aux">Estimate</span>
+          </div>
+          <div id="wf" class="wa"></div>
+        </div>
+        <div id="hcards" class="s6"></div>
+        <div class="card s12 foot">
+          <details>
+            <summary>Shelter by last borough</summary>
+            <h3 class="h3" style="margin-top:4px" data-src="ny.homelessness.borough">
+              <span id="hbd"></span>
+              <span class="aux">Since 2017</span>
+            </h3>
+            <div id="hb"></div>
+          </details>
+          <details>
+            <summary>Spending growth by group</summary>
+            <table id="wg"></table>
+          </details>
+          <details>
+            <summary>Notes and sources</summary>
+            <ul class="notes">
+              <li>The headline and the share of asylum seekers count people in Homeless Services shelters, as a monthly average. The Shelter population chart adds emergency centers for asylum seekers, which opened in fall 2022 but were first counted in August 2023. Their figures end in October 2026, when 433 people were left. The asylum share compares one day’s count at the end of July with that month’s average. Other shelters, such as those for domestic violence survivors, aren’t included.</li>
+              <li>Entering shelter and moving to permanent housing cover Homeless Services shelters only. Each family counts as one. Many people leave without permanent housing, so the gap between the lines isn’t how much shelter grew.</li>
+              <li>“No confirmed city address” means the city couldn’t verify a New York City address. The data can’t show how many came from outside the city. A city address doesn’t always mean a longtime resident, since some new arrivals gave one. Address data isn’t published for July 2022 to May 2025.</li>
+              <li>Countries are self-reported by the 36,684 asylum seekers in city care on June 30, 2025, including centers outside Homeless Services. It’s the latest breakdown the city published. “Other or unknown” includes people with no country recorded.</li>
+              <li>The street count is one night a year, usually in January. The 2026 count was on a warm night in March, so compare it with care.</li>
+              <li>Growth in shelter spending is an estimate: the average number in shelter times the price. It comes to about 74 to 84% of Homeless Services’ total in most years, but only 53 to 67% in fiscal 2021 to 2023. The total also covers street outreach and administration. It was $4.5 billion in fiscal 2026.</li>
+              <li>“More people” is priced at the average of the two years’ prices, so the three causes add up exactly.</li>
+              <li>Prices are the city’s average daily rate for privately run shelters times 365, or the monthly voucher times 12. Many people stay less than a year. A price within 3 points of inflation isn’t colored.</li>
+              <li>Rent vouchers are CityFHEPS, the city’s own program. Households are counted at year end, and the price is what the city pays after the tenant’s share.</li>
+              <li>Shelter sources: NYC Open Data <a href="https://data.cityofnewyork.us/d/k46n-sa2m">daily report</a> and its <a href="https://data.cityofnewyork.us/d/dwrg-kzni">earlier years</a>, <a href="https://data.cityofnewyork.us/d/ur7y-ziyb">last address</a> and <a href="https://data.cityofnewyork.us/d/jiwc-ncpi">emergency centers</a>, <a href="https://www.nyc.gov/assets/dhs/downloads/pdf/hope/hope-2026-results.pdf">street count</a>, City Council asylum reports for <a href="https://council.nyc.gov/budget/wp-content/uploads/sites/54/2026/08/Asylum-Seekers-TC-Report-July-2026.pdf">July 2026</a> and <a href="https://council.nyc.gov/budget/wp-content/uploads/sites/54/2025/07/Asylum-Seekers-Report-June-2025-PDF-1.pdf">June 2025</a>.</li>
+              <li>Price and housing source: <a href="https://data.cityofnewyork.us/d/rbed-zzin">Mayor’s Management Report</a>. Inflation is US Bureau of Labor Statistics, New York metro.</li>
+              <li>Vertical lines mark when a mayor took office, not cause: the budget, the courts, the state and the federal government decide much of what is shown here.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div id="cp" class="grid" hidden>
+        <div class="card big s6">
+          <h1 id="uh" data-src="ny.costs.total"></h1>
+          <div>
+            <b id="uv"></b>
+            <p id="ul"></p>
+          </div>
+        </div>
+        <div class="stack s6 duo">
+          <div class="card">
+            <b id="u1"></b>
+            <span id="u1l"></span>
+          </div>
+          <div class="card">
+            <b id="u2"></b>
+            <span>after inflation</span>
+          </div>
+        </div>
+        <div class="s12 sect">
+          <h2 data-src="ny.costs.services">Price by service</h2>
+          <div class="yy">
+            <label>
+              <span class="aux">From</span>
+              <select id="uc" aria-label="From year"></select>
+            </label>
+            <label>
+              <span class="aux">to</span>
+              <select id="ud" aria-label="To year"></select>
+            </label>
+          </div>
+          <div class="key">
+            <span><i style="height:0;background:none;border-top:2px dashed var(--mute);border-radius:0;vertical-align:middle"></i>If it had matched inflation</span>
+            <span><i style="background:var(--hea);width:12px"></i>Rose faster</span>
+            <span><i style="background:var(--low);width:12px"></i>Rose slower</span>
+          </div>
+        </div>
+        <div id="cards" class="s12"></div>
+        <div class="card s12 foot">
+          <details>
+            <summary>All figures</summary>
+            <div class="scroll">
+              <table id="utab"></table>
+            </div>
+          </details>
+          <details>
+            <summary>Notes and sources</summary>
+            <ul class="notes">
+              <li>All prices are for a full year, except the ferry, which is per ride. The city reports youth detention by the day and cash assistance by the month, so those are multiplied by 365 or 12. Many people stay less than a year.</li>
+              <li>Change is red when a price rose faster than New York metro inflation and green when it rose slower or fell. Within 3 points it isn’t colored.</li>
+              <li>Years are shown under a service when its prices don’t cover the whole period chosen.</li>
+              <li>Served is the change in the number of people, or rides on the ferry. It’s students enrolled in October, children in June for Pre-K and 3-K, average enrollment for vouchers, households in June, or people on an average day in jail and detention. District student counts start in fiscal 2020, after the prices do.</li>
+              <li>Price moves the other way when costs are fixed. Jail and the ferry cost more each as use fell, and youth detention cost less as it rose.</li>
+              <li>Don’t compare charter with district schools here. The district price includes special education and citywide costs. The charter price is this page’s calculation, city payments divided by students, and leaves out space, buses and services the city provides directly.</li>
+              <li>Jail price is this page’s calculation: the Correction Department’s spending divided by the average number of people in custody. Pensions, health insurance and medical care are paid elsewhere. Counting them, the <a href="https://comptroller.nyc.gov/reports/nyc-department-of-correction/">Comptroller</a> put the full cost at $556,539 for fiscal 2021, about twice this measure that year.</li>
+              <li>State and federal money covers part of cash assistance.</li>
+              <li>Sources: <a href="https://data.cityofnewyork.us/d/rbed-zzin">Mayor’s Management Report</a>, <a href="https://data.cityofnewyork.us/d/4qmi-txnk">agency resources</a>, <a href="https://www.checkbooknyc.com">Checkbook NYC</a>, US Bureau of Labor Statistics.</li>
+              <li>Vertical lines mark when a mayor took office, not cause: the budget, the courts, the state and the federal government decide much of what is shown here.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div id="xm" class="grid" hidden>
+        <div class="card big s5 lead">
+          <div>
+            <h1 id="xh" data-src="ny.crime.total"></h1>
+            <b id="xv"></b>
+            <p>murder, rape, robbery, felony assault, burglary, grand larceny and car theft</p>
+            <p class="ld">
+              <span><strong id="x1"></strong> <span>since 2019</span></span>
+              <span><strong id="x2"></strong> <span>since 2006</span></span>
+            </p>
+          </div>
+          <div class="ly">
+            <div class="mw">
+              <div class="my" aria-hidden="true">
+                <i style="grid-column:1/9">Bloomberg</i>
+                <i style="grid-column:9/17">de Blasio</i>
+                <i style="grid-column:17/21">Adams</i>
+                <i class="hi" style="grid-column:21/22"><span>Mamdani</span></i>
+              </div>
+              <div id="xy" class="yrs" role="group" aria-label="Year"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card s7">
+          <div class="hd2">
+            <h2 data-src="ny.crime.bycrime">By crime</h2>
+            <span class="aux">January to September</span>
+          </div>
+          <div id="xr"></div>
+        </div>
+        <div class="card s6">
+          <div class="hd2">
+            <h2 data-src="ny.crime.arrests">Arrests per 100 reports</h2>
+          </div>
+          <svg id="xa" role="img"></svg>
+        </div>
+        <div class="card s6">
+          <div class="hd2">
+            <h2 data-src="ny.crime.calls">Calls to police</h2>
+            <span class="aux">January to September, from 2018</span>
+          </div>
+          <div id="xc"></div>
+        </div>
+        <div class="card s12 foot">
+          <details>
+            <summary>Notes and sources</summary>
+            <ul class="notes">
+              <li>Crimes are counted when reported, whether or not anyone is arrested. Crimes nobody reports aren’t here.</li>
+              <li>Every chart covers January to September of each year, because the city’s detailed 2026 data stops there. All of 2025 had 121,756 major crimes, 26% more than 2019.</li>
+              <li>Recent numbers usually rise later. An <a href="https://www.vitalcitynyc.org/real-crime-numbers-nyc-nypd/">analysis by Vital City</a> found the first published monthly totals were later revised up by 2.7% on average. So changes under 3% are shown in grey.</li>
+              <li>In the small charts, the line is grey up to 2019. After that it’s red if 2026 is at least 3% higher than 2019 and green if at least 3% lower.</li>
+              <li>New York widened its legal definition of rape in September 2024, moving in offenses that had been counted as other sex crimes. Rape counts from 2024 on aren’t comparable with earlier ones, so that row’s trend is grey.</li>
+              <li>All sexual assault adds rape, sodomy, sexual abuse, sexual misconduct and a few rarer offenses such as incest, so moving an offense between them doesn’t change it. It isn’t added to the total, which already counts rape. It leaves out child endangerment, obscenity, stalking and a few reports with no type given. Many sexual assaults are never reported.</li>
+              <li>Shootings are incidents where someone was hit. They overlap with murder, assault and robbery, and aren’t added to the total.</li>
+              <li>Vertical lines mark when each mayor took office: Bill de Blasio in January 2014, Eric Adams in January 2022 and Zohran Mamdani in January 2026. Michael Bloomberg served from 2002. They show timing, not cause. The pandemic also began in 2020, for example.</li>
+              <li>Arrests per 100 reports divides one year’s arrests by the same year’s reports. An arrest can be for an earlier crime, and one crime can lead to several arrests. The 2026 rates may slip a little as more reports are added.</li>
+              <li>Petty theft arrests start in 2014. In October 2013 they nearly tripled in one month while reports held steady, probably because police began recording them differently. Murder is left out because its arrests include attempted murder.</li>
+              <li>Calls are entries in the police dispatch system, from 911 callers and from officers. Some incidents get several, and some turn out not to be crimes. The city’s records start in 2018.</li>
+              <li>Sources: New York City Police Department on NYC Open Data, <a href="https://data.cityofnewyork.us/d/qgea-i56i">crime reports</a> and <a href="https://data.cityofnewyork.us/d/5uac-w243">2026 reports</a>, <a href="https://data.cityofnewyork.us/d/5ucz-vwe8">shootings</a>, <a href="https://data.cityofnewyork.us/d/8h9b-rp9u">arrests</a> and <a href="https://data.cityofnewyork.us/d/uip8-fykc">2026 arrests</a>, <a href="https://data.cityofnewyork.us/d/d6zx-ckhd">calls</a> and <a href="https://data.cityofnewyork.us/d/n2zq-pubd">2026 calls</a>.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+
+      <div id="ct" class="grid" hidden></div>
+
+      <div id="rr" class="grid" hidden>
+        <div class="s12 sect">
+          <h2 id="clh" aria-live="polite" data-src="ny.rearrests.court"></h2>
+          <div class="yy">
+            <label>New charge <select id="jc">
+                <option value="-1">All</option>
+                <option value="0">Misdemeanor or less</option>
+                <option value="1">Other felony</option>
+                <option value="2">Violent felony</option>
+              </select>
+            </label>
+            <label>Rearrested for <select id="jo">
+                <option value="0">Anything</option>
+                <option value="1">A felony</option>
+                <option value="2">A violent felony</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <section class="card" id="cl">
+          <div class="hd2">
+            <span class="cl-key"></span>
+            <div class="pbs">
+              <button class="pb cl-play" aria-label="Pause"></button>
+              <button class="pb cl-again" aria-label="Replay" title="Replay">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 9a7.4 7.4 0 1 1 .5 5M4 4v5h5"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <figure>
+            <canvas role="img"></canvas>
+            <div class="cs cl-in">
+              <span>Arraigned</span>
+              <b></b>
+            </div>
+            <div class="cs cl-held">
+              <span>Held</span>
+              <b></b>
+            </div>
+            <div class="cs cl-other">
+              <span>Ended or<br> no decision</span>
+              <b></b>
+            </div>
+            <div class="cs cl-released">
+              <span>Released</span>
+              <b></b>
+            </div>
+            <div class="cs cl-out">
+              <span></span>
+              <b></b>
+            </div>
+            <div class="cl-result">
+              <h3 data-src="ny.rearrests.court"></h3>
+              <strong class="cl-rate"></strong>
+            </div>
+          </figure>
+        </section>
+        <div class="card big s3">
+          <h1 id="jh" data-src="ny.rearrests.total"></h1>
+          <b id="jv"></b>
+        </div>
+        <div class="card s3 pair">
+          <h2 id="j2h" data-src="ny.rearrests.noopen"></h2>
+          <b id="j2"></b>
+        </div>
+        <div class="card s5" id="rq">
+          <div class="hd2">
+            <h2 id="rlh" data-src="ny.rearrests.within"></h2>
+            <div class="key">
+              <span><i style="height:3px;background:var(--soc);vertical-align:middle"></i>Open case</span>
+              <span><i style="height:3px;background:var(--edu);vertical-align:middle"></i>No open case</span>
+            </div>
+          </div>
+          <svg id="rl" role="img" aria-label=""></svg>
+          <p class="aux jyl">Released with an open case</p>
+          <div id="jy" class="yrs sev mk" role="group" aria-label="Year of arraignment"></div>
+        </div>
+        <div class="card s7" id="rp">
+          <div class="hd2">
+            <h2 id="rth" data-src="ny.rearrests.record"></h2>
+            <div class="key">
+              <span><i class="dot" style="background:var(--edu)"></i>No open case</span>
+              <span><i class="dot" style="background:var(--soc)"></i>Open case</span>
+            </div>
+          </div>
+          <div id="rt"></div>
+        </div>
+        <div class="card s3" id="rs">
+          <div class="hd2">
+            <h2 data-src="ny.rearrests.share">Share with an open case</h2>
+          </div>
+          <div id="js"></div>
+        </div>
+        <div class="card s4" id="rd">
+          <div class="hd2">
+            <h2 data-src="ny.rearrests.decision">Release decision</h2>
+            <div class="key" id="jk"></div>
+          </div>
+          <div id="jd"></div>
+        </div>
+        <div class="s12 sect">
+          <h2 id="oth" data-src="ny.rearrests.new"></h2>
+        </div>
+        <div class="card s7" id="oa">
+          <div id="ot"></div>
+        </div>
+        <div class="card s5" id="ox">
+          <div class="hd2">
+            <h2 id="olh" data-src="ny.rearrests.new"></h2>
+          </div>
+          <svg id="ol" role="img" aria-label="" data-mt="openline"></svg>
+        </div>
+        <div class="s12 sect">
+          <h2 data-src="ny.rearrests.alljudges">Judges: release rate against similar cases</h2>
+          <span class="aux">2021–25</span>
+        </div>
+        <div class="card s7" id="ja">
+          <div class="jf">
+            <input type="search" id="gq" aria-label="Search judges"
+              placeholder="Search 185 judges" autocomplete="off">
+            <select id="gb" aria-label="Borough">
+              <option value="">All boroughs</option>
+              <option>Bronx</option>
+              <option>Brooklyn</option>
+              <option>Manhattan</option>
+              <option>Queens</option>
+              <option>Staten Island</option>
+            </select>
+            <select id="gs" aria-label="Sort">
+              <option value="a">Most above expected</option>
+              <option value="b">Most below expected</option>
+              <option value="n">Name</option>
+              <option value="c">Most cases</option>
+            </select>
+          </div>
+          <div class="key" style="margin-bottom:12px">
+            <span><i style="background:var(--hea);width:12px"></i>Above expected</span>
+            <span><i style="background:var(--low);width:12px"></i>Below expected</span>
+            <span><i style="background:var(--mute);opacity:.35;width:12px"></i>No clear gap</span>
+          </div>
+          <div id="jt"></div>
+          <div class="jpg">
+            <span id="gn" aria-live="polite"></span>
+            <button class="pb" id="gp" aria-label="Previous judges">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 4.5 6.5 10l5.5 5.5"/>
+              </svg>
+            </button>
+            <button class="pb" id="gm" aria-label="Next judges">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 4.5l5.5 5.5L8 15.5"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="stack s5 two" id="jb">
+          <div class="card" id="gd" aria-live="polite"></div>
+          <div class="card">
+            <div class="hd2" style="margin-bottom:6px">
+              <h2 data-src="ny.rearrests.effect">Estimated effect of 100 more releases</h2>
+            </div>
+            <p class="aux" style="margin-bottom:10px">Added violent felony rearrests, with likely range</p>
+            <div id="ge"></div>
+          </div>
+        </div>
+        <div class="card s12 foot">
+          <details>
+            <summary>Notes and sources</summary>
+            <ul class="notes">
+              <li>A rearrest is an accusation, not a conviction. So is an open case.</li>
+              <li>Rearrests are counted for 180 days after arraignment, or until the case ends if sooner. About two in three 2025 cases ended sooner, so the full 180-day rate would be higher.</li>
+              <li>Each case counts once. The state file has no person ID, so someone released three times counts three times, and one new arrest can count against each of those cases.</li>
+              <li>Released includes bail paid within 5 days. Held means bail not paid by then, or no bail allowed. Some people held were released later, and their rearrests aren’t counted here.</li>
+              <li>Release decision leaves out cases that ended at arraignment or have no recorded decision. The animation counts them, so its share released is lower.</li>
+              <li>In the animation, one dot is 250 cases, and dots repeat the year’s proportions. A returning dot stops at the court and isn’t counted again.</li>
+              <li>Release data before 2020 was limited, so compare 2019 with care. Rearrests also rise when police make more arrests, so a higher rate isn’t only more crime.</li>
+              <li>New arrests by crime count each arrest once, by its most serious charge, in the year it reached Criminal Court. They aren’t limited to 180 days. An open case doesn’t always mean the person had been released. Cases charged directly in the higher court are left out, including about one in five murder arrests, because the open case could be for the same crime.</li>
+              <li>Covers New York City Criminal Court, people 18 and older at the time of the alleged crime, and charges that require fingerprints.</li>
+              <li>Source: New York State Division of Criminal Justice Services, <a href="https://criminaljustice.ny.gov/pretrial-release">pretrial release data file</a>, as of August 2026. The split by open case is this page’s calculation.</li>
+              <li>Judges: 185 with at least 500 cases with a release decision, 2021 to 2025. “Expected” is this page’s estimate of the release rate for the same borough, month, charge, arrest type, open cases, past convictions, supervision and age.</li>
+              <li>A judge is called above or below expected when the gap is more than three standard errors, and the likely range shows the same margin. A gap that size is unlikely to be luck alone, but it could come from differences in shift, court part or special calendars, which the data doesn’t show.</li>
+              <li>Rearrests run higher wherever more people are released, so those rows aren’t a rating. No judge’s violent rearrest rate is clearly above or below expected, though under a stricter method one judge narrowly would be.</li>
+              <li>The judge data records only the first rearrest, so its violent rearrest rate is lower than the state file’s, 2.9% of decisions against 4.7% of releases. Killings can’t be identified in it.</li>
+              <li>The effect of 100 more releases, with 95% ranges, compares judges who release more with judges who release less on similar cases. Cases aren’t proven to be assigned at random, and the result for all cases isn’t clear in 2021 to 2023 or in 2024 and 2025 alone.</li>
+              <li>Judge data: New York State Unified Court System, <a href="https://www.nycourts.gov/division-technology-court-research/pretrial-release-data">pretrial release extracts</a>, as posted in December 2026.</li>
+              <li>Vertical lines mark when a mayor took office, not cause: the budget, the courts, the state and the federal government decide much of what is shown here.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </main>
+    <div id="tip" role="status"></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
