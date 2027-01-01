@@ -4,7 +4,7 @@ These JSON files supply the figures, notes and sources for the 50-city compariso
 
 ## Published files
 
-Run `python3 build.py` from the repository root to produce `site/data/cities.json`, `site/data/sources.json` and 49 files under `site/data/nonprofits/`.
+Run `python3 build.py` from the repository root to produce `site/data/cities.json`, `site/data/map.json`, `site/data/sources.json` and 49 files under `site/data/nonprofits/`.
 
 The [New York collectors](../collect/new_york/README.md) produce the other eight files in `site/data/`. They write `budget.json`, `crime.json`, `homeless.json`, `judges.json`, `open.json`, `release.json`, `units.json` and `nonprofits/new-york.json`. Their local inputs include the budget adjustment, shelter counts and payee decisions in `data/new_york/`.
 
@@ -12,7 +12,7 @@ The [city collectors](../collect/cities/README.md) use the settings in `data/col
 
 ## City settings
 
-The order of entries in `settings.json` sets the page order. Each entry gives the city `name` and an optional `display` label. A `reason` explains a choice. Each `omitYears` entry names a series and the years to withhold.
+The order of entries in `settings.json` sets the page order. Each entry gives the city `name`, its `location` as `[longitude, latitude]` for the map and an optional `display` label. A `reason` explains a choice. Each `omitYears` entry names a series and the years to withhold.
 
 | Topic                 | Fields                                                                                                                                                                                                                                                                                        |
 | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -23,6 +23,10 @@ The order of entries in `settings.json` sets the page order. Each entry gives th
 | Homelessness and jail | `homelessArea` names the area, with 0 for city limits. `homelessPopulation` overrides its population. `countStart` and `groupsStart` set first years. `homelessBaseline` and `jailBaseline` mark coverage changes. `shareHomeless`, `shareJail` and `shareBoth` reuse another city’s series.  |
 | Schools and staff     | `district` labels the system. `poolDistricts` identifies pooled spending. `schoolStart`, `testStart` and `povertyStart` set first years. `expectedSchoolCost2024` checks spending per pupil. `estimatedStaff` suppresses projected staffing. `payExceptions` retains selected jobs and years. |
 | Mayors                | `mayorTerms` replaces the full list. `firstMayor` adds a term. `omitMayors` skips names. `mergeConsecutiveTerms` combines adjacent terms. `mayorNames` replaces labels in order.                                                                                                              |
+
+## Map
+
+`map.json` holds the shapes for the model map. `outline` is the coast of the lower 48 states and `islands` any separate pieces, as rings of `[longitude, latitude]`. Both come from Natural Earth, thinned, with the land and lake borders drawn by hand. `inland` gives a `[longitude, latitude]` for a city that stands on a bay, which the build moves toward when a tower would hang over the sea. The build projects everything, pushes close cities apart and writes `site/data/map.json`. The settings in `builder/map.py` give the projection and the spacing.
 
 ## Spending and prices
 

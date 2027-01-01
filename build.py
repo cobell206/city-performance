@@ -8,6 +8,7 @@ from builder import (
     crime,
     homelessness,
     jail,
+    map,
     mayors,
     money,
     nonprofits,
@@ -45,7 +46,11 @@ def build():
     schools.build(settings, cities)
     mayors.build(settings, cities)
     notes.build(settings, cities)
-    outputs = {"cities.json": cities, "sources.json": sources.build(settings)}
+    outputs = {
+        "cities.json": cities,
+        "map.json": map.build(settings),
+        "sources.json": sources.build(settings),
+    }
     for city, records in nonprofits.build(settings).items():
         outputs[f"nonprofits/{city}.json"] = records
     return outputs
