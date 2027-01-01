@@ -2,6 +2,7 @@
 
 import importlib
 import json
+import math
 import re
 import sys
 import tempfile
@@ -11,6 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 build = importlib.import_module("build")
+places = importlib.import_module("builder.places")
+read = importlib.import_module("builder.inputs").read
 
 SITE_DATA = ROOT / "site" / "data"
 
@@ -124,6 +127,72 @@ class Cities(BuiltData):
                 with self.subTest(map=key, city=city):
                     self.assertIn(city, self.ids)
                     self.assertIn(larger, self.cities[topic], f"{larger} has no {topic} figures")
+
+
+class Map(BuiltData):
+    TOWER = places.TOWER
+
+    def setUp(self):
+        self.map = self.outputs["map.json"]
+
+    def on_land(self, x, y):
+        inside = False
+        outline = self.map["outline"]
+        for (x1, y1), (x2, y2) in zip(outline, outline[1:] + outline[:1], strict=True):
+            if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+                inside = not inside
+        return inside
+
+    def test_every_city_is_on_the_map_in_the_page_order(self):
+        self.assertEqual(list(self.map["cities"]), self.ids)
+
+    def test_every_city_has_a_plausible_location(self):
+        for city, config in read("settings").items():
+            with self.subTest(city=city):
+                longitude, latitude = config["location"]
+                self.assertTrue(-125 < longitude < -66 and 24 < latitude < 50)
+
+    def test_every_tower_stands_on_land(self):
+        # The coast is simplified around bays, so one corner of a tower may hang over the water.
+        half = self.TOWER / 2
+        for city, (x, y) in self.map["cities"].items():
+            with self.subTest(city=city):
+                corners = [(x + u * half, y + v * half) for u in (-1, 1) for v in (-1, 1)]
+                on_land = sum(self.on_land(*corner) for corner in corners)
+                self.assertGreaterEqual(on_land, 3, f"{city} has {on_land} corners on land")
+
+    def test_no_two_towers_overlap(self):
+        # Towers are squares, so a pair is clear when one axis has room for both, with a margin.
+        pairs = list(self.map["cities"].items())
+        for index, (first, at) in enumerate(pairs):
+            for second, other in pairs[index + 1 :]:
+                gap = max(abs(at[0] - other[0]), abs(at[1] - other[1]))
+                self.assertGreaterEqual(
+                    gap,
+                    places.CLEAR,
+                    f"{first} and {second} are {gap:.2f} apart on their wider axis",
+                )
+
+    def test_a_city_without_a_location_is_named(self):
+        settings = read("settings")
+        del settings["seattle"]["location"]
+        with self.assertRaisesRegex(ValueError, "seattle has no location"):
+            places.build(settings)
+
+    def test_cities_stay_near_where_they_are(self):
+        # Spreading may move a city, but only by about the width of a few towers.
+        project = places.projection()
+        for city, config in read("settings").items():
+            with self.subTest(city=city):
+                moved = math.dist(project(config["location"]), self.map["cities"][city])
+                self.assertLess(moved, 1.5)
+
+    def test_the_build_gives_the_same_map_each_time(self):
+        self.assertEqual(places.build(read("settings")), self.map)
+
+    def test_every_outline_is_a_closed_shape(self):
+        for ring in [self.map["outline"], *self.map["islands"]]:
+            self.assertGreater(len(ring), 2)
 
 
 class SeriesLengths(BuiltData):

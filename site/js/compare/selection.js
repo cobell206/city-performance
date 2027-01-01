@@ -2,6 +2,7 @@
 import { cityNames, dataset } from '../cities.js';
 import { byId } from '../lib/dom.js';
 import { escapeHtml } from '../lib/format.js';
+import { whyNoMap } from './support.js';
 
 export const allCities = dataset.order.map(([id]) => id);
 export const ALL_CITIES = 'All cities';
@@ -46,6 +47,17 @@ export let selectedCity = NEW_YORK;
 export let scope = ALL_CITIES;
 export let cityIds = allCities;
 export let positions = [];
+// 'map' or 'list' for the two rankings. The map is the first choice.
+let layout = 'map';
+
+export function chooseLayout(name) {
+  layout = name;
+}
+
+// What shows: a browser that can't draw in 3D shows the rankings.
+export function currentLayout() {
+  return layout === 'map' && whyNoMap() ? 'list' : layout;
+}
 
 export function resetPositions() {
   positions = [];
@@ -107,7 +119,11 @@ function groupOption(name) {
 }
 
 export function filterMenu() {
+  const showing = currentLayout();
+  const option = (name, label, off = '') =>
+    `<button type="button" data-layout="${name}" aria-pressed="${showing === name}"${off ? ` disabled title="${escapeHtml(off)}"` : ''}>${label}</button>`;
   return `<div hidden data-tools>
+    <div class="seg cx-lay" role="group" aria-label="Show as">${option('map', 'Map', whyNoMap())}${option('list', 'Rankings')}</div>
     <label class="cx-filter">Cities<select id="cx-filter">
         ${groupOption(ALL_CITIES)}
         <optgroup label="Region">${byRegion.map(([name]) => groupOption(name)).join('')}</optgroup>

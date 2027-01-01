@@ -2,7 +2,7 @@ import js from '@eslint/js';
 import globals from 'globals';
 
 export default [
-  { ignores: ['site/data/**', 'data/**', 'node_modules/**'] },
+  { ignores: ['site/data/**', 'data/**', 'site/vendor/**', 'node_modules/**'] },
   js.configs.recommended,
   {
     // The page: ES modules in the browser, with no build step.

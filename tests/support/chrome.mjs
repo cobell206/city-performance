@@ -47,10 +47,10 @@ export class Chrome {
   /** Problems so far: exceptions, console errors and warnings, failed requests. */
   errors = [];
 
-  static async launch({ width = 1360, height = 900, reducedMotion = true } = {}) {
+  static async launch({ width = 1360, height = 900, reducedMotion = true, webgl = false } = {}) {
     const chrome = new Chrome();
     try {
-      await chrome.#start({ width, height, reducedMotion });
+      await chrome.#start({ width, height, reducedMotion, webgl });
     } catch (error) {
       await chrome.close();
       throw error;
@@ -58,12 +58,12 @@ export class Chrome {
     return chrome;
   }
 
-  async #start({ width, height, reducedMotion }) {
+  async #start({ width, height, reducedMotion, webgl }) {
     this.#profile = await mkdtemp(join(tmpdir(), 'city-performance-chrome-'));
     const flags = [
       '--headless=new',
       '--hide-scrollbars',
-      '--disable-gpu',
+      ...(webgl ? [] : ['--disable-gpu']),
       '--no-first-run',
       '--no-default-browser-check',
       '--disable-extensions',
@@ -73,6 +73,8 @@ export class Chrome {
       `--user-data-dir=${this.#profile}`,
       '--remote-debugging-port=0',
     ];
+    // Software 3D for the tests of the map. Other tests run without it, as a browser with no 3D does.
+    if (webgl) flags.push('--enable-unsafe-swiftshader');
     // The sandbox does not start in a container, which is where CI runs.
     if (process.env.CI) flags.push('--no-sandbox');
     this.#process = spawn(findChrome(), [...flags, 'about:blank'], {
@@ -182,6 +184,8 @@ export class Chrome {
         break;
       case 'Log.entryAdded': {
         const { level, text, url } = params.entry;
+        // Software 3D drawing, which the map tests switch on, reports this speed note on Linux.
+        if (/GPU stall due to ReadPixels/.test(text)) break;
         // Console calls arrive twice, as a log entry too. Only the browser's own reports count here.
         if (
           (level === 'error' || level === 'warning') &&
@@ -259,14 +263,84 @@ export class Chrome {
         : null;
     }, selector);
     if (!point) throw new Error(`Nothing to click for "${selector}".`);
-    const mouse = { ...point, button: 'left', pointerType: 'mouse' };
-    await this.#send('Input.dispatchMouseEvent', { ...mouse, type: 'mouseMoved' });
-    await this.#send('Input.dispatchMouseEvent', { ...mouse, type: 'mousePressed', clickCount: 1 });
+    await this.clickAt(point.x, point.y);
+  }
+
+  /** Moves the mouse to a point of the window, in CSS pixels. */
+  async moveTo(x, y) {
     await this.#send('Input.dispatchMouseEvent', {
-      ...mouse,
-      type: 'mouseReleased',
+      type: 'mouseMoved',
+      x,
+      y,
+      button: 'none',
+      pointerType: 'mouse',
+    });
+  }
+
+  /** Moves the mouse to a point of the window and clicks. */
+  async clickAt(x, y, button = 'left') {
+    await this.drag([[x, y]], button);
+  }
+
+  /**
+   * Presses a mouse button at the first point, moves through the others and releases at the last.
+   * A release can be outside the page's controls, as a visitor's can.
+   */
+  async drag(points, button = 'left') {
+    const held = button === 'right' ? 2 : 1;
+    const [start] = points;
+    const at = ([x, y]) => ({ x, y, button, pointerType: 'mouse' });
+    await this.#send('Input.dispatchMouseEvent', {
+      ...at(start),
+      type: 'mouseMoved',
+      button: 'none',
+    });
+    await this.#send('Input.dispatchMouseEvent', {
+      ...at(start),
+      type: 'mousePressed',
+      buttons: held,
       clickCount: 1,
     });
+    for (const point of points.slice(1)) {
+      await this.#send('Input.dispatchMouseEvent', {
+        ...at(point),
+        type: 'mouseMoved',
+        buttons: held,
+      });
+    }
+    await this.#send('Input.dispatchMouseEvent', {
+      ...at(points.at(-1)),
+      type: 'mouseReleased',
+      buttons: 0,
+      clickCount: 1,
+    });
+  }
+
+  /** Presses and releases a key of the keyboard: an arrow key, or a character such as "+". */
+  async press(key) {
+    const codes = { ArrowLeft: 37, ArrowUp: 38, ArrowRight: 39, ArrowDown: 40 };
+    const character = key.length === 1;
+    const event = { key, windowsVirtualKeyCode: codes[key] ?? key.toUpperCase().charCodeAt(0) };
+    await this.#send('Input.dispatchKeyEvent', {
+      ...event,
+      type: character ? 'keyDown' : 'rawKeyDown',
+      text: character ? key : undefined,
+    });
+    await this.#send('Input.dispatchKeyEvent', { ...event, type: 'keyUp' });
+  }
+
+  /** A PNG of what the window shows, or of a part of it given in CSS pixels. */
+  async screenshot(clip) {
+    const { data } = await this.#send('Page.captureScreenshot', {
+      format: 'png',
+      ...(clip && { clip: { ...clip, scale: 1 } }),
+    });
+    return Buffer.from(data, 'base64');
+  }
+
+  /** Runs code in every page before its own scripts do. Call it before the first open(). */
+  async runBeforeLoad(source) {
+    await this.#send('Page.addScriptToEvaluateOnNewDocument', { source });
   }
 
   /** Chooses an option of a menu, as a visitor does, by its value. */

@@ -1,6 +1,7 @@
 {
   "new-york": {
     "name": "New York",
+    "location": [-74.0, 40.7],
     "district": "New York City",
     "homelessArea": 0,
     "mayorTerms": [
@@ -29,6 +30,7 @@
   },
   "los-angeles": {
     "name": "Los Angeles",
+    "location": [-118.3, 34.1],
     "district": "Los Angeles Unified",
     "homelessArea": "Los Angeles County, except Long Beach, Pasadena and Glendale",
     "firstMayor": ["Hahn", 2001.5],
@@ -45,6 +47,7 @@
   },
   "chicago": {
     "name": "Chicago",
+    "location": [-87.7, 41.85],
     "district": "Chicago",
     "homelessArea": 0,
     "includeShootings": true,
@@ -81,6 +84,7 @@
   },
   "houston": {
     "name": "Houston",
+    "location": [-95.4, 29.8],
     "district": "Houston",
     "homelessArea": "Harris, Fort Bend and Montgomery counties",
     "firstMayor": ["Brown", 1998.01],
@@ -107,6 +111,7 @@
   },
   "phoenix": {
     "name": "Phoenix",
+    "location": [-112.1, 33.5],
     "district": "17 districts",
     "homelessArea": "Maricopa County",
     "poolDistricts": true,
@@ -114,6 +119,7 @@
   },
   "philadelphia": {
     "name": "Philadelphia",
+    "location": [-75.15, 39.95],
     "district": "Philadelphia",
     "homelessArea": 0,
     "includeShootings": true,
@@ -127,6 +133,7 @@
   },
   "san-antonio": {
     "name": "San Antonio",
+    "location": [-98.5, 29.4],
     "district": "San Antonio",
     "homelessArea": "Bexar County",
     "keepFbi": [
@@ -140,6 +147,7 @@
   },
   "san-diego": {
     "name": "San Diego",
+    "location": [-117.1, 32.8],
     "district": "San Diego Unified",
     "homelessArea": "San Diego County",
     "firstMayor": ["Murphy", 2000.93],
@@ -169,18 +177,21 @@
   },
   "dallas": {
     "name": "Dallas",
+    "location": [-96.8, 32.8],
     "district": "Dallas",
     "homelessArea": "Dallas and Collin counties",
     "fbiAgency": "TXDPD0000"
   },
   "fort-worth": {
     "name": "Fort Worth",
+    "location": [-97.35, 32.75],
     "district": "Fort Worth",
     "homelessArea": "Tarrant County",
     "fbiAgency": "TX2201200"
   },
   "jacksonville": {
     "name": "Jacksonville",
+    "location": [-81.7, 30.3],
     "district": "Duval County",
     "homelessArea": "Duval, Clay and Nassau counties",
     "policePopulation2019": 909142,
@@ -212,6 +223,7 @@
   },
   "austin": {
     "name": "Austin",
+    "location": [-97.75, 30.3],
     "district": "Austin",
     "homelessArea": "Travis County",
     "firstMayor": ["Garcia", 2001.86],
@@ -224,6 +236,7 @@
   },
   "san-jose": {
     "name": "San Jose",
+    "location": [-121.9, 37.3],
     "district": "13 districts",
     "homelessArea": "Santa Clara County",
     "poolDistricts": true,
@@ -240,6 +253,7 @@
   },
   "charlotte": {
     "name": "Charlotte",
+    "location": [-80.8, 35.2],
     "district": "Charlotte-Mecklenburg",
     "homelessArea": "Mecklenburg County",
     "uncertain": {
@@ -253,6 +267,7 @@
   },
   "columbus": {
     "name": "Columbus",
+    "location": [-83.0, 40.0],
     "district": "Columbus City",
     "homelessArea": "Franklin County",
     "schoolStart": 2022,
@@ -274,6 +289,7 @@
   },
   "indianapolis": {
     "name": "Indianapolis",
+    "location": [-86.15, 39.8],
     "district": "9 districts",
     "homelessArea": "Marion County",
     "poolDistricts": true,
@@ -300,6 +316,7 @@
   },
   "san-francisco": {
     "name": "San Francisco",
+    "location": [-122.4, 37.8],
     "district": "San Francisco Unified",
     "homelessArea": 0,
     "schoolStart": 2019,
@@ -337,6 +354,7 @@
   },
   "seattle": {
     "name": "Seattle",
+    "location": [-122.3, 47.6],
     "district": "Seattle",
     "homelessArea": "King County",
     "localComparison": true,
@@ -346,6 +364,7 @@
   },
   "denver": {
     "name": "Denver",
+    "location": [-104.95, 39.75],
     "district": "Denver",
     "homelessArea": "Denver and six surrounding counties",
     "keepFbi": [
@@ -359,6 +378,7 @@
   },
   "nashville": {
     "name": "Nashville",
+    "location": [-86.8, 36.15],
     "district": "Metro Nashville",
     "homelessArea": "Davidson County",
     "uncertain": {
@@ -377,6 +397,7 @@
   },
   "oklahoma-city": {
     "name": "Oklahoma City",
+    "location": [-97.5, 35.5],
     "district": "Oklahoma City",
     "homelessArea": 0,
     "uncertain": {
@@ -396,6 +417,7 @@
   },
   "washington": {
     "name": "Washington",
+    "location": [-77.0, 38.9],
     "district": "DC Public Schools",
     "homelessArea": 0,
     "display": "Washington, DC",
@@ -454,6 +476,7 @@
   },
   "el-paso": {
     "name": "El Paso",
+    "location": [-106.4, 31.8],
     "district": "El Paso",
     "homelessArea": "El Paso County",
     "uncertain": {
@@ -491,6 +514,7 @@
   },
   "las-vegas": {
     "name": "Las Vegas",
+    "location": [-115.15, 36.2],
     "district": "Clark County",
     "homelessArea": "Clark County",
     "widerPoliceArea": true,
@@ -525,6 +549,7 @@
   },
   "boston": {
     "name": "Boston",
+    "location": [-71.1, 42.35],
     "district": "Boston",
     "homelessArea": 0,
     "uncertain": {
@@ -600,6 +625,7 @@
   },
   "detroit": {
     "name": "Detroit",
+    "location": [-83.1, 42.4],
     "homelessArea": "Detroit, Hamtramck and Highland Park",
     "district": "Detroit Public Schools Community District",
     "allowZeroMurderMonths": true,
@@ -663,6 +689,7 @@
   },
   "louisville": {
     "name": "Louisville",
+    "location": [-85.75, 38.2],
     "homelessArea": "Jefferson County",
     "district": "Jefferson County",
     "allowZeroMurderMonths": true,
@@ -838,6 +865,7 @@
   },
   "portland": {
     "name": "Portland",
+    "location": [-122.65, 45.5],
     "homelessArea": "Multnomah County",
     "district": "Portland Public Schools",
     "allowZeroMurderMonths": true,
@@ -880,6 +908,7 @@
   },
   "memphis": {
     "name": "Memphis",
+    "location": [-90.0, 35.1],
     "homelessArea": "Shelby County",
     "district": "Memphis-Shelby County",
     "allowZeroMurderMonths": true,
@@ -934,6 +963,7 @@
   },
   "baltimore": {
     "name": "Baltimore",
+    "location": [-76.6, 39.3],
     "homelessArea": 0,
     "district": "Baltimore City",
     "allowZeroMurderMonths": true,
@@ -1052,6 +1082,7 @@
   },
   "milwaukee": {
     "name": "Milwaukee",
+    "location": [-87.95, 43.05],
     "homelessArea": "Milwaukee County",
     "district": "Milwaukee Public Schools",
     "allowZeroMurderMonths": true,
@@ -1227,6 +1258,7 @@
   },
   "albuquerque": {
     "name": "Albuquerque",
+    "location": [-106.6, 35.1],
     "homelessArea": 0,
     "district": "Albuquerque Public Schools",
     "allowZeroMurderMonths": true,
@@ -1290,6 +1322,7 @@
   },
   "fresno": {
     "name": "Fresno",
+    "location": [-119.8, 36.75],
     "homelessArea": "Fresno and Madera counties",
     "district": "Fresno Unified",
     "allowZeroMurderMonths": true,
@@ -1385,6 +1418,7 @@
   },
   "tucson": {
     "name": "Tucson",
+    "location": [-110.9, 32.2],
     "fbiAgency": "AZ0100300",
     "homelessArea": "Pima County",
     "district": "Tucson Unified",
@@ -1513,6 +1547,7 @@
   },
   "sacramento": {
     "name": "Sacramento",
+    "location": [-121.5, 38.6],
     "fbiAgency": "CA0340400",
     "homelessArea": "Sacramento County",
     "district": "Sacramento City Unified",
@@ -1566,6 +1601,7 @@
   },
   "atlanta": {
     "name": "Atlanta",
+    "location": [-84.4, 33.75],
     "fbiAgency": "GAAPD0000",
     "homelessArea": 0,
     "district": "Atlanta Public Schools",
@@ -1629,6 +1665,7 @@
   },
   "kansas-city": {
     "name": "Kansas City",
+    "location": [-94.55, 39.1],
     "fbiAgency": "MOKPD0000",
     "homelessArea": "Jackson County, Missouri, and Wyandotte County, Kansas",
     "district": "Kansas City Public Schools",
@@ -1681,6 +1718,7 @@
   },
   "mesa": {
     "name": "Mesa",
+    "location": [-111.7, 33.4],
     "fbiAgency": "AZ0071700",
     "homelessArea": "Maricopa County",
     "district": "Mesa Public Schools",
@@ -1704,6 +1742,7 @@
   },
   "raleigh": {
     "name": "Raleigh",
+    "location": [-78.65, 35.8],
     "fbiAgency": "NC0920100",
     "homelessArea": "Wake County",
     "district": "Wake County",
@@ -1742,6 +1781,7 @@
   },
   "colorado-springs": {
     "name": "Colorado Springs",
+    "location": [-104.8, 38.85],
     "fbiAgency": "CO0210100",
     "homelessArea": "El Paso County, Colorado",
     "district": "Colorado Springs District 11",
@@ -1804,6 +1844,7 @@
   },
   "miami": {
     "name": "Miami",
+    "location": [-80.2, 25.8],
     "fbiAgency": "FL0130600",
     "homelessArea": "Miami-Dade County",
     "district": "Miami-Dade County",
@@ -1942,6 +1983,7 @@
   },
   "omaha": {
     "name": "Omaha",
+    "location": [-96.0, 41.25],
     "fbiAgency": "NB0280200",
     "homelessArea": "Douglas and Sarpy counties, Nebraska, and Pottawattamie County, Iowa",
     "district": "Omaha Public Schools",
@@ -1983,6 +2025,7 @@
   },
   "virginia-beach": {
     "name": "Virginia Beach",
+    "location": [-76.0, 36.8],
     "fbiAgency": "VA1280000",
     "homelessArea": 0,
     "district": "Virginia Beach City Public Schools",
@@ -2014,6 +2057,7 @@
   },
   "long-beach": {
     "name": "Long Beach",
+    "location": [-118.15, 33.8],
     "fbiAgency": "CA0194100",
     "homelessArea": 0,
     "district": "Long Beach Unified",
@@ -2098,6 +2142,7 @@
   },
   "oakland": {
     "name": "Oakland",
+    "location": [-122.2, 37.8],
     "fbiAgency": "CA0010900",
     "homelessArea": "Alameda County",
     "district": "Oakland Unified",
@@ -2212,6 +2257,7 @@
   },
   "minneapolis": {
     "name": "Minneapolis",
+    "location": [-93.25, 44.95],
     "fbiAgency": "MN0271100",
     "homelessArea": "Hennepin County",
     "district": "Minneapolis Public Schools",
@@ -2245,6 +2291,7 @@
   },
   "bakersfield": {
     "name": "Bakersfield",
+    "location": [-119.0, 35.35],
     "fbiAgency": "CA0150200",
     "homelessArea": "Kern County",
     "district": "14 districts including Kern High",
@@ -2298,6 +2345,7 @@
   },
   "tulsa": {
     "name": "Tulsa",
+    "location": [-95.95, 36.1],
     "fbiAgency": "OK0720500",
     "homelessArea": "Tulsa County",
     "district": "Tulsa Public Schools",
@@ -2337,6 +2385,7 @@
   },
   "tampa": {
     "name": "Tampa",
+    "location": [-82.45, 27.95],
     "fbiAgency": "FL0290200",
     "homelessArea": "Hillsborough County",
     "district": "Hillsborough County Public Schools",
@@ -2407,6 +2456,7 @@
   },
   "aurora": {
     "name": "Aurora",
+    "location": [-104.7, 39.7],
     "fbiAgency": "CO0010100",
     "homelessArea": "Denver and six surrounding counties",
     "district": "Aurora Public Schools",

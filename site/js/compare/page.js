@@ -5,6 +5,8 @@ import { chartMotion } from '../lib/ui.js';
 import { currentPage } from '../router.js';
 import {
   filterMenu,
+  currentLayout,
+  chooseLayout,
   filterCities,
   chooseCity,
   resetPositions,
@@ -12,6 +14,7 @@ import {
 } from './selection.js';
 import { restoreFocus, update } from './interactions.js';
 import { rankings, drawLines } from './rankings.js';
+import { mapCard, mountMap } from './map.js';
 import { bindRankings } from './navigation.js';
 import { tile } from './tile.js';
 import { strips, drawStrip } from './strips.js';
@@ -38,7 +41,7 @@ function resizeCharts() {
   if (
     currentPage()?.id !== 'compare' ||
     root.hidden ||
-    !root.querySelector('.cx-br') ||
+    !root.querySelector('.cx-main') ||
     !root.clientWidth
   )
     return;
@@ -50,7 +53,7 @@ function resizeCharts() {
 
 function mountCharts(root, topic, pair) {
   drawCharts = () => {
-    drawLines(root.querySelector('.cx-lines'), pair);
+    if (currentLayout() === 'list') drawLines(root.querySelector('.cx-lines'), pair);
     for (const svg of root.querySelectorAll('.cx-sp svg')) drawStrip(svg, topic);
     drawTrend(root.querySelector('.cx-tr'), trendFor(pair[0]));
     drawScatter(root.querySelector('.cx-xy'), pair);
@@ -98,7 +101,7 @@ function pageMarkup(topic, pair) {
   const [left] = pair;
   return [
     filterMenu(),
-    rankings(topic, pair),
+    currentLayout() === 'map' ? mapCard(topic, left) : rankings(topic, pair),
     `<div class="cx-stack">${tile(topic, left)}${strips(topic, pair)}</div>`,
     trendCard(left),
     scatterCard(pair),
@@ -117,22 +120,29 @@ function selectMeasure(keys, side, key) {
 function bindControls(root, keys) {
   root.querySelector('#cx-filter').onchange = (event) =>
     update(() => filterCities(event.target.value), '#cx-filter');
+  for (const button of root.querySelectorAll('[data-layout]')) {
+    const { layout: name } = button.dataset;
+    button.onclick = () => update(() => chooseLayout(name), `.cx-lay [data-layout="${name}"]`);
+  }
   restoreFocus(root);
-  for (const side of [0, 1]) {
+  const isMap = currentLayout() === 'map';
+  for (const side of isMap ? [0] : [0, 1]) {
     const selector = '#cx-' + side;
     root.querySelector(selector).onchange = (event) =>
       update(() => selectMeasure(keys, side, event.target.value), selector);
   }
-  root.querySelector('.cx-swap').onclick = () =>
-    update(() => {
-      keys.reverse();
-      swapPositions();
-    }, '.cx-swap');
+  if (!isMap)
+    root.querySelector('.cx-swap').onclick = () =>
+      update(() => {
+        keys.reverse();
+        swapPositions();
+      }, '.cx-swap');
   root.querySelector('#cx-me').onchange = (event) =>
     update(() => chooseCity(event.target.value), '#cx-me');
   for (const button of root.querySelectorAll('.cx-sp')) {
     const key = button.dataset.m;
-    button.onclick = () => update(() => selectMeasure(keys, 1, key), `.cx-sp[data-m="${key}"]`);
+    button.onclick = () =>
+      update(() => selectMeasure(keys, isMap ? 0 : 1, key), `.cx-sp[data-m="${key}"]`);
   }
 }
 
@@ -148,7 +158,8 @@ export function comparisonPage(id, definition) {
       mountCharts(root, topic, measures);
       bindControls(root, keys);
       bindTable(root);
-      bindRankings(root, topic, measures);
+      if (currentLayout() === 'map') mountMap(root, topic, measures[0]);
+      else bindRankings(root, topic, measures);
     },
   };
 }
