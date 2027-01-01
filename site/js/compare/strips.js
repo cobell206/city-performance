@@ -1,7 +1,7 @@
 // One dot strip per measure, with the selected city and the group median marked.
 import { cityNames } from '../cities.js';
 import { escapeHtml, ordinal } from '../lib/format.js';
-import { dotLanes, nearestDot } from '../lib/strips.js';
+import { stripDots, nearestDot } from '../lib/strips.js';
 import { hover } from '../lib/ui.js';
 import { selectedCity, currentLayout } from './selection.js';
 import { statistics, rank, rankText } from './statistics.js';
@@ -10,9 +10,9 @@ import { missingLabel } from './values.js';
 
 const LABEL_HEIGHT = 18;
 const MIN_HEIGHT = 46;
-const LABEL_WIDTH = 335;
+const LABEL_WIDTH = 390;
 const PADDING = 8;
-const DOT_SPACING = 13;
+const SPARSE_LIMIT = 20;
 const MEDIAN_HALF_HEIGHT = 10;
 const SELECTED_RADIUS = 7;
 
@@ -25,12 +25,12 @@ function rankingLabel(side) {
 function stripButton(measure, side) {
   const position = rank(measure, selectedCity);
   const value = measure.value(selectedCity);
-  const text = value == null ? '–' : measure.format(value);
-  const year = measure.test && value != null && measure.yearLabel(selectedCity);
+  const text = value == null ? measure.missingFor?.(selectedCity) || '–' : measure.format(value);
+  const year = measure.useCityYear && value != null && measure.yearLabel?.(selectedCity);
   const label =
     measure.name +
     ': ' +
-    (value == null ? missingLabel(measure) : text) +
+    (value == null ? missingLabel(measure, selectedCity) : text) +
     (position ? ', ' + rankText(measure, selectedCity) : '') +
     '. ' +
     rankingLabel(side);
@@ -57,7 +57,7 @@ export function strips(topic, pair) {
 
 function stripLayout(measure, width, height) {
   const { ranked, lowest, highest, median } = statistics(measure);
-  const dense = ranked.length > width / DOT_SPACING;
+  const dense = ranked.length > SPARSE_LIMIT;
   const low = measure.value(lowest);
   const high = measure.value(highest);
   const X = (value) =>
@@ -65,13 +65,13 @@ function stripLayout(measure, width, height) {
   const labels = height >= MIN_HEIGHT && width > LABEL_WIDTH && high !== low;
   const baseline = (height - (labels ? LABEL_HEIGHT : 0)) / 2;
   const selected = ranked.includes(selectedCity);
-  const offsets = dotLanes(
-    ranked.map((id) => [id, X(measure.value(id))]),
-    selected ? selectedCity : null,
-    dense ? 5 : 8,
-    Math.min(dense ? 5 : 7, baseline - 3),
+  const dots = stripDots(
+    ranked.map((id) => [id, measure.value(id)]),
+    selectedCity,
+    X,
+    width,
+    true,
   );
-  const dots = ranked.map((id) => [id, measure.value(id), X(measure.value(id)), offsets[id]]);
   return {
     dots,
     baseline,
@@ -87,7 +87,7 @@ function peerDots({ dots, baseline, dense }) {
     .filter(([id]) => id !== selectedCity)
     .map(
       ([id, , x, offset]) =>
-        `<circle data-c="${id}" cx="${x.toFixed(1)}" cy="${baseline + offset}" r="${dense ? 2.25 : 3.2}"
+        `<circle data-c="${id}" cx="${x.toFixed(1)}" cy="${baseline + offset}" r="${dense ? 2 : 3.2}"
           fill="var(--mute)" fill-opacity=".6" stroke="var(--card)" stroke-width="${dense ? 0.5 : 1}"/>`,
     )
     .join('');
@@ -148,9 +148,9 @@ export function drawStrip(svg, topic) {
   const medianBottom = Math.min(height, baseline + MEDIAN_HALF_HEIGHT);
   svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
   svg.innerHTML = `<line x1="4" x2="${width - 4}" y1="${baseline}" y2="${baseline}" stroke="var(--line)" stroke-width="2"/>
-    ${peerDots(layout)}
     <line x1="${medianX}" x2="${medianX}" y1="${medianTop}" y2="${medianBottom}"
     stroke="var(--ink)" stroke-width="2"/>
+    ${peerDots(layout)}
     ${selected}
     ${labels ? endLabels(measure, width, height) : ''}
     <rect width="${width}" height="${height}" fill="transparent"/>`;

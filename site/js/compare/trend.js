@@ -18,6 +18,9 @@ const END_LABEL_WIDTH = 60;
 const END_LABEL_HEIGHT = 17;
 const MEDIAN_SAMPLE_LIMIT = 10;
 const MIN_BREAK_CITIES = 3;
+const BREAK_SHARE = 0.08;
+// A median of many more cities than the year before is not comparable with it.
+const MANY_MORE = 1.15;
 const CITY_LINE = 3;
 const MEDIAN_LINE = 2;
 const PEER_LINE = 1.5;
@@ -44,7 +47,7 @@ function series(trend) {
   const years = Array.from({ length: lastYear - firstYear + 1 }, (_, index) => firstYear + index);
   const own = years.map((year) => trend.value(selectedCity, year));
   const cities = shared ? cityIds.filter((id) => areaId(id, shared) === id) : cityIds;
-  const minimum = Math.min(MEDIAN_SAMPLE_LIMIT, Math.ceil(cityIds.length / 2));
+  const minimum = Math.min(MEDIAN_SAMPLE_LIMIT, Math.ceil(cities.length / 2));
   const counts = [];
   const medians = years.map((year) => {
     if (year === lastYear && trend.end) {
@@ -57,8 +60,13 @@ function series(trend) {
     return values.length >= minimum ? median(values) : null;
   });
   const breaks = trend.breaks?.(selectedCity) || [];
+  const joined = (index) =>
+    trend.level && medians[index - 1] != null && counts[index] > counts[index - 1] * MANY_MORE;
   const medianBreaks = years.filter(
-    (year) => cityIds.filter((id) => trend.breaks?.(id).includes(year)).length >= MIN_BREAK_CITIES,
+    (year, index) =>
+      joined(index) ||
+      cities.filter((id) => trend.breaks?.(id).includes(year)).length >=
+        Math.max(MIN_BREAK_CITIES, cities.length * BREAK_SHARE),
   );
   return {
     years,
@@ -228,9 +236,15 @@ function endLabels({ trend, data, plot }) {
   }
   if (ownEnd < 0) {
     const message = escapeHtml(cityNames[selectedCity]) + ': ' + (trend.missing || 'no data');
+    const center = (left + width - right) / 2;
+    const limit = Math.min(width - center, center) * 2 - 8;
+    const fit =
+      message.length * END_CHARACTER_WIDTH > limit
+        ? ` textLength="${limit}" lengthAdjust="spacingAndGlyphs"`
+        : '';
     return (
       labels +
-      `<text class="e" x="${(left + width - right) / 2}" y="${top + 22}" text-anchor="middle">${message}</text>`
+      `<text class="e" x="${center}" y="${top + 22}" text-anchor="middle"${fit}>${message}</text>`
     );
   }
   const x = X(years[ownEnd]);
@@ -264,7 +278,10 @@ function nearestPeer({ trend, plot }, year, y) {
     .map((id) => [id, trend.value(id, year)])
     .filter(([, value]) => value != null);
   const distance = ([, value]) => Math.abs(plot.Y(value) - y);
-  return peers.sort((first, second) => distance(first) - distance(second))[0] || [];
+  return (
+    peers.reduce((best, peer) => (!best || distance(peer) < distance(best) ? peer : best), null) ||
+    []
+  );
 }
 
 function hoverDetails({ trend, data, plot }, index, [peer, value]) {
@@ -274,7 +291,9 @@ function hoverDetails({ trend, data, plot }, index, [peer, value]) {
   const note = own != null && trend.note?.(selectedCity, year);
   let label = String(year);
   if (note) label += '<br>' + escapeHtml(note);
-  if (data.breaks.includes(year)) label += '<br>Counted a new way from this year';
+  if (data.breaks.includes(year))
+    label +=
+      '<br>' + escapeHtml(trend.breakReason?.(selectedCity) || 'Counted a new way from this year');
   const rows = [];
   const dots = [];
   const x = plot.X(year);

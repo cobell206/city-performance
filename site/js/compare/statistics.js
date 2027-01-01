@@ -49,5 +49,6 @@ export function rankText(measure, id) {
 }
 
 export function tiedCities(measure, id) {
+  if (!isRanked(measure, id)) return [];
   return (measure.tied?.(id) || []).filter((other) => isRanked(measure, other));
 }

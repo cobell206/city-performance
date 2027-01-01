@@ -1,7 +1,7 @@
 // Government funding for nonprofits, with searchable tax returns and pay comparisons.
 import { byId } from '../lib/dom.js';
 import { chartMotion, pager } from '../lib/ui.js';
-import { currentPage, views } from '../router.js';
+import { emptyTopic, currentPage, views } from '../router.js';
 import { cache, load, matchesPurpose, paymentYear } from './nonprofits/records.js';
 import { foot, summary, purposeCard, purposes } from './nonprofits/overview.js';
 import { list, listCard, matchingRecords, PAGE_SIZE } from './nonprofits/list.js';
@@ -44,13 +44,14 @@ function html({ id }) {
   if (!download?.records)
     return `<div class="card big s12">${heading}
  <b>–</b><p id="cn-l">${download?.progress || 'Loading…'}</p></div>`;
+  if (!download.records.length) return emptyTopic(id, 'nonprofits');
   setup(id);
   return `${summary(state.records)}
  ${purposeCard(state.records, state.purpose)}
  ${listCard(state)}
  <div class="s5 npo"><div class="card" id="cn-org" tabindex="0" aria-label="Selected organization">
  ${details(state)}</div></div>
- ${scatterCard()}
+ ${scatterCard(state.records)}
  ${foot(id, state.records, state.hasPayments)}`;
 }
 
@@ -178,7 +179,7 @@ function ready({ id }) {
   wireList();
   wirePurposes();
   const svg = byId('cn-dots');
-  wireScatter(svg, state.records, selectOrganization);
+  if (svg) wireScatter(svg, state.records, selectOrganization);
   wireDetails();
   drawScatter(svg, state);
 }

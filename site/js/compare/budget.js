@@ -1,5 +1,5 @@
 // Spending, debt and property tax per resident.
-import { dataset, cityNames, lastIndex } from '../cities.js';
+import { dataset, cityNames, lastIndex, stateSchools } from '../cities.js';
 import { formatChange, formatDollars } from '../lib/format.js';
 
 const newYork = dataset.money['new-york'];
@@ -19,6 +19,9 @@ function itemsFor(key) {
 
 function amount(id, key, index) {
   const money = dataset.money[id];
+  if (!money?.v || !Object.keys(money.v).length) return null;
+  if (stateSchools(id) && (key === 'i:schools' || (key === 'g:edu' && !money.v.college[index])))
+    return null;
   if (key === 'debt') return money.debt[index];
   if (key === 'property') return money.rev.property[index];
   const items = itemsFor(key);
@@ -84,6 +87,8 @@ function budgetMeasure(key, name, group, heading = name) {
     source: isType ? 'compare.budget.type' : 'compare.budget.total',
     format: formatDollars,
     value: (id) => amount(id, key, LAST_INDEX) ?? null,
+    missingFor: (id) =>
+      (key === 'i:schools' || key === 'g:edu') && stateSchools(id) ? 'State-run' : '',
     bands: key === 'total' ? bands : undefined,
     exclusion: (id) => exclusion(id, key),
     change: { label: 'Since 2013', forCity: (id) => spendingChange(id, key) },

@@ -1,9 +1,11 @@
 // The comparison page, its controls and the charts that depend on rendered sizes.
-import { areaId, cityNote, sharedAreas } from '../cities.js';
+import { crimeWarning, sharedReason, cityNote, sharedAreas } from '../cities.js';
+import { findCity } from '../lib/city-menu.js';
 import { byId } from '../lib/dom.js';
 import { chartMotion } from '../lib/ui.js';
 import { currentPage } from '../router.js';
 import {
+  selectedCity,
   filterMenu,
   currentLayout,
   chooseLayout,
@@ -64,41 +66,47 @@ function mountCharts(root, topic, pair) {
   for (const box of root.querySelectorAll(CHART_BOXES)) observer.observe(box);
 }
 
-// Shared counts enter the ranking and median once. Crime and police always cover the city.
-function sharedMeasures(id, measures) {
-  return measures.map((measure) => {
-    if (id === 'jail' && measure.group === 'Crime and police') return measure;
-    return {
-      ...measure,
-      exclusion: (city) =>
-        areaId(city, id) !== city ? cityNote(city, id).text : measure.exclusion?.(city),
-      trend: measure.trend && { ...measure.trend, shared: id },
-    };
-  });
+// A measure can cover a different area from the rest of its topic.
+function sharedMeasure(id, measure) {
+  if (measure.ownArea) return measure;
+  const area = measure.area || id;
+  if (!Object.keys(sharedAreas(area)).length) return measure;
+  return {
+    ...measure,
+    exclusion: (city) => sharedReason(city, area) || measure.exclusion?.(city),
+    trend: measure.trend && { ...measure.trend, shared: area },
+  };
 }
 
-function prepareTopic(id, definition) {
-  const shared = id === 'homelessness' || id === 'jail';
-  const measures = shared ? sharedMeasures(id, definition.measures) : definition.measures;
-  const areaNotes = shared
-    ? Object.keys(sharedAreas(id)).map((city) => cityNote(city, id).text)
-    : [];
+export function prepareTopic(id, definition) {
+  const measures = definition.measures.map((measure) => sharedMeasure(id, measure));
+  const areaNotes = Object.keys(sharedAreas(id))
+    .map((city) => cityNote(city, id).text)
+    .filter(Boolean);
   const menu = measures.filter((measure) => !measure.tableOnly);
   return {
     ...definition,
     id,
+    measures,
     menu,
     by: Object.fromEntries(measures.map((measure) => [measure.key, measure])),
     rows: definition.rows ?? menu.map((measure) => measure.key),
     tables: definition.tables ?? [['', measures.map((measure) => measure.key)]],
     notes: [...areaNotes, ...definition.notes],
     href: (city) =>
-      city === 'new-york' ? '#' + (definition.newYork || id) : '#' + city + '/' + id,
+      city === 'new-york'
+        ? '#' + (definition.newYork || id)
+        : (definition.href?.(city) ?? '#' + city + '/' + id),
   };
 }
 
 function pageMarkup(topic, pair) {
   const [left] = pair;
+  let items = topic.notes;
+  if (left.crimeCounts && crimeWarning(selectedCity)) {
+    const { text, source, burglary, ytd } = cityNote(selectedCity, 'crime');
+    items = [...[text, source, burglary, ytd].filter(Boolean), ...items];
+  }
   return [
     filterMenu(),
     currentLayout() === 'map' ? mapCard(topic, left) : rankings(topic, pair),
@@ -106,7 +114,7 @@ function pageMarkup(topic, pair) {
     trendCard(left),
     scatterCard(pair),
     figures(topic, left),
-    notes(topic.notes),
+    notes(items),
   ].join('');
 }
 
@@ -118,6 +126,7 @@ function selectMeasure(keys, side, key) {
 }
 
 function bindControls(root, keys) {
+  root.querySelector('#cx-me').onkeydown = findCity;
   root.querySelector('#cx-filter').onchange = (event) =>
     update(() => filterCities(event.target.value), '#cx-filter');
   for (const button of root.querySelectorAll('[data-layout]')) {

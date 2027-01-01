@@ -66,15 +66,17 @@
   stroke-width: 4px;
   stroke-linejoin: round;
 }
+.cj-ln .band {
+  fill: var(--mute);
+  fill-opacity: 0.16;
+}
 .cj-ln path.g {
   stroke: var(--mute);
-  stroke-opacity: 0.4;
-  stroke-width: 1.5;
+  stroke-width: 2;
   stroke-linejoin: round;
 }
 .cj-ln circle.g {
   fill: var(--mute);
-  fill-opacity: 0.4;
 }
 .cj-ln path.o {
   stroke: var(--soc);
@@ -92,7 +94,7 @@
 }
 .cj-s {
   display: grid;
-  grid-template-columns: 260px minmax(0, 1fr) 90px;
+  grid-template-columns: 260px minmax(0, 1fr) 6.5em;
   gap: 12px;
   align-items: center;
   border-top: 1px solid var(--line);
@@ -237,7 +239,7 @@
   opacity: 0.8;
 }
 .cj-lk {
-  margin: 4px 0 8px;
+  margin: 4px 0 16px;
 }
 .cj-lk i {
   vertical-align: middle;
@@ -250,9 +252,13 @@
 }
 .cj-lk .cj-kg {
   width: 20px;
-  height: 3px;
+  height: 2px;
   background: var(--mute);
-  opacity: 0.45;
+}
+.cj-lk .cj-band {
+  width: 20px;
+  background: var(--mute);
+  opacity: 0.16;
 }
 .cj-lk .cj-kd {
   width: 9px;
@@ -265,7 +271,4 @@
   fill: var(--card);
   stroke: var(--soc);
   stroke-width: 2;
-}
-.cj-lk {
-  margin-bottom: 16px;
 }

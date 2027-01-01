@@ -14,17 +14,20 @@ import {
 } from '../cities.js';
 import { signedPercent, formatNumber, formatChange } from '../lib/format.js';
 import { allCities } from './selection.js';
-import { countChange, changeTone, oneDecimal, wholePercent } from './values.js';
+import { countChange, changeTone, listNames, oneDecimal, wholePercent } from './values.js';
 
 const COUNT_YEAR = 2025;
 const OUTCOMES_START = 2015;
 const OUTCOMES_END = 2024;
-const countYear = (id) => latestFullCount(id)[0];
+const countYear = (id) => latestFullCount(id)?.[0];
+const previousCounts = allCities
+  .filter((id) => countYear(id) === COUNT_YEAR - 1)
+  .map((id) => cityNames[id]);
 const yearLabel = (id) => (countYear(id) === COUNT_YEAR ? '' : countYear(id));
-const breaks = (id) => (dataset.homeless[id].base ? [dataset.homeless[id].base] : []);
+const breaks = (id) => (dataset.homeless[id]?.base ? [dataset.homeless[id]?.base] : []);
 
 function countFor(id, year) {
-  return dataset.homeless[id]?.rows.find((row) => row[0] === year && row[2] != null);
+  return dataset.homeless[id]?.rows?.find((row) => row[0] === year && row[2] != null);
 }
 
 function baseLabel(id) {
@@ -34,14 +37,14 @@ function baseLabel(id) {
 
 function breakReason(id) {
   return (
-    cityNote(id, 'homelessness').why || 'Counted a new way from ' + dataset.homeless[id].base + '.'
+    cityNote(id, 'homelessness').why || 'Counted a new way from ' + dataset.homeless[id]?.base + '.'
   );
 }
 
 function crossesBreak(id, year) {
   const base = baseCount(id)?.[0];
   return (
-    dataset.homeless[id].base != null &&
+    dataset.homeless[id]?.base != null &&
     crossesCountBreak(id, Math.min(year, base), Math.max(year, base))
   );
 }
@@ -125,7 +128,9 @@ export const homelessness = {
   strips: '<span data-src="homelessness.compare">All measures</span>',
   area: (id) => dataset.homeless[id]?.covers || '',
   place: (id) =>
-    `${dataset.homeless[id]?.covers || 'City of ' + cityNames[id]}, ${formatNumber(total(latestFullCount(id)))} people`,
+    !latestFullCount(id)
+      ? ''
+      : `${dataset.homeless[id]?.covers || 'City of ' + cityNames[id]}, ${formatNumber(total(latestFullCount(id)))} people`,
   measures: [
     rate('per', 'People per 10,000', 'Homeless people', total, 'People counted'),
     rate('un', 'Outside per 10,000', 'People outside', (row) => row[2], 'People outside'),
@@ -195,10 +200,13 @@ export const homelessness = {
   tables: [['', ['per', 'un', 'sh', 'ppl', 'share', 'chg', 'exit', 'ret', 'days']]],
   notes: [
     ...allCities
-      .filter((id) => dataset.homeless[id].base)
+      .filter((id) => dataset.homeless[id]?.base)
       .map((id) => cityNames[id] + '. ' + breakReason(id)),
     'Counts are usually taken on one night in January. Kern County surveyed people outside over three days in 2024 ' +
-      'and 2025. Seattle, San Francisco, Las Vegas, Detroit, Sacramento and Oakland last had full counts in 2024. ' +
+      'and 2025. ' +
+      (previousCounts.length
+        ? listNames(previousCounts) + ' last had full counts in ' + (COUNT_YEAR - 1) + '. '
+        : '') +
       'The area counted can be wider than the city, so rates use the 2025 population of the area counted. ' +
       'New York and Chicago include asylum seekers in shelters, and Denver’s shelter count includes newly arrived ' +
       'migrants. Left for permanent housing is the share of people leaving shelter, transitional housing or rapid ' +

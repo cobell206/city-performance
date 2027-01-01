@@ -1,5 +1,5 @@
 // Spending and revenue compared with other cities.
-import { countCities, dataset, rankOf } from '../../cities.js';
+import { countCities, dataset, rankOf, stateSchools } from '../../cities.js';
 import { formatDollars, ordinal } from '../../lib/format.js';
 import { drawStrip, compactStrip } from '../../lib/strips.js';
 import {
@@ -22,12 +22,15 @@ function measures() {
     },
     {
       name: 'Police',
-      value: (city) => (doubtful(city, 'police', year) ? null : dataset.money[city]?.v.police?.[k]),
+      value: (city) =>
+        doubtful(city, 'police', year) ? null : dataset.money[city]?.v?.police?.[k],
     },
     {
       name: 'Schools',
       value: (city) =>
-        doubtful(city, 'schools', year) ? null : dataset.money[city]?.v.schools?.[k],
+        doubtful(city, 'schools', year) || unranked(city, 'schools')
+          ? null
+          : dataset.money[city]?.v?.schools?.[k],
     },
     { name: 'Debt', value: (city) => dataset.money[city]?.debt?.[k] },
     {
@@ -43,6 +46,8 @@ function measures() {
 export function comparisonRows(id) {
   return measures()
     .map(({ name, value }, i) => {
+      if (name === 'Schools' && stateSchools(id))
+        return '<div class="cm-s"><span>Schools</span><span>State-run</span></div>';
       if (value(id) == null) return '';
       const rank = rankOf(id, value);
       return `<div class="cm-s"><span>${name}</span><svg class="cm-sv" data-k="${i}" role="img"></svg>

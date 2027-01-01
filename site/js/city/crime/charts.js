@@ -1,6 +1,6 @@
 // Crime and officer rates against the median of other cities.
 import { zeroBasedScale } from '../../lib/axes.js';
-import { cityCount, lastIndex } from '../../cities.js';
+import { cityCount, dataset, lastIndex } from '../../cities.js';
 import { formatNumber } from '../../lib/format.js';
 import { mayorAt, mayorLines } from '../../lib/mayors.js';
 import { hover } from '../../lib/ui.js';
@@ -123,7 +123,18 @@ function path(values, { X, Y }) {
   return commands;
 }
 
-function cityLine({ values, color }, plot) {
+function cityLine({ values, color, start }, plot) {
+  if (start > FIRST_YEAR) {
+    const early = values.map((v, k) => (FIRST_YEAR + k < start ? v : null));
+    const later = values.map((v, k) => (FIRST_YEAR + k >= start ? v : null));
+    return (
+      `<g opacity=".4">${lineSegment(early, color, plot)}</g>` + lineSegment(later, color, plot)
+    );
+  }
+  return lineSegment(values, color, plot);
+}
+
+function lineSegment(values, color, plot) {
   const { X, Y } = plot;
   let svg = `<path d="${path(values, plot)}" fill="none" stroke="var(--${color})"
  stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
@@ -237,6 +248,7 @@ export function drawCharts(root, id) {
     const series = GROUPS.map(({ name, color, keys }) => ({
       name,
       color,
+      start: dataset.crime[id].crimeStart,
       values: groupRates(id, keys),
       median: peerMedians(id, (city) => groupRates(city, keys)),
     }));

@@ -1,5 +1,5 @@
 // Changes in spending, with a common zero for increases and decreases.
-import { dataset } from '../../cities.js';
+import { dataset, stateSchools } from '../../cities.js';
 import { escapeHtml, formatDollars } from '../../lib/format.js';
 import { FIRST_YEAR, MINIMUM_AMOUNT, GROUP_COLORS, selection, reason } from './data.js';
 
@@ -29,6 +29,7 @@ export function changes(id) {
   const items = [];
   const omitted = [];
   for (const [key, name, group] of dataset.items) {
+    if (key === 'schools' && stateSchools(id)) continue;
     const values = dataset.money[id].v[key];
     const current = values[year - FIRST_YEAR];
     const previous = values[base - FIRST_YEAR];

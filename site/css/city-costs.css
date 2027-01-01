@@ -251,7 +251,7 @@
 }
 .ck-s {
   display: grid;
-  grid-template-columns: 190px minmax(0, 1fr) 90px;
+  grid-template-columns: 190px minmax(0, 1fr) 6.5em;
   gap: 12px;
   align-items: center;
   border-top: 1px solid var(--line);

@@ -55,10 +55,13 @@ function payCell(org) {
 
 function row(org, { selected, hasPayments, year }) {
   const share = org.share == null ? '–' : shareLabel(org.share);
+  const label = org.schoolLabel
+    ? `<small style="white-space:normal">${escapeHtml(org.schoolLabel)}</small>`
+    : `<small>${escapeHtml(org.purpose || 'Other')}</small>`;
   const amount = org.payments ? formatThousands(cityPayment(org, year)) : '–';
   const payment = hasPayments ? `<span class="cn-y">${amount}</span>` : '';
   return `<button class="o" data-o="${escapeHtml(org.key)}" aria-pressed="${org.key === selected}">
- <span><b>${escapeHtml(org.name)}</b><small>${escapeHtml(org.purpose || 'Other')}</small></span>
+ <span><b>${escapeHtml(org.name)}</b>${label}</span>
  <span>${formatThousands(org.funding)}</span><span class="cn-u">${share}</span>
  ${payment}${payCell(org)}</button>`;
 }

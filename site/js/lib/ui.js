@@ -97,20 +97,30 @@ function overlap(left, top, width, height, bounds) {
   return across * down;
 }
 
-function pointerPosition(x, y, width, height, avoid) {
+function pointerPosition(x, y, width, height, avoid, label) {
   const right = x + POINTER_GAP;
   const left = x - POINTER_GAP - width;
   const above = y - height - POINTER_ABOVE;
   const below = y + POINTER_BELOW;
   let best = Infinity;
   let position;
-  // Favor the corner that covers the least text, keeping the first choice on ties.
-  for (const [targetLeft, targetTop] of [
+  const corners = [
     [right, above],
     [right, below],
     [left, above],
     [left, below],
-  ]) {
+  ];
+  if (label?.width) {
+    // Let the card clear the selected map label even at the edge of the window.
+    for (const side of [right, left]) {
+      corners.push(
+        [side, Math.min(above, label.top - height - EDGE)],
+        [side, Math.max(below, label.bottom + EDGE)],
+      );
+    }
+  }
+  // Favor the corner that covers the least text, keeping the first choice on ties.
+  for (const [targetLeft, targetTop] of corners) {
     const fittedLeft = fitCard(targetLeft, innerWidth - width);
     const fittedTop = fitCard(targetTop, innerHeight - height);
     const shift = Math.abs(fittedLeft - targetLeft) + Math.abs(fittedTop - targetTop);
@@ -118,7 +128,8 @@ function pointerPosition(x, y, width, height, avoid) {
       (area, bounds) => area + overlap(fittedLeft, fittedTop, width, height, bounds),
       0,
     );
-    const cost = shift * CLIP_PENALTY + covered;
+    const coversLabel = label && overlap(fittedLeft, fittedTop, width, height, label);
+    const cost = shift * CLIP_PENALTY + covered + (coversLabel ? 1e6 : 0);
     if (cost < best - 1) {
       best = cost;
       position = [fittedLeft, fittedTop];
@@ -128,14 +139,14 @@ function pointerPosition(x, y, width, height, avoid) {
 }
 
 export const hover = {
-  show(content, x, y, chart, dots, avoid = []) {
+  show(content, x, y, chart, dots, avoid = [], label) {
     if (document.documentElement.hasAttribute('data-srcon')) return;
     tip.innerHTML = heading(content) + history(content.bars, content.color) + details(content.rows);
     const width = tip.offsetWidth;
     const height = tip.offsetHeight;
     const [left, top] = chart
       ? chartPosition(chart, x, width, height)
-      : pointerPosition(x, y, width, height, avoid);
+      : pointerPosition(x, y, width, height, avoid, label);
     tip.classList.toggle('jump', !tip.classList.contains('on'));
     tip.style.transform = `translate(${Math.round(left)}px,${Math.round(top)}px)`;
     tip.classList.add('on');

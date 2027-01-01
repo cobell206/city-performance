@@ -2,9 +2,12 @@
 //   #budget           New York, whose pages are written in index.html
 //   #seattle/budget   any other city, drawn into #ct by the view registered for the topic
 //   #compare/crime    all cities side by side; the page opens here, on spending
-import { dataset, cityNames } from './cities.js';
-import { byId } from './lib/dom.js';
+import { dataset, cityNames, cityNote, latestFullCount } from './cities.js';
 import { escapeHtml } from './lib/format.js';
+import { byId } from './lib/dom.js';
+import { cityOptions } from './lib/city-menu.js';
+import { prices, povertyFigures } from './observations.js';
+import { latestIndex } from './jail.js';
 import { chartMotion, hover } from './lib/ui.js';
 
 const NEW_YORK = 'new-york';
@@ -30,20 +33,27 @@ const NEW_YORK_SECTIONS = {
   release: 'rr',
 };
 
-// A tab appears only when the city has figures for the topic.
-const hasSeries = (series, id) => series?.v[id]?.some((x) => x != null);
+// Keep the topic and address when a city has no figures.
+const hasValue = (series) => series?.some((value) => value != null);
 const HAS_DATA = {
-  schools: (id) => dataset.schools?.[id],
-  budget: (id) => dataset.money?.[id],
-  homelessness: (id) => dataset.homeless?.[id],
-  crime: (id) => dataset.crime?.[id],
-  jail: (id) => dataset.jail?.[id],
+  schools: (id) =>
+    hasValue(dataset.schools[id]?.test?.avg) ||
+    prices.school.value(id) != null ||
+    dataset.schools[id]?.pupils != null ||
+    povertyFigures.value(id) != null,
+  budget: (id) => Object.values(dataset.money[id]?.v || {}).some(hasValue),
+  homelessness: latestFullCount,
+  crime: (id) => Object.values(dataset.crime[id]?.v || {}).some(hasValue),
+  jail: (id) => latestIndex(id) >= 0,
   costs: (id) =>
-    dataset.staff?.[id] ||
-    dataset.prices?.some((price) => hasSeries(price, id)) ||
-    hasSeries(dataset.costs?.school, id) ||
-    hasSeries(dataset.costs?.bus, id),
+    dataset.staff[id]?.length || dataset.prices.some((series) => hasValue(series.v[id])),
 };
+
+export function emptyTopic(id, topic) {
+  const heading = TOPICS[topic].label;
+  const note = cityNote(id, topic).text || 'No figures are available for this city.';
+  return `<section class="card s12" data-empty><h1 data-src="${topic}.total">${heading}</h1><p>${escapeHtml(note)}</p></section>`;
+}
 
 // views.city[topic] and views.compare[topic] = { html(context), ready?(context) }
 export const views = { city: {}, compare: {} };
@@ -55,7 +65,7 @@ export const onShow = (address, handler) => {
 
 function hasView(id, topic) {
   if (id === 'compare') return Boolean(views.compare[topic]);
-  return Boolean(views.city[topic] && (!HAS_DATA[topic] || HAS_DATA[topic](id)));
+  return Boolean(views.city[topic]);
 }
 
 const address = () => location.hash.slice(1);
@@ -82,6 +92,10 @@ function draw() {
 
   const view = views[page.id === 'compare' ? 'compare' : 'city'][page.topic];
   const context = { ...page, name: cityNames[page.id], root };
+  if (page.id !== 'compare' && HAS_DATA[page.topic] && !HAS_DATA[page.topic](page.id)) {
+    root.innerHTML = emptyTopic(page.id, page.topic);
+    return;
+  }
   root.innerHTML = view ? view.html(context) : '';
   view?.ready?.(context);
   // a view's page-wide controls move up beside the tabs
@@ -159,12 +173,7 @@ function route() {
 }
 
 function fillMenu() {
-  const alphabet = [...dataset.order].sort((a, b) => a[1].localeCompare(b[1], 'en'));
-  const options = alphabet.map(
-    ([id, name]) => `<option value="${escapeHtml(id)}">${escapeHtml(name)}</option>`,
-  );
-  byId('city').innerHTML =
-    `<option value="compare">Compare cities</option><optgroup label="Cities, A–Z">${options.join('')}</optgroup>`;
+  byId('city').innerHTML = '<option value="compare">Compare cities</option>' + cityOptions();
   // Another city opens on the same topic.
   byId('city').onchange = (event) => {
     const id = event.target.value;

@@ -22,6 +22,16 @@ export function priceChange(key, lastYear) {
     forCity(id) {
       const latest = adjustedPrice(key, id, lastYear, lastYear);
       const base = adjustedPrice(key, id, 2019, lastYear);
+      if (latest != null && base == null && (key === 'school' || key === 'teach')) {
+        const series = priceSeries(key);
+        const start = series.y0 + series.v[id].findIndex((value) => value != null);
+        if (start > 2019)
+          return {
+            text: '–',
+            tone: 'mute',
+            why: 'The school spending series starts in ' + start + '.',
+          };
+      }
       if (latest == null || !base) return { text: '–', tone: 'mute' };
       return { text: formatChange(latest / base - 1) };
     },
@@ -39,6 +49,8 @@ export function priceTrend(key, title, firstYear, lastYear, format, unit, at) {
     format,
     unit: `${unit}, ${lastYear} dollars`,
     fromZero: true,
+    // A level, so its median moves when many cities with other prices join.
+    level: true,
     at,
   };
 }

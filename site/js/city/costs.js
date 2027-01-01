@@ -1,6 +1,7 @@
 // School spending, service prices, city workers and comparisons with other cities.
-import { countCities, dataset, lastIndex, rankOf } from '../cities.js';
-import { formatChange, formatDollars, ordinal } from '../lib/format.js';
+import { prices } from '../observations.js';
+import { countCities, sharedReason, dataset, lastIndex, rankOf } from '../cities.js';
+import { escapeHtml, formatChange, formatDollars, ordinal } from '../lib/format.js';
 import { byId } from '../lib/dom.js';
 import { mayorAt, mayorLines, mayorTerms } from '../lib/mayors.js';
 import { chartMotion, hover } from '../lib/ui.js';
@@ -110,7 +111,8 @@ function priceRow(id, service, color) {
     : '';
   const years = first !== from || last !== to ? `<small>${yearSpan(first, last)}</small>` : '';
   const unit = UNITS[service.k] ? `<small>${UNITS[service.k]}</small>` : '';
-  const value = (city) => priceSeries(service, city)[last];
+  const info = prices[service.k];
+  const value = info.ranked((city) => priceSeries(service, city)[last], FIRST_YEAR + last);
   const rank = rankOf(id, value);
   const rankLabel = rank ? ordinal(rank) + ' of ' + countCities(value) : '–';
   const index = charts.length;
@@ -137,8 +139,12 @@ function priceCard(id, { title, source, color, unit, keys }) {
   if (!services.length)
     return `${start}<h3 data-src="costs.pay">${title}</h3>
  <p class="aux" style="margin:0;padding:15px 20px">No reliable figure</p>${emptyChart}</section>`;
-  const subtitle =
-    unit && !services.some((service) => UNITS[service.k]) ? `<span>${unit}</span>` : '';
+  const shared = sharedReason(id, prices[keys[0]].area);
+  const subtitle = shared
+    ? `<span>${escapeHtml(shared)}</span>`
+    : unit && !services.some((service) => UNITS[service.k])
+      ? `<span>${unit}</span>`
+      : '';
   const before = charts.length;
   const rows = services.map((service) => priceRow(id, service, color)).join('');
   return `${start}<h3 data-src="costs.${source}">${title}${subtitle}</h3>

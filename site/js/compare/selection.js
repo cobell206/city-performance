@@ -9,14 +9,18 @@ export const ALL_CITIES = 'All cities';
 const NEW_YORK = 'new-york';
 // Census regions, July 2025 place estimates (consolidated cities use their balances).
 const REGIONS = {
-  Northeast: 'new-york philadelphia boston',
-  Midwest: 'chicago columbus indianapolis detroit milwaukee kansas-city omaha minneapolis',
+  Northeast: 'new-york philadelphia boston newark pittsburgh jersey-city buffalo',
+  Midwest:
+    'chicago columbus indianapolis detroit milwaukee kansas-city omaha minneapolis wichita cleveland cincinnati st-paul lincoln madison st-louis fort-wayne toledo',
   South:
     'houston san-antonio dallas fort-worth jacksonville austin charlotte nashville ' +
-    'oklahoma-city washington el-paso louisville memphis baltimore atlanta raleigh miami virginia-beach tulsa tampa',
+    'oklahoma-city washington el-paso louisville memphis baltimore atlanta raleigh miami virginia-beach tulsa tampa ' +
+    'arlington new-orleans orlando lexington corpus-christi greensboro durham plano lubbock laredo port-st-lucie st-petersburg winston-salem ' +
+    'irving chesapeake garland richmond frisco cape-coral mckinney huntsville',
   West:
     'los-angeles phoenix san-diego san-jose san-francisco seattle denver las-vegas portland ' +
-    'albuquerque fresno tucson sacramento mesa colorado-springs long-beach oakland bakersfield aurora',
+    'albuquerque fresno tucson sacramento mesa colorado-springs long-beach oakland bakersfield aurora ' +
+    'henderson honolulu anaheim stockton riverside irvine santa-ana north-las-vegas gilbert anchorage reno chandler chula-vista glendale scottsdale boise',
 };
 
 const regionNames = Object.keys(REGIONS);
@@ -27,19 +31,29 @@ const regionByCity = Object.fromEntries(
 const regionFor = (id) => regionByCity[id] || 'Other';
 
 function population(id) {
-  return dataset.money[id]?.pop.findLast((value) => value != null);
+  return dataset.money[id]?.pop?.findLast((value) => value != null);
 }
 
 const byRegion = [...regionNames, 'Other']
   .map((name) => [name, allCities.filter((id) => regionFor(id) === name)])
   .filter(([, cities]) => cities.length);
-const byPopulation = [
-  ['Over 1 million', (value) => value > 1_000_000],
-  ['750,000 to 1 million', (value) => value >= 750_000 && value <= 1_000_000],
-  ['Under 750,000', (value) => value < 750_000],
-]
-  .map(([name, includes]) => [name, allCities.filter((id) => includes(population(id)))])
-  .filter(([, cities]) => cities.length);
+// Only split a band if both sides still have enough cities for a comparison.
+function populationGroups() {
+  const bands = [];
+  let remaining = allCities;
+  let upper = '';
+  for (const floor of [1_000_000, 700_000, 500_000, 400_000, 300_000, 250_000]) {
+    const cities = remaining.filter((id) => population(id) >= floor);
+    if (cities.length < 8 || remaining.length - cities.length < 8) continue;
+    const lower = floor === 1_000_000 ? '1 million' : floor.toLocaleString('en-US');
+    bands.push([upper ? `${lower} to under ${upper}` : `${lower} or more`, cities]);
+    remaining = remaining.filter((id) => population(id) < floor);
+    upper = lower;
+  }
+  if (upper) bands.push(['Under ' + upper, remaining]);
+  return bands;
+}
+const byPopulation = populationGroups();
 const groups = new Map([[ALL_CITIES, allCities], ...byRegion, ...byPopulation]);
 
 // The city and filter persist across topics. Each ranking has its own position within the list.
@@ -89,21 +103,6 @@ export function rememberCity() {
   }
   chooseCity(Object.hasOwn(cityNames, id) ? id : NEW_YORK);
   byId('city').value = selectedCity;
-}
-
-function cityOption(id) {
-  return `<option value="${id}"${id === selectedCity ? ' selected' : ''}>${escapeHtml(cityNames[id])}</option>`;
-}
-
-export function cityOptions() {
-  return byRegion
-    .map(([name, cities]) => {
-      const sorted = [...cities].sort((first, second) =>
-        cityNames[first].localeCompare(cityNames[second]),
-      );
-      return `<optgroup label="${name}">${sorted.map(cityOption).join('')}</optgroup>`;
-    })
-    .join('');
 }
 
 export function scopeDescription() {

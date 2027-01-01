@@ -190,6 +190,7 @@ export function details({ records, selected, section, id }) {
   const ein = String(org.ein || '').replace(/\D/g, '');
   const link = encodeURIComponent(String(+org.ein));
   return `<h2 data-src="nonprofits.org" data-ein="${ein}">${escapeHtml(org.name)}</h2>
+ ${org.schoolLabel ? `<small style="color:var(--mute)">${escapeHtml(org.schoolLabel)}</small>` : ''}
  <div class="ot">${tabs}</div>${body}
  <p class="ol"><a href="https://projects.propublica.org/nonprofits/organizations/${link}">Tax returns on ProPublica</a></p>`;
 }

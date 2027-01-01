@@ -4,7 +4,7 @@ import { escapeHtml } from '../lib/format.js';
 import { hover } from '../lib/ui.js';
 import { selectedCity } from './selection.js';
 import { statistics, isRanked } from './statistics.js';
-import { changeFor, missingLabel, ink } from './values.js';
+import { changeFor, missingLabel, missingReason, ink } from './values.js';
 
 // Both disclosures keep their state when the city, measures or topic change.
 const expanded = {};
@@ -34,7 +34,7 @@ function valueMarkup(measure, id, value, ranked) {
   if (!ranked) style = ' class="aux"';
   else if (measure.tone) style = ` style="color:${ink(measure.tone(value))}"`;
   const year = value != null && measure.yearLabel?.(id);
-  let text = missingLabel(measure).replace('No test scores', 'No data');
+  let text = missingLabel(measure, id);
   if (value != null) {
     text = measure.format(value);
     if (measure.margin) text += ' ±' + Math.round(measure.margin(id));
@@ -42,12 +42,13 @@ function valueMarkup(measure, id, value, ranked) {
   return `<span${style}>${text}${year ? ` <small>${year}</small>` : ''}</span>`;
 }
 
-function cell(measure, id, first) {
+function cell(topic, measure, id, first) {
   const value = measure.value(id);
   const ranked = isRanked(measure, id);
   const change = changeFor(measure, id);
-  const reasons = new Set([measure.exclusion?.(id), change?.why]);
-  const why = [...reasons].filter(Boolean).join(' ');
+  const reasons = new Set([measure.exclusion?.(id), change?.why, measure.previousOmission?.(id)]);
+  const why =
+    value == null ? missingReason(topic.id, measure, id) : [...reasons].filter(Boolean).join(' ');
   let attributes = '';
   if (ranked && !measure.noZero && !measure.tableOnly)
     attributes = ` style="${shade(value, statistics(measure).median)}"`;
@@ -65,7 +66,7 @@ function row(topic, columns, id, first) {
   const link = `<a href="${topic.href(id)}">${escapeHtml(cityNames[id])}</a>`;
   return `<tr${id === selectedCity ? ' class="on"' : ''}>
     <th scope="row">${link}${area ? `<small>${escapeHtml(area)}</small>` : ''}</th>
-    ${columns.map((measure) => cell(measure, id, first)).join('')}
+    ${columns.map((measure) => cell(topic, measure, id, first)).join('')}
     </tr>`;
 }
 

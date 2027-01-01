@@ -267,7 +267,7 @@
 }
 .cs-s {
   display: grid;
-  grid-template-columns: 172px minmax(0, 1fr) 78px;
+  grid-template-columns: 172px minmax(0, 1fr) 6.5em;
   gap: 12px;
   align-items: center;
   border-top: 1px solid var(--line);

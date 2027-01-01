@@ -40,8 +40,8 @@ export const majorCrimes = (id, k) => count(id, offenses, k);
 
 export function reportedRate(id, key) {
   const crime = dataset.crime[id];
-  const value = crime?.v[key]?.[LAST];
-  const population = crime?.pop[LAST];
+  const value = crime?.v?.[key]?.[LAST];
+  const population = crime?.pop?.[LAST];
   return value == null || !population ? null : (value / population) * RATE_UNIT;
 }
 

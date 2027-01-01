@@ -15,11 +15,10 @@ const BOTTOM_MARGIN = 44;
 const DENSE_THRESHOLD = 30;
 const SELECTED_RADIUS = 8;
 const PEER_RADIUS = 5;
-const DENSE_RADIUS = 4;
+const DENSE_RADIUS = 3.4;
 const POINT_PADDING = 6;
 const HIT_RADIUS = 30;
-const CHARACTER_WIDTH = 7.7;
-const BOLD_WIDTH = 1.06;
+const pen = document.createElement('canvas').getContext('2d');
 const LABEL_PENALTY = 10;
 
 export function scatterCard([horizontal, vertical]) {
@@ -96,8 +95,10 @@ function labeledCities(points) {
   return labels;
 }
 
-const labelWidth = (id) =>
-  cityNames[id].length * CHARACTER_WIDTH * (id === selectedCity ? BOLD_WIDTH : 1);
+function labelWidth(id) {
+  pen.font = `${id === selectedCity ? 600 : 400} 14px ${getComputedStyle(document.body).fontFamily}`;
+  return Math.ceil(pen.measureText(cityNames[id]).width) + 4;
+}
 
 // With only one ranked value the city gets a guide across the plot in place of a dot.
 function singleValue(plot, placed) {
@@ -156,6 +157,10 @@ function labelPosition(point, plot, placed, boxes) {
   const width = labelWidth(id);
   const gap = id === selectedCity ? 12 : 9;
   const options = candidates(plot.X(point.x), plot.Y(point.y), gap);
+  if (id === selectedCity) {
+    const left = Math.max(plot.left, Math.min(plot.X(point.x) - width / 2, plot.width - width));
+    options.push([left, plot.Y(point.y) - 14, 'start'], [left, plot.Y(point.y) + 24, 'start']);
+  }
   let best = null;
   for (const [x, y, anchor] of options) {
     let left = x;
@@ -182,7 +187,7 @@ function pointLabels(points, plot, labels, placed) {
   const boxes = points.map((point) => {
     const x = plot.X(point.x);
     const y = plot.Y(point.y);
-    const pad = POINT_PADDING;
+    const pad = point.id === selectedCity ? SELECTED_RADIUS + 2 : POINT_PADDING;
     return { id: point.id, bounds: [x - pad, y - pad, x + pad, y + pad] };
   });
   let html = '';

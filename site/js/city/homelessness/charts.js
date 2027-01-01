@@ -77,7 +77,7 @@ export function endLabel(end, x, label) {
  <text class="ch-e" x="${x}" y="${end.y + 5}" style="fill:color-mix(in srgb,${color} 86%,var(--ink))">${label}</text>`;
 }
 
-export function linePaths(values, X, Y, color, extra = '', cut) {
+export function linePaths(values, X, Y, color, extra = '', cut, isolated) {
   const points = [];
   values.forEach((value, k) => {
     if (value != null)
@@ -88,8 +88,16 @@ export function linePaths(values, X, Y, color, extra = '', cut) {
   points.forEach(({ index, point }, i) => {
     const before = points[i - 1];
     const after = points[i + 1];
-    const previous = before && !(before.index < cut && index >= cut);
-    const next = after && !(index < cut && after.index >= cut);
+    const previous =
+      before &&
+      before.index !== isolated &&
+      index !== isolated &&
+      !(before.index < cut && index >= cut);
+    const next =
+      after &&
+      after.index !== isolated &&
+      index !== isolated &&
+      !(index < cut && after.index >= cut);
     if (previous) {
       const segment = `M${before.point}L${point}`;
       if (index - before.index === 1) solid += segment;
