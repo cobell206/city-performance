@@ -121,7 +121,7 @@ describe('navigation', () => {
     assert.equal(await at(), '#dallas/costs | dallas | ct | Costs');
   });
 
-  it('lists the 50 cities, A to Z, after Compare', async () => {
+  it('lists the cities, A to Z, after Compare', async () => {
     await goto('budget');
     const options = await site.chrome.evaluate(() =>
       [...document.querySelectorAll('#city option')].map((option) => [
@@ -147,38 +147,31 @@ describe('navigation', () => {
     );
   });
 
-  it('shows a tab only for topics the city has figures for', async () => {
-    const dataset = readSiteData('cities');
-    const hasData = {
-      budget: dataset.money,
-      homelessness: dataset.homeless,
-      crime: dataset.crime,
-      jail: dataset.jail,
-      schools: dataset.schools,
-    };
-    const tabs = { budget: 'tb', homelessness: 'th', crime: 'tx', jail: 'tj', schools: 'ts' };
-    const wrong = [];
-    for (const [id] of CITIES.filter(([city]) => city !== 'new-york')) {
-      await goto(`${id}/budget`);
-      const shown = await site.chrome.evaluate(
-        (ids) =>
-          Object.fromEntries(
-            Object.entries(ids).map(([topic, tab]) => [
-              topic,
-              !document.getElementById(tab).hidden,
-            ]),
-          ),
-        tabs,
+  it('keeps every city topic in the tab bar', async () => {
+    await goto('seattle/budget');
+    assert.deepEqual(
+      await site.chrome.evaluate(() =>
+        [...document.querySelectorAll('nav a:not([hidden])')].map((link) => link.id).sort(),
+      ),
+      ['tb', 'tc', 'th', 'tj', 'tn', 'ts', 'tx'],
+    );
+  });
+
+  it('keeps a city on the Jail tab even without a yearly figure', async () => {
+    const data = readSiteData('cities');
+    const missing = CITIES.filter(
+      ([id]) => id !== 'new-york' && !data.jail[id]?.pop?.some((v) => v != null),
+    );
+    for (const [id] of missing) {
+      await goto(`${id}/jail`);
+      assert.equal(await at(), `#${id}/jail | ${id} | ct | Jail`);
+      const note = await site.chrome.evaluate(
+        () => document.querySelector('#ct [data-empty] p')?.textContent,
       );
-      for (const topic of Object.keys(tabs)) {
-        if (shown[topic] !== Boolean(hasData[topic][id])) {
-          wrong.push(
-            `${id}: ${topic} tab is ${shown[topic] ? 'shown' : 'hidden'}, the data says otherwise`,
-          );
-        }
-      }
+      const reason = data.notes[id]?.jail;
+      assert.ok(note);
+      if (reason) assert.equal(note, reason.text || reason);
     }
-    assert.deepEqual(wrong, []);
   });
 
   it('falls back from addresses it does not know', async () => {

@@ -546,7 +546,7 @@ def count_notes(config, year, data, previous, grid, profile):
                 else "COVID rules allowed modified surveys. HUD’s Profile omits the "
                 "outside count shown here."
             )
-        if same:
+        if same and year not in config.get("confirmed_outside", []):
             row["outsideRepeated"] = True
             if all(row[k] == previous.get(k) for k in ("es", "th", "total")):
                 row["repeated"] = True
@@ -633,6 +633,12 @@ def assemble(city, config, performance, census):
     )
     previous = {}
     for year in range(config.get("first_year", 2005), 2026):
+        # A newly separate area has no earlier counts or service records.
+        # Keep the grant series aligned to 2007 even for those areas.
+        if year < config.get("start", 2005):
+            if year >= 2007:
+                result["awards"].append(None)
+            continue
         key = str(year)
         profile = profiles_by_year.get(year, {})
         data, groups = counts_for(folder, config, year, profile, grid)

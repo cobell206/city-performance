@@ -1,5 +1,5 @@
 // Offense histories and changes since 2019, last year and the same months a year ago.
-import { dataset, lastIndex } from '../../cities.js';
+import { crimeChangeReason, dataset, lastIndex } from '../../cities.js';
 import { escapeHtml } from '../../lib/format.js';
 import { mayorAt } from '../../lib/mayors.js';
 import { hover } from '../../lib/ui.js';
@@ -82,8 +82,8 @@ ${subtitle}
 <span></span>
 <span class="cc-mn" aria-hidden="true"></span>
 <span>${FIRST_YEAR + k}</span>
-<span>Since 2019</span>
-<span class="cc-f">Since ${FIRST_YEAR + k - 1}</span>
+<span>${k ? 'Since ' + (k > BASELINE + 1 ? 2019 : FIRST_YEAR + k - 1) : ''}</span>
+<span class="cc-f">${k > BASELINE + 1 ? 'Since ' + (FIRST_YEAR + k - 1) : ''}</span>
 <span>${mayors}${periodTitle(note)}</span>
 </div>`;
 }
@@ -100,9 +100,14 @@ function sparkSegment(points, color) {
  stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`;
 }
 
-function sparkPaths(values) {
+function sparkPaths(id, key, values, active) {
+  const start = (dataset.crime[id].crimeStart ?? FIRST_YEAR) - FIRST_YEAR;
+  const skipLast = crimeChangeReason(id, key, FIRST_YEAR + LAST - 1, FIRST_YEAR + LAST);
   const max = Math.max(...values.filter((value) => value != null), 1);
-  const color = changeColor(values[LAST], values[BASELINE]);
+  const color =
+    active > BASELINE && !crimeChangeReason(id, key, FIRST_YEAR + BASELINE, FIRST_YEAR + active)
+      ? changeColor(values[active], values[BASELINE])
+      : 'mute';
   function segment(start, end, tone) {
     const points = [];
     for (let k = start; k <= end; k++) {
@@ -120,9 +125,17 @@ function sparkPaths(values) {
       continue;
     }
     let end = k;
-    while (end < LAST && values[end + 1] != null) end++;
+    while (
+      end < LAST &&
+      end + 1 !== start &&
+      !(skipLast && end + 1 === LAST) &&
+      values[end + 1] != null
+    )
+      end++;
+    if (k < start) svg += '<g opacity=".4">';
     if (k < BASELINE) svg += segment(k, Math.min(end, BASELINE), 'mute');
     if (end >= BASELINE) svg += segment(Math.max(k, BASELINE), end, color);
+    if (k < start) svg += '</g>';
     k = end + 1;
   }
   return svg;
@@ -138,15 +151,16 @@ function sparkMayors(id, first) {
     .join('');
 }
 
-function sparkline(id, { name, values }, index) {
+function sparkline(id, { key, name, values }, index, k) {
   const first = values.findIndex((value) => value != null);
   const last = lastIndex(values);
+  if (first < 0) return '<span class="cc-sp">No data</span>';
   const start = `${formatCount(values[first])} in ${FIRST_YEAR + first}`;
   const end = `${formatCount(values[last])} in ${FIRST_YEAR + last}`;
   return `<svg class="cc-sp" data-r="${index}" viewBox="0 0 ${WIDTH} ${HEIGHT}"
  preserveAspectRatio="none" role="img" aria-label="${escapeHtml(name)}: ${start}, ${end}">
 <line x1="0" x2="${WIDTH}" y1="31.5" y2="31.5" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
-${sparkMayors(id, first)}${sparkPaths(values)}
+${sparkMayors(id, first)}${sparkPaths(id, key, values, k)}
 </svg>`;
 }
 
@@ -166,29 +180,38 @@ function changeCell(current, previous, attributes = '', baseline = false) {
   return `<b${attributes} ${style}>${text ?? '–'}</b>`;
 }
 
-function offenseRow(id, row, index, k, note) {
+function offenseRow(id, row, index, k, note, reasons) {
   const { name, values, period } = row;
-  const subtitle = annotation(row, k);
-  const detail =
-    name === 'Burglary' && note.burglary ? ` title="${note.burglary}" tabindex="0"` : '';
+  const subtitle = dataset.crime[id].crimeStart ? row.note : annotation(row, k);
+  function annual(base, second = false) {
+    const baseline = base === BASELINE && k > BASELINE + 1;
+    const reason = crimeChangeReason(id, row.key, FIRST_YEAR + base, FIRST_YEAR + k);
+    if (reason && !dataset.crime[id].crimeStart) reasons.add(reason);
+    const style = second ? ' class="cc-f"' : '';
+    const detail = reason || (!baseline && name === 'Burglary' && note.burglary);
+    const attributes = style + (detail ? ` title="${escapeHtml(detail)}" tabindex="0"` : '');
+    return changeCell(values[k], reason ? null : values[base], attributes, baseline);
+  }
   return `<div class="cc-r">
 <span>${name}${subtitle ? `<small>${subtitle}</small>` : ''}</span>
-${sparkline(id, row, index)}
+${sparkline(id, row, index, k)}
 <span class="cc-n">${formatCount(values[k])}</span>
-${changeCell(values[k], values[BASELINE], '', true)}
-${changeCell(values[k], values[k - 1], ` class="cc-f"${detail}`)}
+${annual(k > BASELINE + 1 ? BASELINE : k - 1)}
+${k > BASELINE + 1 ? annual(k - 1, true) : '<b class="cc-f"></b>'}
 ${changeCell(period?.[1], period?.[0], ' class="cc-y6"')}
 </div>`;
 }
 
 function offenseRows(crime, note, rapeYear) {
   const rows = dataset.offenses.map(([key, name]) => ({
+    key,
     name: key === 'HOM' && note.homicides ? 'Murder and homicide' : name,
     values: crime.v[key],
     period: crime.ytd?.v[key],
   }));
   if (crime.rape)
     rows.push({
+      key: 'RPE',
       name: 'Rape',
       values: crime.rape,
       period: crime.ytd?.v.RPE,
@@ -196,6 +219,7 @@ function offenseRows(crime, note, rapeYear) {
     });
   if (crime.shoot)
     rows.push({
+      key: 'shoot',
       name: crime.shoot.label || 'Shooting victims',
       values: crime.shoot.v,
       period: crime.shoot.ytd,
@@ -204,25 +228,25 @@ function offenseRows(crime, note, rapeYear) {
   return rows;
 }
 
-export function offenseTable(id, crime, note) {
+export function offenseTable(id, crime, note, k) {
   const rapeYear = crime.rape ? FIRST_YEAR + crime.rape.findIndex((value) => value != null) : 0;
   const months = crime.ytd ? monthLabel(crime.ytd) : '';
   const rows = offenseRows(crime, note, rapeYear);
-  // A single reported offense is enough to keep the latest column.
-  const k = dataset.offenses.some(([key]) => crime.v[key]?.[LAST] != null) ? LAST : LAST - 1;
-  const body = rows.map((row, index) => offenseRow(id, row, index, k, note));
+  const reasons = new Set();
+  const body = rows.map((row, index) => offenseRow(id, row, index, k, note, reasons));
   const html = `<div class="card s7">
 ${tableHeader(id, note, k, crime.ytd, months)}
 <div class="cc-rows">${body.join('')}</div>
 <div class="cc-r cc-h cc-ax" aria-hidden="true">
 <span></span><span class="cc-yx">${axisLabels.join('')}</span>
 </div>
+${[...reasons].map((reason) => `<p class="aux">${escapeHtml(reason)}</p>`).join('')}
 </div>`;
   return { html, rows, rapeYear, months };
 }
 
 export function bindSparklines(root, id, rows) {
-  for (const svg of root.querySelectorAll('.cc-sp')) {
+  for (const svg of root.querySelectorAll('svg.cc-sp')) {
     const { name, values } = rows[+svg.dataset.r];
     svg.onpointermove = (event) => {
       const { left, width } = svg.getBoundingClientRect();

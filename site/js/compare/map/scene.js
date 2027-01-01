@@ -1,4 +1,4 @@
-// The model map: a slab in the shape of the lower 48 states with a tower of stacked bands for each city.
+// The model map: land slabs with a tower of stacked bands for each city.
 import {
   BoxGeometry,
   Color,
@@ -17,11 +17,9 @@ import {
   Vector3,
   WebGLRenderer,
 } from '../../../vendor/three.js';
-import { createOrbit } from './camera.js';
+import { createOrbit, mapBounds, pickTower } from './camera.js';
 
 const MAX_BANDS = 8;
-const TOWER = 0.8;
-const PLATE = 1.25;
 const FLAT = 0.05;
 const MAX_PIXELS = 2;
 // Top, middle and bottom layers of the slab: top edge and thickness.
@@ -38,16 +36,15 @@ function outlineShape(points) {
 }
 
 function buildSlab(scene, map) {
+  const shapes = [map.outline, ...map.islands].map(outlineShape);
   const materials = {};
   for (const [name, top, depth] of LAYERS) {
     materials[name] = new MeshLambertMaterial();
-    for (const points of [map.outline, ...map.islands]) {
-      const geometry = new ExtrudeGeometry(outlineShape(points), { depth, bevelEnabled: false });
-      const layer = new Mesh(geometry, materials[name]);
-      layer.position.z = top - depth;
-      layer.receiveShadow = true;
-      scene.add(layer);
-    }
+    const geometry = new ExtrudeGeometry(shapes, { depth, bevelEnabled: false });
+    const layer = new Mesh(geometry, materials[name]);
+    layer.position.z = top - depth;
+    layer.receiveShadow = true;
+    scene.add(layer);
   }
   return materials;
 }
@@ -74,6 +71,7 @@ function addLights(scene) {
 
 // Returns null when the browser can't draw in 3D.
 export function createScene(map) {
+  map.tower ??= 0.55;
   const canvas = document.createElement('canvas');
   let renderer;
   try {
@@ -95,7 +93,7 @@ export function createScene(map) {
   bands.frustumCulled = false;
   const plate = new Mesh(box, new MeshLambertMaterial());
   plate.receiveShadow = true;
-  plate.scale.set(PLATE, PLATE, 0.045);
+  plate.scale.set(map.tower + 0.1, map.tower + 0.1, 0.045);
   // The selected tower shows faintly through any tower in front of it.
   const ghost = new Mesh(
     box,
@@ -110,7 +108,7 @@ export function createScene(map) {
   scene.add(bands, plate, ghost);
 
   const orbit = createOrbit();
-  const edge = map.outline.map(([x, y]) => [x, y, -0.96]);
+  const bounds = mapBounds(map);
   const heights = Object.fromEntries(ids.map((id) => [id, 0]));
   const matrix = new Matrix4();
   const point = new Vector3();
@@ -135,7 +133,7 @@ export function createScene(map) {
         let z = 0;
         for (let band = 0; band < MAX_BANDS; band++) {
           const [height, paint] = towers[id]?.[band] ?? [0, '#000'];
-          const width = height > 0 ? TOWER : 0;
+          const width = height > 0 ? map.tower : 0;
           matrix.makeScale(width, width, Math.max(height, 1e-4)).setPosition(x, y, z);
           const index = city * MAX_BANDS + band;
           bands.setMatrixAt(index, matrix);
@@ -152,7 +150,11 @@ export function createScene(map) {
         plate.position.set(...map.cities[selected], 0);
         // Slightly larger than the tower, so the tower never counts as being in front of it.
         ghost.position.set(...map.cities[selected], 0.05);
-        ghost.scale.set(TOWER * 1.03, TOWER * 1.03, Math.max(heights[selected] - 0.03, 1e-4));
+        ghost.scale.set(
+          map.tower * 1.03,
+          map.tower * 1.03,
+          Math.max(heights[selected] - 0.03, 1e-4),
+        );
       }
       renderer.shadowMap.needsUpdate = true;
     },
@@ -164,9 +166,19 @@ export function createScene(map) {
     },
 
     render() {
-      const tops = ids.map((id) => [...map.cities[id], heights[id]]);
-      orbit.fit([...edge, ...tops], size[0] / size[1]);
+      orbit.fit(bounds(heights), size[0] / size[1]);
       renderer.render(scene, orbit.camera);
+    },
+
+    pick(ids, x, y) {
+      return pickTower(
+        orbit.camera,
+        map,
+        heights,
+        ids,
+        (2 * x) / size[0] - 1,
+        1 - (2 * y) / size[1],
+      );
     },
 
     // Where a tower's foot and top are on the canvas, in CSS pixels, and how far away it is.
@@ -178,9 +190,13 @@ export function createScene(map) {
       };
       const foot = at(0);
       const top = at(Math.max(heights[id], FLAT));
-      const near = at(0);
-      point.set(x + TOWER / 2, y, 0).project(orbit.camera);
-      const halfWidth = Math.abs(((point.x + 1) / 2) * size[0] - near[0]) * 1.2;
+      const half = map.tower / 2;
+      const halfWidth = Math.max(
+        ...[-half, half].map((dy) => {
+          point.set(x + half, y + dy, 0).project(orbit.camera);
+          return Math.abs(((point.x + 1) / 2) * size[0] - foot[0]);
+        }),
+      );
       const distance = Math.hypot(orbit.camera.position.x - x, orbit.camera.position.y - y);
       return { foot, top, halfWidth, distance };
     },

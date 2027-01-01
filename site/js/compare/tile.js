@@ -1,9 +1,10 @@
 // The selected city's figure, rank and comparison with the group.
-import { areaId, cityNames } from '../cities.js';
+import { sharedReason, cityNames, crimeWarning } from '../cities.js';
 import { escapeHtml, formatNumber } from '../lib/format.js';
-import { selectedCity, cityOptions } from './selection.js';
+import { cityOptions } from '../lib/city-menu.js';
+import { selectedCity } from './selection.js';
 import { statistics, isRanked, rankText, tiedCities } from './statistics.js';
-import { changeFor, baseYear, missingLabel, listNames } from './values.js';
+import { changeFor, baseYear, missingLabel, missingReason, listNames } from './values.js';
 
 const MAX_TIE_NAMES = 3;
 const direction = (difference) => (difference > 0 ? 'above' : 'below');
@@ -43,6 +44,7 @@ function changeMarkup(topic, measure) {
   if (!change) return '';
   if (change.text === '–') {
     if (topic.id === 'budget' || !change.why) return '';
+    if (measure.crimeCounts) return `<span>– since ${baseYear(measure, change)}</span>`;
     return `<span title="${escapeHtml(change.why)}">– since 2019</span>`;
   }
   const style = change.tone ? ` class="t-${change.tone}"` : '';
@@ -64,19 +66,20 @@ function tiesMarkup(measure) {
   return `<span class="cx-tie">tied with ${label}</span>`;
 }
 
-function unrankedReason(topic, measure) {
-  if (measure.trend?.shared) {
-    const area = areaId(selectedCity, topic.id);
-    if (area !== selectedCity) return 'same figures as ' + cityNames[area];
-  }
-  return measure.exclusionLabel || 'doubtful figure';
+function unrankedReason(measure) {
+  return escapeHtml(
+    sharedReason(selectedCity, measure.trend?.shared) ||
+      measure.exclusionLabel ||
+      measure.exclusion?.(selectedCity) ||
+      'Not comparable.',
+  );
 }
 
 function figure(topic, measure, value, ranked) {
-  if (value == null) return `<b class="no">${missingLabel(measure)}</b>`;
+  if (value == null) return `<b class="no">${missingLabel(measure, selectedCity)}</b>`;
   const label = ranked
     ? rankText(measure, selectedCity)
-    : `Not ranked<span>${unrankedReason(topic, measure)}</span>`;
+    : `Not ranked<span>${unrankedReason(measure)}</span>`;
   const key = `cx-n-${topic.id}-${measure.key}`;
   return `<b data-mn="${key}"${ranked ? '' : ' class="dim"'}>${measure.format(value)}</b>
     <p>${label}${changeMarkup(topic, measure)}${ranked ? tiesMarkup(measure) : ''}</p>`;
@@ -87,7 +90,7 @@ function cityPicker(topic) {
   return `<div class="cx-tt">
     <span class="cx-cs">
       <span aria-hidden="true">${name}</span>
-      <select id="cx-me" aria-label="Selected city">${cityOptions()}</select></span>
+      <select id="cx-me" aria-label="Selected city">${cityOptions(selectedCity)}</select></span>
     <a href="${topic.href(selectedCity)}" aria-label="${name} page">City page</a>
     </div>`;
 }
@@ -97,7 +100,20 @@ export function tile(topic, measure) {
   const ranked = isRanked(measure, selectedCity);
   const year = value != null && measure.yearLabel?.(selectedCity);
   const heading =
-    year && measure.useCityYear ? measure.heading.replace(/\d{4}$/, year) : measure.heading;
+    year && measure.useCityYear
+      ? measure.heading.replace(/(?:, \d{4})?$/, ', ' + year)
+      : measure.heading;
+  let detail = '';
+  if (value == null) detail = missingReason(topic.id, measure, selectedCity);
+  else if (measure.area === 'schools') detail = changeFor(measure, selectedCity)?.why;
+  else if (measure.crimeCounts)
+    detail = [
+      changeFor(measure, selectedCity)?.why,
+      measure.previousOmission(selectedCity),
+      crimeWarning(selectedCity),
+    ]
+      .filter(Boolean)
+      .join(' ');
   // The topic's area and year don't describe a measure with an area of its own.
   const place =
     topic.place && !measure.ownArea
@@ -106,7 +122,8 @@ export function tile(topic, measure) {
   return `<div class="card big cx-ti">
     ${cityPicker(topic)}
     <div><h1 data-src="${measure.source}">${escapeHtml(heading)}</h1>${place}
-      <div class="cx-no${measure.tied ? ' ties' : ''}">${figure(topic, measure, value, ranked)}</div></div>
+      <div class="cx-no${measure.tied ? ' ties' : ''}">${figure(topic, measure, value, ranked)}</div>
+      ${detail ? `<p class="cx-pc">${escapeHtml(detail)}</p>` : ''}</div>
     ${comparisons(measure, value, ranked)}
     </div>`;
 }

@@ -137,6 +137,7 @@ function organization(record) {
     name: record.n,
     ein: record.e,
     purpose: record.p,
+    schoolLabel: record.multiCity ? 'Schools in several cities' : '',
     funding: record.c,
     share: record.u,
     revenue: record.r,

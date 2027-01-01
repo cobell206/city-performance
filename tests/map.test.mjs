@@ -5,7 +5,7 @@ import { after, afterEach, before, describe, it } from 'node:test';
 
 import { unevenRows } from './support/inspect.mjs';
 import { changedShare, decodePng, describePicture } from './support/pixels.mjs';
-import { startBrowser } from './support/site.mjs';
+import { CITIES, startBrowser } from './support/site.mjs';
 
 const CANVAS = '.cm-view canvas';
 
@@ -76,7 +76,7 @@ describe('the map of a comparison', () => {
     // The label stands just above the top of the selected city's tower.
     return site.chrome.evaluate(() => {
       const { x, width, bottom } = document.querySelector('.cm-tag').getBoundingClientRect();
-      return { x: x + width / 2, y: bottom + 8 + 14 };
+      return { x: x + width / 2, y: bottom + 8 + 3 };
     });
   };
 
@@ -93,6 +93,29 @@ describe('the map of a comparison', () => {
     assert.equal(page.rankings, 0, 'the rankings should not show');
     assert.equal(await site.chrome.evaluate(() => document.querySelector('.cm-wait')), null);
   });
+
+  for (const [id, name] of CITIES.filter(([city]) => ['anchorage', 'honolulu'].includes(city))) {
+    it(`keeps the ${name} label inside the map and clear of the buttons`, async () => {
+      await openMap('compare/budget');
+      await placeOf(id, name);
+      assert.ok(
+        await site.chrome.evaluate(() => {
+          const rect = (selector) => document.querySelector(selector).getBoundingClientRect();
+          const label = rect('.cm-tag');
+          const canvas = rect('.cm-view canvas');
+          const tools = rect('.cm-tools');
+          return (
+            label.width > 0 &&
+            label.left >= canvas.left &&
+            label.right <= canvas.right &&
+            label.top >= canvas.top &&
+            label.bottom <= canvas.bottom &&
+            (label.right <= tools.left || label.bottom <= tools.top)
+          );
+        }),
+      );
+    });
+  }
 
   it('draws towers on the canvas', async () => {
     await openMap('compare/budget');
@@ -243,14 +266,11 @@ describe('the map of a comparison', () => {
     assert.deepEqual(gaps, [], 'the bands should add up to the total for every city');
   });
 
-  it('keeps up and down on a change when every city shown went up', async () => {
+  it('keeps up and down on a change in a population group', async () => {
     await openMap('compare/homelessness');
     await act(() => site.chrome.select('#cx-0', 'chg'));
     const group = await site.chrome.evaluate(
-      () =>
-        [...document.querySelectorAll('#cx-filter option')].find((o) =>
-          /750,000/.test(o.textContent),
-        ).value,
+      () => document.querySelector('#cx-filter optgroup[label="Population"] option').value,
     );
     await act(() => site.chrome.select('#cx-filter', group));
     assert.deepEqual((await legend()).slice(0, 2), ['Up', 'Down']);

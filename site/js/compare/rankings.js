@@ -12,11 +12,12 @@ import {
   resetPositions,
 } from './selection.js';
 import { statistics, isRanked, rank, rankText, tiedCities } from './statistics.js';
+import { missingLabel } from './values.js';
 import { update } from './interactions.js';
 
 const PHONE_WIDTH = 690;
 const phone = matchMedia(`(max-width:${PHONE_WIDTH}px)`);
-const FULL_ROWS = 25;
+const FULL_ROWS = 20;
 const SHORT_ROWS = 7;
 const VISIBLE_ROWS = 15;
 const END_ROWS = 3;
@@ -64,11 +65,21 @@ function visibleRows({ all, ranked, unranked }, position) {
   }
   const center = position?.at ?? selected;
   const step = position?.direction ?? 1;
+  // Opening a gap fills the available rows in that direction first.
+  const candidates = [];
   for (let distance = 0; distance < count; distance++) {
-    for (const index of [center + distance * step, center - distance * step]) {
-      if (index < 0 || index >= foldFrom || visible.has(index)) continue;
-      visible.add(index);
-      if (collapseGaps(all, visible, foldFrom).length > VISIBLE_ROWS) visible.delete(index);
+    candidates.push(center + distance * step);
+    if (!position && distance) candidates.push(center - distance);
+  }
+  if (position) {
+    for (let i = center - step; i >= 0 && i < count; i -= step) candidates.push(i);
+  }
+  for (const index of candidates) {
+    if (index < 0 || index >= foldFrom || visible.has(index)) continue;
+    visible.add(index);
+    if (collapseGaps(all, visible, foldFrom).length > VISIBLE_ROWS) {
+      visible.delete(index);
+      break;
     }
   }
   return collapseGaps(all, visible, foldFrom);
@@ -116,7 +127,7 @@ function rowButton(topic, measure, side, id, ties) {
   const value = measure.value(id);
   const position = rank(measure, id);
   const year = value != null && measure.yearLabel?.(id);
-  let text = value == null ? 'No data' : measure.format(value);
+  let text = value == null ? missingLabel(measure, id) : measure.format(value);
   if (value != null && measure.margin) text += `<small> ±${Math.round(measure.margin(id))}</small>`;
   const selected = id === selectedCity;
   let state = ties.includes(id) ? ' tie' : '';
@@ -220,15 +231,15 @@ function endpoints(svg, measure, side, top) {
       points.set(id, { y });
       continue;
     }
+    const endpoint = { y, gap: side + '-' + start };
     for (let i = +start; i <= +end; i++) {
-      points.set(cities[i], { y, gap: side + '-' + start });
+      points.set(cities[i], endpoint);
     }
   }
   return points;
 }
 
 function connection(id, left, right, width) {
-  if (left.gap && right.gap) return '';
   const gap = left.gap || right.gap;
   const selected = id === selectedCity;
   const x = Math.min(MAX_INSET, width / 6);
@@ -249,6 +260,7 @@ export function drawLines(svg, pair) {
   svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
   svg.innerHTML = cityIds
     .filter((id) => pair.every((measure) => isRanked(measure, id)))
+    .filter((id) => !(left.get(id).gap && right.get(id).gap))
     .sort((first, second) => (first === selectedCity) - (second === selectedCity))
     .map((id) => connection(id, left.get(id), right.get(id), width))
     .join('');

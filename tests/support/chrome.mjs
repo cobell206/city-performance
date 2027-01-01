@@ -19,6 +19,9 @@ const CANDIDATES = [
   ),
 ];
 
+// Chrome ignores address changes beyond 200 in 10 seconds.
+const SWEEP_PACE = 60;
+
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 export function findChrome() {
@@ -234,7 +237,7 @@ export class Chrome {
    * Opens an address of the site, such as "seattle/crime". The first call loads the page; later
    * calls change the address in place, as a visitor following a link does. Waits until it is still.
    */
-  async open(site, address = '') {
+  async open(site, address = '', sweep = false) {
     this.#origin = new URL(site).origin;
     if (!this.#loaded) {
       this.#loaded = true;
@@ -243,6 +246,29 @@ export class Chrome {
         description: 'the page to load',
         timeout: 60_000,
       });
+    } else if (sweep) {
+      await sleep(SWEEP_PACE);
+      // Reduced-motion page sweeps need a completed route and a layout pass.
+      // Wait for ResizeObserver, then for late nonprofit data to arrive and be drawn.
+      await this.evaluate(async (hash) => {
+        if (location.hash !== '#' + hash) {
+          const changed = new Promise((done) =>
+            addEventListener('hashchange', done, { once: true }),
+          );
+          location.hash = hash;
+          await changed;
+        }
+        await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
+      }, address);
+      await this.waitFor(
+        () =>
+          !document.getElementById('cn-l') &&
+          !document.querySelector('.cm-wait') &&
+          (document.getElementById('np').hidden ||
+            document.getElementById('list').childElementCount),
+        { description: `${address} to be drawn`, timeout: 20_000 },
+      );
+      if (!this.#inflight.size) return;
     } else {
       await this.evaluate((hash) => {
         location.hash = hash;

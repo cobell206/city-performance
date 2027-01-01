@@ -4,6 +4,7 @@ import { after, afterEach, before, describe, it } from 'node:test';
 
 import { checkSourceCards } from './support/inspect.mjs';
 import {
+  CITY_IDS,
   COMPARE_TOPICS,
   TOPICS,
   assertNoProblems,
@@ -14,7 +15,11 @@ import {
 // New York is written in index.html. The others vary in what they have: a shared jail
 // (Long Beach), a shared homeless count (Aurora), a state capital's own books (Washington).
 const CITIES = ['new-york', 'seattle', 'long-beach', 'aurora', 'washington'];
+const emptyTopics = ['anchorage/jail', 'corpus-christi/homelessness', 'honolulu/schools'].filter(
+  (address) => CITY_IDS.includes(address.split('/')[0]),
+);
 const addresses = [
+  ...emptyTopics,
   ...CITIES.flatMap((id) => TOPICS.map((topic) => cityAddress(id, topic))),
   ...COMPARE_TOPICS.map((topic) => `compare/${topic}`),
 ];
@@ -38,6 +43,8 @@ describe('sources cards', () => {
       for (const address of addresses) {
         await site.open(address);
         const result = await site.chrome.evaluate(checkSourceCards);
+        if (emptyTopics.includes(address))
+          assert.ok(result.opened, 'Missing sources at ' + address);
         opened += result.opened;
         for (const problem of result.problems) {
           problems.push(`#${address} at ${width} px: ${problem}`);

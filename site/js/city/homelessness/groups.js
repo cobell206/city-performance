@@ -1,6 +1,6 @@
 // Counts for overlapping groups, using years with a full count.
-import { dataset, lastIndex } from '../../cities.js';
-import { formatNumber, formatChange } from '../../lib/format.js';
+import { areaId, cityNote, dataset, lastIndex } from '../../cities.js';
+import { escapeHtml, formatNumber, formatChange } from '../../lib/format.js';
 import { mayorTerms } from '../../lib/mayors.js';
 import { hover } from '../../lib/ui.js';
 import {
@@ -37,6 +37,7 @@ function groupSeries(id) {
       .map((row) => [row[0], total(row)]),
   );
   const groups = [];
+  const isolated = cityNote(areaId(id, 'homeless'), 'homelessness').isolatedGroup;
   for (const [key, name] of GROUPS) {
     const series = serviceData(id)?.groups?.[key];
     if (!series) continue;
@@ -48,7 +49,9 @@ function groupSeries(id) {
     const base = earlierIndex(values, FIRST_YEAR, latest);
     const comparable = base >= 0 && values[base] > 0 && !crosses(id, FIRST_YEAR + base, year);
     const change = comparable ? values[latest] / values[base] - 1 : null;
-    groups.push({ name, values, latest, year, share, base, change });
+    const warning =
+      key === isolated?.key && values[isolated.year - FIRST_YEAR] != null ? isolated : null;
+    groups.push({ name, values, latest, year, share, base, change, warning });
   }
   return groups;
 }
@@ -64,7 +67,9 @@ function groupRow(group, i) {
   const { name, values, latest, year, share } = group;
   const first = values.findIndex((value) => value != null);
   const amount = formatNumber(values[latest]);
-  const label = `${name}: ${formatNumber(values[first])} in ${FIRST_YEAR + first}, ${amount} in ${year}`;
+  const history =
+    first === latest ? '' : `${formatNumber(values[first])} in ${FIRST_YEAR + first}, `;
+  const label = `${name}: ${history}${amount} in ${year}`;
   return `<div class="ch-r"><span>${name}</span>
  <svg class="ch-sp" data-r="${i}" viewBox="0 0 ${TREND_WIDTH} ${TREND_HEIGHT}"
  preserveAspectRatio="none" role="img" aria-label="${label}"></svg>
@@ -75,11 +80,14 @@ function groupRow(group, i) {
 export function groupsCard(id) {
   const groups = groupSeries(id);
   if (!groups.length) return '';
+  const reason = groups.find((group) => group.warning)?.warning.reason;
+  const hasBase = groups.some((group) => group.base >= 0);
   return `<div class="card s7"><div class="hd2">
  <h2 data-src="homelessness.who">Who is homeless</h2><span class="aux">Groups overlap</span></div>
  <div class="ch-r ch-h"><span></span><span class="ch-mn" aria-hidden="true"></span>
- <span>Latest</span><span>Since 2019</span><span>Share</span></div>
- <div class="ch-rows">${groups.map(groupRow).join('')}</div></div>`;
+ <span>Latest</span><span>${hasBase ? 'Since 2019' : ''}</span><span>Share</span></div>
+ <div class="ch-rows">${groups.map(groupRow).join('')}</div>
+ ${reason ? `<p class="aux">${escapeHtml(reason)}</p>` : ''}</div>`;
 }
 
 function wireGroup(svg, id, group) {
@@ -95,7 +103,7 @@ function wireGroup(svg, id, group) {
       {
         label: group.name,
         value: formatNumber(value),
-        unit: 'in ' + year,
+        unit: 'in ' + year + (group.warning?.year === year ? ' · projection error' : ''),
         rows: mayor ? [['', 'Mayor', mayor]] : [],
       },
       event.clientX,
@@ -112,8 +120,9 @@ function groupTrend(svg, id, group, lines) {
   const Y = (value) => 30 - (value / peak) * 27;
   const color = `var(--${trendColor(change ?? 0)})`;
   const cut = dataset.homeless[id].base - FIRST_YEAR;
+  const isolated = group.warning?.year - FIRST_YEAR;
   svg.innerHTML = `<line x1="0" x2="${TREND_WIDTH}" y1="31.5" y2="31.5" stroke="var(--line)" vector-effect="non-scaling-stroke"/>
- ${lines}${linePaths(values, X, Y, color, 'vector-effect="non-scaling-stroke"', cut)}`;
+ ${lines}${linePaths(values, X, Y, color, 'vector-effect="non-scaling-stroke"', cut, isolated)}`;
   wireGroup(svg, id, group);
 }
 

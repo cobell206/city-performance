@@ -6,6 +6,12 @@ YEARS = range(2006, 2026)
 
 
 def jail_record(city, data, config, sources):
+    result = {"place": data["place"], "y0": YEARS.start, "day": []}
+    for field in ("pop", "fed", "rate", "src", "per"):
+        result[field] = [None] * len(YEARS)
+    # An explicitly empty count record needs no population for calculating rates.
+    if data["counts"] == {}:
+        return result
     population = check_length(data["population"], len(YEARS), f"jail.json: {city} population")
     require(all(value > 0 for value in population), f"jail.json: {city} needs positive populations")
     if city == "new-york":
@@ -13,9 +19,6 @@ def jail_record(city, data, config, sources):
             population[0] > 8e6 and population[14] > 8e6,
             "jail.json: check New York county coverage",
         )
-    result = {"place": data["place"], "y0": YEARS.start, "day": []}
-    for field in ("pop", "fed", "rate", "src", "per"):
-        result[field] = [None] * len(YEARS)
     for index, year in enumerate(YEARS):
         row = data["counts"].get(str(year))
         if not row:
@@ -47,7 +50,7 @@ def build(settings, cities):
     jail = {city: jail_record(city, data, settings[city], sources) for city, data in rows.items()}
     used = [source for record in jail.values() for source in record["src"] if source is not None]
     used.extend(day[5] for record in jail.values() for day in record["day"])
-    cities["jailSrc"] = sources[: max(used) + 1]
+    cities["jailSrc"] = sources[: max(used, default=-1) + 1]
     for city, config in settings.items():
         for key, label in [("shareBoth", "sharedArea"), ("shareJail", "sharedJail")]:
             if key in config:

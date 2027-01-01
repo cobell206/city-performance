@@ -55,6 +55,7 @@ export async function startBrowser(options) {
     chrome,
     url: server.url,
     open: (address) => chrome.open(server.url, address),
+    inspectPage: (address) => chrome.open(server.url, address, true),
     async close() {
       await chrome.close();
       await server.close();

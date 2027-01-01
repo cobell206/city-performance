@@ -189,6 +189,9 @@ h2 {
 .aux {
   color: var(--mute);
 }
+.big p.aux {
+  color: inherit;
+}
 .tint {
   background: color-mix(in srgb, var(--c) 9%, var(--card));
   border-color: color-mix(in srgb, var(--c) 32%, var(--card));
@@ -296,7 +299,7 @@ input:checked::after {
 }
 body {
   background: linear-gradient(light-dark(#f3f3f5, #141517), light-dark(#e2e3e7, #070708) 900px)
-    var(--bg);
+    no-repeat light-dark(#e2e3e7, #070708);
 }
 .card {
   background: linear-gradient(light-dark(#fff, #202225), light-dark(#fbfbfd, #17181a) 260px);

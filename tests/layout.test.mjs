@@ -22,7 +22,7 @@ describe('card rows', () => {
         await site.chrome.resize(width);
         const problems = [];
         for (const address of addresses) {
-          await site.open(address);
+          await site.inspectPage(address);
           for (const problem of await site.chrome.evaluate(unevenRows)) {
             problems.push(`#${address} at ${width} px: ${problem}`);
           }

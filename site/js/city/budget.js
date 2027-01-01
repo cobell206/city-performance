@@ -1,7 +1,7 @@
 // One city's budget, with a year selector shared by the charts.
 import { barHeight } from '../lib/layout.js';
 import { cityCount, dataset } from '../cities.js';
-import { formatDollarsShort, formatDollars } from '../lib/format.js';
+import { escapeHtml, formatDollarsShort, formatDollars } from '../lib/format.js';
 import { mayorAt, mayorLines } from '../lib/mayors.js';
 import { chartMotion, hover } from '../lib/ui.js';
 import { byId } from '../lib/dom.js';
@@ -116,7 +116,7 @@ function headline(id) {
  <span><strong${reasonAttributes(warning, 'Total spending')}>${value}</strong> <span>since ${since}</span></span>
  <span><strong>${population ? formatDollarsShort(totals[k] * population) : '–'}</strong> <span>in total</span></span>
  <span><span>All dollars are 2024 dollars</span></span>
- </p></div>${yearControls(id, totals)}</div>`;
+ </p>${dataset.noRank?.[id]?.items.includes('total') ? `<p>${escapeHtml(dataset.noRank[id].note)}</p>` : ''}</div>${yearControls(id, totals)}</div>`;
 }
 
 function html({ id }) {

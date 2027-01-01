@@ -4,17 +4,17 @@ import { escapeHtml } from '../lib/format.js';
 import { hover } from '../lib/ui.js';
 import { chooseCity, positions } from './selection.js';
 import { statistics, isRanked, rankText, tiedCities } from './statistics.js';
-import { baseYear, changeFor, ink, listNames, missingLabel } from './values.js';
+import { baseYear, changeFor, ink, listNames, missingLabel, missingReason } from './values.js';
 import { highlight, clearHighlight, update } from './interactions.js';
 
 const rowSelector = (id, side) => `.cx-row[data-c="${id}"][data-s="${side}"]`;
 
-function addMeasure(rows, reasons, measure, id) {
+function addMeasure(topic, rows, reasons, measure, id) {
   const value = measure.value(id);
   const ranked = isRanked(measure, id);
   const year = value != null && measure.yearLabel?.(id);
   const name = measure.name + (year ? ', ' + year : '');
-  let text = value == null ? missingLabel(measure) : measure.format(value);
+  let text = value == null ? missingLabel(measure, id) : measure.format(value);
   if (value != null && measure.margin) text += ' ±' + Math.round(measure.margin(id));
   rows.push(['', name, text, ranked ? rankText(measure, id) : '–']);
   const change = changeFor(measure, id);
@@ -34,13 +34,17 @@ function addMeasure(rows, reasons, measure, id) {
       : 'none';
     rows.push(['', 'Tied with', peers]);
   }
-  for (const reason of [measure.exclusion?.(id), change?.why]) if (reason) reasons.add(reason);
+  const reason = value == null ? missingReason(topic.id, measure, id) : measure.exclusion?.(id);
+  if (reason) reasons.add(reason);
+  if (change?.why) reasons.add(change.why);
+  const previous = value != null && measure.previousOmission?.(id);
+  if (previous) reasons.add(previous);
 }
 
 export function card(topic, pair, id) {
   const rows = [];
   const reasons = new Set();
-  for (const measure of pair) addMeasure(rows, reasons, measure, id);
+  for (const measure of pair) addMeasure(topic, rows, reasons, measure, id);
   const label = [topic.area?.(id), ...reasons].filter(Boolean).map(escapeHtml).join('<br>');
   return { label, value: cityNames[id], rows };
 }

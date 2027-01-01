@@ -1,5 +1,5 @@
 // Per-resident spending, revenue and debt, with a trend for each line.
-import { cityNote, countCities, dataset, rankOf, lastIndex } from '../../cities.js';
+import { cityNote, countCities, dataset, rankOf, lastIndex, stateSchools } from '../../cities.js';
 import { escapeHtml, formatDollars, ordinal } from '../../lib/format.js';
 import { mayorTerms } from '../../lib/mayors.js';
 import {
@@ -101,6 +101,9 @@ function tableRow(id, item) {
   const { year, base } = selection;
   const { name, values, breakKey, itemKey, color, total, get } = item;
   const k = year - FIRST_YEAR;
+  if (itemKey === 'schools' && stateSchools(id))
+    return `<div class="cm-r"><span class="cm-nm">${escapeHtml(name)}</span><span class="tl"></span>
+    <span>State-run</span><b></b><span>–</span></div>`;
   const value = values[k];
   const suspect = unreliable(id, breakKey, itemKey, year);
   const warning = suspect ? reason(id, breakKey, itemKey, year, year) : '';
@@ -138,6 +141,7 @@ export function spendingTable(id) {
   const baseIndex = selection.base - FIRST_YEAR;
   const items = dataset.items
     .filter(([key]) => {
+      if (key === 'schools' && stateSchools(id)) return true;
       const values = spending[key];
       if (Math.max(...values) < MINIMUM_AMOUNT) return false;
       return (
@@ -151,7 +155,7 @@ export function spendingTable(id) {
       values: spending[key],
       breakKey: key,
       itemKey: key,
-      get: (city) => dataset.money[city]?.v[key],
+      get: (city) => dataset.money[city]?.v?.[key],
     }));
   return table(id, items);
 }

@@ -1,7 +1,7 @@
 // School spending, cost per trip and average pay.
-import { dataset, lastIndex } from '../cities.js';
+import { prices, dating } from '../observations.js';
 import { formatDollars } from '../lib/format.js';
-import { price, priceSeries, priceChange, priceTrend } from './prices.js';
+import { priceChange, priceTrend } from './prices.js';
 
 const dollarsAndCents = (value) => '$' + value.toFixed(2);
 
@@ -14,27 +14,25 @@ function trip(key, name, year) {
     unit: 'Per trip, ' + year,
     source: 'compare.costs.' + (key === 'rail' ? 'train' : key),
     format: dollarsAndCents,
-    value: (id) => price(key, id, year),
+    ...dating(prices[key], year),
+    value: prices[key].value,
     change: priceChange(key, year),
     trend: priceTrend(key, name, 2015, year, dollarsAndCents, 'per trip', 0.5),
   };
 }
 
 function wage(key, occupation) {
-  const series = priceSeries(key);
-  const payYear = (id) => series.y0 + lastIndex(series.v[id] || []);
   const name = occupation + ' pay';
   return {
     key,
     name,
     group: 'Average pay',
     heading: `Average ${occupation.toLowerCase()} pay, 2025`,
-    useCityYear: true,
-    yearLabel: (id) => (payYear(id) === 2025 ? '' : payYear(id)),
+    ...dating(prices[key], 2025),
     unit: 'Average pay, latest year',
     source: 'compare.costs.pay',
     format: formatDollars,
-    value: (id) => (id === 'san-jose' ? null : price(key, id, payYear(id))),
+    value: (id) => (id === 'san-jose' ? null : prices[key].value(id)),
     trend: priceTrend(key, name, 2017, 2025, formatDollars, 'average pay', 0.2),
   };
 }
@@ -52,7 +50,8 @@ export const costs = {
       unit: 'Per student, 2024',
       source: 'compare.costs.school',
       format: formatDollars,
-      value: (id) => dataset.costs.school.v[id][2024 - dataset.costs.school.y0],
+      ...dating(prices.school, 2024),
+      value: prices.school.value,
       change: priceChange('school', 2024),
       trend: priceTrend(
         'school',
@@ -71,8 +70,9 @@ export const costs = {
     wage('worker', 'City worker'),
   ],
   notes: [
-    'School figures are current spending in the district shown on each Schools page (Phoenix, San Jose, ' +
-      'Indianapolis and Bakersfield are an average of the districts based there), from the <a ' +
+    'Shared schools and transit systems count once. Figures more than three years behind the latest year for each measure have no rank.',
+    'Each Schools page names the district or districts that serve the city. Figures for several districts are averaged. ' +
+      'Current spending per student comes from the <a ' +
       'href="https://www.census.gov/programs-surveys/school-finances.html">Census Annual Survey of School System ' +
       'Finances</a>. The summary table repeats Chicago’s 2024 figure for San Diego by mistake, so San Diego’s is ' +
       'worked out from the district file. New York’s own Costs page uses the city’s figures and a later year, so ' +

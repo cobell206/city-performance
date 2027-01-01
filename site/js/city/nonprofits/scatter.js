@@ -32,7 +32,20 @@ const SURVEY_MAX = 1e6;
 let lastWidth = 0;
 export const needsLayout = (svg) => svg.clientWidth && svg.clientWidth !== lastWidth;
 
-export function scatterCard() {
+function canPlot(org) {
+  return (
+    comparable(org) &&
+    org.spending >= MIN_SPENDING &&
+    org.salary >= MIN_SALARY &&
+    org.funding >= MIN_FUNDING
+  );
+}
+
+export function scatterCard(records) {
+  if (!records.some(canPlot)) {
+    return `<div class="card s12"><h2 data-src="nonprofits.salary">Top salary and bonus</h2>
+ <p>None of the returns on this list give enough comparable pay data to draw the chart.</p></div>`;
+  }
   return `<div class="card s12"><div class="hd2">
  <h2 data-src="nonprofits.salary">Top salary and bonus by size of organization</h2>
  <div class="key">
@@ -163,17 +176,7 @@ export function drawScatter(svg, { records, purpose, selected }) {
   const width = svg.clientWidth;
   const height = svg.clientHeight;
   lastWidth = width;
-  const plotted = records.filter(
-    (org) =>
-      comparable(org) &&
-      org.spending >= MIN_SPENDING &&
-      org.salary >= MIN_SALARY &&
-      org.funding >= MIN_FUNDING,
-  );
-  if (!plotted.length) {
-    svg.innerHTML = '';
-    return;
-  }
+  const plotted = records.filter(canPlot);
   const layout = scales(plotted, width, height);
   const filtered = plotted.filter((org) => matchesPurpose(org, purpose));
   const salaries = filtered.map((org) => org.salary).sort((first, second) => first - second);

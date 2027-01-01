@@ -818,5 +818,886 @@
     ],
     "notes": {},
     "first_year": 2007
+  },
+  "wichita": {
+    "coc": "KS-502",
+    "state": "20",
+    "counties": [
+      "20173"
+    ],
+    "notes": {
+      "2025": "The county counted shelter guests on January 22 and surveyed people outside the next day."
+    },
+    "source": "https://unitedwayplains.org/wichita-sedgwick-county-2025-point-in-time-count-results-released/"
+  },
+  "cleveland": {
+    "coc": "OH-502",
+    "state": "39",
+    "counties": [
+      "39035"
+    ],
+    "notes": {
+      "2025": "The city confirms 40 people outside, down from 115 in 2024. The cause of the drop is unclear."
+    },
+    "source": "https://www.clevelandohio.gov/sites/clevelandohio/files/cd/2026-2030-con-plan-accepted-by-hud.pdf#page=97"
+  },
+  "new-orleans": {
+    "coc": "LA-503",
+    "state": "22",
+    "counties": [
+      "22071",
+      "22051"
+    ],
+    "notes": {
+      "2005": "UNITY adjusted the pre-Katrina count to 1,560 under HUD’s later definition. HUD reports 2,051.",
+      "2007": "HUD reports 1,619. UNITY estimates 11,619 after Katrina. The difference remains unresolved.",
+      "2008": "The 2007 discrepancy also affects this year.",
+      "2009": "HUD and UNITY agree on 8,725. Compare counts from 2009, skipping repeats.",
+      "2021": "HUD’s Profile omits the 482 people outside. The population report and UNITY both give 1,042 overall.",
+      "2025": "The January count covers both parishes. UNITY conducted a separate street count in July.",
+      "2006": "The 2005 discrepancy also affects this year."
+    },
+    "source": [
+      "https://unitygno.org/wp-content/uploads/2023/09/2023_UNITY_PIT_Report.pdf#page=5",
+      "https://unitygno.org/wp-content/uploads/2025/12/Final2025PITReport.pdf"
+    ]
+  },
+  "honolulu": {
+    "coc": "HI-501",
+    "state": "15",
+    "counties": [
+      "15003"
+    ],
+    "place": "Honolulu County",
+    "notes": {
+      "2025": "HUD combines 2,766 outside from 2024 with 2,154 sheltered in 2025. The area covers all of Oahu.",
+      "2006": "HUD dates this count to May 25, 2005. The total changed but the veteran, youth and chronic counts match the 2005 report."
+    },
+    "source": "https://humanservices.hawaii.gov/wp-content/uploads/2026/01/ACT-309-2025_Needs-Assessment_Dec-25_signed.pdf#page=23"
+  },
+  "anaheim": {
+    "coc": "CA-602",
+    "state": "06",
+    "counties": [
+      "06059"
+    ],
+    "notes": {
+      "2024": "The county used the same methods in 2019, 2022 and 2024. Compare those surveys.",
+      "2019": "Orange County introduced a new survey method. Compare 2019, 2022 and 2024.",
+      "2025": "HUD combines the 2024 outside count with 3,537 sheltered in 2025."
+    },
+    "source": "https://www.ocgov.com/press/county-orange-releases-2024-point-time-count-results"
+  },
+  "orlando": {
+    "coc": "FL-507",
+    "state": "12",
+    "counties": [
+      "12095",
+      "12097",
+      "12117"
+    ],
+    "notes": {
+      "2025": "HUD gives 2,726 and the local agency gives 2,781. Both count 1,090 outside. The agency suspects an undercount after Florida banned public sleeping and unauthorized camping.",
+      "2006": "HUD dates this count to January 25, 2005.",
+      "2009": "HUD uses the 2008 date with revised counts.",
+      "2014": "The outside count fell from 2,057 to 266. The reason is unclear."
+    },
+    "source": "https://www.fl507outreach.org/pitresults"
+  },
+  "lexington": {
+    "coc": "KY-502",
+    "state": "21",
+    "counties": [
+      "21067"
+    ],
+    "place": "Lexington-Fayette urban county",
+    "notes": {
+      "2025": "Teams surveyed outdoor locations late on January 29. The city reports 925 people.",
+      "2006": "HUD dates this count to January 24, 2005.",
+      "2018": "Transitional housing fell from 422 people to 52. The reason is unclear."
+    },
+    "source": "https://www.lexingtonky.gov/news/mayor-appoint-task-force-homelessness"
+  },
+  "stockton": {
+    "coc": "CA-511",
+    "state": "06",
+    "counties": [
+      "06077"
+    ],
+    "notes": {
+      "2024": "The county expanded coverage, added volunteers and changed how it estimated the outside count. Compare street surveys from 2024.",
+      "2008": "HUD uses the 2007 date but revises transitional housing from 562 to 437.",
+      "2019": "The county expanded outreach from about 35 volunteers in 2017 to 401 in 2019.",
+      "2025": "HUD combines the 2024 outside count with 1,291 sheltered in 2025."
+    },
+    "source": "https://web.archive.org/web/20250803125201/http://www.sanjoaquincoc.org/wp-content/uploads/2024/10/2024-CA-511-Consolidated-Application.pdf#page=53"
+  },
+  "newark": {
+    "coc": "NJ-504",
+    "state": "34",
+    "counties": [
+      "34013"
+    ],
+    "notes": {
+      "2006": "HUD dates this count to January 27, 2005. No separate 2005 report was available.",
+      "2015": "Essex County reports 1,723 people, including 162 outside. HUD gives 1,610, also with 162 outside.",
+      "2021": "HUD reports 1,888 people, including 91 outside. Essex County reports 1,693, including 94 outside, for January 26. HUD dates its count January 27. The gap remains unexplained.",
+      "2025": "The Essex County survey confirms the HUD total and outside count."
+    },
+    "source": [
+      "https://monarchhousing.org/wp-content/uploads/2024/10/Essex-PIT-Report-2024.pdf#page=38",
+      "https://monarchhousing.org/wp-content/uploads/2025/07/PIT-Report-2025-Essex.pdf#page=11",
+      "https://www.monarchhousing.org/wp-content/uploads/njcounts21/Essex%20County%20PIT%20Report.pdf#page=5"
+    ]
+  },
+  "riverside": {
+    "coc": "CA-608",
+    "state": "06",
+    "counties": [
+      "06065"
+    ],
+    "notes": {
+      "2011": "The outside count rose from 2,043 to 5,090. The reason is unclear.",
+      "2013": "The outside count dropped from 5,090 to 1,888. The reason is unclear.",
+      "2023": "Riverside County switched to counting outside every other year. Compare 2023 with 2025.",
+      "2024": "HUD combines the 2023 outside count with 1,808 sheltered in 2024.",
+      "2025": "The county confirms 3,990 people, including 1,978 outside. Compare with the 2023 full survey."
+    },
+    "source": "https://rivcohws.org/sites/g/files/aldnop131/files/2025-08/2025%20Homeless%20Point%20In%20Time%20Count%20and%20Survey_1.pdf"
+  },
+  "corpus-christi": {
+    "coc": "TX-607",
+    "state": "48",
+    "counties": [
+      "48001",
+      "48003",
+      "48005",
+      "48007",
+      "48011",
+      "48013",
+      "48015",
+      "48017",
+      "48019",
+      "48021",
+      "48025",
+      "48027",
+      "48031",
+      "48033",
+      "48037",
+      "48039",
+      "48043",
+      "48045",
+      "48047",
+      "48049",
+      "48053",
+      "48055",
+      "48057",
+      "48059",
+      "48061",
+      "48063",
+      "48065",
+      "48067",
+      "48069",
+      "48071",
+      "48073",
+      "48079",
+      "48081",
+      "48083",
+      "48087",
+      "48089",
+      "48091",
+      "48093",
+      "48095",
+      "48097",
+      "48099",
+      "48103",
+      "48105",
+      "48107",
+      "48109",
+      "48111",
+      "48115",
+      "48117",
+      "48119",
+      "48121",
+      "48123",
+      "48125",
+      "48127",
+      "48129",
+      "48131",
+      "48133",
+      "48135",
+      "48137",
+      "48139",
+      "48143",
+      "48147",
+      "48149",
+      "48151",
+      "48153",
+      "48159",
+      "48163",
+      "48165",
+      "48167",
+      "48169",
+      "48171",
+      "48173",
+      "48175",
+      "48177",
+      "48179",
+      "48181",
+      "48183",
+      "48187",
+      "48189",
+      "48191",
+      "48193",
+      "48195",
+      "48199",
+      "48203",
+      "48205",
+      "48207",
+      "48209",
+      "48211",
+      "48213",
+      "48215",
+      "48219",
+      "48221",
+      "48223",
+      "48225",
+      "48227",
+      "48229",
+      "48231",
+      "48233",
+      "48235",
+      "48239",
+      "48241",
+      "48243",
+      "48245",
+      "48247",
+      "48249",
+      "48251",
+      "48253",
+      "48255",
+      "48257",
+      "48259",
+      "48261",
+      "48263",
+      "48265",
+      "48267",
+      "48269",
+      "48271",
+      "48273",
+      "48275",
+      "48277",
+      "48279",
+      "48281",
+      "48283",
+      "48285",
+      "48287",
+      "48291",
+      "48295",
+      "48297",
+      "48299",
+      "48301",
+      "48305",
+      "48307",
+      "48311",
+      "48315",
+      "48317",
+      "48319",
+      "48321",
+      "48323",
+      "48325",
+      "48327",
+      "48329",
+      "48333",
+      "48335",
+      "48341",
+      "48343",
+      "48345",
+      "48347",
+      "48349",
+      "48351",
+      "48353",
+      "48355",
+      "48357",
+      "48359",
+      "48361",
+      "48365",
+      "48369",
+      "48371",
+      "48373",
+      "48375",
+      "48377",
+      "48379",
+      "48381",
+      "48383",
+      "48385",
+      "48387",
+      "48389",
+      "48391",
+      "48393",
+      "48397",
+      "48399",
+      "48401",
+      "48403",
+      "48405",
+      "48407",
+      "48409",
+      "48411",
+      "48413",
+      "48415",
+      "48417",
+      "48419",
+      "48421",
+      "48423",
+      "48425",
+      "48427",
+      "48431",
+      "48433",
+      "48435",
+      "48437",
+      "48441",
+      "48443",
+      "48445",
+      "48449",
+      "48451",
+      "48455",
+      "48457",
+      "48459",
+      "48461",
+      "48463",
+      "48465",
+      "48467",
+      "48469",
+      "48471",
+      "48473",
+      "48475",
+      "48477",
+      "48479",
+      "48481",
+      "48483",
+      "48489",
+      "48491",
+      "48493",
+      "48495",
+      "48499",
+      "48501",
+      "48505",
+      "48507"
+    ],
+    "notes": {
+      "2023": "Corpus Christi reported 614 people locally. HUD counted 9,065 across the Texas Balance of State area.",
+      "2024": "The network estimated counts for counties that did not participate using counties of similar population. More volunteers and observation surveys affected coverage.",
+      "2025": "The January count covers the Texas Balance of State region. Lubbock County separated in February. The July population uses the smaller region, so a rate would overstate homelessness if January included Lubbock."
+    },
+    "source": [
+      "https://www.thn.org/wp-content/uploads/2025/03/CoC-Map-March-2025.pdf",
+      "https://www.amarillo.gov/community-development/continuum-of-care/",
+      "https://www.thn.org/texas-balance-state-continuum-care/data/pit-count-and-hic/",
+      "https://www.thn.org/wp-content/uploads/2025/03/2-26-2025-CoC-Board-Meeting-notes-approved-3-26-2025.pdf#page=2",
+      "https://www.thn.org/unveiling-the-2024-pit-count-what-we-learned-about-homelessness-across-the-tx-bos-coc/",
+      "https://www.thn.org/wp-content/uploads/2025/08/Preview-August-2025-BoS-Newsletter.pdf#page=2",
+      "https://www.corpuschristitx.gov/media/qfsh3skp/fy2024-five-year-consolidated-plan.pdf#page=48"
+    ]
+  },
+  "cincinnati": {
+    "coc": "OH-500",
+    "state": "39",
+    "counties": [
+      "39061"
+    ],
+    "notes": {
+      "2025": "Hamilton County conducts an annual count. The 55 people outside represent a small group, so year-to-year percentages can swing widely."
+    },
+    "source": "https://web.archive.org/web/20240617230911/https://www.strategiestoendhomelessness.org/wp-content/uploads/2024-oh-500-coc-governance-charter-edited-12-7-2023.pdf#page=35"
+  },
+  "greensboro": {
+    "coc": "NC-504",
+    "state": "37",
+    "counties": [
+      "37081"
+    ],
+    "notes": {
+      "2024": "Guilford County expanded coverage, trained more volunteers and introduced a survey app. Compare outside counts from 2024.",
+      "2025": "The county reports 234 outside in both years. The sheltered count rose from 431 to 513."
+    },
+    "source": [
+      "https://www.guilfordcountync.gov/media/1247/download?attachment=#page=52",
+      "https://www.guilfordcountync.gov/2024-pit-data-review/download?attachment=",
+      "https://www.guilfordcountync.gov/2025-pit-count-data-website-final/download?attachment="
+    ],
+    "confirmed_outside": [
+      2025
+    ]
+  },
+  "pittsburgh": {
+    "coc": "PA-600",
+    "state": "42",
+    "counties": [
+      "42003"
+    ],
+    "notes": {
+      "2018": "The county attributes part of the drop to fewer transitional and Safe Haven beds and fewer people in winter shelters.",
+      "2023": "The county combined surveys with street outreach records. In 2025 it changed which outreach records it used.",
+      "2025": "The county questioned January’s four-day survey and repeated it in March. HUD uses January’s 281 outside, up 66% from 169. March found 244, up 44%. Compare cautiously."
+    },
+    "source": [
+      "https://analytics.alleghenycounty.us/wp-content/uploads/2019/02/19-ACDHS-04-Homeless_PIT2018_Brief_v5b.pdf#page=3",
+      "https://analytics.alleghenycounty.us/wp-content/uploads/2025/05/25-ACDHS-PIT-2025_Brief.pdf#page=10"
+    ]
+  },
+  "st-paul": {
+    "coc": "MN-501",
+    "state": "27",
+    "counties": [
+      "27123"
+    ],
+    "notes": {
+      "2006": "HUD reports zero outside. The reason is unclear.",
+      "2019": "The outside count rose from 129 to 317. The city says warming spaces helped teams find people. The timing of that change is unclear.",
+      "2024": "The city confirms 410 outside. Teams also reach people in warming spaces."
+    },
+    "source": "https://www.stpaul.gov/sites/default/files/2025-05/ConPlan_2025_2029_FINAL_052825.pdf#page=54"
+  },
+  "durham": {
+    "coc": "NC-502",
+    "state": "37",
+    "counties": [
+      "37063"
+    ],
+    "notes": {
+      "2016": "Durham adopted a count policy in September 2015 using shelter records. The total fell from 813 to 354. The cause remains unclear. Compare from 2016.",
+      "2024": "The city’s earlier chart gives 415. HUD and the later city plan agree on 405, including 172 outside.",
+      "2025": "The city confirms 196 outside on the count night. Its annual service records cover a longer period."
+    },
+    "source": [
+      "https://www.durhamnc.gov/DocumentCenter/View/48173/hsac_policy_pit__hic_methodology",
+      "https://www.durhamnc.gov/DocumentCenter/View/56107/2024_PITHIC_Report#page=5",
+      "https://www.durhamnc.gov/DocumentCenter/View/62434/City-of-Durham-2025-2029-ConPlan---2025-Action-Plan#page=65",
+      "https://www.durhamnc.gov/Archive/ViewFile/Item/7571#page=5"
+    ]
+  },
+  "jersey-city": {
+    "coc": "NJ-506",
+    "state": "34",
+    "counties": [
+      "34017"
+    ],
+    "notes": {
+      "2013": "The total fell from 2,087 to 942. Emergency shelter accounts for most of the drop. The reason is unclear.",
+      "2023": "HUD and the county’s 2023 report give 920. The 2025 summary gives 998, with the same 223 outside. The difference is unexplained.",
+      "2005": "HUD lists 2,425 people in transitional housing and 254 in emergency shelters. In 2006 the split reverses. The reason is unclear.",
+      "2006": "The count took place in April.",
+      "2021": "The county confirms 882, including 156 outside. HUD’s Profile covers only the 726 sheltered."
+    },
+    "source": [
+      "https://monarchhousing.org/wp-content/uploads/2025/07/Hudson.pdf#page=1",
+      "https://monarchhousing.org/wp-content/uploads/2023/08/Hudson-PIT-Report-2023.pdf#page=7"
+    ]
+  },
+  "lincoln": {
+    "coc": "NE-502",
+    "state": "31",
+    "counties": [
+      "31109"
+    ],
+    "notes": {
+      "2005": "No HUD population report, inventory or award report found.",
+      "2006": "HUD dates this count to January 25, 2005.",
+      "2008": "HUD dates this count to September 3, outside the usual January period.",
+      "2024": "HUD gives 499. The University of Nebraska reports 501.",
+      "2021": "HUD’s Profile covers 282 sheltered people. The population report adds 38 outside."
+    },
+    "source": [
+      "https://www.lincoln.ne.gov/City/Departments/Urban-Development/Housing/Homeless-Services",
+      "https://ccfl.unl.edu/news/homelessness-lincoln-numbers-narratives-and-present-reality/"
+    ]
+  },
+  "anchorage": {
+    "coc": "AK-500",
+    "state": "02",
+    "counties": [
+      "02020"
+    ],
+    "place": "Anchorage municipality",
+    "notes": {
+      "2014": "The city chart shows 52 outside. HUD reports 53, which matches the total of 1,023.",
+      "2023": "The outdoor count rose from 125 to 335. The city confirms both figures. The reason is unclear.",
+      "2025": "The city counted 402 outside and 1,346 sheltered.",
+      "2021": "The city confirms 1,319, including 152 outside. HUD’s Profile covers only the 1,167 sheltered.",
+      "2024": "The city’s count presentation agrees with HUD’s 1,709. A later dashboard gives 1,707."
+    },
+    "source": [
+      "https://web.archive.org/web/20240715090042/https://www.muni.org/Departments/Assembly/Documents/Webpage%20-%20Housing%20and%20Homelessness%20Committee/Clean%20Slate%20Town%20Halls%20Round%201.pdf#page=4",
+      "Municipality of Anchorage, 2025 count and housing inventory presentation, p. 3.",
+      "https://www.muni.org/HandH_MetricsDashboard_Q1andQ2_2026.pdf#page=3"
+    ]
+  },
+  "madison": {
+    "coc": "WI-503",
+    "state": "55",
+    "counties": [
+      "55025"
+    ],
+    "notes": {
+      "2009": "HUD leaves the outside cells blank for veterans and unaccompanied minors.",
+      "2015": "The city reports 808 people. HUD reports 771. The difference is unexplained.",
+      "2016": "The city reports 663 people. HUD reports 629. The difference is unexplained.",
+      "2021": "The city confirms 855. HUD’s Profile covers only the 768 sheltered.",
+      "2024": "The city reports 737. HUD reports 736.",
+      "2025": "The city confirms 790 across Dane County. Teams survey places where people have slept outside in the past."
+    },
+    "source": "https://www.cityofmadison.com/dpced/housing-initiatives/2025-housing-snapshot-report/individuals-experiencing-homelessness"
+  },
+  "reno": {
+    "coc": "NV-501",
+    "state": "32",
+    "counties": [
+      "32031"
+    ],
+    "notes": {
+      "2021": "Teams counted 780 people outside without collecting demographic details. HUD’s Profile covers only the 928 sheltered.",
+      "2022": "Teams resumed outdoor surveys. Compare full surveys from 2022.",
+      "2023": "The county used the same survey method as in 2022 and added shelter programs.",
+      "2024": "The county dates its survey January 25. HUD lists January 24. Both give 363 outside.",
+      "2025": "Washoe County counted only the 1,389 sheltered. HUD adds the 363 outside from 2024. Compare shelter counts only."
+    },
+    "source": [
+      "https://www.washoecounty.gov/homeless/regional_governance_and_coordination/coc/pit/pit_2025.php",
+      "https://www.washoecounty.gov/homeless/files/PIT-Data-Table-Year-by-Year-2024.pdf#page=1",
+      "https://www.washoecounty.gov/homeless/files/FY2023-Approved-Northern-Nevada-CoC-Application.pdf#page=55"
+    ]
+  },
+  "st-louis": {
+    "coc": "MO-501",
+    "state": "29",
+    "counties": [
+      "29510"
+    ],
+    "notes": {
+      "2018": "The city reports fewer transitional beds as Hope House closed. The number of people in transitional housing fell from 544 to 291.",
+      "2019": "Churches and community groups opened temporary shelters for the count.",
+      "2021": "HUD’s Profile covers only the 838 sheltered. The population report adds 159 outside.",
+      "2025": "Teams expanded outreach to meal programs and other events. Better coverage contributed to the increase from 154 to 387 outside. Compare outside counts from 2025."
+    },
+    "source": [
+      "https://www.stlouis-mo.gov/government/about/city-government-structure.cfm",
+      "https://www.stlouis-mo.gov/government/departments/human-services/homeless-services/documents/upload/2019-Point-In-Time-Housing-Inventory-Counts-PDF.pdf#page=22",
+      "https://static1.squarespace.com/static/66ac447ac22a831c5e506171/t/67d88d838a90a3153b89994a/1742245251368/CoC%2BPIT%2BCount%2BPress%2BRelease%2B3.6.25.pdf#page=1"
+    ]
+  },
+  "fort-wayne": {
+    "coc": "IN-502",
+    "state": "18",
+    "counties": [
+      "18001",
+      "18003",
+      "18005",
+      "18007",
+      "18009",
+      "18011",
+      "18013",
+      "18015",
+      "18017",
+      "18019",
+      "18021",
+      "18023",
+      "18025",
+      "18027",
+      "18029",
+      "18031",
+      "18033",
+      "18035",
+      "18037",
+      "18039",
+      "18041",
+      "18043",
+      "18045",
+      "18047",
+      "18049",
+      "18051",
+      "18053",
+      "18055",
+      "18057",
+      "18059",
+      "18061",
+      "18063",
+      "18065",
+      "18067",
+      "18069",
+      "18071",
+      "18073",
+      "18075",
+      "18077",
+      "18079",
+      "18081",
+      "18083",
+      "18085",
+      "18087",
+      "18089",
+      "18091",
+      "18093",
+      "18095",
+      "18099",
+      "18101",
+      "18103",
+      "18105",
+      "18107",
+      "18109",
+      "18111",
+      "18113",
+      "18115",
+      "18117",
+      "18119",
+      "18121",
+      "18123",
+      "18125",
+      "18127",
+      "18129",
+      "18131",
+      "18133",
+      "18135",
+      "18137",
+      "18139",
+      "18141",
+      "18143",
+      "18145",
+      "18147",
+      "18149",
+      "18151",
+      "18153",
+      "18155",
+      "18157",
+      "18159",
+      "18161",
+      "18163",
+      "18165",
+      "18167",
+      "18169",
+      "18171",
+      "18173",
+      "18175",
+      "18177",
+      "18179",
+      "18181",
+      "18183"
+    ],
+    "notes": {
+      "2008": "HUD dates this count to January 25, 2007.",
+      "2021": "HUD’s Profile covers only the 2,385 sheltered. The population report includes 662 outside.",
+      "2024": "Indiana reports missing service records. Its spreadsheet gives 1,159 outside and 4,605 total, compared with HUD’s 1,138 and 4,584.",
+      "2025": "The count covers 91 counties. Indiana checked service records and corrected its count of people experiencing chronic homelessness outside. Compare that group from 2025."
+    },
+    "source": [
+      "https://secure.in.gov/ihcda/indiana-balance-of-state-continuum-of-care/",
+      "https://www.in.gov/ihcda/indiana-balance-of-state-continuum-of-care/files/2025-IN-BoS-State-of-Homelessness-Slides.pdf",
+      "https://www.in.gov/dA/91d2f26f6e/2025_PIT_BoS-and-Regional_Results.xlsx?language_id=1",
+      "https://www.in.gov/dA/c942d28b41/2024_PIT_BoS-and-Regional_Results.xlsx?language_id=1"
+    ]
+  },
+  "buffalo": {
+    "coc": "NY-508",
+    "state": "36",
+    "counties": [
+      "36029",
+      "36063",
+      "36073",
+      "36037",
+      "36121"
+    ],
+    "notes": {
+      "2009": "HUD leaves the outside figures blank for veterans and unaccompanied minors.",
+      "2013": "The HUD area expanded from Erie County to Erie and Niagara counties.",
+      "2015": "HUD now names five counties. The local alliance dates the five-county grant merger to 2016–17. Compare from 2017.",
+      "2021": "HUD reports only sheltered people. The local alliance describes the outdoor count as unofficial.",
+      "2023": "The sheltered count increased from 834 to 1,529. The reason is unclear."
+    },
+    "source": [
+      "https://wnyhomeless.org/app/uploads/2024/11/10-Year-Plan-to-End-Homelessness-Progress-Report-17-August-2016-1-1.pdf#page=10",
+      "https://wnyhomeless.org/app/uploads/2025/07/NY508-2025-PIT-By-County.pdf"
+    ]
+  },
+  "lubbock": {
+    "coc": "TX-625",
+    "state": "48",
+    "counties": [
+      "48303"
+    ],
+    "notes": {
+      "2025": "HUD reports Lubbock County separately for January 23. The county formally left the Texas Balance of State group in February. Earlier regional figures cover a much larger area."
+    },
+    "source": [
+      "https://www.thn.org/wp-content/uploads/2025/03/2-26-2025-CoC-Board-Meeting-notes-approved-3-26-2025.pdf#page=2",
+      "https://files.hudexchange.info/reports/published/CoC_PopSub_CoC_TX-625-2025_TX_2025.pdf"
+    ],
+    "start": 2025
+  },
+  "port-st-lucie": {
+    "coc": "FL-509",
+    "state": "12",
+    "counties": [
+      "12111",
+      "12061",
+      "12085"
+    ],
+    "notes": {
+      "2021": "HUD’s Profile covers only the 121 sheltered. The population report includes 693 outside.",
+      "2025": "Hurricane Milton delayed the three-county survey to February 20. St. Lucie County accounted for 175 people."
+    },
+    "source": "https://tchelpspot.org/wp-content/uploads/2025/04/1.PITCOUNT-2025.pdf"
+  },
+  "st-petersburg": {
+    "coc": "FL-502",
+    "state": "12",
+    "counties": [
+      "12103"
+    ],
+    "notes": {
+      "2008": "HUD dates this count to January 28, 2007.",
+      "2009": "HUD again gives January 28, 2007, but the counts changed. The date is uncertain.",
+      "2021": "The local alliance says it skipped the survey. HUD and Florida report 2,307, including 1,002 outside. The source of the outside figure is unclear.",
+      "2025": "The local alliance and HUD agree on 1,863. Florida reports 1,860. Fewer volunteers and hurricane displacement may have reduced coverage."
+    },
+    "source": [
+      "https://www.pinellashomeless.org/performance",
+      "https://static1.squarespace.com/static/65d4ff9b614a1b3c3047a260/t/687540d348db533191ae9e10/1752514780552/2025%2BPinellas%2BPoint%2Bin%2BTime%2B-%2BPIT%2B-%2BReport.pdf#page=7",
+      "https://www.myflfamilies.com/documents/DCF%20-%20Council%20on%20Homelessness%20Annual%20Report%20-%202026.pdf#page=20"
+    ]
+  },
+  "toledo": {
+    "coc": "OH-501",
+    "state": "39",
+    "counties": [
+      "39095"
+    ],
+    "notes": {
+      "2021": "HUD reports only the 383 sheltered.",
+      "2023": "The survey took place on February 22.",
+      "2025": "The city confirms 12 outside in 2024. HUD reports 71 in 2025. Small counts make percentage changes sensitive to a few people."
+    },
+    "source": "https://cdn.toledo.oh.gov/uploads/documents/Toledo-2025-2029-Consolidated-Plan_FINAL-w-Attachments.pdf#page=102"
+  },
+  "winston-salem": {
+    "coc": "NC-500",
+    "state": "37",
+    "counties": [
+      "37067"
+    ],
+    "notes": {
+      "2006": "The number of people in transitional housing rose from 134 to 667 and fell to 125 in 2007. The reason is unclear.",
+      "2009": "HUD leaves the outside figures blank for veterans and unaccompanied minors.",
+      "2021": "HUD’s Profile covers only the 323 sheltered. The population report includes 139 outside.",
+      "2024": "The city took over the outdoor count and added volunteers and agency staff. Compare outside counts from 2024."
+    },
+    "source": "https://www.cityofws.org/DocumentCenter/View/35890/Attachment--NC-500-CoC-Approved-FY24-CoC-Application-with-Attachments?bidId=#page=50"
+  },
+  "chesapeake": {
+    "coc": "VA-501",
+    "state": "51",
+    "counties": [
+      "51550",
+      "51620",
+      "51710",
+      "51800",
+      "51093",
+      "51175"
+    ],
+    "notes": {
+      "2006": "HUD dates this count to January 26, 2005.",
+      "2010": "HUD lists Norfolk alone through 2010. The coalition merger includes Chesapeake from 2011.",
+      "2011": "HUD now includes Chesapeake. The three local coalitions merged in July 2011. Compare regional counts from 2012.",
+      "2025": "Winter weather canceled the outdoor survey. The coalition counted 637 in shelters. HUD adds 123 outside from 2024 for 760. Compare only shelter counts.",
+      "2021": "HUD reports only the 564 sheltered. The outdoor count is blank."
+    },
+    "source": [
+      "https://theplanningcouncil.org/homeless-solutions/homeless-data/",
+      "https://www.hamptonroadsendshomelessness.org/uploads/5/2/5/7/52579065/svhc_by-laws.pdf#page=1",
+      "https://www.hamptonroadsendshomelessness.org/uploads/5/2/5/7/52579065/2025_svhc_pit_hic_snapshot.pdf#page=1"
+    ]
+  },
+  "boise": {
+    "coc": "ID-500",
+    "state": "16",
+    "counties": [
+      "16001"
+    ],
+    "place": "Boise City city",
+    "notes": {
+      "2005": "HUD reports 2,747, far above the next two counts. The reason is unclear.",
+      "2006": "HUD reports 144 on March 15, compared with 581 in January 2007. The change in coverage is unclear.",
+      "2022": "The count took place on February 23.",
+      "2025": "Idaho confirms 772 across Ada County, including 126 outside.",
+      "2021": "HUD’s Profile covers 502 sheltered people. The population report adds 73 outside. Group details cover shelters only."
+    },
+    "source": [
+      "https://www.idahohousing.com/bs/documents/pit-count-region-1.pdf/#page=2"
+    ]
+  },
+  "richmond": {
+    "coc": "VA-500",
+    "state": "51",
+    "counties": [
+      "51760",
+      "51036",
+      "51041",
+      "51075",
+      "51085",
+      "51087",
+      "51127",
+      "51145"
+    ],
+    "notes": {
+      "2005": "HUD reports 696 outside, compared with 214 in 2006. The reason is unclear.",
+      "2023": "Homeward confirms 188 outside, up from 85 in 2022, while the overall count changed little.",
+      "2025": "Extreme cold brought more people into warming shelters. Homeward reports 660 people against HUD’s 659. Both give 143 outside.",
+      "2021": "HUD’s Profile covers 736 sheltered people. The population report adds 98 outside. Group details cover shelters only."
+    },
+    "source": [
+      "https://www.homewardva.org/infographics_library",
+      "https://www.homewardva.org/winter-point-in-time-provides-insight-on-homelessness",
+      "https://www.homewardva.org/homeward-releases-data-from-winter-point-in-time-count-2025"
+    ]
+  },
+  "cape-coral": {
+    "coc": "FL-603",
+    "state": "12",
+    "counties": [
+      "12071"
+    ],
+    "notes": {
+      "2024": "After Hurricane Ian, temporary shelter capacity expanded in 2023. Lee County says the return to normal capacity contributed to the rise in people counted outside in 2024.",
+      "2008": "HUD reports 899 people after 2,382 in 2007. The reason for the sharp change is unclear.",
+      "2019": "The county corrected shelter records and changed where it surveyed people outside. Compare outdoor counts from 2019 until the next change in 2023.",
+      "2021": "HUD’s Profile covers 177 sheltered people. The population report adds 217 outside. Group details cover shelters only.",
+      "2023": "Teams covered more locations and added jail records for the first time. Compare counts from 2023.",
+      "2025": "Florida reports 734. The local coalition confirms HUD’s corrected total of 888, including 646 outside."
+    },
+    "source": [
+      "https://www.myflfamilies.com/documents/64946.pdf#page=22",
+      "https://www.leefl.gov/DocumentCenter/View/8565/Hurricane-Helene-Milton-Action-Plan-Amendment-2-Final#page=26",
+      "https://www.leegov.com/dhs/Documents/CoC/2019%20Consolidated%20Application.pdf#page=22",
+      "https://www.leegov.com/dhs/Documents/CoC/CoC-Consolidated-Application-2023-Final.pdf#page=52",
+      "https://swfl-coalition.org/lee-county/lee-county-impact/"
+    ]
+  },
+  "huntsville": {
+    "coc": "AL-503",
+    "state": "01",
+    "counties": [
+      "01083",
+      "01089",
+      "01103"
+    ],
+    "notes": {
+      "2007": "HUD reports 90 veterans outside among 74 people outside overall. The veteran figure is doubtful.",
+      "2012": "The reason for the identical outdoor figure is unclear.",
+      "2014": "HUD reports 37 outside after 177 in 2013. The reason is unclear.",
+      "2021": "HUD reports only the 300 sheltered. The outdoor count is blank.",
+      "2022": "The count took place on February 22.",
+      "2025": "The city estimates 466 sheltered and 266 outside. HUD gives 453 sheltered and 265 outside."
+    },
+    "source": [
+      "https://www.huntsvilleal.gov/residents/neighborhoods/homeless-resources/",
+      "https://img1.wsimg.com/blobby/go/5824ec32-05a4-4686-acd5-11c20fc7835d/downloads/0c3f7036-a968-476f-a213-48dc1fa6dcda/10-14-2025%20COH%20Summary%20on%20Homelessness.pdf?ver=1759966698741#page=2"
+    ]
   }
 }

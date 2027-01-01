@@ -3303,5 +3303,2471 @@
       "employees": [62, 51],
       "pay": [62946, 91769]
     }
+  },
+  "arlington": {
+    "all": {
+      "employees": [2391, 2728],
+      "pay": [67923, 73672, 75605, 74950, 78628, null, 87072, 90913, 92683]
+    },
+    "police_sworn": {
+      "employees": [667, 769],
+      "pay": [86118, null, null, null, null, null, null, 108213, 111751]
+    },
+    "police_civilian": {
+      "employees": [88, 156],
+      "pay": [44027, 65792]
+    },
+    "fire_firefighters": {
+      "employees": [343, 423],
+      "pay": [82851, 91826, 92481, 89658, 95463, null, 101703, 120027, 114509]
+    },
+    "fire_other": {
+      "employees": [125, 149],
+      "pay": [57028, 82585]
+    },
+    "parks": {
+      "employees": [200, 206],
+      "pay": [51375, 62507]
+    },
+    "streets": {
+      "employees": [145, 125],
+      "pay": [57152, 77860]
+    },
+    "sewerage": {
+      "employees": [50, 52],
+      "pay": [56994, 57413]
+    },
+    "water": {
+      "employees": [148, 222],
+      "pay": [60023, 84254]
+    },
+    "libraries": {
+      "employees": [65, 67],
+      "pay": [null, 61948]
+    },
+    "finance_admin": {
+      "employees": [95, 155],
+      "pay": [83242, 95080]
+    },
+    "judicial_legal": {
+      "employees": [101, 81],
+      "pay": [56911, 87787]
+    },
+    "health": {
+      "employees": [60, 49],
+      "pay": [null, 72273]
+    },
+    "welfare": {
+      "employees": [114, 64],
+      "pay": [56951, 64654]
+    },
+    "housing": {
+      "employees": [null, 67],
+      "pay": [null, 81205]
+    },
+    "airports": {
+      "employees": [9, 24],
+      "pay": [57096, 61130]
+    }
+  },
+  "wichita": {
+    "all": {
+      "employees": [2790, 2876],
+      "pay": [null, null, 59237, 60760, null, 63154, 72493, 77026, 80977]
+    },
+    "police_sworn": {
+      "employees": [574, 658],
+      "pay": [null, 89754, 68709, 68519, 56778, 83012, 86805, 100610, 105849]
+    },
+    "police_civilian": {
+      "employees": [217, 170],
+      "pay": [null, 56952]
+    },
+    "fire_firefighters": {
+      "employees": [427, 483],
+      "pay": [null, 58206, 58187, 66394, 53971, 55772, 82014, 84390, 88184]
+    },
+    "fire_other": {
+      "employees": [12, 29],
+      "pay": [null, 125217]
+    },
+    "parks": {
+      "employees": [132, 126],
+      "pay": [null, 66967]
+    },
+    "streets": {
+      "employees": [167, 157],
+      "pay": [null, 63210]
+    },
+    "sewerage": {
+      "employees": [136, 159],
+      "pay": [null, 57757]
+    },
+    "solid_waste": {
+      "employees": [null, 28],
+      "pay": [null, 50412]
+    },
+    "water": {
+      "employees": [147, 195],
+      "pay": [null, 67444]
+    },
+    "electric": {
+      "employees": [null, 20],
+      "pay": [null, 72250]
+    },
+    "transit": {
+      "employees": [99, 126],
+      "pay": [null, 55905]
+    },
+    "libraries": {
+      "employees": [81, 82],
+      "pay": [null, 66852]
+    },
+    "finance_admin": {
+      "employees": [107, 124],
+      "pay": [null, 90641]
+    },
+    "judicial_legal": {
+      "employees": [72, 99],
+      "pay": [null, 71712]
+    },
+    "health": {
+      "employees": [29, 28],
+      "pay": [null, 54246]
+    },
+    "housing": {
+      "employees": [null, 51],
+      "pay": [null, 71910]
+    },
+    "airports": {
+      "employees": [124, 125],
+      "pay": [null, 72200]
+    }
+  },
+  "cleveland": {
+    "all": {
+      "employees": [6912, 6759],
+      "pay": [61492, 61514, 65056, 63634, 67482, 73353, 75380, 82093, 82071]
+    },
+    "police_sworn": {
+      "employees": [1384, 1092],
+      "pay": [74795, 73773, 81235, 73363, 79976, 93591, 102618, 123574, 109768]
+    },
+    "police_civilian": {
+      "employees": [371, 272],
+      "pay": [61246, 95405]
+    },
+    "fire_firefighters": {
+      "employees": [729, 721],
+      "pay": [69456, 71088, 81318, 75821, 87943, 89572, 84867, 90502, 95993]
+    },
+    "fire_other": {
+      "employees": [37, 40],
+      "pay": [73677, 125805]
+    },
+    "parks": {
+      "employees": [284, 297],
+      "pay": [44781, 55563]
+    },
+    "streets": {
+      "employees": [339, 396],
+      "pay": [55401, 73168]
+    },
+    "sewerage": {
+      "employees": [123, 127],
+      "pay": [53216, 65514]
+    },
+    "solid_waste": {
+      "employees": [186, 227],
+      "pay": [49111, 64098]
+    },
+    "water": {
+      "employees": [894, 896],
+      "pay": [57989, 72589]
+    },
+    "electric": {
+      "employees": [250, 225],
+      "pay": [71761, 93559]
+    },
+    "corrections": {
+      "employees": [125, 79],
+      "pay": [45158, 62342]
+    },
+    "finance_admin": {
+      "employees": [233, 266],
+      "pay": [56826, 75553]
+    },
+    "judicial_legal": {
+      "employees": [506, 474],
+      "pay": [53504, 67790]
+    },
+    "health": {
+      "employees": [381, 455],
+      "pay": [57087, 75286]
+    },
+    "welfare": {
+      "employees": [16, 24],
+      "pay": [47285, 59510]
+    },
+    "housing": {
+      "employees": [206, 113],
+      "pay": [55441, 74229]
+    },
+    "airports": {
+      "employees": [386, 351],
+      "pay": [57707, 75901]
+    }
+  },
+  "new-orleans": {
+    "all": {
+      "employees": [6484, 6704],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [1299, 1256],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [274, 263],
+      "pay": [null, 57744]
+    },
+    "fire_firefighters": {
+      "employees": [546, 649],
+      "pay": [null, null, 67501, null, 54318, 70853, 79530, 82713, 85984]
+    },
+    "fire_other": {
+      "employees": [38, 31],
+      "pay": [null, 103255]
+    },
+    "parks": {
+      "employees": [440, 428],
+      "pay": [null, 46806]
+    },
+    "solid_waste": {
+      "employees": [59, 73],
+      "pay": [null, 27407]
+    },
+    "water": {
+      "employees": [1098, 1127],
+      "pay": [null, null]
+    },
+    "libraries": {
+      "employees": [209, 218],
+      "pay": [null, 55089]
+    },
+    "corrections": {
+      "employees": [317, 328],
+      "pay": [null, null]
+    },
+    "finance_admin": {
+      "employees": [224, 119],
+      "pay": [null, 75181]
+    },
+    "judicial_legal": {
+      "employees": [334, 358],
+      "pay": [null, 73192]
+    },
+    "health": {
+      "employees": [238, 266],
+      "pay": [null, 69648]
+    },
+    "welfare": {
+      "employees": [60, 64],
+      "pay": [null, 74328]
+    },
+    "housing": {
+      "employees": [244, 204],
+      "pay": [null, null]
+    },
+    "airports": {
+      "employees": [182, 210],
+      "pay": [null, 76263]
+    }
+  },
+  "henderson": {
+    "all": {
+      "employees": [1948, 2391],
+      "pay": [null, 95069, 93902, 95369, 96477, 99765, 106451, 109056, null]
+    },
+    "police_sworn": {
+      "employees": [348, 388],
+      "pay": [116064, 107390, 105995, null, null, null, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [140, 159],
+      "pay": [null, null]
+    },
+    "fire_firefighters": {
+      "employees": [215, 320],
+      "pay": [130913, 120558, 121694, 119343, 126146, 123352, 135380, 132265, 135321]
+    },
+    "fire_other": {
+      "employees": [32, 32],
+      "pay": [136546, 148560]
+    },
+    "parks": {
+      "employees": [198, 231],
+      "pay": [72723, 79678]
+    },
+    "streets": {
+      "employees": [25, 30],
+      "pay": [81456, 104013]
+    },
+    "sewerage": {
+      "employees": [126, 136],
+      "pay": [78151, 98851]
+    },
+    "water": {
+      "employees": [143, 193],
+      "pay": [78391, 104011]
+    },
+    "corrections": {
+      "employees": [116, 142],
+      "pay": [93990, 121432]
+    },
+    "finance_admin": {
+      "employees": [126, 144],
+      "pay": [91709, 106630]
+    },
+    "judicial_legal": {
+      "employees": [120, 108],
+      "pay": [82836, 107071]
+    },
+    "housing": {
+      "employees": [37, 45],
+      "pay": [88780, 100363]
+    }
+  },
+  "honolulu": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [10207, 10717],
+      "pay": [67741, null, null, null, null, 75807, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [2164, 2466],
+      "pay": [94757, null, null, null, null, null, null, null, null]
+    },
+    "fire_firefighters": {
+      "employees": [1095, 1104],
+      "pay": [100303, 93321, null, null, null, 101804, null, null, null]
+    }
+  },
+  "anaheim": {
+    "all": {
+      "employees": [1744, 2068],
+      "pay": [123338, 122860, 128526, 123801, 129033, 133988, 137700, 151294, 158121]
+    },
+    "police_sworn": {
+      "employees": [361, 396],
+      "pay": [171559, 159431, 177781, 165124, 167338, 171867, 180613, 213539, 223237]
+    },
+    "police_civilian": {
+      "employees": [151, 188],
+      "pay": [106542, 140662]
+    },
+    "fire_firefighters": {
+      "employees": [174, 211],
+      "pay": [176036, 172946, 170510, 159779, 169341, 198415, 190085, 204553, 217927]
+    },
+    "fire_other": {
+      "employees": [71, 112],
+      "pay": [115155, 138326]
+    },
+    "parks": {
+      "employees": [138, 144],
+      "pay": [82476, 102380]
+    },
+    "streets": {
+      "employees": [68, 62],
+      "pay": [81772, 119760]
+    },
+    "sewerage": {
+      "employees": [20, 20],
+      "pay": [68238, 97912]
+    },
+    "solid_waste": {
+      "employees": [39, 40],
+      "pay": [58210, 83492]
+    },
+    "water": {
+      "employees": [65, 67],
+      "pay": [107958, 166576]
+    },
+    "electric": {
+      "employees": [260, 365],
+      "pay": [122616, 158141]
+    },
+    "libraries": {
+      "employees": [32, 38],
+      "pay": [81920, 99071]
+    },
+    "finance_admin": {
+      "employees": [65, 74],
+      "pay": [98141, 122402]
+    },
+    "judicial_legal": {
+      "employees": [32, 34],
+      "pay": [139032, 181081]
+    },
+    "housing": {
+      "employees": [37, 53],
+      "pay": [76186, 97373]
+    }
+  },
+  "orlando": {
+    "all": {
+      "employees": [3059, 3494],
+      "pay": [69296, 76312, null, null, null, 85023, null, 94337, 99160]
+    },
+    "police_sworn": {
+      "employees": [778, 820],
+      "pay": [82153, 97255, null, null, null, null, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [218, 242],
+      "pay": [44500, 71789]
+    },
+    "fire_firefighters": {
+      "employees": [475, 531],
+      "pay": [100452, 101881, null, null, null, 111006, null, 123077, 125965]
+    },
+    "fire_other": {
+      "employees": [71, 115],
+      "pay": [103769, 74737]
+    },
+    "parks": {
+      "employees": [222, 290],
+      "pay": [46694, 74048]
+    },
+    "streets": {
+      "employees": [69, 113],
+      "pay": [49493, 75762]
+    },
+    "sewerage": {
+      "employees": [198, 278],
+      "pay": [51409, 76217]
+    },
+    "solid_waste": {
+      "employees": [94, 115],
+      "pay": [49698, 69997]
+    },
+    "finance_admin": {
+      "employees": [189, 163],
+      "pay": [61211, 97477]
+    },
+    "judicial_legal": {
+      "employees": [33, 29],
+      "pay": [80941, 117375]
+    },
+    "housing": {
+      "employees": [25, 58],
+      "pay": [62816, 77331]
+    },
+    "airports": {
+      "employees": [null, 65],
+      "pay": [null, 140869]
+    }
+  },
+  "lexington": {
+    "all": {
+      "employees": [3530, 3689],
+      "pay": [62498, null, 65093, 65408, 65600, null, 79729, 80427, 81919]
+    },
+    "police_sworn": {
+      "employees": [601, 549],
+      "pay": [null, null, 76538, 74807, 74340, 84375, 100414, 104064, 104927]
+    },
+    "police_civilian": {
+      "employees": [96, 116],
+      "pay": [54328, 71885]
+    },
+    "fire_firefighters": {
+      "employees": [558, 628],
+      "pay": [81265, null, 83876, 87023, 87626, 86279, 98468, 104063, 106268]
+    },
+    "fire_other": {
+      "employees": [30, 34],
+      "pay": [57768, 75550]
+    },
+    "parks": {
+      "employees": [215, 220],
+      "pay": [44313, 57258]
+    },
+    "streets": {
+      "employees": [127, 119],
+      "pay": [59594, 75208]
+    },
+    "sewerage": {
+      "employees": [54, 59],
+      "pay": [55131, 79917]
+    },
+    "solid_waste": {
+      "employees": [192, 222],
+      "pay": [50654, 62102]
+    },
+    "water": {
+      "employees": [128, 114],
+      "pay": [56887, 75154]
+    },
+    "libraries": {
+      "employees": [125, 142],
+      "pay": [43854, 53792]
+    },
+    "corrections": {
+      "employees": [351, 347],
+      "pay": [51579, 78186]
+    },
+    "finance_admin": {
+      "employees": [149, 164],
+      "pay": [64194, 81688]
+    },
+    "judicial_legal": {
+      "employees": [22, 27],
+      "pay": [76991, 90635]
+    },
+    "health": {
+      "employees": [128, 139],
+      "pay": [null, null]
+    },
+    "welfare": {
+      "employees": [108, 96],
+      "pay": [52585, 63492]
+    },
+    "housing": {
+      "employees": [71, 96],
+      "pay": [null, 60814]
+    },
+    "airports": {
+      "employees": [88, 87],
+      "pay": [61832, 81499]
+    }
+  },
+  "stockton": {
+    "all": {
+      "employees": [1506, 1569],
+      "pay": [86958, 84028, 86353, 90556, 91251, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [432, 340],
+      "pay": [107818, 101325, 102875, 102713, 106795, 120367, 138315, null, null]
+    },
+    "police_civilian": {
+      "employees": [200, 201],
+      "pay": [65360, 88970]
+    },
+    "fire_firefighters": {
+      "employees": [185, 192],
+      "pay": [117171, 120688, 111970, 134392, 125148, 114012, null, null, null]
+    },
+    "fire_other": {
+      "employees": [24, 48],
+      "pay": [82735, null]
+    },
+    "parks": {
+      "employees": [22, 37],
+      "pay": [71036, null]
+    },
+    "streets": {
+      "employees": [70, 88],
+      "pay": [83961, null]
+    },
+    "sewerage": {
+      "employees": [152, 163],
+      "pay": [74758, null]
+    },
+    "water": {
+      "employees": [45, 51],
+      "pay": [69307, null]
+    },
+    "libraries": {
+      "employees": [59, 75],
+      "pay": [56553, null]
+    },
+    "finance_admin": {
+      "employees": [107, 145],
+      "pay": [54332, null]
+    },
+    "housing": {
+      "employees": [43, 60],
+      "pay": [89963, null]
+    }
+  },
+  "newark": {
+    "all": {
+      "employees": [3628, 3787],
+      "pay": [null, 50052, 53420, null, null, null, null, 94269, 98801]
+    },
+    "police_sworn": {
+      "employees": [1040, 1242],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [83, 100],
+      "pay": [null, 67249]
+    },
+    "fire_firefighters": {
+      "employees": [603, 687],
+      "pay": [null, null, null, null, null, null, null, 116009, 120023]
+    },
+    "parks": {
+      "employees": [83, 173],
+      "pay": [63538, 67041]
+    },
+    "streets": {
+      "employees": [25, 68],
+      "pay": [null, 81710]
+    },
+    "solid_waste": {
+      "employees": [160, 229],
+      "pay": [null, 64776]
+    },
+    "water": {
+      "employees": [132, 140],
+      "pay": [null, 64233]
+    },
+    "libraries": {
+      "employees": [96, 145],
+      "pay": [55018, null]
+    },
+    "finance_admin": {
+      "employees": [121, 127],
+      "pay": [null, 73768]
+    },
+    "judicial_legal": {
+      "employees": [131, 152],
+      "pay": [null, 69609]
+    },
+    "health": {
+      "employees": [132, 162],
+      "pay": [null, 74795]
+    },
+    "housing": {
+      "employees": [407, 242],
+      "pay": [null, 84423]
+    }
+  },
+  "riverside": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [2071, 2359],
+      "pay": [113461, 120453, null, null, null, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [362, 403],
+      "pay": [null, 165962, null, null, null, null, null, null, null]
+    },
+    "fire_firefighters": {
+      "employees": [223, 250],
+      "pay": [119081, null, null, null, null, null, null, null, null]
+    }
+  },
+  "irvine": {
+    "all": {
+      "employees": [763, 989],
+      "pay": [145242, 147951, 155894, 157300, 163752, 157758, 179826, 187607, 173120]
+    },
+    "police_sworn": {
+      "employees": [218, 237],
+      "pay": [197862, 201823, 214634, 209480, 225544, 215477, 258829, 270818, 257990]
+    },
+    "police_civilian": {
+      "employees": [78, 112],
+      "pay": [108484, 136865]
+    },
+    "fire_firefighters": {
+      "employees": [null, null],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "parks": {
+      "employees": [122, 146],
+      "pay": [111236, 123551]
+    },
+    "streets": {
+      "employees": [94, 123],
+      "pay": [135557, 151023]
+    },
+    "finance_admin": {
+      "employees": [38, 52],
+      "pay": [129060, 137124]
+    }
+  },
+  "corpus-christi": {
+    "all": {
+      "employees": [2877, 3451],
+      "pay": [55907, 57822, 61822, 61424, 63293, 62428, 68293, 72924, 74277]
+    },
+    "police_sworn": {
+      "employees": [441, 502],
+      "pay": [83075, 85360, 96803, 90964, 92863, 90632, 97148, null, 109010]
+    },
+    "police_civilian": {
+      "employees": [189, 148],
+      "pay": [42252, 67017]
+    },
+    "fire_firefighters": {
+      "employees": [421, 492],
+      "pay": [76437, 82203, 96472, 90963, 95464, 79777, 85336, 90187, 97692]
+    },
+    "parks": {
+      "employees": [162, 214],
+      "pay": [34763, 49614]
+    },
+    "streets": {
+      "employees": [188, 289],
+      "pay": [46021, 67552]
+    },
+    "sewerage": {
+      "employees": [221, 239],
+      "pay": [52258, 65602]
+    },
+    "solid_waste": {
+      "employees": [157, 150],
+      "pay": [41939, 56465]
+    },
+    "water": {
+      "employees": [195, 312],
+      "pay": [46235, 57435]
+    },
+    "libraries": {
+      "employees": [38, 42],
+      "pay": [33260, 53638]
+    },
+    "finance_admin": {
+      "employees": [222, 272],
+      "pay": [49666, 69371]
+    },
+    "judicial_legal": {
+      "employees": [82, 79],
+      "pay": [51481, 71835]
+    },
+    "health": {
+      "employees": [56, 145],
+      "pay": [38517, 53124]
+    },
+    "welfare": {
+      "employees": [35, 20],
+      "pay": [32780, 45818]
+    },
+    "housing": {
+      "employees": [20, 26],
+      "pay": [41219, 72046]
+    },
+    "airports": {
+      "employees": [70, 58],
+      "pay": [44988, 60429]
+    }
+  },
+  "santa-ana": {
+    "all": {
+      "employees": [926, 1212],
+      "pay": [null, 116728, 124416, null, 127756, 121860, 145312, 150265, 137074]
+    },
+    "police_sworn": {
+      "employees": [448, 399],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [91, 176],
+      "pay": [97763, 108020]
+    },
+    "fire_firefighters": {
+      "employees": [null, null],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "parks": {
+      "employees": [41, 61],
+      "pay": [88348, 89091]
+    },
+    "streets": {
+      "employees": [89, 23],
+      "pay": [106047, 104607]
+    },
+    "water": {
+      "employees": [null, 44],
+      "pay": [null, 121767]
+    },
+    "libraries": {
+      "employees": [23, 38],
+      "pay": [77518, 94714]
+    },
+    "finance_admin": {
+      "employees": [110, 80],
+      "pay": [102132, 173356]
+    },
+    "housing": {
+      "employees": [73, 47],
+      "pay": [null, 114578]
+    }
+  },
+  "cincinnati": {
+    "all": {
+      "employees": [5145, 5689],
+      "pay": [68994, null, null, 76842, 73284, 77407, 80180, null, 84770]
+    },
+    "police_sworn": {
+      "employees": [1034, 1011],
+      "pay": [82030, 84396, null, 87064, 80914, 85470, 88540, 113521, 97729]
+    },
+    "police_civilian": {
+      "employees": [141, 109],
+      "pay": [54165, 75750]
+    },
+    "fire_firefighters": {
+      "employees": [786, 853],
+      "pay": [76447, 87351, null, 88724, 76641, 80967, 83903, 107984, 94736]
+    },
+    "fire_other": {
+      "employees": [59, 81],
+      "pay": [70842, 98328]
+    },
+    "parks": {
+      "employees": [276, 632],
+      "pay": [56193, 47676]
+    },
+    "streets": {
+      "employees": [290, 132],
+      "pay": [62457, 88155]
+    },
+    "sewerage": {
+      "employees": [350, 533],
+      "pay": [67114, 87121]
+    },
+    "solid_waste": {
+      "employees": [160, 181],
+      "pay": [44684, 68653]
+    },
+    "water": {
+      "employees": [768, 544],
+      "pay": [63276, 83155]
+    },
+    "finance_admin": {
+      "employees": [179, 222],
+      "pay": [77799, 101969]
+    },
+    "judicial_legal": {
+      "employees": [80, 93],
+      "pay": [76119, 109323]
+    },
+    "health": {
+      "employees": [449, 427],
+      "pay": [63765, 87468]
+    },
+    "housing": {
+      "employees": [39, 38],
+      "pay": [74458, 54799]
+    }
+  },
+  "greensboro": {
+    "all": {
+      "employees": [3134, 3393],
+      "pay": [null, null, null, 58522, 53765, 56251, 64102, 66884, 76078]
+    },
+    "police_sworn": {
+      "employees": [661, 660],
+      "pay": [null, 54013, 54441, null, null, 59111, 66150, 78665, null]
+    },
+    "police_civilian": {
+      "employees": [158, 123],
+      "pay": [null, 50004]
+    },
+    "fire_firefighters": {
+      "employees": [552, 580],
+      "pay": [null, 52475, 53528, 61717, 56818, 58123, 66216, 70774, 84785]
+    },
+    "fire_other": {
+      "employees": [53, 25],
+      "pay": [null, 52856]
+    },
+    "parks": {
+      "employees": [228, 274],
+      "pay": [null, 46054]
+    },
+    "streets": {
+      "employees": [261, 76],
+      "pay": [null, 64897]
+    },
+    "sewerage": {
+      "employees": [124, 398],
+      "pay": [null, 66695]
+    },
+    "solid_waste": {
+      "employees": [153, 198],
+      "pay": [null, 55062]
+    },
+    "water": {
+      "employees": [196, 117],
+      "pay": [null, 59326]
+    },
+    "transit": {
+      "employees": [null, 92],
+      "pay": [null, 67807]
+    },
+    "libraries": {
+      "employees": [69, 142],
+      "pay": [null, 44089]
+    },
+    "finance_admin": {
+      "employees": [113, 118],
+      "pay": [null, 89686]
+    },
+    "housing": {
+      "employees": [30, 28],
+      "pay": [null, null]
+    }
+  },
+  "pittsburgh": {
+    "all": {
+      "employees": [3149, 3410],
+      "pay": [65340, 70338, 72929, 75999, 79731, 83357, 88577, 89938, 92544]
+    },
+    "police_sworn": {
+      "employees": [915, 780],
+      "pay": [87571, 92334, 93454, 92869, 98057, null, 120213, 125155, 126250]
+    },
+    "police_civilian": {
+      "employees": [61, 144],
+      "pay": [38103, 50578]
+    },
+    "fire_firefighters": {
+      "employees": [665, 688],
+      "pay": [59588, 76984, 78722, 91656, 103015, 104562, 105458, 103072, 111532]
+    },
+    "parks": {
+      "employees": [75, 108],
+      "pay": [41275, 55855]
+    },
+    "streets": {
+      "employees": [462, 407],
+      "pay": [51868, 74535]
+    },
+    "solid_waste": {
+      "employees": [158, 187],
+      "pay": [40537, 52660]
+    },
+    "finance_admin": {
+      "employees": [218, 201],
+      "pay": [55398, 76748]
+    },
+    "judicial_legal": {
+      "employees": [28, 46],
+      "pay": [60418, 79476]
+    },
+    "health": {
+      "employees": [180, 216],
+      "pay": [80663, 113801]
+    },
+    "welfare": {
+      "employees": [9, 40],
+      "pay": [68973, 66836]
+    },
+    "housing": {
+      "employees": [148, 91],
+      "pay": [60122, 78274]
+    }
+  },
+  "st-paul": {
+    "all": {
+      "employees": [3000, 3198],
+      "pay": [71970, 77321, 82154, 81831, null, null, null, null, 100412]
+    },
+    "police_sworn": {
+      "employees": [641, 574],
+      "pay": [88237, 91637, 95619, 99462, null, null, null, null, 140468]
+    },
+    "police_civilian": {
+      "employees": [112, 141],
+      "pay": [null, 75025]
+    },
+    "fire_firefighters": {
+      "employees": [414, 520],
+      "pay": [83827, 88277, 96818, 88741, null, null, null, null, 110402]
+    },
+    "fire_other": {
+      "employees": [96, 83],
+      "pay": [null, 119605]
+    },
+    "parks": {
+      "employees": [414, 486],
+      "pay": [47635, 68572]
+    },
+    "streets": {
+      "employees": [189, 187],
+      "pay": [71757, 95872]
+    },
+    "sewerage": {
+      "employees": [79, 58],
+      "pay": [47725, 87176]
+    },
+    "solid_waste": {
+      "employees": [103, 94],
+      "pay": [null, 80939]
+    },
+    "water": {
+      "employees": [290, 266],
+      "pay": [52797, 92749]
+    },
+    "libraries": {
+      "employees": [146, 176],
+      "pay": [54734, 67473]
+    },
+    "finance_admin": {
+      "employees": [138, 183],
+      "pay": [82002, 105213]
+    },
+    "judicial_legal": {
+      "employees": [67, 96],
+      "pay": [101524, 120810]
+    },
+    "housing": {
+      "employees": [67, 78],
+      "pay": [80250, 105666]
+    }
+  },
+  "durham": {
+    "all": {
+      "employees": [2746, 2383],
+      "pay": [52661, 48408, 48572, 60145, 58777, 64370, 57552, 71732, 83234]
+    },
+    "police_sworn": {
+      "employees": [566, 396],
+      "pay": [null, null, null, 62397, null, 74829, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [149, 128],
+      "pay": [54104, 75825]
+    },
+    "fire_firefighters": {
+      "employees": [399, 393],
+      "pay": [60354, 48559, null, 56638, 57404, 70472, 56136, 78265, 93308]
+    },
+    "parks": {
+      "employees": [118, 130],
+      "pay": [43868, 71698]
+    },
+    "streets": {
+      "employees": [189, 192],
+      "pay": [38425, 71339]
+    },
+    "sewerage": {
+      "employees": [217, 186],
+      "pay": [41309, 72226]
+    },
+    "solid_waste": {
+      "employees": [130, 126],
+      "pay": [36604, 60984]
+    },
+    "water": {
+      "employees": [325, 150],
+      "pay": [39548, 79070]
+    },
+    "finance_admin": {
+      "employees": [114, 120],
+      "pay": [69905, 101419]
+    },
+    "housing": {
+      "employees": [66, 77],
+      "pay": [58470, 85246]
+    }
+  },
+  "jersey-city": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [2659, 2948],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [828, 878],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "fire_firefighters": {
+      "employees": [561, 594],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    }
+  },
+  "lincoln": {
+    "all": {
+      "employees": [2460, 2772],
+      "pay": [69799, 74047, 77527, 76342, 84124, null, 85422, 92640, 93083]
+    },
+    "police_sworn": {
+      "employees": [329, 353],
+      "pay": [73565, 76996, 81396, 83707, 88225, 90216, 100247, 107802, 107902]
+    },
+    "police_civilian": {
+      "employees": [141, 140],
+      "pay": [55862, 70383]
+    },
+    "fire_firefighters": {
+      "employees": [271, 305],
+      "pay": [76856, 88871, 100405, 85483, 102189, 100690, 92055, 117614, 121796]
+    },
+    "fire_other": {
+      "employees": [32, 28],
+      "pay": [71692, 112256]
+    },
+    "parks": {
+      "employees": [142, 208],
+      "pay": [47804, 52131]
+    },
+    "streets": {
+      "employees": [203, 212],
+      "pay": [62334, 84194]
+    },
+    "sewerage": {
+      "employees": [35, 80],
+      "pay": [66993, 75091]
+    },
+    "solid_waste": {
+      "employees": [69, 37],
+      "pay": [61775, 69544]
+    },
+    "water": {
+      "employees": [103, 108],
+      "pay": [61163, 73263]
+    },
+    "electric": {
+      "employees": [485, 549],
+      "pay": [86395, 117479]
+    },
+    "transit": {
+      "employees": [129, 147],
+      "pay": [51397, 69519]
+    },
+    "libraries": {
+      "employees": [56, 63],
+      "pay": [56905, 66126]
+    },
+    "finance_admin": {
+      "employees": [63, 90],
+      "pay": [80584, 94442]
+    },
+    "judicial_legal": {
+      "employees": [31, 33],
+      "pay": [85430, 118625]
+    },
+    "health": {
+      "employees": [136, 174],
+      "pay": [64351, 75156]
+    },
+    "welfare": {
+      "employees": [64, 90],
+      "pay": [56753, 66181]
+    },
+    "housing": {
+      "employees": [27, 24],
+      "pay": [65524, 91824]
+    }
+  },
+  "north-las-vegas": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [1047, 1272],
+      "pay": [null, null, 94971, null, 86300, null, 100444, null, null]
+    },
+    "police_sworn": {
+      "employees": [312, 341],
+      "pay": [98874, 98596, 110860, 98573, 99645, null, 116381, null, null]
+    },
+    "fire_firefighters": {
+      "employees": [161, 190],
+      "pay": [120591, 108442, 114341, 110314, 108694, null, 126559, null, null]
+    }
+  },
+  "plano": {
+    "all": {
+      "employees": [2185, 2346],
+      "pay": [69155, 72406, 74085, 75356, 78048, 82770, 87497, 91271, 91794]
+    },
+    "police_sworn": {
+      "employees": [443, 535],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [117, 141],
+      "pay": [50414, 70474]
+    },
+    "fire_firefighters": {
+      "employees": [396, 387],
+      "pay": [92598, 99174, 103222, 107869, 111596, 114980, 124883, 135393, 136125]
+    },
+    "fire_other": {
+      "employees": [null, 20],
+      "pay": [null, 89008]
+    },
+    "parks": {
+      "employees": [176, 201],
+      "pay": [49469, 57947]
+    },
+    "streets": {
+      "employees": [92, 99],
+      "pay": [44735, 60788]
+    },
+    "sewerage": {
+      "employees": [38, 37],
+      "pay": [44472, 62015]
+    },
+    "solid_waste": {
+      "employees": [95, 95],
+      "pay": [49863, 70326]
+    },
+    "water": {
+      "employees": [78, 72],
+      "pay": [45875, 67236]
+    },
+    "libraries": {
+      "employees": [119, 128],
+      "pay": [48964, 60687]
+    },
+    "finance_admin": {
+      "employees": [66, 64],
+      "pay": [66846, 77362]
+    },
+    "judicial_legal": {
+      "employees": [38, 43],
+      "pay": [null, 92400]
+    }
+  },
+  "gilbert": {
+    "all": {
+      "employees": [1148, 1575],
+      "pay": [null, null, null, 75839, 79818, 83738, 88970, 96508, 98290]
+    },
+    "police_sworn": {
+      "employees": [225, 304],
+      "pay": [null, null, null, 84918, 91160, 95577, 105749, 116234, 123339]
+    },
+    "police_civilian": {
+      "employees": [112, 158],
+      "pay": [null, 82840]
+    },
+    "fire_firefighters": {
+      "employees": [178, 225],
+      "pay": [null, null, null, 97357, 107440, 115165, 108770, 120930, 115298]
+    },
+    "fire_other": {
+      "employees": [18, 65],
+      "pay": [null, 80008]
+    },
+    "parks": {
+      "employees": [54, 116],
+      "pay": [null, 73696]
+    },
+    "streets": {
+      "employees": [50, 83],
+      "pay": [null, 96441]
+    },
+    "sewerage": {
+      "employees": [38, 50],
+      "pay": [null, 82548]
+    },
+    "solid_waste": {
+      "employees": [74, 87],
+      "pay": [null, 71885]
+    },
+    "water": {
+      "employees": [95, 110],
+      "pay": [null, 83478]
+    },
+    "finance_admin": {
+      "employees": [44, 111],
+      "pay": [null, 96273]
+    },
+    "judicial_legal": {
+      "employees": [51, 69],
+      "pay": [null, 102642]
+    }
+  },
+  "anchorage": {
+    "all": {
+      "employees": [8920, 8528],
+      "pay": [69425, null, 72566, 72109, 74283, 70966, 71939, 74696, 75010]
+    },
+    "police_sworn": {
+      "employees": [400, 367],
+      "pay": [115718, null, 126341, 119274, 118116, 123872, 131324, 158757, 146805]
+    },
+    "police_civilian": {
+      "employees": [143, 165],
+      "pay": [76549, 101644]
+    },
+    "fire_firefighters": {
+      "employees": [330, 399],
+      "pay": [118744, null, 133943, 138612, 127415, 128582, 127759, 125552, 133902]
+    },
+    "fire_other": {
+      "employees": [50, 37],
+      "pay": [98145, 126794]
+    },
+    "parks": {
+      "employees": [80, 118],
+      "pay": [59099, 65803]
+    },
+    "streets": {
+      "employees": [185, 169],
+      "pay": [93135, 105835]
+    },
+    "sewerage": {
+      "employees": [132, 123],
+      "pay": [88596, 110298]
+    },
+    "solid_waste": {
+      "employees": [89, 88],
+      "pay": [74820, 99509]
+    },
+    "water": {
+      "employees": [132, 122],
+      "pay": [88596, 109010]
+    },
+    "transit": {
+      "employees": [154, 176],
+      "pay": [68844, 81850]
+    },
+    "libraries": {
+      "employees": [58, 63],
+      "pay": [58234, 65377]
+    },
+    "finance_admin": {
+      "employees": [202, 206],
+      "pay": [88573, 98930]
+    },
+    "judicial_legal": {
+      "employees": [47, 34],
+      "pay": [77837, 108121]
+    },
+    "health": {
+      "employees": [99, 43],
+      "pay": [70075, 86440]
+    },
+    "welfare": {
+      "employees": [null, 40],
+      "pay": [null, 75112]
+    },
+    "housing": {
+      "employees": [32, 24],
+      "pay": [103362, 107358]
+    },
+    "schools_instructional": {
+      "employees": [3547, 3403],
+      "pay": [73592, 76291]
+    },
+    "schools_other": {
+      "employees": [2729, 2660],
+      "pay": [39592, 41215]
+    }
+  },
+  "madison": {
+    "all": {
+      "employees": [2574, 2905],
+      "pay": [null, null, null, null, null, null, null, null, 91488]
+    },
+    "police_sworn": {
+      "employees": [464, 494],
+      "pay": [81864, 87639, 91525, 91768, 91757, 94266, 102437, 103236, 105329]
+    },
+    "police_civilian": {
+      "employees": [110, 88],
+      "pay": [57501, 76017]
+    },
+    "fire_firefighters": {
+      "employees": [355, 380],
+      "pay": [null, null, null, null, null, null, null, null, 107704]
+    },
+    "fire_other": {
+      "employees": [39, 38],
+      "pay": [null, 92703]
+    },
+    "parks": {
+      "employees": [191, 191],
+      "pay": [null, 80938]
+    },
+    "streets": {
+      "employees": [231, 299],
+      "pay": [null, 79067]
+    },
+    "sewerage": {
+      "employees": [31, 28],
+      "pay": [null, 86904]
+    },
+    "water": {
+      "employees": [119, 124],
+      "pay": [null, 87438]
+    },
+    "transit": {
+      "employees": [433, 469],
+      "pay": [null, 84570]
+    },
+    "libraries": {
+      "employees": [78, 111],
+      "pay": [null, 80886]
+    },
+    "finance_admin": {
+      "employees": [105, 124],
+      "pay": [null, 103891]
+    },
+    "judicial_legal": {
+      "employees": [29, 29],
+      "pay": [null, 117067]
+    },
+    "housing": {
+      "employees": [33, 73],
+      "pay": [null, 38821]
+    }
+  },
+  "reno": {
+    "all": {
+      "employees": [1099, 1431],
+      "pay": [null, null, 94174, 98292, 97999, 102285, null, null, 122025]
+    },
+    "police_sworn": {
+      "employees": [299, 421],
+      "pay": [null, null, 102407, 115087, 109891, 115306, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [58, 59],
+      "pay": [null, 98717]
+    },
+    "fire_firefighters": {
+      "employees": [265, 286],
+      "pay": [null, null, 115383, 112487, 120845, 116683, null, null, 144903]
+    },
+    "fire_other": {
+      "employees": [9, 27],
+      "pay": [null, 125908]
+    },
+    "parks": {
+      "employees": [50, 93],
+      "pay": [null, 73131]
+    },
+    "streets": {
+      "employees": [57, 46],
+      "pay": [null, 89386]
+    },
+    "sewerage": {
+      "employees": [64, 35],
+      "pay": [null, null]
+    },
+    "finance_admin": {
+      "employees": [31, 49],
+      "pay": [null, 114387]
+    },
+    "judicial_legal": {
+      "employees": [75, 79],
+      "pay": [null, 132382]
+    }
+  },
+  "chandler": {
+    "all": {
+      "employees": [1607, 1743],
+      "pay": [79578, 79972, 82369, 83391, null, 90612, 92463, null, 102201]
+    },
+    "police_sworn": {
+      "employees": [333, 333],
+      "pay": [101069, 92721, 103566, 98165, null, 114040, 116474, 132006, 134353]
+    },
+    "police_civilian": {
+      "employees": [166, 178],
+      "pay": [64150, 86434]
+    },
+    "fire_firefighters": {
+      "employees": [203, 231],
+      "pay": [98858, 103162, 100016, 102930, null, 100927, 106102, null, 109293]
+    },
+    "fire_other": {
+      "employees": [19, 25],
+      "pay": [74529, 92775]
+    },
+    "parks": {
+      "employees": [101, 138],
+      "pay": [60302, 77644]
+    },
+    "streets": {
+      "employees": [125, 67],
+      "pay": [70543, 84955]
+    },
+    "sewerage": {
+      "employees": [69, 58],
+      "pay": [66630, 90032]
+    },
+    "solid_waste": {
+      "employees": [20, 23],
+      "pay": [57182, 68369]
+    },
+    "water": {
+      "employees": [104, 124],
+      "pay": [66002, 95719]
+    },
+    "libraries": {
+      "employees": [50, 53],
+      "pay": [59008, 73606]
+    },
+    "finance_admin": {
+      "employees": [146, 122],
+      "pay": [83419, 112258]
+    },
+    "judicial_legal": {
+      "employees": [68, 74],
+      "pay": [81011, 102594]
+    },
+    "housing": {
+      "employees": [58, 63],
+      "pay": [71822, 80759]
+    }
+  },
+  "st-louis": {
+    "all": {
+      "employees": [6416, 6429],
+      "pay": [69765, null, null, 57260, 53355, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [1344, 1417],
+      "pay": [null, null, null, 72960, null, null, null, null, null]
+    },
+    "police_civilian": {
+      "employees": [474, 502],
+      "pay": [56918, null]
+    },
+    "fire_firefighters": {
+      "employees": [688, 554],
+      "pay": [null, 62840, 78495, 75151, 70008, 69711, null, null, 96698]
+    },
+    "fire_other": {
+      "employees": [146, 181],
+      "pay": [null, 71926]
+    },
+    "parks": {
+      "employees": [285, 117],
+      "pay": [58272, null]
+    },
+    "streets": {
+      "employees": [287, 195],
+      "pay": [49029, null]
+    },
+    "solid_waste": {
+      "employees": [155, 203],
+      "pay": [55232, null]
+    },
+    "water": {
+      "employees": [344, 371],
+      "pay": [69149, null]
+    },
+    "transit": {
+      "employees": [null, 59],
+      "pay": [null, null]
+    },
+    "corrections": {
+      "employees": [512, 363],
+      "pay": [55920, 49454]
+    },
+    "finance_admin": {
+      "employees": [246, 239],
+      "pay": [50457, 74520]
+    },
+    "judicial_legal": {
+      "employees": [643, 757],
+      "pay": [65560, 79647]
+    },
+    "health": {
+      "employees": [76, 149],
+      "pay": [71483, 66015]
+    },
+    "welfare": {
+      "employees": [51, 66],
+      "pay": [64921, 82929]
+    },
+    "housing": {
+      "employees": [5, 27],
+      "pay": [null, 64214]
+    },
+    "airports": {
+      "employees": [524, 521],
+      "pay": [77783, 79218]
+    }
+  },
+  "chula-vista": {
+    "all": {
+      "employees": [935, 1090],
+      "pay": [90332, 93326, null, 105612, 118769, 106164, null, 116459, null]
+    },
+    "police_sworn": {
+      "employees": [216, 269],
+      "pay": [105879, 110713, 126461, 121948, 137433, 128704, null, 142083, 152122]
+    },
+    "police_civilian": {
+      "employees": [126, 138],
+      "pay": [77072, 100181]
+    },
+    "fire_firefighters": {
+      "employees": [124, 252],
+      "pay": [120078, 131789, 143271, 161459, 181790, 129752, null, 143124, 156806]
+    },
+    "fire_other": {
+      "employees": [13, 35],
+      "pay": [95158, 105449]
+    },
+    "streets": {
+      "employees": [202, 184],
+      "pay": [76209, null]
+    },
+    "sewerage": {
+      "employees": [45, 65],
+      "pay": [62702, null]
+    },
+    "solid_waste": {
+      "employees": [6, 27],
+      "pay": [62088, null]
+    },
+    "libraries": {
+      "employees": [25, 20],
+      "pay": [66681, 92409]
+    },
+    "finance_admin": {
+      "employees": [39, 20],
+      "pay": [91266, 126414]
+    }
+  },
+  "fort-wayne": {
+    "all": {
+      "employees": [1848, 2142],
+      "pay": [59590, 60963, null, null, 68743, null, 75506, 80907, 86205]
+    },
+    "police_sworn": {
+      "employees": [436, 493],
+      "pay": [70139, 68204, 73154, 74645, 80363, null, 90736, 94525, 108208]
+    },
+    "police_civilian": {
+      "employees": [163, 179],
+      "pay": [51476, 72063]
+    },
+    "fire_firefighters": {
+      "employees": [359, 358],
+      "pay": [61195, 66947, 66061, 67218, 76903, null, 85753, 89148, 92183]
+    },
+    "fire_other": {
+      "employees": [11, 32],
+      "pay": [55771, 79172]
+    },
+    "parks": {
+      "employees": [123, 141],
+      "pay": [48682, 67366]
+    },
+    "streets": {
+      "employees": [176, 193],
+      "pay": [54321, 73987]
+    },
+    "sewerage": {
+      "employees": [152, 172],
+      "pay": [60260, 84832]
+    },
+    "water": {
+      "employees": [132, 112],
+      "pay": [57867, 82572]
+    },
+    "transit": {
+      "employees": [null, 125],
+      "pay": [null, 72183]
+    },
+    "finance_admin": {
+      "employees": [52, 35],
+      "pay": [58587, 96108]
+    },
+    "health": {
+      "employees": [44, 57],
+      "pay": [49431, 71090]
+    },
+    "housing": {
+      "employees": [54, 53],
+      "pay": [59231, 86006]
+    }
+  },
+  "buffalo": {
+    "all": {
+      "employees": [8586, 8658],
+      "pay": [null, null, null, null, null, 80166, null, 91021, null]
+    },
+    "police_sworn": {
+      "employees": [789, 765],
+      "pay": [88744, 91406, 97013, 97182, 91952, 92499, null, 114273, null]
+    },
+    "police_civilian": {
+      "employees": [185, 189],
+      "pay": [58482, null]
+    },
+    "fire_firefighters": {
+      "employees": [581, 690],
+      "pay": [77685, 77685, 80220, 75964, 71839, 71983, null, 91888, null]
+    },
+    "fire_other": {
+      "employees": [123, 40],
+      "pay": [60076, null]
+    },
+    "parks": {
+      "employees": [62, 57],
+      "pay": [63965, null]
+    },
+    "streets": {
+      "employees": [64, 73],
+      "pay": [56708, null]
+    },
+    "sewerage": {
+      "employees": [184, 227],
+      "pay": [63092, 69826]
+    },
+    "solid_waste": {
+      "employees": [276, 153],
+      "pay": [46839, null]
+    },
+    "water": {
+      "employees": [134, 137],
+      "pay": [53935, null]
+    },
+    "corrections": {
+      "employees": [null, 37],
+      "pay": [null, null]
+    },
+    "finance_admin": {
+      "employees": [147, 145],
+      "pay": [58498, null]
+    },
+    "judicial_legal": {
+      "employees": [32, 29],
+      "pay": [73965, null]
+    },
+    "welfare": {
+      "employees": [32, 32],
+      "pay": [57003, null]
+    },
+    "housing": {
+      "employees": [198, 163],
+      "pay": [49557, 71323]
+    },
+    "schools_instructional": {
+      "employees": [4836, 4900],
+      "pay": [null, 98509]
+    },
+    "schools_other": {
+      "employees": [626, 653],
+      "pay": [null, 103721]
+    }
+  },
+  "lubbock": {
+    "all": {
+      "employees": [2146, 2372],
+      "pay": [58372, null, 64246, null, null, null, 71498, 70103, 74862]
+    },
+    "police_sworn": {
+      "employees": [432, 440],
+      "pay": [74695, 72827, 82161, 80827, 68851, null, 85549, 89448, 96235]
+    },
+    "police_civilian": {
+      "employees": [105, 161],
+      "pay": [38763, 91528]
+    },
+    "fire_firefighters": {
+      "employees": [412, 422],
+      "pay": [74410, 78972, 84567, 79446, 84039, null, 97100, 85975, 90840]
+    },
+    "fire_other": {
+      "employees": [16, 32],
+      "pay": [45990, 51822]
+    },
+    "parks": {
+      "employees": [105, 103],
+      "pay": [37595, 48308]
+    },
+    "streets": {
+      "employees": [71, 118],
+      "pay": [44031, 57201]
+    },
+    "sewerage": {
+      "employees": [85, 60],
+      "pay": [44288, 49142]
+    },
+    "solid_waste": {
+      "employees": [108, 89],
+      "pay": [38591, 46779]
+    },
+    "water": {
+      "employees": [154, 164],
+      "pay": [42761, 51565]
+    },
+    "electric": {
+      "employees": [277, 279],
+      "pay": [64052, 81367]
+    },
+    "libraries": {
+      "employees": [34, 33],
+      "pay": [39870, 45389]
+    },
+    "finance_admin": {
+      "employees": [56, 88],
+      "pay": [60702, 72021]
+    },
+    "judicial_legal": {
+      "employees": [35, 33],
+      "pay": [64357, 88445]
+    },
+    "health": {
+      "employees": [52, 67],
+      "pay": [40279, 57888]
+    },
+    "housing": {
+      "employees": [10, 79],
+      "pay": [48653, 55519]
+    },
+    "airports": {
+      "employees": [44, 51],
+      "pay": [40610, 51669]
+    }
+  },
+  "laredo": {
+    "all": {
+      "employees": [2588, 3043],
+      "pay": [59184, 56846, 60390, 60970, 61109, 62976, null, 73039, 74187]
+    },
+    "police_sworn": {
+      "employees": [462, 476],
+      "pay": [100341, 94572, 109822, 112907, 96579, 95959, 97039, 127368, 133300]
+    },
+    "police_civilian": {
+      "employees": [96, 149],
+      "pay": [null, 78127]
+    },
+    "fire_firefighters": {
+      "employees": [380, 430],
+      "pay": [92939, 90908, 96516, 98281, 110298, 108988, null, 125924, 118171]
+    },
+    "parks": {
+      "employees": [209, 224],
+      "pay": [26580, 38812]
+    },
+    "streets": {
+      "employees": [343, 355],
+      "pay": [37328, 48350]
+    },
+    "solid_waste": {
+      "employees": [153, 193],
+      "pay": [33288, 45684]
+    },
+    "water": {
+      "employees": [293, 344],
+      "pay": [40186, 52312]
+    },
+    "libraries": {
+      "employees": [52, 52],
+      "pay": [37998, 41437]
+    },
+    "finance_admin": {
+      "employees": [69, 87],
+      "pay": [51337, 62218]
+    },
+    "judicial_legal": {
+      "employees": [27, 40],
+      "pay": [null, 75617]
+    },
+    "health": {
+      "employees": [222, 326],
+      "pay": [37745, 48539]
+    },
+    "housing": {
+      "employees": [106, 145],
+      "pay": [42706, 48144]
+    },
+    "airports": {
+      "employees": [54, 68],
+      "pay": [null, 47862]
+    }
+  },
+  "port-st-lucie": {
+    "all": {
+      "employees": [946, 1369],
+      "pay": [59543, 63724, 65143, 71114, null, 70385, 73046, 77680, 83123]
+    },
+    "police_sworn": {
+      "employees": [227, 302],
+      "pay": [82851, 82858, 85157, 98652, null, 99976, 101014, 107875, 131600]
+    },
+    "police_civilian": {
+      "employees": [53, 142],
+      "pay": [48026, 51972]
+    },
+    "fire_firefighters": {
+      "employees": [null, null],
+      "pay": [null, null, null, null, null, null, null, null, null]
+    },
+    "parks": {
+      "employees": [88, 150],
+      "pay": [44282, 54519]
+    },
+    "streets": {
+      "employees": [65, 138],
+      "pay": [54464, 70182]
+    },
+    "sewerage": {
+      "employees": [17, 68],
+      "pay": [44626, 69173]
+    },
+    "water": {
+      "employees": [87, 153],
+      "pay": [54700, 73325]
+    },
+    "finance_admin": {
+      "employees": [101, 120],
+      "pay": [null, 89593]
+    },
+    "housing": {
+      "employees": [26, 36],
+      "pay": [50777, 73960]
+    }
+  },
+  "st-petersburg": {
+    "all": {
+      "employees": [2868, 3144],
+      "pay": [null, null, 69964, 72060, 74752, 78330, 81544, 77390, 83466]
+    },
+    "police_sworn": {
+      "employees": [471, 437],
+      "pay": [76952, null, 85814, 88184, 88005, 99576, 101377, 94309, 101896]
+    },
+    "police_civilian": {
+      "employees": [289, 281],
+      "pay": [74344, 93101]
+    },
+    "fire_firefighters": {
+      "employees": [382, 367],
+      "pay": [71093, null, 79918, 86835, 98277, 100990, 100416, 87037, 91867]
+    },
+    "parks": {
+      "employees": [270, 258],
+      "pay": [48016, 56677]
+    },
+    "streets": {
+      "employees": [30, 34],
+      "pay": [57718, 70746]
+    },
+    "sewerage": {
+      "employees": [212, 192],
+      "pay": [56477, 55463]
+    },
+    "solid_waste": {
+      "employees": [279, 180],
+      "pay": [53551, 58957]
+    },
+    "water": {
+      "employees": [307, 324],
+      "pay": [60866, 72309]
+    },
+    "libraries": {
+      "employees": [65, 67],
+      "pay": [46093, 60822]
+    },
+    "finance_admin": {
+      "employees": [132, 261],
+      "pay": [null, 85633]
+    },
+    "judicial_legal": {
+      "employees": [22, 26],
+      "pay": [98756, 140773]
+    },
+    "housing": {
+      "employees": [42, 64],
+      "pay": [68547, 87746]
+    }
+  },
+  "toledo": {
+    "all": {
+      "employees": [2691, 2778],
+      "pay": [64685, 61710, 66153, 65319, 68605, 76233, 77549, 76877, 76546]
+    },
+    "police_sworn": {
+      "employees": [608, 609],
+      "pay": [79788, 71730, 81222, 80017, 79893, 95059, 93518, 88363, 87763]
+    },
+    "police_civilian": {
+      "employees": [59, 62],
+      "pay": [42717, 58304]
+    },
+    "fire_firefighters": {
+      "employees": [538, 586],
+      "pay": [84786, 74375, 80402, 77760, 90261, 94467, 90676, 87299, 86824]
+    },
+    "parks": {
+      "employees": [60, 35],
+      "pay": [52739, 66242]
+    },
+    "streets": {
+      "employees": [252, 316],
+      "pay": [56002, 71932]
+    },
+    "sewerage": {
+      "employees": [107, 112],
+      "pay": [45485, 59857]
+    },
+    "solid_waste": {
+      "employees": [56, 61],
+      "pay": [57558, 73134]
+    },
+    "water": {
+      "employees": [298, 319],
+      "pay": [52720, 67015]
+    },
+    "finance_admin": {
+      "employees": [174, 209],
+      "pay": [53541, 71395]
+    },
+    "judicial_legal": {
+      "employees": [198, 215],
+      "pay": [45256, 62762]
+    },
+    "housing": {
+      "employees": [32, 34],
+      "pay": [56950, 78061]
+    }
+  },
+  "glendale": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [1675, 1904],
+      "pay": [null, null, null, 83943, 82622, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [402, 445],
+      "pay": [null, null, null, 106752, 101212, null, null, null, null]
+    },
+    "fire_firefighters": {
+      "employees": [229, 270],
+      "pay": [null, null, null, 109185, 99886, null, null, null, null]
+    }
+  },
+  "winston-salem": {
+    "all": {
+      "employees": [2181, 2088],
+      "pay": [47109, 48396, 52063, 53769, 52213, 54209, 57699, 62046, 63738]
+    },
+    "police_sworn": {
+      "employees": [531, 364],
+      "pay": [52461, 55317, 61329, 62295, 58284, 61341, 69044, 77532, 77993]
+    },
+    "police_civilian": {
+      "employees": [160, 202],
+      "pay": [40863, 59513]
+    },
+    "fire_firefighters": {
+      "employees": [358, 344],
+      "pay": [50091, 50134, 55860, 56788, 54721, 58294, 65116, 69316, 67876]
+    },
+    "fire_other": {
+      "employees": [7, 24],
+      "pay": [46454, 89809]
+    },
+    "parks": {
+      "employees": [86, 47],
+      "pay": [40642, 56447]
+    },
+    "streets": {
+      "employees": [177, 110],
+      "pay": [46172, 58133]
+    },
+    "sewerage": {
+      "employees": [182, 67],
+      "pay": [36574, 56022]
+    },
+    "solid_waste": {
+      "employees": [166, 187],
+      "pay": [33293, 49448]
+    },
+    "water": {
+      "employees": [93, 246],
+      "pay": [44525, 53483]
+    },
+    "finance_admin": {
+      "employees": [110, 110],
+      "pay": [64032, 84045]
+    }
+  },
+  "irving": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [1800, 2143],
+      "pay": [68340, 71608, 75401, 75685, 76209, 80409, null, 86284, null]
+    },
+    "police_sworn": {
+      "employees": [352, 346],
+      "pay": [66206, 80340, 83260, 87590, 84182, 92833, null, 99501, null]
+    },
+    "fire_firefighters": {
+      "employees": [236, 399],
+      "pay": [94492, 93302, 102125, 90034, 95200, 102641, null, 110285, null]
+    }
+  },
+  "chesapeake": {
+    "all": {
+      "employees": [8692, 9601],
+      "pay": [null, null, null, null, 65042, 67922, null, 68004, null]
+    },
+    "police_sworn": {
+      "employees": [379, 322],
+      "pay": [54279, 60340, 62823, 60542, 61069, 67340, null, 84184, 93361]
+    },
+    "police_civilian": {
+      "employees": [115, 151],
+      "pay": [40563, 82533]
+    },
+    "fire_firefighters": {
+      "employees": [392, 345],
+      "pay": [55573, 67157, 62186, 66170, 67554, 78439, 81628, 85570, 89039]
+    },
+    "fire_other": {
+      "employees": [14, 83],
+      "pay": [43389, 95654]
+    },
+    "parks": {
+      "employees": [122, 159],
+      "pay": [38299, 55077]
+    },
+    "streets": {
+      "employees": [197, 242],
+      "pay": [42597, 66036]
+    },
+    "sewerage": {
+      "employees": [119, 175],
+      "pay": [33697, 67434]
+    },
+    "solid_waste": {
+      "employees": [77, 105],
+      "pay": [39352, 65396]
+    },
+    "water": {
+      "employees": [132, 126],
+      "pay": [44605, 59988]
+    },
+    "libraries": {
+      "employees": [75, 79],
+      "pay": [45192, 58379]
+    },
+    "corrections": {
+      "employees": [489, 386],
+      "pay": [48325, 70362]
+    },
+    "finance_admin": {
+      "employees": [184, 234],
+      "pay": [56099, 79515]
+    },
+    "judicial_legal": {
+      "employees": [97, 199],
+      "pay": [61293, 78385]
+    },
+    "health": {
+      "employees": [244, 259],
+      "pay": [45875, 66912]
+    },
+    "welfare": {
+      "employees": [223, 236],
+      "pay": [42011, 59525]
+    },
+    "housing": {
+      "employees": [43, 124],
+      "pay": [49823, 69574]
+    },
+    "schools_instructional": {
+      "employees": [3648, 4063],
+      "pay": [null, null]
+    },
+    "schools_other": {
+      "employees": [1735, 2126],
+      "pay": [null, null]
+    }
+  },
+  "garland": {
+    "all": {
+      "employees": [2010, 2169],
+      "pay": [68222, 71307, 72010, 78037, 79836, 82451, 88437, 89758, 94393]
+    },
+    "police_sworn": {
+      "employees": [337, 384],
+      "pay": [81695, 85454, 83304, 93090, 93973, 102841, 112059, 119599, 122271]
+    },
+    "police_civilian": {
+      "employees": [94, 106],
+      "pay": [48830, 76260]
+    },
+    "fire_firefighters": {
+      "employees": [261, 297],
+      "pay": [87185, 91998, 92643, 107376, 108158, 108673, 120202, 117560, 127060]
+    },
+    "parks": {
+      "employees": [103, 155],
+      "pay": [46716, 57920]
+    },
+    "streets": {
+      "employees": [102, 121],
+      "pay": [47255, 72942]
+    },
+    "sewerage": {
+      "employees": [96, 22],
+      "pay": [56833, 65105]
+    },
+    "solid_waste": {
+      "employees": [107, 149],
+      "pay": [45520, 61316]
+    },
+    "water": {
+      "employees": [62, 160],
+      "pay": [56136, 74093]
+    },
+    "electric": {
+      "employees": [223, 211],
+      "pay": [92119, 127502]
+    },
+    "libraries": {
+      "employees": [46, 45],
+      "pay": [55795, 64137]
+    },
+    "finance_admin": {
+      "employees": [116, 105],
+      "pay": [70089, 99425]
+    },
+    "judicial_legal": {
+      "employees": [47, 52],
+      "pay": [68151, 91361]
+    },
+    "health": {
+      "employees": [32, 38],
+      "pay": [76056, 78959]
+    }
+  },
+  "scottsdale": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [2155, 2097],
+      "pay": [74429, 75331, 79848, 81219, 81210, 86582, 91537, 97046, null]
+    },
+    "police_sworn": {
+      "employees": [439, 420],
+      "pay": [87360, 89348, 94230, 95680, 96285, 105899, 108368, 118648, null]
+    },
+    "fire_firefighters": {
+      "employees": [271, 312],
+      "pay": [89883, 88481, 89551, 93932, 88208, 90667, 99224, 101515, null]
+    }
+  },
+  "boise": {
+    "all": {
+      "employees": [1688, 2000],
+      "pay": [64659, null, 68766, 69319, 71286, 64318, null, null, 87596]
+    },
+    "police_sworn": {
+      "employees": [260, 323],
+      "pay": [85339, 85658, 88627, 92062, 94932, null, 114098, null, 120185]
+    },
+    "police_civilian": {
+      "employees": [98, 96],
+      "pay": [57576, 59954]
+    },
+    "fire_firefighters": {
+      "employees": [270, 263],
+      "pay": [90243, 94276, 101940, 97126, 99266, 98418, 117421, null, 126334]
+    },
+    "fire_other": {
+      "employees": [20, 53],
+      "pay": [87840, 101577]
+    },
+    "parks": {
+      "employees": [206, 215],
+      "pay": [41975, 57850]
+    },
+    "sewerage": {
+      "employees": [65, 74],
+      "pay": [48803, 65684]
+    },
+    "water": {
+      "employees": [58, 47],
+      "pay": [51274, 78793]
+    },
+    "libraries": {
+      "employees": [64, 73],
+      "pay": [45297, 59459]
+    },
+    "finance_admin": {
+      "employees": [116, 178],
+      "pay": [63586, 82650]
+    },
+    "judicial_legal": {
+      "employees": [49, 62],
+      "pay": [69366, 91253]
+    },
+    "housing": {
+      "employees": [14, 22],
+      "pay": [48605, 74864]
+    },
+    "airports": {
+      "employees": [123, 170],
+      "pay": [45601, 67389]
+    }
+  },
+  "richmond": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [7965, 8428],
+      "pay": [null, 53250, 54737, 51174, null, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [694, 580],
+      "pay": [null, 67957, 71043, 74826, 72335, 108281, 113230, 137002, 146835]
+    },
+    "fire_firefighters": {
+      "employees": [413, 447],
+      "pay": [null, 72986, 71170, 75002, 78868, 96065, 100455, 126648, 149760]
+    }
+  },
+  "frisco": {
+    "all": {
+      "employees": [636, 1444],
+      "pay": [null, 77829, 76004, 80858, 83660, 88158, 93102, 93200, 99793]
+    },
+    "police_sworn": {
+      "employees": [128, 217],
+      "pay": [null, 92486, 94699, 98217, 101187, 103607, 110842, 111373, 118571]
+    },
+    "police_civilian": {
+      "employees": [26, 152],
+      "pay": [null, 92530]
+    },
+    "fire_firefighters": {
+      "employees": [125, 236],
+      "pay": [null, 98281, 98870, 106226, 119146, 122410, 120548, 113087, 123018]
+    },
+    "fire_other": {
+      "employees": [8, 42],
+      "pay": [null, 118514]
+    },
+    "parks": {
+      "employees": [96, 106],
+      "pay": [null, 66817]
+    },
+    "streets": {
+      "employees": [45, 66],
+      "pay": [null, 75403]
+    },
+    "sewerage": {
+      "employees": [11, 34],
+      "pay": [null, 71721]
+    },
+    "solid_waste": {
+      "employees": [14, 24],
+      "pay": [null, 67156]
+    },
+    "water": {
+      "employees": [40, 75],
+      "pay": [null, 66217]
+    },
+    "libraries": {
+      "employees": [32, 42],
+      "pay": [null, 78350]
+    },
+    "finance_admin": {
+      "employees": [20, 108],
+      "pay": [null, 113438]
+    },
+    "judicial_legal": {
+      "employees": [10, 23],
+      "pay": [null, 107776]
+    }
+  },
+  "cape-coral": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [1290, 1438],
+      "pay": [69079, 65075, 68833, null, null, null, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [231, 269],
+      "pay": [76932, 75284, 77228, null, null, null, null, null, null]
+    },
+    "fire_firefighters": {
+      "employees": [195, 213],
+      "pay": [81888, 86943, 87930, null, null, null, null, null, null]
+    }
+  },
+  "mckinney": {
+    "flag2025": "GG",
+    "all": {
+      "employees": [977, 1325],
+      "pay": [72134, 74133, 76244, 77930, 78212, 80522, null, null, null]
+    },
+    "police_sworn": {
+      "employees": [196, 252],
+      "pay": [92090, 89202, 92037, 95058, 96407, 98125, null, null, null]
+    },
+    "fire_firefighters": {
+      "employees": [172, 225],
+      "pay": [87131, 93089, 96467, 110680, 117862, 109652, null, null, null]
+    }
+  },
+  "huntsville": {
+    "all": {
+      "employees": [2526, 3184],
+      "pay": [62374, 57410, 58682, 58975, 61026, null, null, null, 77238]
+    },
+    "police_sworn": {
+      "employees": [390, 426],
+      "pay": [69136, 65509, 65759, 69739, 70222, 71113, 85104, 89618, 91341]
+    },
+    "police_civilian": {
+      "employees": [127, 129],
+      "pay": [43461, 59862]
+    },
+    "fire_firefighters": {
+      "employees": [364, 433],
+      "pay": [65258, 63349, 64812, 62387, 66497, 68034, null, 66088, 67029]
+    },
+    "fire_other": {
+      "employees": [25, 51],
+      "pay": [53519, 64694]
+    },
+    "parks": {
+      "employees": [109, 134],
+      "pay": [44310, 56312]
+    },
+    "streets": {
+      "employees": [172, 227],
+      "pay": [50499, 61950]
+    },
+    "sewerage": {
+      "employees": [105, 116],
+      "pay": [52087, 81028]
+    },
+    "solid_waste": {
+      "employees": [96, 126],
+      "pay": [null, 49555]
+    },
+    "water": {
+      "employees": [95, 130],
+      "pay": [66618, 94164]
+    },
+    "electric": {
+      "employees": [175, 218],
+      "pay": [82986, 114235]
+    },
+    "transit": {
+      "employees": [64, 91],
+      "pay": [39048, 50300]
+    },
+    "finance_admin": {
+      "employees": [82, 88],
+      "pay": [67269, 85518]
+    },
+    "judicial_legal": {
+      "employees": [55, 62],
+      "pay": [65111, 84454]
+    },
+    "health": {
+      "employees": [25, 40],
+      "pay": [48301, 51247]
+    },
+    "housing": {
+      "employees": [21, 32],
+      "pay": [60531, 74712]
+    }
   }
 }

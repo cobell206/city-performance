@@ -10,7 +10,12 @@ export function pageProblems() {
   if (document.documentElement.scrollWidth > innerWidth) {
     problems.push(`scrolls sideways (${document.documentElement.scrollWidth} px in ${innerWidth})`);
   }
-  if (view.children.length < 2 || view.textContent.trim().length < 80)
+  const empty = view.querySelector('[data-empty]');
+  if (
+    empty
+      ? !empty.querySelector('p')?.textContent.trim()
+      : view.children.length < 2 || view.textContent.trim().length < 80
+  )
     problems.push('page is empty');
   for (const chart of view.querySelectorAll('svg')) {
     if (!chart.closest('[hidden]') && chart.clientWidth > 40 && !chart.childElementCount) {

@@ -16,11 +16,12 @@ function notes(id, records, hasPayments) {
   return [
     'This page counts federal, state, county and city money together. New York’s page counts ' +
       'city payments only, so the figures are not comparable.',
-    `Each group’s figures come from its newest federal tax return (latest ends ` +
-      `${yearEnd(latest)}), usually a year or more old. The list is groups based in the city with ` +
-      `at least $1 million of government funding, up to the 150 largest. A group counts as based ` +
-      `in the city by the address on its return or the city it mainly serves. Hospitals, ` +
-      `universities, research institutes, grant makers and mostly national groups are left out.`,
+    `The list includes local and regional groups with at least $1 million in government money ` +
+      `on their newest federal tax return ending in 2023 or later. The latest ends ${yearEnd(latest)}. ` +
+      'Groups appear where they file or mainly serve. Hospitals, universities, research institutes, grant makers and mainly national groups are excluded.',
+    'A school network moves to another listed city only if most pupils attend there, or most campuses are there when enrollment is unknown. Otherwise the filing city must have a campus or head office and the network must have a campus in a listed city.',
+    'The amount covers the whole network.',
+    'The total can count the same money twice when a group managing services pays a provider on this list.',
     'Government money is grants from any government plus public fees the return labels as such, ' +
       'such as Medicaid. For charter schools it includes the money the state or district pays per ' +
       'student, however the return labels it. It can miss government contracts reported as ' +
@@ -44,9 +45,9 @@ function notes(id, records, hasPayments) {
     payment.text,
     hasPayments
       ? `Paid by the city is what the city itself paid the group in ${period}, ` +
-        `from the city’s own payment records: ${source}.${partial} A dash means no payment that year.`
+        `from the city’s own payment records: ${source}.${partial} A dash means no payment was matched for that year.`
       : '',
-    'Sources: <a href="https://www.irs.gov/charities-non-profits/tax-exempt-organization-search">IRS</a> Form 990 filings.',
+    'Find IRS Form 990 returns by name or tax number on <a href="https://projects.propublica.org/nonprofits/">ProPublica’s Nonprofit Explorer</a>.',
   ].filter(Boolean);
 }
 

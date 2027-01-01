@@ -451,5 +451,570 @@
       "4703180"
     ],
     "msa": "34980"
+  },
+  "arlington": {
+    "ids": [
+      "4808700"
+    ],
+    "msa": "19100",
+    "directory": {
+      "year": 2025,
+      "enrollment": 51139,
+      "teachers_fte": 3831.28,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "wichita": {
+    "ids": [
+      "2012990"
+    ],
+    "msa": "48620",
+    "directory": {
+      "year": 2025,
+      "enrollment": 44792,
+      "teachers_fte": 3242.59,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "cleveland": {
+    "ids": [
+      "3904378"
+    ],
+    "msa": "17410",
+    "directory": {
+      "year": 2025,
+      "enrollment": 32370,
+      "teachers_fte": 2122.94,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "new-orleans": {
+    "ids": [
+      "2201170"
+    ],
+    "msa": "35380",
+    "directory": {
+      "year": 2025,
+      "enrollment": 1879,
+      "teachers_fte": 164.1,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "henderson": {
+    "ids": [
+      "3200060"
+    ],
+    "msa": "29820"
+  },
+  "honolulu": {
+    "ids": [
+      "1500030"
+    ],
+    "msa": "46520",
+    "directory": {
+      "year": 2025,
+      "enrollment": 165347,
+      "teachers_fte": 12411.01,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "anaheim": {
+    "ids": [
+      "0602610",
+      "0602630",
+      "0623430",
+      "0636030"
+    ],
+    "msa": "31080",
+    "directory": {
+      "year": 2025,
+      "enrollment": 44589,
+      "teachers_fte": 2035.82,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "orlando": {
+    "ids": [
+      "1201440"
+    ],
+    "msa": "36740",
+    "directory": {
+      "year": 2025,
+      "enrollment": 200110,
+      "teachers_fte": 11093.0,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "lexington": {
+    "ids": [
+      "2101860"
+    ],
+    "msa": "30460",
+    "directory": {
+      "year": 2025,
+      "enrollment": 41318,
+      "teachers_fte": 3187.53,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "stockton": {
+    "ids": [
+      "0638010"
+    ],
+    "msa": "44700",
+    "directory": {
+      "year": 2025,
+      "enrollment": 32688,
+      "teachers_fte": 1591.2,
+      "source": "https://nces.ed.gov/ccd/districtsearch/district_detail.asp?ID2="
+    }
+  },
+  "newark": {
+    "ids": [
+      "3411340"
+    ],
+    "msa": "35620",
+    "directory": {
+      "year": 2025,
+      "enrollment": 43469,
+      "teachers_fte": 2872.28
+    }
+  },
+  "riverside": {
+    "ids": [
+      "0633150"
+    ],
+    "msa": "40140",
+    "directory": {
+      "year": 2025,
+      "enrollment": 37358,
+      "teachers_fte": 1623.83
+    }
+  },
+  "irvine": {
+    "ids": [
+      "0684500"
+    ],
+    "msa": "31080",
+    "directory": {
+      "year": 2025,
+      "enrollment": 37755,
+      "teachers_fte": 1471.53
+    }
+  },
+  "corpus-christi": {
+    "ids": [
+      "4815270"
+    ],
+    "msa": "18580",
+    "directory": {
+      "year": 2025,
+      "enrollment": 32041,
+      "teachers_fte": 2132.63
+    }
+  },
+  "santa-ana": {
+    "ids": [
+      "0635310"
+    ],
+    "msa": "31080",
+    "directory": {
+      "year": 2025,
+      "enrollment": 33750,
+      "teachers_fte": 1632.43
+    }
+  },
+  "cincinnati": {
+    "ids": [
+      "3904375"
+    ],
+    "msa": "17140",
+    "directory": {
+      "year": 2025,
+      "enrollment": 33244,
+      "teachers_fte": 2079.23
+    }
+  },
+  "greensboro": {
+    "ids": [
+      "3701920"
+    ],
+    "msa": "24660",
+    "directory": {
+      "year": 2025,
+      "enrollment": 65880,
+      "teachers_fte": 4386.12
+    }
+  },
+  "pittsburgh": {
+    "ids": [
+      "4219170"
+    ],
+    "msa": "38300",
+    "directory": {
+      "year": 2025,
+      "enrollment": 19067,
+      "teachers_fte": 1742.01
+    }
+  },
+  "st-paul": {
+    "ids": [
+      "2733840"
+    ],
+    "msa": "33460",
+    "directory": {
+      "year": 2025,
+      "enrollment": 32750,
+      "teachers_fte": 2315.67
+    }
+  },
+  "durham": {
+    "ids": [
+      "3701260"
+    ],
+    "msa": "20500",
+    "directory": {
+      "year": 2025,
+      "enrollment": 30196,
+      "teachers_fte": 2206.8
+    }
+  },
+  "jersey-city": {
+    "ids": [
+      "3407830"
+    ],
+    "msa": "35620",
+    "directory": {
+      "year": 2025,
+      "enrollment": 25578,
+      "teachers_fte": 2398.97
+    }
+  },
+  "lincoln": {
+    "ids": [
+      "3172840"
+    ],
+    "msa": "30700",
+    "directory": {
+      "year": 2025,
+      "enrollment": 41967,
+      "teachers_fte": 3115.23
+    }
+  },
+  "north-las-vegas": {
+    "ids": [
+      "3200060"
+    ],
+    "msa": "29820",
+    "directory": {
+      "year": 2024,
+      "enrollment": 306038,
+      "teachers_fte": 16446
+    }
+  },
+  "plano": {
+    "ids": [
+      "4835100"
+    ],
+    "msa": "19100",
+    "directory": {
+      "year": 2025,
+      "enrollment": 43979,
+      "teachers_fte": 3165.93
+    }
+  },
+  "gilbert": {
+    "ids": [
+      "0403400"
+    ],
+    "msa": "38060",
+    "directory": {
+      "year": 2025,
+      "enrollment": 30897,
+      "teachers_fte": 1927.8
+    }
+  },
+  "anchorage": {
+    "ids": [
+      "0200180"
+    ],
+    "msa": "11260",
+    "directory": {
+      "year": 2025,
+      "enrollment": 41671,
+      "teachers_fte": 2079.66
+    }
+  },
+  "madison": {
+    "ids": [
+      "5508520"
+    ],
+    "msa": "31540",
+    "directory": {
+      "year": 2025,
+      "enrollment": 25029,
+      "teachers_fte": 2185.98
+    }
+  },
+  "reno": {
+    "ids": [
+      "3200480"
+    ],
+    "msa": "39900",
+    "directory": {
+      "year": 2025,
+      "enrollment": 62990,
+      "teachers_fte": 3437.41
+    }
+  },
+  "chandler": {
+    "ids": [
+      "0401870",
+      "0403400",
+      "0404230",
+      "0404970",
+      "0408340"
+    ],
+    "msa": "38060",
+    "directory": {
+      "year": 2025,
+      "enrollment": 148040,
+      "teachers_fte": 8691.66
+    }
+  },
+  "st-louis": {
+    "ids": [
+      "2929280"
+    ],
+    "msa": "41180",
+    "directory": {
+      "year": 2025,
+      "enrollment": 18736,
+      "teachers_fte": 1488.6
+    }
+  },
+  "chula-vista": {
+    "ids": [
+      "0608610",
+      "0638640"
+    ],
+    "msa": "41740",
+    "directory": {
+      "year": 2025,
+      "enrollment": 55149,
+      "teachers_fte": 2486.29
+    }
+  },
+  "fort-wayne": {
+    "ids": [
+      "1803630"
+    ],
+    "msa": "23060",
+    "directory": {
+      "year": 2025,
+      "enrollment": 28200,
+      "teachers_fte": 1973.0
+    }
+  },
+  "buffalo": {
+    "ids": [
+      "3605850"
+    ],
+    "msa": "15380",
+    "directory": {
+      "year": 2025,
+      "enrollment": 30154,
+      "teachers_fte": 3010.44
+    }
+  },
+  "lubbock": {
+    "ids": [
+      "4828500"
+    ],
+    "msa": "31180",
+    "directory": {
+      "year": 2025,
+      "enrollment": 23119,
+      "teachers_fte": 1736.09
+    }
+  },
+  "laredo": {
+    "ids": [
+      "4826790"
+    ],
+    "msa": "29700",
+    "directory": {
+      "year": 2025,
+      "enrollment": 19495,
+      "teachers_fte": 1397.05
+    }
+  },
+  "port-st-lucie": {
+    "ids": [
+      "1201770"
+    ],
+    "msa": "38940",
+    "directory": {
+      "year": 2025,
+      "enrollment": 48994,
+      "teachers_fte": 2536.42
+    }
+  },
+  "st-petersburg": {
+    "ids": [
+      "1201560"
+    ],
+    "msa": "45300",
+    "directory": {
+      "year": 2025,
+      "enrollment": 83634,
+      "teachers_fte": 5180.85
+    }
+  },
+  "toledo": {
+    "ids": [
+      "3904490"
+    ],
+    "msa": "45780",
+    "directory": {
+      "year": 2025,
+      "enrollment": 20491,
+      "teachers_fte": 1301.55
+    }
+  },
+  "glendale": {
+    "ids": [
+      "0403420",
+      "0403450",
+      "0406250",
+      "0409060"
+    ],
+    "msa": "38060",
+    "directory": {
+      "year": 2025,
+      "enrollment": 75312,
+      "teachers_fte": 4063.2
+    }
+  },
+  "winston-salem": {
+    "ids": [
+      "3701500"
+    ],
+    "msa": "49180",
+    "directory": {
+      "year": 2025,
+      "enrollment": 49733,
+      "teachers_fte": 3258.3
+    }
+  },
+  "irving": {
+    "ids": [
+      "4824420"
+    ],
+    "msa": "19100",
+    "directory": {
+      "year": 2025,
+      "enrollment": 29212,
+      "teachers_fte": 1946.5
+    }
+  },
+  "chesapeake": {
+    "ids": [
+      "5100810"
+    ],
+    "msa": "47260",
+    "directory": {
+      "year": 2025,
+      "enrollment": 40364,
+      "teachers_fte": 2929.26
+    }
+  },
+  "garland": {
+    "ids": [
+      "4820340"
+    ],
+    "msa": "19100",
+    "directory": {
+      "year": 2025,
+      "enrollment": 49151,
+      "teachers_fte": 3187.72
+    }
+  },
+  "scottsdale": {
+    "ids": [
+      "0407570"
+    ],
+    "msa": "38060",
+    "directory": {
+      "year": 2025,
+      "enrollment": 20195,
+      "teachers_fte": 1237.14
+    }
+  },
+  "boise": {
+    "ids": [
+      "1600360"
+    ],
+    "msa": "14260",
+    "directory": {
+      "year": 2025,
+      "enrollment": 21618,
+      "teachers_fte": 1476.72
+    }
+  },
+  "richmond": {
+    "ids": [
+      "5103240"
+    ],
+    "msa": "40060",
+    "directory": {
+      "year": 2025,
+      "enrollment": 21554,
+      "teachers_fte": 1740.2
+    }
+  },
+  "frisco": {
+    "ids": [
+      "4820010"
+    ],
+    "msa": "19100",
+    "directory": {
+      "year": 2025,
+      "enrollment": 62713,
+      "teachers_fte": 4214.85
+    }
+  },
+  "cape-coral": {
+    "ids": [
+      "1201080"
+    ],
+    "msa": "15980",
+    "directory": {
+      "year": 2025,
+      "enrollment": 101339,
+      "teachers_fte": 4859.79
+    }
+  },
+  "mckinney": {
+    "ids": [
+      "4829850"
+    ],
+    "msa": "19100",
+    "directory": {
+      "year": 2025,
+      "enrollment": 23823,
+      "teachers_fte": 1564.75
+    }
+  },
+  "huntsville": {
+    "ids": [
+      "0101800"
+    ],
+    "msa": "26620",
+    "directory": {
+      "year": 2025,
+      "enrollment": 23973,
+      "teachers_fte": 1362.68
+    }
   }
 }

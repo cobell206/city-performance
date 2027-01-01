@@ -1,6 +1,7 @@
 // Spending against test scores, with error bars and space for nearby city names.
 import { scale, ticks } from '../../lib/axes.js';
-import { cityNames, nearbyCities } from '../../cities.js';
+import { prices } from '../../observations.js';
+import { areaId, cityNames, nearbyCities } from '../../cities.js';
 import { formatDollars } from '../../lib/format.js';
 import { hover } from '../../lib/ui.js';
 import {
@@ -174,7 +175,8 @@ function bindHover(svg, points, label) {
 export function drawSpendingScatter(root, id, adjusted) {
   const svg = root.querySelector('#cs-sc');
   if (!svg?.clientWidth) return;
-  const value = adjusted ? adjustedSpending : spendingPerStudent;
+  id = areaId(id, 'schools');
+  const value = prices.school.ranked(adjusted ? adjustedSpending : spendingPerStudent);
   const points = testedCities
     .map((city) => ({
       id: city,

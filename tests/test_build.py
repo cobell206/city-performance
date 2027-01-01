@@ -7,12 +7,14 @@ import re
 import sys
 import tempfile
 import unittest
+from itertools import combinations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 build = importlib.import_module("build")
 places = importlib.import_module("builder.places")
+nonprofits = importlib.import_module("builder.nonprofits")
 read = importlib.import_module("builder.inputs").read
 
 SITE_DATA = ROOT / "site" / "data"
@@ -85,9 +87,17 @@ class CommittedFiles(BuiltData):
 
 
 class Cities(BuiltData):
-    def test_fifty_cities_with_new_york_first(self):
-        self.assertEqual(len(self.ids), 50)
-        self.assertEqual(len(set(self.ids)), 50, "duplicate city IDs")
+    def test_newark_includes_the_district_return_and_county_share(self):
+        money = read("money")
+        if "newark" in money:
+            figures = money["newark"]
+            k = 2013 - 2006
+            self.assertEqual(figures["educ_elem_sec_schl"][k], 5320.18)
+            self.assertEqual(figures["educ_elem_sec"][k], 5394.84)
+
+    def test_city_count_with_new_york_first(self):
+        self.assertEqual(len(self.ids), build.CITY_COUNT)
+        self.assertEqual(len(set(self.ids)), build.CITY_COUNT, "duplicate city IDs")
         self.assertEqual(self.ids[0], "new-york")
         for city, name in self.cities["order"]:
             self.assertRegex(city, r"^[a-z]+(-[a-z]+)*$", f"city ID for {name}")
@@ -106,11 +116,82 @@ class Cities(BuiltData):
             with self.subTest(topic=key):
                 self.assertEqual(sorted(self.cities[key]), sorted(self.ids))
 
-    def test_every_city_has_nonprofit_records(self):
-        for city in self.ids:
+    def test_nonprofit_lists_include_every_eligible_return_once(self):
+        owners = {}
+        for city, data in read("nonprofits").items():
+            records = self.outputs[f"nonprofits/{city}.json"]
+            self.assertTrue(records, f"no nonprofits for {city}")
+            expected = {}
+            for row in data["returns"]:
+                amount = row["g"] + row["f"] + row.get("adjustment", {}).get("add", 0)
+                if row["d"] >= "2023-01" and amount >= 1000:
+                    expected[row["e"]] = amount
             with self.subTest(city=city):
-                records = load(SITE_DATA / "nonprofits" / f"{city}.json")
-                self.assertTrue(records, f"no nonprofits for {city}")
+                self.assertEqual(
+                    [row["c"] for row in records], sorted(expected.values(), reverse=True)
+                )
+                for row in records:
+                    ein = row["e"]
+                    self.assertRegex(ein, r"^\d{9}$")
+                    self.assertNotIn(ein, owners, f"{ein} also in {owners.get(ein)}")
+                    owners[ein] = city
+                    self.assertEqual(row["c"], expected[ein])
+                    self.assertEqual(row["c"], row["g"] + row["f"])
+        self.assertEqual(owners["452600372"], "cape-coral")  # Heritage files in Tampa.
+        self.assertNotIn("811370901", owners)  # Nevada network files at its Arizona contractor.
+        self.assertNotIn("311672272", owners)  # Dohn closed.
+        self.assertEqual(owners["742234089"], "corpus-christi")
+        self.assertEqual(owners["237156236"], "st-paul")
+        self.assertEqual(owners["821928006"], "phoenix")  # Legacy files in Chandler.
+        self.assertEqual(owners["461907920"], "las-vegas")  # Doral files in Henderson.
+
+    def test_school_networks_use_majorities_and_flag_the_filing_city(self):
+        def school(city, ein):
+            rows = self.outputs[f"nonprofits/{city}.json"]
+            return next(row for row in rows if row["e"] == ein)
+
+        # Stockton has the most Aspire schools, but fewer than half.
+        aspire = school("oakland", "943311088")
+        self.assertTrue(aspire["multiCity"])
+        self.assertEqual(aspire["c"], 309982)
+        self.assertTrue(school("scottsdale", "260536071")["multiCity"])  # District office.
+        self.assertTrue(school("henderson", "275393412")["multiCity"])  # Somerset.
+        # Three of seven campuses, but more than half the pupils.
+        self.assertNotIn("multiCity", school("henderson", "208050294"))
+        self.assertNotIn("multiCity", school("glendale", "942878261"))
+        self.assertFalse(
+            any(
+                row["e"] == "273166349"  # Grow teaches only in Arvin and Shafter.
+                for city in read("nonprofits")
+                for row in self.outputs[f"nonprofits/{city}.json"]
+            )
+        )
+
+    def test_nonprofit_cutoff_uses_the_end_date_and_corrected_funding(self):
+        rows = [
+            dict(e="000000001", d="2022-12", g=5000, f=0, c=5000),
+            dict(e="000000002", d="2023-01", g=999, f=0, c=999),
+            dict(e="000000003", d="2023-01", g=999, f=0, c=999, r=2000, adjustment={"add": 1}),
+        ]
+        records = nonprofits.rank("example", {"returns": rows})
+        self.assertEqual([(r["e"], r["c"]) for r in records], [("000000003", 1000)])
+
+    def test_nonprofit_cards_link_to_current_returns(self):
+        registry = self.sources["r"]
+        sections = self.sources["c"]
+        for city in self.ids:
+            if city == "new-york":
+                continue
+            for key, section in (sections["_"] | sections[city]).items():
+                if key.startswith("nonprofits."):
+                    with self.subTest(city=city, key=key):
+                        refs = [x[0] if isinstance(x, list) else x for x in section[0]]
+                        self.assertTrue(
+                            any(
+                                "https://projects.propublica.org/nonprofits/" in registry[i]
+                                for i in refs
+                            )
+                        )
 
     def test_notes_name_real_cities_and_topics(self):
         notes = self.cities["notes"]
@@ -129,75 +210,193 @@ class Cities(BuiltData):
                     self.assertIn(larger, self.cities[topic], f"{larger} has no {topic} figures")
 
 
-class Map(BuiltData):
-    TOWER = places.TOWER
-
-    def setUp(self):
-        self.map = self.outputs["map.json"]
-
-    def on_land(self, x, y):
-        inside = False
-        outline = self.map["outline"]
-        for (x1, y1), (x2, y2) in zip(outline, outline[1:] + outline[:1], strict=True):
-            if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
-                inside = not inside
-        return inside
+class Map(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.settings = read("settings")
+        cls.map = places.build(cls.settings)
 
     def test_every_city_is_on_the_map_in_the_page_order(self):
-        self.assertEqual(list(self.map["cities"]), self.ids)
-
-    def test_every_city_has_a_plausible_location(self):
-        for city, config in read("settings").items():
-            with self.subTest(city=city):
-                longitude, latitude = config["location"]
-                self.assertTrue(-125 < longitude < -66 and 24 < latitude < 50)
+        self.assertEqual(list(self.map["cities"]), list(self.settings))
+        self.assertEqual(self.map["tower"], places.TOWER)
 
     def test_every_tower_stands_on_land(self):
-        # The coast is simplified around bays, so one corner of a tower may hang over the water.
-        half = self.TOWER / 2
+        half = self.map["tower"] / 2
         for city, (x, y) in self.map["cities"].items():
             with self.subTest(city=city):
-                corners = [(x + u * half, y + v * half) for u in (-1, 1) for v in (-1, 1)]
-                on_land = sum(self.on_land(*corner) for corner in corners)
-                self.assertGreaterEqual(on_land, 3, f"{city} has {on_land} corners on land")
-
-    def test_no_two_towers_overlap(self):
-        # Towers are squares, so a pair is clear when one axis has room for both, with a margin.
-        pairs = list(self.map["cities"].items())
-        for index, (first, at) in enumerate(pairs):
-            for second, other in pairs[index + 1 :]:
-                gap = max(abs(at[0] - other[0]), abs(at[1] - other[1]))
-                self.assertGreaterEqual(
-                    gap,
-                    places.CLEAR,
-                    f"{first} and {second} are {gap:.2f} apart on their wider axis",
+                rings = (
+                    self.map["islands"]
+                    if self.settings[city].get("inset")
+                    else [self.map["outline"]]
+                )
+                self.assertTrue(
+                    any(
+                        all(
+                            places.on_land(ring, x + u * half, y + v * half)
+                            for u in (-1, 0, 1)
+                            for v in (-1, 0, 1)
+                        )
+                        for ring in rings
+                    )
                 )
 
-    def test_a_city_without_a_location_is_named(self):
-        settings = read("settings")
-        del settings["seattle"]["location"]
-        with self.assertRaisesRegex(ValueError, "seattle has no location"):
-            places.build(settings)
+    def test_spacing_and_direction(self):
+        parts, _ = places.map_parts(read("map"), self.settings)
+        starts = {
+            city: parts[config.get("inset")][1](config["location"])
+            for city, config in self.settings.items()
+        }
+        # Check the whole connected group, including cities joined by a third.
+        groups = {city: {city} for city in starts}
+        for a, b in combinations(starts, 2):
+            if places.near(starts[a], starts[b], places.NEIGHBOR / 100):
+                group = groups[a] | groups[b]
+                for city in group:
+                    groups[city] = group
+        for a, b in combinations(starts, 2):
+            with self.subTest(first=a, second=b):
+                x, y = self.map["cities"][a]
+                u, v = self.map["cities"][b]
+                self.assertGreaterEqual(round(max(abs(x - u), abs(y - v)), 2), places.CLEAR)
+                if b in groups[a]:
+                    east, north = places.direction(self.settings[a], self.settings[b])
+                    if 111 * abs(east) >= 5 or 2 * abs(east) > abs(north):
+                        self.assertGreater(east * (x - u), 0)
+                    if 111 * abs(north) >= 5 or 2 * abs(north) > abs(east):
+                        self.assertGreater(north * (y - v), 0)
+
+        cities = self.map["cities"]
+        for city in ["newark", "jersey-city"]:
+            if city in cities:
+                self.assertGreaterEqual(cities["new-york"][0] - cities[city][0], 0.25)
+        for city in ["new-york", "los-angeles", "chicago"]:
+            self.assertLess(math.dist(starts[city], cities[city]), 0.40)
 
     def test_cities_stay_near_where_they_are(self):
-        # Spreading may move a city, but only by about the width of a few towers.
-        project = places.projection()
-        for city, config in read("settings").items():
+        parts, _ = places.map_parts(read("map"), self.settings)
+        for city, config in self.settings.items():
             with self.subTest(city=city):
+                _, project = parts[config.get("inset")]
                 moved = math.dist(project(config["location"]), self.map["cities"][city])
-                self.assertLess(moved, 1.5)
+                self.assertLess(moved, 0.9)
+
+    def test_insets_use_separate_land_southwest_of_the_mainland(self):
+        settings = {
+            "anchorage": {"inset": "alaska", "location": [-149.90, 61.22]},
+            "honolulu": {"inset": "hawaii", "location": [-157.86, 21.31]},
+        }
+        model = places.build(settings)
+        for city, (x, y) in model["cities"].items():
+            with self.subTest(city=city):
+                self.assertFalse(places.on_land(model["outline"], x, y))
+                self.assertLess(x, -8)
+                self.assertLess(y, -6)
+                self.assertEqual(sum(places.on_land(ring, x, y) for ring in model["islands"]), 1)
+        self.assertLess(model["cities"]["anchorage"][0], model["cities"]["honolulu"][0])
+
+    def test_bad_locations_name_the_city(self):
+        for config in (
+            {},
+            {"location": [-110, 27]},
+            {"location": [-149.90, 61.22]},
+            {"location": [-157.86, 21.31], "inset": "alaska"},
+            {"location": [-157.86, 21.31], "inset": "unknown"},
+        ):
+            with self.subTest(config=config), self.assertRaisesRegex(ValueError, "seattle"):
+                places.build({"seattle": config})
 
     def test_the_build_gives_the_same_map_each_time(self):
-        self.assertEqual(places.build(read("settings")), self.map)
+        self.assertEqual(places.build(self.settings), self.map)
 
     def test_every_outline_is_a_closed_shape(self):
         for ring in [self.map["outline"], *self.map["islands"]]:
             self.assertGreater(len(ring), 2)
 
 
+class MissingTopics(unittest.TestCase):
+    def test_excluded_homeless_area_leaves_no_comparable_figures(self):
+        settings = read("settings")
+        self.assertTrue(settings["corpus-christi"]["omitHomelessness"])
+        cities = {}
+        build.homelessness.build(settings, cities)
+        record = cities["homeless"]["corpus-christi"]
+        self.assertEqual(record["rows"], [])
+        self.assertIsNone(record["pop"])
+        details = cities["hmore"]["corpus-christi"]
+        for series in details.values():
+            for values in series.values() if isinstance(series, dict) else [series]:
+                self.assertTrue(all(value is None for value in values))
+        self.assertTrue(read("notes")["corpus-christi"]["homelessness"]["text"])
+
+    def test_jail_without_counts_needs_no_population(self):
+        jail = build.jail.jail_record("example", {"place": "Example", "counts": {}}, {}, [])
+        self.assertEqual(jail["day"], [])
+        for key in ("pop", "rate", "fed", "src", "per"):
+            self.assertEqual(jail[key], [None] * JAIL_YEARS)
+
+    def test_missing_jail_gets_a_plain_note(self):
+        record = build.jail.jail_record("example", {"place": "Example", "counts": {}}, {}, [])
+        cities = {"jail": {"example": record}}
+        build.notes.build({**read("settings"), "example": {}}, cities)
+        self.assertEqual(
+            cities["notes"]["example"]["jail"]["text"], "No jail figures are available."
+        )
+
+    def test_school_figures_without_a_local_district(self):
+        cities = {}
+        build.schools.build(read("settings"), cities)
+        if "honolulu" not in cities["schools"]:
+            self.skipTest("Honolulu is outside this dataset")
+        statewide = cities["schools"]["honolulu"]
+        self.assertIsNone(statewide["pupils"])
+        self.assertIsNone(statewide["pupilsYear"])
+        self.assertFalse(any(statewide["poverty"]))
+        self.assertIsNone(cities["schools"]["new-orleans"]["pupils"])
+        self.assertTrue(any(cities["schools"]["new-orleans"]["poverty"]))
+
+
+class SharedSeries(unittest.TestCase):
+    def test_district_and_agency_owners(self):
+        settings = read("settings")
+        if "henderson" not in settings:
+            self.skipTest("Henderson is outside this dataset")
+        settings["henderson"].update(shareSchools="las-vegas", shareTransit="las-vegas")
+        settings["aurora"]["shareTransit"] = "denver"
+        cities = {}
+        build.costs.build(settings, read("staff"), cities)
+        build.schools.build(settings, cities)
+        self.assertEqual(cities["sharedSchools"]["henderson"], "las-vegas")
+        self.assertEqual(cities["schools"]["henderson"], cities["schools"]["las-vegas"])
+        self.assertIsNotNone(cities["schools"]["henderson"]["test"])
+        self.assertNotIn("henderson", cities["tests"]["same"])
+        for city, peers in cities["tests"]["same"].items():
+            self.assertNotIn(city, peers)
+            self.assertEqual(len(peers), len(set(peers)))
+        for ties in cities["tests"]["same"].values():
+            self.assertNotIn("henderson", ties)
+        for city, owner in [("aurora", "denver"), ("henderson", "las-vegas")]:
+            self.assertEqual(cities["sharedTransit"][city], owner)
+            for price in cities["prices"]:
+                if price["k"] in ("bus", "rail", "hour", "para"):
+                    self.assertEqual(price["v"][city], price["v"][owner])
+
+    def test_an_owner_must_have_its_own_series(self):
+        settings = read("settings")
+        settings["denver"]["shareTransit"] = "denver"
+        with self.assertRaisesRegex(ValueError, "shareTransit"):
+            build.costs.build(settings, read("staff"), {})
+
+
 class SeriesLengths(BuiltData):
     def assertLengths(self, label, series, length):
         self.assertEqual(len(series), length, f"{label}: {len(series)} values, expected {length}")
+
+    def test_missing_fire_spending_keeps_firefighter_pay(self):
+        fire = self.cities["money"]["toledo"]["v"]["fire"]
+        pay = next(row for row in self.cities["prices"] if row["k"] == "fire")
+        for year in range(2021, 2025):
+            self.assertIsNone(fire[year - 2006])
+            self.assertGreater(pay["v"]["toledo"][year - pay["y0"]], 0)
 
     def test_money(self):
         for city, money in self.cities["money"].items():
@@ -207,6 +406,20 @@ class SeriesLengths(BuiltData):
                 for item, series in money[group].items():
                     self.assertLengths(f"money.{city}.{group}.{item}", series, MONEY_YEARS)
             self.assertEqual(money["y0"], 2006, f"money.{city}.y0")
+
+    def test_crime_changes_have_one_offense_year_and_reason(self):
+        for city, config in read("settings").items():
+            self.assertEqual(self.cities["crime"][city].get("omitChange"), config.get("omitChange"))
+        rule = self.cities["crime"]["madison"]["omitChange"][0]
+        build.crime.check_changes("madison", [rule, {**rule, "since": 2019}])
+        for bad in [
+            rule,
+            {**rule, "since": 2023},
+            {**rule, "offense": ""},
+            {**rule, "reason": " "},
+        ]:
+            with self.assertRaisesRegex(ValueError, "madison"):
+                build.crime.check_changes("madison", [rule, bad])
 
     def test_crime(self):
         offenses = {code for code, _ in self.cities["offenses"]}
@@ -241,6 +454,23 @@ class SeriesLengths(BuiltData):
                 continue
             for field in ("avg", "se"):
                 self.assertLengths(f"schools.{city}.test.{field}", test[field], years)
+
+    def test_optional_crime_rows_have_a_first_year(self):
+        for city, crime in self.cities["crime"].items():
+            if "rape" in crime:
+                self.assertTrue(any(count is not None for count in crime["rape"]), city)
+
+    def test_verified_outside_counts_in_2021(self):
+        outside = {
+            city: count
+            for city, record in self.cities["homeless"].items()
+            for year, _, count in record["rows"]
+            if year == 2021 and count is not None
+        }
+        self.assertEqual(outside, {"boise": 73, "richmond": 98, "cape-coral": 217})
+        for record in self.cities["hmore"].values():
+            for series in record["groups"].values():
+                self.assertIsNone(series[2021 - 2007])
 
     def test_homeless_counts_are_in_year_order(self):
         for city, homeless in self.cities["homeless"].items():
@@ -278,6 +508,10 @@ class Sources(BuiltData):
     def test_citations_exist_only_for_real_cities(self):
         self.assertEqual(sorted(set(self.sources["c"]) - {"_"} - set(self.ids)), [])
         self.assertIn("_", self.sources["c"], "sources need default citations under _")
+
+    def test_source_addresses_are_unique(self):
+        addresses = [row[2] for row in self.sources["r"]]
+        self.assertEqual(len(addresses), len(set(addresses)))
 
     def test_every_source_is_cited(self):
         used = {

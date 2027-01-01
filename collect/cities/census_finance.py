@@ -13,6 +13,7 @@ import re
 import zipfile
 from collections import defaultdict
 from pathlib import Path
+from xml.etree.ElementTree import iterparse
 
 from collect.common import DATA, RAW, read_json, write_json
 
@@ -400,6 +401,12 @@ def population():
                         places[place, year] = value
                     else:
                         parts[place, county, year] = value
+    # Some consolidated governments serve the entire county, beyond the named place.
+    for settings in CONFIG.values():
+        if county := settings.get("population_county"):
+            place = settings["place"]
+            for year in YEARS:
+                places[place, year] = parts[place, county, year] = counties[county, year]
     return counties, parts, places
 
 
@@ -422,6 +429,65 @@ def district_ids():
             for row in csv.DictReader(source):
                 ids.setdefault(row["NCESID"].strip(), row["PID6"].zfill(6))
     return ids
+
+
+def district_workbook_row(path, district):
+    # The 2022 text file cuts off before New Jersey. Stream the full F-33 workbook.
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    with zipfile.ZipFile(path) as book:
+        strings = []
+        with book.open("xl/sharedStrings.xml") as source:
+            for _, item in iterparse(source):
+                if item.tag == ns + "si":
+                    strings.append("".join(t.text or "" for t in item.iter(ns + "t")))
+                    item.clear()
+        with book.open("xl/worksheets/sheet1.xml") as source:
+            headers = {}
+            for _, row in iterparse(source):
+                if row.tag != ns + "row":
+                    continue
+                cells = {}
+                for cell in row:
+                    value = cell.findtext(ns + "v")
+                    if value is not None:
+                        column = cell.get("r").rstrip("0123456789")
+                        cells[column] = strings[int(value)] if cell.get("t") == "s" else value
+                row.clear()
+                if not headers and "NCESID" in cells.values():
+                    headers = {name: key for key, name in cells.items()}
+                elif headers and cells.get(headers["NCESID"]) == district:
+                    return {name: cells.get(key) for name, key in headers.items()}
+    raise ValueError(f"{path}: missing school district {district}")
+
+
+def district_finances(district, year):
+    folder = COG if year < 2013 else INPUT / "f33"
+    if year == 2022:
+        row = district_workbook_row(folder / "elsec22.xlsx", district)
+    else:
+        with (folder / f"elsec{year % 100:02d}.txt").open(encoding="latin1") as source:
+            row = next(r for r in csv.DictReader(source) if r["NCESID"] == district)
+
+    def amount(*codes):
+        return sum(int(row.get(key) or 0) for key in codes)
+
+    if amount("YRDATA") != year % 100 or not row["CONUM"].startswith(district[:2]):
+        raise ValueError(f"Wrong district return for {district} in {year}")
+    if amount("C39", "T02", "T09", "T15", "T40", "T99"):
+        raise ValueError(f"Unallocated school revenue for {district} in {year}")
+    # Exclude transfers and separate interest. Aid passed through the state
+    # counts as state aid, consistent with the government finance survey.
+    federal = amount("B10", "B11", "B12", "B13", "B14", "B15")
+    return {
+        "educ_elem_sec": amount("TOTALEXP") - amount("L12", "M12", "Q11", "I86"),
+        "interest_general": amount("I86"),
+        "tax_property": amount("T06"),
+        "igr_state": amount("TSTREV", "TFEDREV") - amount("C38") - federal,
+        "igr_federal": federal,
+        "charges": amount("A07", "A08", "A09", "A11", "A13", "A15", "A20", "A40"),
+        "misc_general_rev": amount("U11", "U22", "U30", "U50", "U97"),
+        "debt_outstanding": amount("_41F", "_66V"),
+    }
 
 
 def governments(city, settings, metadata, district_map, school_counts):
@@ -511,10 +577,14 @@ def remove_private_debt(values, pid, year):
 
 def adjusted_values(unit, pid, year, settings):
     values = unit["v"].copy()
-    for parent, start, codes, _ in settings.get("remove_overlap", []):
-        if pid == parent and year >= start:
+    for parent, start, codes, _, *end in settings.get("remove_overlap", []):
+        if pid == parent and start <= year <= (end[0] if end else YEARS[-1]):
             for item in codes:
-                values[code(item)] -= unit["raw"].get(item, 0)
+                if year < 2012:
+                    # Historical returns give function totals instead of item codes.
+                    values[item] = 0
+                else:
+                    values[code(item)] -= unit["raw"].get(item, 0)
     # J19 includes scholarships and other aid. Assign it by the type of government.
     aid = values.pop("assistance_other", 0)
     if aid:
@@ -603,10 +673,29 @@ def city_finances(city, returns, metadata, district_map, totals, populations, ho
         if pid in seen or pid in dependent or pid in settings.get("excluded", {}):
             raise ValueError(f"Duplicate or excluded unit {pid} in {city}")
         expected = {"city": "2", "cnty": "1", "schl": "5", "spec": "34"}
-        if metadata[pid]["id"][2] not in expected[kind]:
-            raise ValueError(f"Unexpected government type for {city} {pid}")
         seen.add(pid)
-        history = annual_values(pid, start, end, settings, returns, inflation)
+        district_years = settings.get("school_returns", {}).get(pid, [])
+        if pid in metadata:
+            if metadata[pid]["id"][2] not in expected[kind]:
+                raise ValueError(f"Unexpected government type for {city} {pid}")
+            history = annual_values(pid, start, end, settings, returns, inflation)
+        elif district_years == list(YEARS):
+            history = {}
+        else:
+            raise ValueError(f"Missing government for {city} {pid}")
+        if district_years:
+            if kind != "schl" or area[0] != "lea" or len(area[1]) != 1 or start or end:
+                raise ValueError(f"Expected a single school district for {city} {pid}")
+            for year in district_years:
+                if pid in returns[year]:
+                    raise ValueError(f"Duplicate school return for {city} {pid} in {year}")
+                district = district_finances(area[1][0], year)
+                # For a gap in a local series, replace only the estimate for school
+                # spending. Keep the existing revenue, interest and debt series.
+                keys = ["educ_elem_sec"] if year in history else district.keys()
+                history.setdefault(year, {}).update(
+                    {key: district[key] * 1000 * inflation[year] for key in keys}
+                )
         for year, amounts in history.items():
             if area[0] == "lea":
                 fraction = district_share(settings, area[1], counts[1], totals)
@@ -641,7 +730,7 @@ def main():
     district_map = district_ids()
     totals = school_populations()
     populations = population()
-    hospital = palomar_share()
+    hospital = palomar_share() if "San Diego" in CONFIG else None
     inflation = prices()
     result = {}
     for key, config in read_json(DATA / "settings.json").items():

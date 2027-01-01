@@ -4,7 +4,7 @@ import { escapeHtml, formatChange } from '../../lib/format.js';
 
 export const FIRST_YEAR = 2006;
 export const LAST_YEAR =
-  FIRST_YEAR + Math.max(...dataset.order.map(([id]) => dataset.money[id]?.pop.length || 0)) - 1;
+  FIRST_YEAR + Math.max(...dataset.order.map(([id]) => dataset.money[id]?.pop?.length || 0)) - 1;
 export const YEAR_COUNT = LAST_YEAR - FIRST_YEAR + 1;
 export const DEFAULT_BASE = 2013;
 export const MINIMUM_AMOUNT = 5;

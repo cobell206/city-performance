@@ -102,7 +102,7 @@ function html({ id }) {
  <span><i style="background:var(--soc);width:12px"></i>Outside</span></div></div>
  <svg id="ch-s" class="ch-sv" data-mt="ch-${id}" role="img"></svg></div>
  ${outcomesCard(id)}${groupsCard(id)}${bedsCard(id, latest)}${funding}
- ${comparisonCard(id, funding)}${notesCard(rows, note)}`;
+ ${comparisonCard(id, funding)}${notesCard(id, note)}`;
 }
 
 function ready({ id, root }) {

@@ -32,6 +32,9 @@
     },
     "homelessness": {
       "count": " It was in February in 2025."
+    },
+    "nonprofits": {
+      "text": "South Central Los Angeles Regional Center, Frank D. Lanterman Regional Center, Crystal Stairs, and Alliance College-Ready Public Schools manage services through other providers."
     }
   },
   "chicago": {
@@ -56,24 +59,28 @@
       "period": "calendar 2025",
       "source": "the Chicago data portal",
       "partial": 2026,
-      "partialNote": "Chicago’s 2026 bar is a partial year."
+      "partialNote": "Chicago’s 2026 bar is a partial year.",
+      "text": "CEDA of Cook County manages services through other providers."
     }
   },
   "houston": {
     "jail": {
       "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people held in other counties’ jails, about 1,400 to 1,600 from Harris County."
+    },
+    "nonprofits": {
+      "text": "BakerRipley manages services through other providers."
     }
   },
   "phoenix": {
     "costs": {
-      "school": " This city has no main district, so its figure is an average of the districts based there.",
+      "school": " This city has no main district, so its figure is an average of the districts that serve the city.",
       "transit": " The train price is Valley Metro Rail’s, not the bus agency’s."
     },
     "nonprofits": {
       "year": 2026,
       "period": "fiscal 2026, ending June",
       "source": "Phoenix City Checkbook",
-      "partialNote": "Chicago’s 2026 bar is a partial year."
+      "text": "Arizona Behavioral Health and Area Agency on Aging, Region One manage services through other providers."
     }
   },
   "philadelphia": {
@@ -86,11 +93,17 @@
     },
     "schools": {
       "charter": "Charter schools are not counted: the results cover district schools only."
+    },
+    "nonprofits": {
+      "text": "Philadelphia Mental Health Care, Philadelphia Works, Philadelphia Corporation for Aging, and Urban Affairs Coalition manage services through other providers."
     }
   },
   "san-antonio": {
     "jail": {
       "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people the county sends to other counties’ jails."
+    },
+    "nonprofits": {
+      "text": "Alamo Workforce Development manages services through other providers."
     }
   },
   "san-diego": {
@@ -103,6 +116,9 @@
     },
     "costs": {
       "school": " The series starts in 2019, when the way students are counted changed, so earlier years are left out. The Census Bureau’s summary table repeats Chicago’s 2024 figure for San Diego by mistake, so San Diego’s is worked out from the district file."
+    },
+    "nonprofits": {
+      "text": "Catholic Charities Diocese of San Diego, San Diego Regional Center, San Diego Workforce Partnership, and Neighborhood House Association manage services through other providers."
     }
   },
   "dallas": {
@@ -113,12 +129,12 @@
       "year": 2026,
       "period": "fiscal 2026, ending September",
       "source": "Dallas open data",
-      "partialNote": "Chicago’s 2026 bar is a partial year."
+      "text": "Workforce Solutions Greater Dallas and Housing Forward manage services through other providers."
     }
   },
   "fort-worth": {
     "jail": {
-      "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people the county sends to other counties’ jails."
+      "text": "July counts exclude people held in other counties. The sheriff separately reports about 4,300 people a day in 2025 without specifying the dates covered."
     },
     "schools": {
       "charter": "Charter schools are not counted: the results cover district schools only."
@@ -127,7 +143,10 @@
       "year": 2026,
       "period": "fiscal 2026, ending September",
       "source": "the Fort Worth finance department registers",
-      "partialNote": "Chicago’s 2026 bar is a partial year."
+      "text": "Catholic Charities Fort Worth and Our Community Our Kids manage services through other providers."
+    },
+    "homelessness": {
+      "text": "The 2025 survey covered both counties. The federal count found 981 people outside among 2,594 in all, against 1,137 among 2,637 locally."
     }
   },
   "jacksonville": {
@@ -140,11 +159,17 @@
     },
     "costs": {
       "pay": " Pay before 2023 is missing because the Census Bureau filled it in from old returns. Pay for 2024 and 2025 is the Census Bureau’s estimate from the 2023 return, so every job rises by the same 11%."
+    },
+    "nonprofits": {
+      "text": "Early Learning Coalition of Duval, ElderSource, and Episcopal Children's Services manage services through other providers."
     }
   },
   "austin": {
     "jail": {
       "text": "Texas counts for 2024 and 2025 are one day (July 1) in the county’s own jails and leave out people the county sends to other counties’ jails."
+    },
+    "nonprofits": {
+      "text": "Children's Advocacy Centers of Texas, Workforce Solutions Capital Area, Texas Pregnancy Care Network, Feeding Texas, and Texas CASA manage services through other providers."
     }
   },
   "san-jose": {
@@ -153,16 +178,22 @@
       "ytd": "Its police changed how they record crime in April 2023, which explains most of the jump in assaults that year."
     },
     "costs": {
-      "school": " This city has no main district, so its figure is an average of the districts based there. The series starts in 2019, when the way students are counted changed, so earlier years are left out.",
+      "school": " This city has no main district, so its figure is an average of the districts that serve the city. The series starts in 2019, when the way students are counted changed, so earlier years are left out.",
       "pay": " Pay is left out because the payroll figures this city reported to the Census Bureau look wrong."
     },
     "homelessness": {
       "text": "San Jose changed its counting method in 2025, so the 2025 count is not fully comparable with earlier years."
+    },
+    "nonprofits": {
+      "text": "San Andreas Regional Center manages services through other providers."
     }
   },
   "charlotte": {
     "schools": {
       "charter": "Charter schools are not counted: the results cover district schools only."
+    },
+    "nonprofits": {
+      "text": "Mecklenburg Partnership for Children and Housing Collaborative manage services through other providers."
     }
   },
   "columbus": {
@@ -175,10 +206,15 @@
     },
     "costs": {
       "school": " The series starts in 2022, when payments to other school systems stopped being subtracted, so earlier years are left out."
+    },
+    "nonprofits": {
+      "text": "Community Shelter Board and Ohio Association of Foodbanks manage services through other providers."
     }
   },
   "indianapolis": {
     "crime": {
+      "missingOfficers": "The federal officer count exceeds the department’s own count by about a fifth.",
+      "missing": "Assault reports are incomplete for late 2025.",
       "officers": "Indianapolis has no police officer figures from 2018 on, because the FBI figure is about a fifth above the department’s own counts. Its officer chart ends in 2017 and it is left out of the officer comparison.",
       "ytd": "Its 2025 assaults are blank because the last months are incomplete. Its 2026 comparison uses the police department’s own counts.",
       "excludeOfficers": true
@@ -187,7 +223,10 @@
       "text": "Federal figures after 2010 may sit too high: for Indianapolis they ran from 16% under to 21% over the federal survey in 2006 to 2010."
     },
     "costs": {
-      "school": " This city has no main district, so its figure is an average of the districts based there."
+      "school": " This city has no main district, so its figure is an average of the districts that serve the city."
+    },
+    "nonprofits": {
+      "text": "CICOA Aging & In-Home Solutions manages services through other providers."
     }
   },
   "san-francisco": {
@@ -198,6 +237,9 @@
     "costs": {
       "school": " The series starts in 2019, when the way students are counted changed, so earlier years are left out.",
       "pay": " The police row includes sworn staff outside the police department (3,045 against about 1,880 police officers)."
+    },
+    "nonprofits": {
+      "text": "Golden Gate Regional Center, Children's Council of San Francisco, and Wu Yee Children's Services manage services through other providers."
     }
   },
   "seattle": {
@@ -209,6 +251,9 @@
     },
     "costs": {
       "transit": " The train price is Sound Transit’s (with Tacoma Link), not the bus agency’s."
+    },
+    "nonprofits": {
+      "text": "Scholar Fund and HealthierHere manage services through other providers."
     }
   },
   "denver": {
@@ -217,6 +262,9 @@
     },
     "homelessness": {
       "text": "The 2024 shelter count includes about 4,300 newly arrived migrants."
+    },
+    "nonprofits": {
+      "text": "The Community Firm manages services through other providers."
     }
   },
   "nashville": {
@@ -247,6 +295,9 @@
     },
     "crime": {
       "source": "The FBI’s rape counts for 2024 and 2025 are well above the ones the police report elsewhere (512 against 333 in 2025), and the reason for the difference is unknown."
+    },
+    "nonprofits": {
+      "text": "Oklahoma Partnership for School Readiness Foundation manages services through other providers."
     }
   },
   "washington": {
@@ -264,6 +315,9 @@
       "school": " This is DC Public Schools; charter schools are separate.",
       "pay": " City workers include school staff and jobs a state would do. The police row counts 3,907 sworn staff, about a fifth more than the police department reports, and the reason for the difference is unknown.",
       "transit": " The bus and train prices are for the whole region’s Metro system."
+    },
+    "nonprofits": {
+      "text": "The Community Partnership for the Prevention of Homelessness manages services through other providers."
     }
   },
   "el-paso": {
@@ -279,6 +333,9 @@
     },
     "homelessness": {
       "text": "The 2021 count covers people in shelters only."
+    },
+    "nonprofits": {
+      "text": "Workforce Solutions Borderplex manages services through other providers."
     }
   },
   "las-vegas": {
@@ -295,10 +352,15 @@
     },
     "costs": {
       "school": " The district covers all of Clark County. Its spending rose 28% in 2024, most of it for teaching, the year a new teacher contract took effect.",
-      "pay": " There is no police pay: the regional police department is not on the city’s payroll."
+      "pay": " The regional police department is outside the city payroll."
     },
     "homelessness": {
-      "text": "The count covers Clark County, including the Strip. The federal total for 2025 repeats the 2024 count of people outside, so 2024 is shown."
+      "text": "The count covers Clark County, including the Strip.",
+      "isolatedGroup": {
+        "key": "veterans",
+        "year": 2023,
+        "reason": "A projection error inflated the 2023 veteran count. The chart shows it as a separate point."
+      }
     }
   },
   "boston": {
@@ -335,7 +397,7 @@
       "pay": " Earlier pay figures look unreliable, so pay starts in 2024."
     },
     "nonprofits": {
-      "text": "The $91.8 million in health fees is excluded because the Area Agency on Aging did not identify the payers."
+      "text": "The $91.8 million in health fees is excluded because the Area Agency on Aging did not identify the payers. Detroit Employment Solutions Corporation manages services through other providers."
     }
   },
   "louisville": {
@@ -352,10 +414,11 @@
       "pay": " The county payroll counts more officers than the federal reports."
     },
     "nonprofits": {
-      "text": "Seven Counties Services includes $62.9 million from Medicare and Medicaid and $51.4 million in government contracts."
+      "text": "Seven Counties Services includes $62.9 million from Medicare and Medicaid and $51.4 million in government contracts. KentuckianaWorks manages services through other providers."
     },
     "budget": {
-      "text": "The county serves the whole county, but the population excludes cities with their own governments. Sewer costs count once through the district."
+      "text": "The county serves the whole county, but the population excludes cities with their own governments. Sewer costs count once through the district.",
+      "debt": "It is not clear whether the balances include debt reported separately by other agencies."
     }
   },
   "portland": {
@@ -374,7 +437,7 @@
       "pay": " Pay is left out in 2021 and 2022."
     },
     "nonprofits": {
-      "text": "Morrison’s $7.9 million in fees is excluded because it mixed public and private payments."
+      "text": "Morrison’s $7.9 million in fees is excluded because it mixed public and private payments. Energy Trust of Oregon manages services through other providers."
     }
   },
   "memphis": {
@@ -415,7 +478,7 @@
       "pay": " Citywide pay is blank from 2017. The March 2025 payroll lists 2,546 officers against 2,051 in October."
     },
     "nonprofits": {
-      "text": "Maryland Legal Aid reported no employees despite $17 million in wages. The Maryland School for the Blind’s figure includes $28.8 million from the state."
+      "text": "Maryland Legal Aid reported no employees despite $17 million in wages. The Maryland School for the Blind’s figure includes $28.8 million from the state. Baltimore Regional Housing Partnership, Behavioral Health System Baltimore, Maryland Family Network, and Family League of Baltimore City manage services through other providers."
     }
   },
   "milwaukee": {
@@ -452,7 +515,7 @@
       "pay": " The city payroll counts 1,259 police officers in March 2025 and the federal count gives 966 in October."
     },
     "nonprofits": {
-      "text": "The Area Indian Health Board’s latest return covers 2021."
+      "text": "New Mexico Coalition of Sexual Assault Programs manages services through other providers."
     }
   },
   "fresno": {
@@ -469,11 +532,12 @@
       "text": "The federal outside counts for 2010 and 2012 repeat the previous year, and local totals differ."
     },
     "nonprofits": {
-      "text": "Central Valley Regional Center reported $668 million in grants and similar payments to others."
+      "text": "Central Valley Regional Center reported $668 million in grants and similar payments to others. Central Valley Children’s Services Network, Central Valley Regional Center, and Fresno Area Workforce Investment Corporation manage services through other providers."
     }
   },
   "tucson": {
     "crime": {
+      "missing": "The 2025 police reports are incomplete.",
       "text": "Arizona fills 2021–23 and, with the city, supplies theft counts for 2006–12. The 2025 reports are incomplete, so the 2026 comparisons are also omitted."
     },
     "homelessness": {
@@ -509,6 +573,9 @@
       "school": " Spending starts in 2019, when California began reporting many charter schools separately.",
       "pay": " Pay for all city workers is blank in 2017 and 2018.",
       "district": true
+    },
+    "nonprofits": {
+      "text": "Alta California Regional Center and Catholic Charities of California manage services through other providers."
     }
   },
   "atlanta": {
@@ -529,6 +596,9 @@
       "pay": " Police pay is blank in 2025, when the March payroll listed 1,571 officers and the October count gave 1,817.",
       "school": " Spending starts in 2019, the first full year after Atlanta added the Emory area.",
       "district": true
+    },
+    "nonprofits": {
+      "text": "Multi-Agency Alliance for Children manages services through other providers."
     }
   },
   "kansas-city": {
@@ -549,7 +619,7 @@
       "transit": " The streetcar reports separately."
     },
     "nonprofits": {
-      "text": "Alphapointe includes federal sales. Cornerstones of Care identified $2.2 million for public school placements."
+      "text": "Alphapointe includes federal sales. Cornerstones of Care identified $2.2 million for public school placements. Greater KC LINC manages services through other providers."
     }
   },
   "mesa": {
@@ -585,6 +655,9 @@
     "costs": {
       "pay": " Police pay is blank in 2023.",
       "district": true
+    },
+    "nonprofits": {
+      "text": "North Carolina Partnership for Children and Wake County Smart Start manage services through other providers."
     }
   },
   "colorado-springs": {
@@ -603,7 +676,7 @@
       "district": true
     },
     "nonprofits": {
-      "text": "The total includes the Classical Academy’s $40 million for its charter program because it listed service charges separately."
+      "text": "The total includes the Classical Academy’s $40 million for its charter program because it listed service charges separately. The Resource Exchange manages services through other providers."
     }
   },
   "miami": {
@@ -626,7 +699,7 @@
       "district": true
     },
     "nonprofits": {
-      "text": "The total excludes $3.4 million in Care Resource fees that mixed Medicaid with other payments."
+      "text": "Somerset Academy’s $395 million covers the entire network. The total excludes $3.4 million in Care Resource fees that mixed Medicaid with other payments. South Florida Behavioral Health Network and Alliance for Aging manage services through other providers."
     }
   },
   "omaha": {
@@ -713,7 +786,7 @@
       "pay": " Police pay rose to $247,667 in 2024 amid heavy overtime."
     },
     "nonprofits": {
-      "text": "The California Association of Food Banks did not say how much of its $107 million in reimbursements came from the state."
+      "text": "Aspire, KIPP Bay Area and Five Keys report funding for schools across several cities. The California Association of Food Banks did not say how much of its $107 million in reimbursements came from the state. California Association of Food Banks and BANANAS manage services through other providers."
     }
   },
   "minneapolis": {
@@ -727,6 +800,9 @@
       "district": true,
       "pay": " Only 2019 and 2020 have reliable pay figures.",
       "workers": "The Census Bureau projected 2025 staffing from other governments, so the table is omitted."
+    },
+    "nonprofits": {
+      "text": "ServeMinnesota and Providers Choice manage services through other providers."
     }
   },
   "bakersfield": {
@@ -745,6 +821,9 @@
       "district": true,
       "school": " Spending starts in 2019, when California began reporting charter schools separately.",
       "transit": " Trips for disabled riders fell from 196,023 to 110,782 in 2025."
+    },
+    "nonprofits": {
+      "text": "Kern Regional Center manages services through other providers."
     }
   },
   "tulsa": {
@@ -787,6 +866,9 @@
     },
     "costs": {
       "district": true
+    },
+    "nonprofits": {
+      "text": "Lutheran Services Florida, Central Florida Behavioral Health Network, Early Learning Coalition of Hillsborough County, Senior Connection Center, CareerSource Tampa Bay, and Healthy Start Coalition of Hillsborough County manage services through other providers."
     }
   },
   "aurora": {
@@ -805,6 +887,1002 @@
     "costs": {
       "district": true,
       "transit": " Aurora and Denver share the same regional transit service."
+    },
+    "nonprofits": {
+      "text": "Developmental Pathways manages services through other providers."
+    }
+  },
+  "arlington": {
+    "homelessness": {
+      "text": "In 2025 the federal count found 981 people outside against 1,137 locally."
+    },
+    "jail": {
+      "text": "The county excludes Arlington’s city jail. The sheriff reports about 4,300 people a day in 2025 without specifying the dates."
+    },
+    "schools": {
+      "text": "These figures cover one of Arlington’s five school districts."
+    },
+    "nonprofits": {
+      "text": "Right From the Start Nutrition pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Arlington offers rides on request and has no comparable bus cost.",
+      "pay": " Police pay is missing for 2018–23 because staffing counts disagree or pay was estimated."
+    }
+  },
+  "wichita": {
+    "crime": {
+      "text": "Police reported 3,049 aggravated assaults in 2025 against 4,043 federally. August 2026 looks incomplete."
+    },
+    "homelessness": {
+      "multiDay": true,
+      "text": "In 2025 the county counted people in shelters on January 22 and people outside the next day."
+    },
+    "jail": {
+      "text": "Federal payment claims replace county averages in 2006 and 2015."
+    },
+    "nonprofits": {
+      "text": "The Independent Living Resource Center did not say who paid $25 million for care. Workforce Alliance of South Central Kansas pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "cleveland": {
+    "crime": {
+      "text": "In 2019 police counted 122 homicides and 2,081 robberies against 100 murders and 1,896 robberies federally. Police and federal trends differ for rape and assault in 2026."
+    },
+    "jail": {
+      "text": "The sheriff took over Cleveland’s jail duties."
+    },
+    "schools": {
+      "charter": "Charter pupils first appeared in the fourth-grade math sample in 2017 and made up a fifth in 2024."
+    },
+    "nonprofits": {
+      "text": "Gateway did not say who paid for $46 million in improvements to its stadium and arena."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The Census Bureau estimates the police share of staffing and pay from 2019."
+    }
+  },
+  "new-orleans": {
+    "crime": {
+      "text": "Only murder and car theft in the 2024 police report match federal definitions.",
+      "noMonths": true
+    },
+    "homelessness": {
+      "text": "Counts start in 2009 because earlier local and federal totals disagree."
+    },
+    "jail": {
+      "text": "Annual averages resume in 2022 after a five-year gap.",
+      "city": true
+    },
+    "schools": {
+      "missing": "The district covers too few pupils to represent the city.",
+      "text": "The district reported only 2,128 pupils in 2024, while child poverty covers the parish."
+    },
+    "nonprofits": {
+      "text": "Agenda for Children and Unity of Greater New Orleans pay other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Streetcars and ferries count in the system total.",
+      "pay": " Conflicting staff counts leave citywide and police pay blank."
+    }
+  },
+  "henderson": {
+    "crime": {
+      "text": "The 2026 murder, rape and theft trends depend on dates and categories."
+    },
+    "jail": {
+      "text": "The county excludes Henderson’s jail for misdemeanor cases and people held for other agencies."
+    },
+    "schools": {
+      "text": "Henderson shares Clark County schools with Las Vegas, where the district’s test scores appear."
+    },
+    "nonprofits": {
+      "text": "Somerset Academy serves three cities. More than half the pupils at Pinecrest and Coral Academy attend school here."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The March payroll listed 388 officers in 2025 against 534 in October."
+    }
+  },
+  "honolulu": {
+    "crime": {
+      "text": "Police reported 369 rapes in 2024 and 341 in 2025 against federal counts of 362 and 270.",
+      "noComparison": true
+    },
+    "jail": {
+      "text": "The state’s jail averages include people assigned to Oahu but housed elsewhere. Dots after 2020 count only people on site.",
+      "city": true
+    },
+    "schools": {
+      "missing": "Hawaii reports figures for the whole state.",
+      "text": "Hawaii runs one school system across seven islands."
+    },
+    "nonprofits": {
+      "text": "HomeAid serves wildfire survivors and people without housing across Hawaii."
+    },
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank.",
+      "transit": " Skyline opened in June 2023, so its first year was short."
+    }
+  },
+  "anaheim": {
+    "crime": {
+      "text": "California supplies aggravated assaults from 2020 and murder and theft in 2021. Police counted 1,170 aggravated assaults in 2023 against the state’s 1,770."
+    },
+    "homelessness": {
+      "text": "Orange County changed its survey in 2019."
+    },
+    "jail": {
+      "text": "Orange County switched to years ending in June in 2023."
+    },
+    "schools": {
+      "text": "Spending and poverty cover three elementary districts and Anaheim Union High. Spending starts in 2019 when California changed how it counts charter schools."
+    },
+    "nonprofits": {
+      "text": "City Net worked in 25 cities across ten counties."
+    },
+    "costs": {
+      "district": true,
+      "transit": " The bus cost covers Orange County and excludes Anaheim’s separate service.",
+      "school": " The average gives more weight to districts with more students."
+    }
+  },
+  "orlando": {
+    "crime": {
+      "text": "Federal city tables cover 2010–19 only. Later police reports use different categories.",
+      "noComparison": true
+    },
+    "homelessness": {
+      "text": "Local officials counted 2,781 people in 2025 against 2,726 federally. They suspect the ban on sleeping in public made people harder to find."
+    },
+    "schools": {
+      "text": "The district covers Orange County and first took the national city test in 2024."
+    },
+    "nonprofits": {
+      "text": "Central Florida Cares, the Early Learning Coalition and CareerSource Central Florida pay other providers. So do the Homeless Services Network and Area Agency on Aging of Central Florida."
+    },
+    "costs": {
+      "district": true,
+      "transit": " The figures include free downtown rides.",
+      "pay": " The March payroll listed 820 officers in 2025 against 925 in October."
+    }
+  },
+  "lexington": {
+    "crime": {
+      "text": "In 2025 police counted 20 murders, 659 aggravated assaults and 6,056 thefts against 15, 369 and 5,467 federally."
+    },
+    "homelessness": {
+      "text": "The number in transitional housing fell from 422 to 52 in 2018 for unclear reasons."
+    },
+    "jail": {
+      "text": "Each dot after 2020 counts people on one day in December.",
+      "city": true
+    },
+    "nonprofits": {
+      "text": "New Vista Communities reported $119 million in state contracts for three facilities without a Lexington share. Children’s Advocacy Centers of Kentucky pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The payroll covers the merged city and county."
+    }
+  },
+  "stockton": {
+    "crime": {
+      "text": "California supplies the six counts for 2021. March car thefts and April assaults look incomplete in 2026."
+    },
+    "homelessness": {
+      "text": "The county changed its outdoor count in 2024."
+    },
+    "jail": {
+      "text": "The 2023 average covers the year ending in June."
+    },
+    "schools": {
+      "text": "Spending starts in 2019 when California changed how it counts charter schools."
+    },
+    "nonprofits": {
+      "text": "Valley Mountain Regional Center paid $503 million to other providers across five counties."
+    },
+    "costs": {
+      "district": true,
+      "pay": " Citywide pay ends in 2021 because later figures rely on estimates."
+    }
+  },
+  "newark": {
+    "crime": {
+      "text": "In 2025 police reported 1,027 aggravated assaults and 127 rapes against federal counts of 1,177 and 154."
+    },
+    "homelessness": {
+      "text": "The federal count in 2021 was 1,888 against 1,693 locally. The two surveys were a day apart."
+    },
+    "jail": {
+      "text": "County claims from 2011 may include people held outside the main jail."
+    },
+    "schools": {
+      "text": "Spending starts in 2021, the first full year after the state returned control to Newark."
+    },
+    "nonprofits": {
+      "text": "Achieve Community Charter’s $7.47 million in aid dates to 2023. New Jersey Family Planning League pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "workers": "The 2017 staffing figures and 2025 library count are estimates. ",
+      "missingPay": "Payroll and federal officer counts disagree.",
+      "transit": " Light rail costs cover all of New Jersey Transit."
+    }
+  },
+  "riverside": {
+    "crime": {
+      "text": "California supplies the 2021 counts."
+    },
+    "homelessness": {
+      "why": "Street counts changed to every other year in 2023."
+    },
+    "jail": {
+      "text": "The 2023 average covers a year ending in June after twelve years ending in December."
+    },
+    "schools": {
+      "text": "Alvord also serves part of the city. Spending starts in 2019, when California began counting many charter schools separately."
+    },
+    "nonprofits": {
+      "text": "Community Health Systems served three counties and gave no breakdown of who paid $54 million in patient fees."
+    },
+    "costs": {
+      "district": true,
+      "pay": " Pay figures end in 2018 or earlier because later figures rely on estimates.",
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank."
+    }
+  },
+  "irvine": {
+    "crime": {
+      "text": "Irvine’s 2022 table lists 27 rapes against 49 in the federal figures here."
+    },
+    "schools": {
+      "text": "Tustin also serves part of Irvine. Spending starts in 2019, when California began counting many charter schools separately."
+    },
+    "nonprofits": {
+      "text": "Easterseals Southern California gave no breakdown of who paid $588 million in fees."
+    },
+    "costs": {
+      "missingFire": "The city payroll lists no firefighters.",
+      "district": true,
+      "transit": " The city shuttle runs separately."
+    },
+    "budget": {
+      "debt": "Water and sewer borrowing are combined, so debt is left out."
+    }
+  },
+  "corpus-christi": {
+    "homelessness": {
+      "missing": "The federal count includes 213 other Texas counties.",
+      "text": "The federal survey covers 214 counties. The city’s housing plan reports a local count of 614 people in 2023."
+    },
+    "jail": {
+      "text": "The July counts in 2024 and 2025 each cover one day and exclude the city holding center."
+    },
+    "schools": {
+      "text": "Across six local districts, 2024 spending averaged $12,320 per pupil."
+    },
+    "nonprofits": {
+      "text": "The county mental health center named no payer for $2.33 million in jail services."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "santa-ana": {
+    "crime": {
+      "text": "California supplies the 2021 counts. Two months are missing in 2022."
+    },
+    "jail": {
+      "text": "The county figures exclude Santa Ana’s city jail."
+    },
+    "schools": {
+      "text": "Tustin, Garden Grove and Orange also serve parts of the city. Spending starts in 2019, when California began counting many charter schools separately."
+    },
+    "nonprofits": {
+      "text": "Regional Center of Orange County passed $807 million to other providers."
+    },
+    "costs": {
+      "missingFire": "The city payroll lists no firefighters.",
+      "district": true,
+      "pay": " The March 2025 payroll listed 399 officers against 344 in October."
+    }
+  },
+  "cincinnati": {
+    "crime": {
+      "text": "In 2025 police reported 752 aggravated assaults in a survey against 1,641 federally."
+    },
+    "schools": {
+      "text": "Spending starts in 2022, when Ohio began paying community schools directly."
+    },
+    "nonprofits": {
+      "text": "Strategies to End Homelessness pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "transit": " The city streetcar runs separately."
+    }
+  },
+  "greensboro": {
+    "crime": {
+      "text": "North Carolina fills five gaps in 2011. Police reported 43 homicides in 2025 against 37 federal murders."
+    },
+    "homelessness": {
+      "why": "Guilford County expanded the survey in 2024."
+    },
+    "jail": {
+      "text": "The county counts both Greensboro and High Point detention centers."
+    },
+    "schools": {
+      "text": "The district covers Guilford County. No charter pupils took part in the fourth-grade math sample."
+    },
+    "nonprofits": {
+      "text": "Guilford County Partnership for Children pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The March 2025 payroll listed 660 officers against 582 in October.",
+      "workers": "Staff counts for 2017 were projected from other governments. "
+    }
+  },
+  "pittsburgh": {
+    "crime": {
+      "text": "Thefts by police report date fell from 7,048 to 6,930 in 2025 while federal counts rose from 5,441 to 5,579."
+    },
+    "homelessness": {
+      "multiDay": true,
+      "text": "A March recount found 244 people outside after teams counted 281 over four days in January 2025.",
+      "why": "The county changed which records it included in 2025."
+    },
+    "jail": {
+      "text": "The 2013 and 2019 counts each cover one day."
+    },
+    "schools": {
+      "text": "The district also serves Mount Oliver."
+    },
+    "nonprofits": {
+      "text": "The total treats placement fees at three special education schools as public payments. Their returns do not identify the payers."
+    },
+    "costs": {
+      "district": true
+    },
+    "budget": {
+      "debt": "Water and sewer borrowing are combined, so debt is left out."
+    }
+  },
+  "st-paul": {
+    "crime": {
+      "text": "In 2025 police logged 8,677 theft incidents and 1,810 vehicle thefts against federal counts of 6,002 and 1,271."
+    },
+    "jail": {
+      "text": "The state counted 114 people at Ramsey County Correctional Facility in 2025 against the county’s 139."
+    },
+    "nonprofits": {
+      "text": "Partners in Community Supports gave no breakdown of who paid $100 million in service fees."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Metro Mobility reports trips for disabled riders separately.",
+      "pay": " Pay is missing for 2021 through 2024."
+    }
+  },
+  "durham": {
+    "crime": {
+      "text": "Federal reports cover only four months in 2007. Police counted 39 homicides in 2025 against 33 murders federally."
+    },
+    "homelessness": {
+      "text": "The count fell from 813 to 354 in 2016 for unclear reasons.",
+      "why": "The city changed shelter record rules in 2015."
+    },
+    "jail": {
+      "text": "County years end in June. The 2025 figure covers only part of the year and is omitted."
+    },
+    "schools": {
+      "text": "The district covers the city and county."
+    },
+    "nonprofits": {
+      "text": "North Carolina Virtual Academy serves students statewide. Durham's Partnership for Children pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "pay": " Police counted 397 officers in December 2025 against the federal count of 353 in October.",
+      "transit": " Buses stopped charging fares in March 2020."
+    }
+  },
+  "jersey-city": {
+    "crime": {
+      "breakReason": "An audit found errors in police records from 2021 to 2024.",
+      "text": "The city recommends comparing counts only from 2025 after finding errors in at least 3,251 records."
+    },
+    "homelessness": {
+      "text": "The sharp drop in emergency shelter counts in 2013 remains unexplained."
+    },
+    "jail": {
+      "text": "The last three counts cover one day each, in December 2023, December 2024 and September 2025."
+    },
+    "schools": {
+      "text": "Spending starts in 2024, the first full school year under local control."
+    },
+    "nonprofits": {
+      "text": "The total adds $24.38 million beyond grants for Jersey City Community and Jersey City Global charter schools."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Bus and rail figures cover the statewide system.",
+      "pay": " The city’s 2025 staff count was estimated."
+    }
+  },
+  "lincoln": {
+    "crime": {
+      "text": "From 2024 to 2025 police counted 157 then 267 rape victims against federal counts of 226 then 234."
+    },
+    "homelessness": {
+      "text": "The 2008 count took place in September."
+    },
+    "jail": {
+      "text": "The years end in June."
+    },
+    "schools": {
+      "text": "The district extends beyond the city. Spending starts in 2019 after Nebraska changed its accounting rules."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The 2025 police payroll is an estimate based on the share assigned to officers."
+    },
+    "nonprofits": {
+      "text": "Nebraska Children & Families Foundation pays other providers to deliver services."
+    }
+  },
+  "north-las-vegas": {
+    "crime": {
+      "text": "Nevada fills gaps in 2010 and 2011. Robbery and burglary stay blank in 2011 because Nevada reported more than twice the federal counts."
+    },
+    "jail": {
+      "text": "The count excludes North Las Vegas’s own center for people awaiting trial."
+    },
+    "schools": {
+      "text": "Clark County spending per pupil rose 28% in 2024 as Nevada increased funding and changed reporting."
+    },
+    "nonprofits": {
+      "text": "Hope Christian Health Center did not identify who paid $8.39 million in patient fees."
+    },
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank."
+    }
+  },
+  "plano": {
+    "crime": {
+      "text": "Police counted 15 homicides in 2017 against 20 murders federally."
+    },
+    "homelessness": {
+      "text": "Collin County accounted for 17% of the two counties’ total in 2025."
+    },
+    "jail": {
+      "text": "The figures exclude Plano’s short-term jail. The July counts also exclude people held in other counties."
+    },
+    "schools": {
+      "text": "Three other districts serve parts of Plano. Spending excludes $134.5 million paid to the state in 2024."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The March 2025 payroll estimates 535 officers against 400 counted in October."
+    }
+  },
+  "gilbert": {
+    "crime": {
+      "text": "Through October 2025 police counted 114 rape incidents against 71 federally."
+    },
+    "homelessness": {
+      "text": "The regional survey found just 22 people outside in Gilbert in 2025."
+    },
+    "jail": {
+      "text": "The county figures exclude the temporary holding center Gilbert shares with Chandler."
+    },
+    "schools": {
+      "text": "Higley, Mesa and Chandler also serve parts of town."
+    },
+    "nonprofits": {
+      "text": "Benjamin Franklin also serves Queen Creek."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Regional bus costs exclude Phoenix city buses and trains."
+    }
+  },
+  "anchorage": {
+    "crime": {
+      "text": "Alaska supplies the six major crime counts for 2021."
+    },
+    "jail": {
+      "text": "Alaska runs jails and prisons together and publishes no separate local jail count."
+    },
+    "schools": {
+      "text": "Spending fell from $820 million to $696 million in 2016 with little change in enrollment. The reason is unclear."
+    },
+    "nonprofits": {
+      "text": "The total excludes two groups that jointly run Alaska Native Medical Center."
+    },
+    "costs": {
+      "district": true,
+      "pay": " City workers include 6,063 school employees in 2025."
+    }
+  },
+  "madison": {
+    "crime": {
+      "text": "From 2024 to 2025 federal counts rose from 5,963 to 5,989 while police totals fell from 6,519 to 6,039.",
+      "noComparison": true
+    },
+    "jail": {
+      "text": "The 2025 average counts people inside the jail and excludes those in diversion programs."
+    },
+    "schools": {
+      "text": "The district includes parts of Fitchburg and nearby towns."
+    },
+    "nonprofits": {
+      "text": "Greater Wisconsin Agency on Aging Resources, the manufacturing center and the workforce board pay other providers. Payments from Superior Health Quality Alliance to MetaStar may count twice."
+    },
+    "costs": {
+      "district": true,
+      "transit": " Bus costs exclude 2.68 million rapid bus trips in 2025.",
+      "pay": " Most pay figures through 2024 rely on estimates and are left blank."
+    }
+  },
+  "reno": {
+    "crime": {
+      "text": "Only January looks complete in 2026.",
+      "noComparison": true
+    },
+    "homelessness": {
+      "text": "Washoe County surveyed only shelters in 2025."
+    },
+    "jail": {
+      "text": "The 2007 federal claim gives 1,347 people against the county’s 1,170. The county did not specify whether its figure was a daily average."
+    },
+    "schools": {
+      "text": "Washoe County spending per pupil rose 28% in 2024 as Nevada increased funding and changed reporting."
+    },
+    "nonprofits": {
+      "text": "Great Basin Institute runs conservation projects across the West. The Children's Cabinet and Access to Healthcare Network pay other providers to deliver services."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The March 2025 payroll lists 421 officers against 336 in October."
+    }
+  },
+  "chandler": {
+    "crime": {
+      "text": "The 2025 rates use a federal population of 282,191 against 291,442 locally."
+    },
+    "jail": {
+      "text": "The county figures exclude the temporary holding center Chandler shares with Gilbert."
+    },
+    "schools": {
+      "text": "The five districts extend beyond Chandler. Kyrene and Tempe Union serve different grades in the same area."
+    },
+    "nonprofits": {
+      "text": "Legacy Traditional’s Nevada network files here but runs its district office in North Las Vegas."
+    },
+    "costs": {
+      "district": true,
+      "school": " Spending gives more weight to districts with more pupils.",
+      "transit": " Regional bus costs exclude Phoenix city buses and trains."
+    }
+  },
+  "st-louis": {
+    "crime": {
+      "text": "The December police report lists 17,931 major crimes in 2025 against a federal total of 17,075."
+    },
+    "homelessness": {
+      "text": "Teams added meal programs and events to the 2025 survey.",
+      "why": "Teams reached more people outside in 2025."
+    },
+    "jail": {
+      "text": "The city excludes county facilities but counts people temporarily away whose beds it holds.",
+      "city": true
+    },
+    "schools": {
+      "text": "Spending starts in 2020, the first school year after the elected board returned."
+    },
+    "nonprofits": {
+      "text": "Area Resources for Community & Human Services and the International Institute pay other providers. So does the Voluntary Interdistrict Choice Corporation."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The March 2025 payroll lists 1,417 officers against 843 in October."
+    }
+  },
+  "chula-vista": {
+    "crime": {
+      "text": "California counted seven murders in 2021 against ten federally."
+    },
+    "jail": {
+      "text": "Chula Vista holds people briefly before transfer."
+    },
+    "schools": {
+      "text": "The two districts cover different grades and Sweetwater also serves National City. Spending starts in 2019 when charter school reporting changed."
+    },
+    "nonprofits": {
+      "text": "The total assumes counties paid $5.13 million for placements at Victorious Children’s."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "fort-wayne": {
+    "crime": {
+      "text": "Police counted 487 burglaries in 2024 and 388 in 2025. Rankings use the federal counts of 591 and 494."
+    },
+    "homelessness": {
+      "text": "The federal survey covers 91 Indiana counties."
+    },
+    "jail": {
+      "text": "From 2023 the average comes from the county’s claim for federal funds."
+    },
+    "schools": {
+      "text": "Across three local districts, spending averaged $13,302 per pupil in 2024."
+    },
+    "nonprofits": {
+      "text": "Lifeline and Lasting Change did not split $49.71 million in fees by payer. Aging and In-Home Services and Northeast Indiana Works pay other providers."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "buffalo": {
+    "crime": {
+      "text": "Buffalo’s monthly Uniform Crime Reporting data show 1,279 vehicle thefts in 2025, federal records 1,617 and state records 1,736. City “Assault” and burglary counts rose while state aggravated assault and burglary counts fell."
+    },
+    "homelessness": {
+      "text": "The area grew from one county to five. Counts are comparable from 2017."
+    },
+    "jail": {
+      "text": "Erie County excludes people it sends to other jails."
+    },
+    "schools": {
+      "text": "The district excludes $185 million paid to other governments and school systems in 2024."
+    },
+    "costs": {
+      "district": true,
+      "pay": " In 2025 schools accounted for 5,553 of the city’s 8,658 workers."
+    }
+  },
+  "lubbock": {
+    "crime": {
+      "text": "Police counted 11 murders in 2025 against 12 federally. April and August 2026 burglary reports look incomplete."
+    },
+    "homelessness": {
+      "missing": "Lubbock County first reported separately in 2025."
+    },
+    "jail": {
+      "text": "The July counts each cover one day. The 2025 count excludes 31 people held elsewhere."
+    },
+    "schools": {
+      "text": "The figures exclude Frenship, Lubbock-Cooper and Roosevelt schools."
+    },
+    "nonprofits": {
+      "text": "Lone Star Defenders handles cases along the border."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "laredo": {
+    "crime": {
+      "text": "Texas counted 3,857 crimes in 2025 for the same six offenses. Both totals exclude rape."
+    },
+    "homelessness": {
+      "text": "The federal survey covers 214 Texas counties."
+    },
+    "jail": {
+      "text": "The July counts each cover one day."
+    },
+    "schools": {
+      "text": "The figures exclude the United school district."
+    },
+    "nonprofits": {
+      "text": "Border Region gave no breakdown of who paid $5.45 million in other contracts. Workforce Solutions for South Texas pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "port-st-lucie": {
+    "crime": {
+      "text": "After a June 2024 change in counting rules, only two vehicle thefts appear in 2025, both in December.",
+      "missing": "The 2025 vehicle theft count looks incomplete."
+    },
+    "homelessness": {
+      "text": "St. Lucie County accounted for 175 of the 569 people counted across three counties in February 2025."
+    },
+    "jail": {
+      "text": "The figures switch to higher state averages in 2023."
+    },
+    "schools": {
+      "text": "The district covers the county, including Fort Pierce."
+    },
+    "nonprofits": {
+      "text": "Communities Connected for Kids pays providers across four counties."
+    },
+    "costs": {
+      "district": true,
+      "transit": " County bus service replaced the earlier operator in 2021.",
+      "missingFire": "The city reports no fire payroll."
+    },
+    "budget": {
+      "debt": "The Census figure leaves out two development districts that have debt."
+    }
+  },
+  "st-petersburg": {
+    "crime": {
+      "text": "Police supplied the 2021 counts. In 2025 police recorded ten homicides against nine federal murders.",
+      "noMonths": true
+    },
+    "homelessness": {
+      "text": "Fewer volunteers took part in 2025 and hurricane damage may have made people harder to reach."
+    },
+    "jail": {
+      "text": "Pinellas County includes people held for the federal government."
+    },
+    "schools": {
+      "text": "The county district also serves Clearwater."
+    },
+    "nonprofits": {
+      "text": "Vincentian Cares passed $28.57 million to other groups. The Pasco-Pinellas aging agency and Florida State Alliance of YMCAs Foundation also pay providers."
+    },
+    "costs": {
+      "district": true,
+      "pay": " The 2025 payroll listed 437 sworn officers against 531 in October."
+    }
+  },
+  "toledo": {
+    "crime": {
+      "text": "The annual police report lists 41 homicides in 2025, including two ruled justified, against 34 federal murders."
+    },
+    "jail": {
+      "text": "The last average is from 2016. The 2022 count covers one day and leaves out people serving sentences in the regional jail."
+    },
+    "schools": {
+      "text": "Spending starts in 2022 when Ohio began paying community schools directly."
+    },
+    "nonprofits": {
+      "text": "Area Office on Aging of Northwestern Ohio pays other providers to deliver services."
+    },
+    "costs": {
+      "district": true
+    }
+  },
+  "glendale": {
+    "crime": {
+      "text": "By report date, police counted 6 murders and 605 aggravated assaults in 2025 against 10 and 829 federally.",
+      "noComparison": true
+    },
+    "schools": {
+      "text": "The four districts also serve children outside Glendale."
+    },
+    "nonprofits": {
+      "text": "Thrivepoint operates in five cities."
+    },
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated.",
+      "transit": " Bus costs cover the city shuttle.",
+      "missingPay": "The latest pay figures are from 2021."
+    }
+  },
+  "winston-salem": {
+    "crime": {
+      "text": "North Carolina fills gaps in 2007 and 2015 through 2017. Police and federal reports disagree on the direction of rape counts in 2026."
+    },
+    "homelessness": {
+      "text": "The final federal count in 2025 found 201 of 478 people outside, against 235 of 476 in the city report.",
+      "why": "The city expanded its outdoor count in 2024."
+    },
+    "jail": {
+      "text": "The Forsyth County jail averages cover years ending in June."
+    },
+    "nonprofits": {
+      "text": "Smart Start of Forsyth County passed $7.5 million to other groups. Carolina Pregnancy Care Fellowship also pays other providers."
+    },
+    "costs": {
+      "district": true,
+      "pay": " In 2025 the March payroll listed 364 sworn officers against 438 in October."
+    }
+  },
+  "irving": {
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank.",
+      "pay": " Pay is missing in 2023 and 2025 because it was estimated."
+    },
+    "jail": {
+      "text": "The county count excludes Irving’s jail for people awaiting trial or serving city sentences."
+    },
+    "schools": {
+      "text": "Coppell and Carrollton-Farmers Branch also serve parts of Irving."
+    },
+    "nonprofits": {
+      "text": "Universal Academy’s $21.33 million covers Irving and Coppell."
+    }
+  },
+  "chesapeake": {
+    "costs": {
+      "district": true,
+      "pay": " The payroll includes school staff."
+    },
+    "crime": {
+      "text": "Police counted 380 burglaries in 2023 and 417 in 2024 against 433 and 482 federally, and 58 rapes in 2024 against 70. Their ten homicides exclude negligent manslaughter and cases solved without arrest."
+    },
+    "jail": {
+      "text": "Years end in June. In 2024 Chesapeake was responsible for 649 people a day and housed 648.",
+      "city": true
+    },
+    "homelessness": {
+      "text": "The region expanded in 2012. Winter weather canceled the 2025 outdoor count."
+    },
+    "nonprofits": {
+      "text": "The Virginia Alliance of YMCAs pays other providers to deliver services."
+    }
+  },
+  "garland": {
+    "costs": {
+      "district": true
+    },
+    "jail": {
+      "text": "The county count excludes Garland’s temporary holding center."
+    },
+    "schools": {
+      "text": "Richardson and Mesquite also serve parts of Garland."
+    }
+  },
+  "scottsdale": {
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank.",
+      "transit": " Bus costs cover only the free city trolley."
+    },
+    "jail": {
+      "text": "The county count excludes Scottsdale’s jail and dorms for short sentences."
+    },
+    "schools": {
+      "text": "Cave Creek and Paradise Valley also serve parts of the city."
+    },
+    "nonprofits": {
+      "text": "State payments to the largest charter network cover 23 Arizona schools. B J Enterprises pays other providers to deliver services."
+    }
+  },
+  "boise": {
+    "costs": {
+      "district": true,
+      "transit": " A delayed audit held up the 2024 transit figures."
+    },
+    "crime": {
+      "text": "Idaho counted 123 rapes in 2019, 122 in 2024 and 138 in 2025. Federal counts also include sodomy and sexual assault with an object, but the totals still differ."
+    },
+    "jail": {
+      "text": "Ada County switched from years ending in June to calendar years in 2021."
+    },
+    "homelessness": {
+      "text": "The 2021 outdoor count was partial."
+    },
+    "schools": {
+      "text": "The district covers 456 square miles of Ada County."
+    },
+    "nonprofits": {
+      "text": "Jannus serves people across Idaho."
+    }
+  },
+  "richmond": {
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank.",
+      "pay": " A new pay plan helps explain the 2022 rise in police pay."
+    },
+    "crime": {
+      "text": "From 2024 to 2025, police counted 50 then 32 rapes through December 28, while full-year federal counts rose from 47 to 61. Police theft counts also fell, from 6,945 to 6,453, while federal counts rose.",
+      "shooting": ", through late December and excluding homicides"
+    },
+    "jail": {
+      "text": "From 2008 the count includes people held elsewhere under Richmond’s responsibility.",
+      "city": true
+    },
+    "homelessness": {
+      "text": "Extra shelters opened during extreme cold in 2025."
+    },
+    "schools": {
+      "text": "Spending comparisons start in 2022 after reported enrollment fell from 28,225 to 21,177."
+    },
+    "nonprofits": {
+      "text": "Faison’s $20.59 million in tuition is excluded because it combines district and family payments. The Span Center and Virginia Association of Free and Charitable Clinics pay other providers."
+    }
+  },
+  "frisco": {
+    "costs": {
+      "district": true,
+      "transit": " Rides are available on request, with no comparable bus service through 2025.",
+      "pay": " In 2025 the March payroll listed 217 officers against 270 counted in October."
+    },
+    "crime": {
+      "text": "Police counted 42 rapes in 2019 and an initial 59 in 2024 against 57 and 81 federally. They listed 1,917 thefts in 2025 and counted vehicle break-ins separately."
+    },
+    "jail": {
+      "text": "The figures exclude the city jail and people held in Denton County."
+    },
+    "homelessness": {
+      "text": "The count excludes the part of Frisco in Denton County."
+    },
+    "schools": {
+      "text": "The district extends into McKinney and Plano. Three other districts serve parts of Frisco."
+    }
+  },
+  "cape-coral": {
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank.",
+      "pay": " Pay figures end in 2019."
+    },
+    "crime": {
+      "text": "Florida supplied six counts for 2021, the last complete year. In the first half of 2024 police recorded 71 vehicle thefts against three federally."
+    },
+    "jail": {
+      "text": "Lee County switched from years ending in June to calendar years in 2017."
+    },
+    "homelessness": {
+      "text": "Lee County reports 372 people in 2019 and 862 in 2023, compared with 630 and 857 on the coalition’s chart.",
+      "why": "In 2023 teams covered more ground and added jail records."
+    },
+    "schools": {
+      "text": "These figures cover all of Lee County, including Fort Myers."
+    },
+    "nonprofits": {
+      "text": "Heritage Charter Academy files in Tampa but teaches in Cape Coral. Its public funding includes $2.05 million in per-pupil payments."
+    }
+  },
+  "mckinney": {
+    "costs": {
+      "district": true,
+      "workers": "The city’s 2025 staff count was estimated, so the worker table is blank.",
+      "transit": " Rides are available on request, with no comparable bus service through 2025."
+    },
+    "crime": {
+      "text": "In 2025 police listed eight murders and separately reported two fentanyl-assisted homicides. Federal records show ten murders."
+    },
+    "schools": {
+      "text": "Allen, Frisco, Melissa and Prosper also serve parts of McKinney."
+    },
+    "nonprofits": {
+      "text": "Meals on Wheels serves Collin County. Hope Housing’s return ends in 2023."
+    }
+  },
+  "huntsville": {
+    "costs": {
+      "district": true
+    },
+    "crime": {
+      "text": "Reports were incomplete from 2018 through 2022. In 2019 police counted 1,787 violent crimes against 872 in six months of federal reports."
+    },
+    "jail": {
+      "text": "No verified jail count is available for Madison County, which holds people for Huntsville."
+    },
+    "homelessness": {
+      "isolatedGroup": {
+        "key": "veterans",
+        "year": 2007,
+        "reason": "The 2007 report lists more veterans outside than people outside in all."
+      }
+    },
+    "schools": {
+      "text": "Annexation can move pupils from county schools into the city district."
+    },
+    "nonprofits": {
+      "text": "The rehabilitation foundation’s $52.3 million in federal contracts covers several states."
     }
   }
 }

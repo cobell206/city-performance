@@ -27,9 +27,9 @@ export function dotLanes(points, own, gap = 8, step = 5) {
 }
 
 // Dots for a strip `width` pixels wide: [[id, value, x, dy]]. rows = [[id, value]], X maps a value to pixels.
-// Dense strips use four lanes: the page's city is placed first, then each other city as close
-// as possible to its value, including ties at either edge.
-function stripDots(rows, id, X, width) {
+// Reserve the selected dot first. In crowded strips, fill nearby slots in five
+// lanes, then assign them in value order so neighboring ranks never cross.
+export function stripDots(rows, id, X, width, compact = false) {
   if (rows.length <= 20) {
     const offsets = dotLanes(
       rows.map(([city, value]) => [city, X(value)]),
@@ -37,28 +37,36 @@ function stripDots(rows, id, X, width) {
     );
     return rows.map(([city, value]) => [city, value, X(value), offsets[city]]);
   }
-
   const own = rows.find(([city]) => city === id);
-  const dots = [[id, own[1], X(own[1]), 0]];
-  const gap = Math.min(6, (Math.max(1, width - 30) * 4) / rows.length);
+  const center = own && X(own[1]);
+  const peers = rows.filter(([city]) => city !== id).sort((a, b) => a[1] - b[1]);
+  const small = compact || rows.length > 60;
+  const lanes = small ? [0, -4, 4, -8, 8] : [0, -5, 6, 11];
+  const gap = Math.min(small ? 4 : 6, (Math.max(1, width - 32) * lanes.length) / rows.length);
   const slots = [];
-  for (let x = 4; x <= width - 4; x += gap)
-    for (const y of [0, -5, 6, 11]) if (Math.hypot(x - dots[0][2], y) >= 11) slots.push([x, y]);
-  for (const [city, value] of rows.slice().sort((a, b) => a[1] - b[1])) {
-    if (city === id) continue;
+  for (let x = 4; x <= width - 4; x += gap) {
+    for (const y of lanes) {
+      if (!own || Math.hypot(x - center, y) >= 11) slots.push([x, y]);
+    }
+  }
+  const taken = peers.map(([, value]) => {
     const target = X(value);
     let best = 0;
     let shortest = Infinity;
-    slots.forEach(([x, y], i) => {
+    for (let i = 0; i < slots.length; i++) {
+      const [x, y] = slots[i];
+      if (x - target > shortest) break;
       const distance = Math.abs(x - target) + Math.abs(y) * 0.4;
       if (distance < shortest) {
         best = i;
         shortest = distance;
       }
-    });
-    const [x, y] = slots.splice(best, 1)[0] || [target, 0];
-    dots.push([city, value, x, y]);
-  }
+    }
+    return slots.splice(best, 1)[0] || [target, 0];
+  });
+  taken.sort((a, b) => a[0] - b[0]);
+  const dots = peers.map(([city, value], i) => [city, value, ...taken[i]]);
+  if (own) dots.push([id, own[1], center, 0]);
   return dots;
 }
 
@@ -82,11 +90,12 @@ function stripLabel(rows, id, format) {
 // SVG circles for every city but the page's own
 function peerMarks(dots, id, baseline) {
   const dense = dots.length > 20;
+  const radius = dots.length > 60 ? 2 : dense ? 3 : 3.5;
   return dots
     .filter((dot) => dot[0] !== id)
     .map(
       ([, , x, dy]) =>
-        `<circle cx="${x.toFixed(1)}" cy="${baseline + dy}" r="${dense ? 3 : 3.5}" fill="var(--mute)" fill-opacity="${dense ? '.8' : '.6'}" stroke="var(--card)" stroke-width="${dense ? 1.2 : 1.5}"/>`,
+        `<circle cx="${x.toFixed(1)}" cy="${baseline + dy}" r="${radius}" fill="var(--mute)" fill-opacity="${dense ? '.8' : '.6'}" stroke="var(--card)" stroke-width="${radius === 2 ? 0.6 : dense ? 1.2 : 1.5}"/>`,
     )
     .join('');
 }

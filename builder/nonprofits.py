@@ -33,7 +33,6 @@ def correct_pay(record):
 
 def rank(city, data):
     records = []
-    additional = []
     seen = set()
     for record in data["returns"]:
         ein = record["e"]
@@ -44,20 +43,21 @@ def rank(city, data):
         if record.pop("additional", False):
             record.pop("fundingReason")
             record.pop("fundingSource", None)
-            if record["c"] >= 1000:
-                additional.append(record)
-            continue
         if adjustment := record.pop("adjustment", None):
             adjust_fees(record, adjustment)
-        records.append(record)
-    if data["reservePlaces"]:
-        additional.sort(key=lambda row: -row["c"])
-        additional = additional[: 150 - len(records)]
-    records.extend(additional)
-    records.sort(key=lambda row: -row["c"])
-    return records[:150]
+        require(record["c"] == record["g"] + record["f"], f"{ein}: funding mismatch")
+        if record["d"] >= "2023-01" and record["c"] >= 1000:
+            records.append(record)
+    return sorted(records, key=lambda row: -row["c"])
 
 
 def build(settings):
     data = by_city("nonprofits", settings, ["new-york"])
-    return {city: rank(city, rows) for city, rows in data.items()}
+    lists = {city: rank(city, rows) for city, rows in data.items()}
+    owners = {}
+    for city, records in lists.items():
+        for record in records:
+            ein = record["e"]
+            owner = owners.setdefault(ein, city)
+            require(owner == city, f"nonprofits.json: {ein} in both {owner} and {city}")
+    return lists

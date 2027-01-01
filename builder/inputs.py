@@ -39,6 +39,16 @@ def by_city(name, settings, excluded=()):
     return rows
 
 
+def shared_series(settings, key):
+    owners = {city: row[key] for city, row in settings.items() if key in row}
+    for city, owner in owners.items():
+        require(
+            isinstance(owner, str) and owner in settings and owner not in owners,
+            f"settings.json: {city} {key} must name a city with its own series",
+        )
+    return owners
+
+
 def omitted(config, series):
     return {
         year

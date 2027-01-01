@@ -93,6 +93,19 @@
   white-space: nowrap;
   pointer-events: none;
 }
+.cm-tag::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: clamp(10px, calc(50% + var(--shift)), 100% - 10px);
+  width: 1px;
+  height: var(--stem);
+  background: var(--ink);
+}
+.cm-tag.below::after {
+  top: auto;
+  bottom: 100%;
+}
 .cm-tools {
   position: absolute;
   right: 12px;
@@ -200,7 +213,19 @@
 }
 @media (max-width: 640px) {
   .cm-view {
-    min-height: 300px;
+    min-height: 352px;
+  }
+  .cm-view canvas {
+    height: calc(100% - 52px);
+  }
+  .cm-tools {
+    grid-auto-flow: column;
+    bottom: 4px;
+    right: 4px;
+  }
+  .cm-tools button + button {
+    border-top: 0;
+    border-left: 1px solid var(--line);
   }
   .cm-head select {
     width: 100%;

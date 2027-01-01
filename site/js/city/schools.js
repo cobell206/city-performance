@@ -1,5 +1,7 @@
 // School scores, spending and child poverty, including New York’s Schools page.
 import {
+  areaValue,
+  sharedReason,
   cityCount,
   cityNames,
   cityNote,
@@ -8,8 +10,9 @@ import {
   lastIndex,
   rankOf,
 } from '../cities.js';
+import { povertyFigures, prices } from '../observations.js';
 import { byId } from '../lib/dom.js';
-import { formatChange, formatDollars, ordinal } from '../lib/format.js';
+import { escapeHtml, formatChange, formatDollars, ordinal } from '../lib/format.js';
 import { chartMotion } from '../lib/ui.js';
 import { currentPage, redraw, views } from '../router.js';
 import {
@@ -52,7 +55,8 @@ let lastCity = '';
 
 function districtName(id) {
   const { district } = school(id);
-  if (/districts/.test(district)) return `the districts based here (an average of ${district})`;
+  if (/districts/.test(district))
+    return `districts that serve the city (an average of ${district})`;
   if (district === 'New York City') return 'New York City’s school district';
   if (cityNote(id, 'costs').district && /Public Schools$/.test(district)) return 'the ' + district;
   return `the ${district} school district`;
@@ -87,10 +91,13 @@ function notes(id) {
       'of Economic Analysis</a>, for the whole metropolitan area with the U.S. at 100, 2024 level; spending adjusted for ' +
       'local prices is spending divided by price over 100.',
     'Child poverty is the share of children aged 5 to 17 in poverty in the school district, from the Census Bureau’s ' +
-      'Small Area Income and Poverty Estimates, 2024. Students per teacher is from the National Center for Education ' +
-      'Statistics, fall ' +
-      (details.pupilsYear || 2024) +
+      'Small Area Income and Poverty Estimates' +
+      (povertyFigures.year(id) ? ', ' + povertyFigures.year(id) : '') +
       '.',
+    details.pupilsYear &&
+      'Students per teacher is from the National Center for Education Statistics, fall ' +
+        details.pupilsYear +
+        '.',
     'Lines mark when a mayor took office, not cause: most school decisions are made by school districts and states. ' +
       'Tests are given from January to March.',
   ].filter(Boolean);
@@ -156,13 +163,15 @@ function scoreHeadline(id, k) {
     const unit = Math.abs(Math.round(change)) === 1 ? 'point' : 'points';
     facts.push([formatPoints(change), `${unit} since 2019`]);
   }
-  if (k === LATEST) {
+  const shared = sharedReason(id, 'schools');
+  if (shared) facts.push(['', escapeHtml(shared)]);
+  else if (k === LATEST) {
     const ties = (dataset.tests.same?.[id] || []).filter(
       (city) => testedCities.includes(city) && city !== id,
     ).length;
     facts.push([
-      ordinal(rankOf(id, score)),
-      `of ${countCities(score)} cities${ties ? `, tied with ${ties}` : ''}`,
+      ordinal(rankOf(id, areaValue(score, 'schools'))),
+      `of ${testedCities.length} cities${ties ? `, tied with ${ties}` : ''}`,
     ]);
   }
   const levels = `<div class="cs-pb">
@@ -284,6 +293,7 @@ function withoutTests(id) {
   if (end < 0)
     return (
       '<div class="card s12"><h2>No school spending or test scores available</h2></div>' +
+      (povertyFigures.year(id) ? povertyHistory(id) : '') +
       comparison(id)
     );
   const first = raw.findIndex((value) => value != null);
@@ -295,11 +305,11 @@ function withoutTests(id) {
       `since ${FIRST_YEAR + first}, after inflation`,
     ]);
   }
-  facts.push([
-    ordinal(rankOf(id, spendingPerStudent)),
-    `of ${countCities(spendingPerStudent)} cities`,
-  ]);
-  const detail = `<p class="cs-nt">No test scores: ${cityNames[id]}’s schools do not take part in the national city test.</p>`;
+  const ranked = prices.school.ranked(spendingPerStudent);
+  const reason = prices.school.exclusion(id);
+  if (reason) facts.push(['', escapeHtml(reason)]);
+  else facts.push([ordinal(rankOf(id, ranked)), `of ${countCities(ranked)} cities`]);
+  const detail = `<p class="cs-nt">${escapeHtml(cityNames[id])}’s schools do not take part in the national city test.</p>`;
   const title = `School spending per student, ${FIRST_YEAR + end}`;
   return (
     headline(id, title, formatDollars(raw[end]), facts, detail) +
@@ -364,6 +374,7 @@ function layout() {
     page?.topic !== 'schools' ||
     page.id === 'compare' ||
     root.hidden ||
+    root.querySelector('[data-empty]') ||
     !drawCharts ||
     !root.clientWidth
   )

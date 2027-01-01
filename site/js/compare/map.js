@@ -8,6 +8,8 @@ import { statistics, isRanked } from './statistics.js';
 import { clearHighlight, highlight, update } from './interactions.js';
 import { card as cityCard } from './navigation.js';
 import { menu } from './rankings.js';
+import { ARROW_TURNS, phoneLabel, ZOOM_STEP } from './map/controls.js';
+import { missingLabel } from './values.js';
 import { hover } from '../lib/ui.js';
 
 const TALLEST = 7.5;
@@ -15,8 +17,6 @@ const TALLEST = 7.5;
 const TALLEST_TOTAL = 10;
 const FLAT = 0.05;
 const MOVE_TIME = 550;
-const TURN_STEP = 0.18;
-const ZOOM_STEP = 1.5;
 const DRAG_START = 4;
 const TOUCH_REACH = 22;
 const MOUSE_REACH = 3;
@@ -36,18 +36,14 @@ const isSigned = (measure) => Boolean(measure.signed);
 
 // Test scores sit in a narrow range, so their towers start below the lowest score.
 function floor(measure) {
-  if (!measure.margin) return 0;
+  if (!measure.margin || !statistics(measure).lowest) return 0;
   const lowest = measure.value(statistics(measure).lowest);
   return Math.floor((lowest - 10) / 10) * 10;
 }
 
-function towerBands(topic, measure, id) {
+function towerBands(measure, id, start, scale) {
   const value = measure.value(id);
   if (value == null) return [[FLAT, 'flat']];
-  const start = floor(measure);
-  const highest = Math.max(...statistics(measure).all.map((city) => Math.abs(measure.value(city))));
-  const tallest = measure.bands ? TALLEST_TOTAL : TALLEST;
-  const scale = tallest / (highest - start || 1);
   const faded = isRanked(measure, id) ? '' : ' faded';
   if (measure.bands) return measure.bands(id).map(([color, part]) => [part * scale, color + faded]);
   let color = id === selectedCity ? 'soc' : 'edu';
@@ -55,8 +51,12 @@ function towerBands(topic, measure, id) {
   return [[Math.max(FLAT, (Math.abs(value) - start) * scale), color + faded]];
 }
 
-function towersFor(topic, measure) {
-  return Object.fromEntries(cityIds.map((id) => [id, towerBands(topic, measure, id)]));
+export function towersFor(measure) {
+  const start = floor(measure);
+  const highest = Math.max(...cityIds.map((id) => Math.abs(measure.value(id) ?? 0)));
+  const tallest = measure.bands ? TALLEST_TOTAL : TALLEST;
+  const scale = tallest / (highest - start || 1);
+  return Object.fromEntries(cityIds.map((id) => [id, towerBands(measure, id, start, scale)]));
 }
 
 // ---- Markup
@@ -175,17 +175,43 @@ function paint(now) {
 function placeTag() {
   const tag = current.view.querySelector('.cm-tag');
   const value = current.measure.value(selectedCity);
-  const { top } = model.locate(selectedCity);
-  const { clientWidth: width, clientHeight: height } = current.view;
+  const selected = model.locate(selectedCity);
+  const { top } = selected;
+  const { clientWidth: width, clientHeight: height } = model.canvas;
   tag.hidden = top[0] < 0 || top[0] > width || top[1] < 0 || top[1] > height;
   if (tag.hidden) return;
-  const text = value == null ? 'No data' : current.measure.format(value);
+  const year =
+    value != null && current.measure.useCityYear && current.measure.yearLabel?.(selectedCity);
+  const text =
+    value == null
+      ? missingLabel(current.measure, selectedCity)
+      : current.measure.format(value) + (year ? ' · ' + year : '');
   const markup = `${escapeHtml(cityNames[selectedCity])} <b>${text}</b>`;
   if (tag.dataset.text !== markup) tag.innerHTML = tag.dataset.text = markup;
-  const half = tag.offsetWidth / 2 + 6;
-  const x = Math.min(width - half, Math.max(half, top[0]));
-  const y = Math.max(tag.offsetHeight + 10, top[1]);
-  tag.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(-50%,-100%) translateY(-8px)`;
+  const tools = current.view.querySelector('.cm-tools');
+  let position;
+  if (width < 600 && tools.offsetTop >= height && model.orbit.zoom === 1) {
+    position = phoneLabel(
+      selected,
+      cityIds.map(model.locate),
+      width,
+      height,
+      tag.offsetWidth,
+      tag.offsetHeight,
+    );
+  } else {
+    const half = tag.offsetWidth / 2 + 6;
+    const lift = width < 600 ? 34 / model.orbit.zoom : 0;
+    const y = Math.max(tag.offsetHeight + 10, top[1] - lift);
+    const right = y - 8 > tools.offsetTop ? tools.offsetLeft : width;
+    const x = Math.max(half, Math.min(right - half, top[0]));
+    position = { x, bottom: y - 8, under: false, stem: Math.max(0, top[1] - y), shift: top[0] - x };
+  }
+  const { x, bottom, under, stem, shift } = position;
+  tag.classList.toggle('below', under);
+  tag.style.setProperty('--stem', stem + 'px');
+  tag.style.setProperty('--shift', shift + 'px');
+  tag.style.transform = `translate(${x.toFixed(1)}px,${bottom.toFixed(1)}px) translate(-50%,-100%)`;
 }
 
 function paintTheme() {
@@ -203,7 +229,7 @@ function paintTheme() {
         bands.map(([height, name]) => [height, reader.tower(name)]),
       ]),
     );
-  const target = colored(towersFor(current.topic, current.measure));
+  const target = colored(towersFor(current.measure));
   reader.done();
   return target;
 }
@@ -227,6 +253,8 @@ function showTowers(moving) {
 
 // The closest tower under the pointer, or the one nearest to a finger.
 function cityAt([x, y], reach) {
+  const hit = model.pick(cityIds, x, y);
+  if (hit) return hit;
   let best;
   for (const id of cityIds) {
     const { foot, top, halfWidth, distance } = model.locate(id);
@@ -251,7 +279,10 @@ function bindPointer(view, { topic, measure }) {
     const box = view.getBoundingClientRect();
     return [event.clientX - box.left, event.clientY - box.top];
   };
-  const normal = ([x, y]) => [(x / view.clientWidth) * 2 - 1, 1 - (y / view.clientHeight) * 2];
+  const normal = ([x, y]) => [
+    (x / view.clientWidth) * 2 - 1,
+    1 - (y / model.canvas.clientHeight) * 2,
+  ];
   const middle = () => {
     const points = [...pointers.values()];
     return [0, 1].map((axis) => points.reduce((sum, at) => sum + at[axis], 0) / points.length);
@@ -304,7 +335,8 @@ function bindPointer(view, { topic, measure }) {
     view.classList.remove('held');
     if (dragged || !chooses || event.type !== 'pointerup') return;
     const at = local(event);
-    if (at[0] < 0 || at[1] < 0 || at[0] > view.clientWidth || at[1] > view.clientHeight) return;
+    if (at[0] < 0 || at[1] < 0 || at[0] > view.clientWidth || at[1] > model.canvas.clientHeight)
+      return;
     const id = cityAt(at, event.pointerType === 'mouse' ? MOUSE_REACH : TOUCH_REACH);
     if (id && id !== selectedCity) update(() => chooseCity(id), '.cm-view');
   };
@@ -341,7 +373,16 @@ function bindPointer(view, { topic, measure }) {
       halfWidth * 2,
       event.clientY - box.top - top[1],
     );
-    hover.show(cityCard(topic, [measure], id), event.clientX, event.clientY, null, [], [tower]);
+    const tag = view.querySelector('.cm-tag');
+    hover.show(
+      cityCard(topic, [measure], id),
+      event.clientX,
+      event.clientY,
+      null,
+      [],
+      [tower],
+      tag.getBoundingClientRect(),
+    );
   }
 }
 
@@ -358,12 +399,7 @@ function bindControls(view) {
   };
   view.onkeydown = (event) => {
     if (event.target !== view || event.metaKey || event.ctrlKey || event.altKey) return;
-    const turn = {
-      ArrowLeft: [-TURN_STEP, 0],
-      ArrowRight: [TURN_STEP, 0],
-      ArrowUp: [0, TURN_STEP / 2],
-      ArrowDown: [0, -TURN_STEP / 2],
-    }[event.key];
+    const turn = ARROW_TURNS[event.key];
     const action = { '+': act.in, '=': act.in, '-': act.out, 0: act.reset }[event.key];
     if (!turn && !action) return;
     event.preventDefault();
@@ -386,7 +422,7 @@ async function load() {
 
 const resize = new ResizeObserver(() => {
   if (!model || !current?.view.clientWidth) return;
-  model.resize(current.view.clientWidth, current.view.clientHeight);
+  model.resize(model.canvas.clientWidth, model.canvas.clientHeight);
   draw();
 });
 
@@ -415,7 +451,7 @@ export async function mountMap(root, topic, measure) {
   if (!view.isConnected || byId('ct').hidden || current.view !== view) return;
   view.querySelector('.cm-wait').remove();
   view.prepend(model.canvas);
-  model.resize(view.clientWidth, view.clientHeight);
+  model.resize(model.canvas.clientWidth, model.canvas.clientHeight);
   resize.disconnect();
   resize.observe(view);
   bindPointer(view, current);

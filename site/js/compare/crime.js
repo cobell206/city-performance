@@ -1,5 +1,5 @@
 // Reported crime rates and police staffing.
-import { dataset } from '../cities.js';
+import { crimeChangeReason, dataset } from '../cities.js';
 import { formatChange, formatNumber } from '../lib/format.js';
 import { statistics } from './statistics.js';
 import { countChange, oneDecimal } from './values.js';
@@ -17,7 +17,7 @@ function reportCount(id, key, year) {
   let offenses = [key];
   if (key === 'all') offenses = allOffenses;
   if (key === 'vio') offenses = VIOLENT_CRIMES;
-  const counts = offenses.map((offense) => crime.v[offense][year - crime.y0]);
+  const counts = offenses.map((offense) => crime.v?.[offense]?.[year - crime.y0]);
   if (counts.some((count) => count == null)) return null;
   return counts.reduce((total, count) => total + count, 0);
 }
@@ -25,16 +25,42 @@ function reportCount(id, key, year) {
 function rate(id, key) {
   const crime = dataset.crime[id];
   const reports = reportCount(id, key, YEAR);
-  const population = crime?.pop[YEAR - crime.y0];
+  const population = crime?.pop?.[YEAR - crime.y0];
   if (reports == null || !population) return null;
   return (reports / population) * 100_000;
 }
 
+// The violent total is withheld when the components with a disputed comparison make up at least half
+// of its reports in the later year. The reason shown is that of the largest such component.
+export function violentChangeReason(id, since, year) {
+  const later = Math.max(since, year);
+  const disputed = VIOLENT_CRIMES.map((offense) => ({
+    reason: crimeChangeReason(id, offense, since, year),
+    reports: reportCount(id, offense, later) ?? 0,
+  })).filter((part) => part.reason);
+  const total = reportCount(id, 'vio', later);
+  if (!disputed.length || total == null) return '';
+  const share = disputed.reduce((sum, part) => sum + part.reports, 0);
+  if (share * 2 < total) return '';
+  return disputed.reduce((a, b) => (b.reports > a.reports ? b : a)).reason;
+}
+
 export function crimeMeasure(key, name) {
   const total = key === 'all';
+  const offense = total ? 'ALL' : key;
+  const reason =
+    key === 'vio'
+      ? violentChangeReason
+      : (id, since, year) => crimeChangeReason(id, offense, since, year);
+  const previous = (id) => (dataset.crime[id]?.crimeStart ? '' : reason(id, YEAR - 1, YEAR));
   return {
     key,
     name,
+    crimeCounts: true,
+    previousOmission: (id) => {
+      const why = previous(id);
+      return why ? '– since ' + (YEAR - 1) + '. ' + why : '';
+    },
     group: total ? '' : 'Crime',
     heading: (total ? 'Crimes' : name) + ' per 100,000 residents, ' + YEAR,
     unit: 'Per 100,000 residents, ' + YEAR,
@@ -44,17 +70,25 @@ export function crimeMeasure(key, name) {
     change: {
       label: 'Since ' + BASE_YEAR,
       what: 'Reports since',
-      forCity: (id) => countChange(reportCount(id, key, YEAR), reportCount(id, key, BASE_YEAR)),
+      forCity: (id) => {
+        const why = reason(id, BASE_YEAR, YEAR);
+        return why
+          ? { text: '–', tone: 'mute', why }
+          : countChange(reportCount(id, key, YEAR), reportCount(id, key, BASE_YEAR));
+      },
     },
     trend: {
       title: (total ? 'Reports of all six crimes' : name + ' reports') + ' against ' + BASE_YEAR,
       firstYear: 2006,
       lastYear: YEAR,
       value: (id, year) => {
+        if (reason(id, BASE_YEAR, year)) return null;
         const reports = reportCount(id, key, year);
         const base = reportCount(id, key, BASE_YEAR);
         return reports == null || !base ? null : reports / base - 1;
       },
+      breaks: (id) => (previous(id) ? [YEAR] : []),
+      breakReason: previous,
       format: formatChange,
       unit: 'against ' + BASE_YEAR,
       baseYear: BASE_YEAR,

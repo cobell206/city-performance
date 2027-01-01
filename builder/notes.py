@@ -10,3 +10,8 @@ def build(settings, cities):
     for city in ["_", *settings]:
         for topic, value in defaults.get(city, {}).items():
             notes.setdefault(city, {}).setdefault(topic, value)
+    for city, jail in cities["jail"].items():
+        if not jail["day"] and all(count is None for count in jail["pop"]):
+            notes.setdefault(city, {}).setdefault(
+                "jail", {"text": "No jail figures are available."}
+            )

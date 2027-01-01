@@ -1,6 +1,14 @@
 // Major crimes, reports by offense, police staffing and comparisons with other cities.
 import { barHeight } from '../lib/layout.js';
-import { cityNote, dataset, lastIndex } from '../cities.js';
+import {
+  cityNote,
+  crimeBreak,
+  crimeChangeReason,
+  crimeWarning,
+  dataset,
+  lastIndex,
+} from '../cities.js';
+import { escapeHtml } from '../lib/format.js';
 import { byId } from '../lib/dom.js';
 import { mayorAt } from '../lib/mayors.js';
 import { chartMotion, hover } from '../lib/ui.js';
@@ -25,8 +33,8 @@ const EXTRA_WIDE = 1200;
 const MIN_BAR_HEIGHT = 2;
 const CHARTS = '.cc-sv,.cc-lc,#cc-y,.cc-mn';
 
-// The selected year follows the visitor across cities, even when a city lacks that year.
-let selectedYear = LAST;
+// Only a click on a bar overrides the latest complete year.
+let requestedYear;
 
 // The current table and strips supply the data for hover cards and resizing.
 let rows = [];
@@ -67,8 +75,9 @@ function sources(crime, note, { rapeYear, months }) {
       : '') +
       'Other missing years are left blank. Blank years break the lines instead of being bridged.',
     periodNote(crime.ytd, months, note.ytd),
-    'In the small charts, the line is grey up to 2019. After that it’s red if 2025 is at ' +
-      'least 3% higher than 2019 and green if at least 3% lower.',
+    crime.crimeStart
+      ? 'The lighter lines show earlier counts.'
+      : 'The small charts are grey through 2019. A disputed change stays grey or breaks the line. The later line is red if the selected year is at least 3% above 2019 and green if at least 3% below.',
     'Violent crime is murder, robbery and aggravated assault. Property crime is burglary, ' +
       'theft and car theft. A year is blank when any part is missing. The FBI revised its ' +
       'population estimates in 2010 and 2022, which would put small steps in the rates, so ' +
@@ -108,29 +117,41 @@ function yearButton(id, total, k, active, max) {
   const height = total == null ? 0 : Math.max(MIN_BAR_HEIGHT, (total / max) * barHeight());
   const label = total == null ? 'not reported in full' : formatCount(total) + ' major crimes';
   const key = total == null ? '' : `data-mh="cc-${id}-${k}"`;
-  const baseline = k === BASELINE && k !== active ? 'base' : '';
+  const baseline =
+    k === BASELINE &&
+    k < active &&
+    !crimeChangeReason(id, 'ALL', FIRST_YEAR + k, FIRST_YEAR + active)
+      ? 'base'
+      : '';
   return `<button data-y="${k}" ${total == null ? 'disabled' : ''} aria-pressed="${k === active}"
  class="${baseline}" aria-label="${FIRST_YEAR + k}, ${label}">
 <i ${key} style="height:${height}px"></i>${yearLabel(k)}</button>`;
 }
 
-function headline(id) {
-  const totals = Array.from({ length: YEAR_COUNT }, (_, k) => majorCrimes(id, k));
+function headline(id, totals, active) {
   const max = Math.max(...totals.map((value) => value || 0), 1);
-  const active = totals[selectedYear] == null ? lastIndex(totals) : selectedYear;
   const year = FIRST_YEAR + active;
+  const warning = crimeWarning(id);
+  const reasons = new Set([crimeBreak(id, FIRST_YEAR)]);
   const total = totals[active];
-  const baseline = active === BASELINE ? '–' : (change(total, totals[BASELINE]) ?? '–');
-  const annual = change(total, totals[active - 1]) ?? '–';
+  const changes = [...new Set([BASELINE, active - 1])]
+    .filter((k) => k >= 0 && k < active && totals[k])
+    .map((k) => {
+      const reason = crimeChangeReason(id, 'ALL', FIRST_YEAR + k, year);
+      if (reason) reasons.add(reason);
+      return `<span><strong>${reason ? '–' : change(total, totals[k])}</strong> <span>since ${FIRST_YEAR + k}</span></span>`;
+    })
+    .join('');
   const bars = totals.map((value, k) => yearButton(id, value, k, active, max));
   return `<div class="card big s5 lead">
 <div>
 <h1 data-src="crime.total">Major crimes reported, ${year}</h1>
 <b data-mn="cc-${id}">${formatCount(total)}</b>
-<p class="ld">
-<span><strong>${baseline}</strong> <span>since 2019</span></span>
-<span><strong>${annual}</strong> <span>since ${year - 1}</span></span>
-</p>
+<p class="ld">${total == null ? 'Incomplete count' : changes}</p>
+${[...reasons, warning]
+  .filter(Boolean)
+  .map((text) => `<p>${escapeHtml(text)}</p>`)
+  .join('')}
 </div>
 <div class="ly">
 <div class="cc-mw">
@@ -143,13 +164,26 @@ function headline(id) {
 
 function html({ id }) {
   const crime = dataset.crime[id];
-  if (!crime) return '<div class="card s12"><h2>No data yet</h2></div>';
   const note = cityNote(id, 'crime');
-  const table = offenseTable(id, crime, note);
+  const totals = Array.from({ length: YEAR_COUNT }, (_, k) => majorCrimes(id, k));
+  const latest = lastIndex(totals);
+  const active =
+    requestedYear ??
+    (latest >= 0
+      ? latest
+      : totals.findLastIndex((_, k) => Object.values(crime.v).some((series) => series[k] != null)));
+  requestedYear = undefined;
+  const table = offenseTable(id, crime, note, active);
   const peers = comparison(id, note);
   rows = table.rows;
   strips = peers.strips;
-  return headline(id) + table.html + chartCards(id) + peers.html + sources(crime, note, table);
+  return (
+    headline(id, totals, active) +
+    table.html +
+    chartCards(id) +
+    peers.html +
+    sources(crime, note, table)
+  );
 }
 
 function bindYears(root, id) {
@@ -158,7 +192,8 @@ function bindYears(root, id) {
   bars.addEventListener('click', (event) => {
     const button = event.target.closest('[data-y]');
     if (!button || button.disabled) return;
-    selectedYear = +button.dataset.y;
+    const selectedYear = +button.dataset.y;
+    requestedYear = selectedYear;
     redraw();
     root.querySelector(`#cc-y [data-y="${selectedYear}"]`)?.focus({ preventScroll: true });
   });

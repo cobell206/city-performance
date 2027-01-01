@@ -472,5 +472,949 @@
   },
   "nashville": {
     "unit": "43201900300000"
+  },
+  "arlington": {
+    "unit": "44222000100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "libraries": [
+        2016,
+        2017
+      ],
+      "health": [
+        2016,
+        2017
+      ],
+      "police_sworn": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023
+      ]
+    }
+  },
+  "wichita": {
+    "unit": "17208701400000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2018,
+        2021
+      ],
+      "sewerage": [
+        2019
+      ],
+      "health": [
+        2015
+      ],
+      "water": [
+        2018
+      ]
+    }
+  },
+  "cleveland": {
+    "unit": "36201801400000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "new-orleans": {
+    "unit": "19203600100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "police_sworn": [
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    },
+    "start": 2019
+  },
+  "henderson": {
+    "unit": "29200200100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2017,
+        2025
+      ],
+      "police_sworn": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  },
+  "honolulu": {
+    "unit": "12200200100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2022
+      ],
+      "libraries": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ]
+    }
+  },
+  "anaheim": {
+    "unit": "05203000100000",
+    "blank_flags": "ABDGJPQX"
+  },
+  "orlando": {
+    "unit": "10204800900000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2015
+      ],
+      "police_sworn": [
+        2022,
+        2024,
+        2025
+      ]
+    }
+  },
+  "lexington": {
+    "unit": "18203400100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2022
+      ],
+      "libraries": [
+        2015
+      ],
+      "police_sworn": [
+        2017,
+        2018
+      ]
+    }
+  },
+  "stockton": {
+    "unit": "05203900400000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2016,
+        2022,
+        2023,
+        2025
+      ],
+      "police_sworn": [
+        2016,
+        2025
+      ]
+    }
+  },
+  "newark": {
+    "unit": "31200700900000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "*": [
+        2014
+      ],
+      "all": [
+        2015,
+        2016
+      ],
+      "police_sworn": [
+        2018,
+        2019,
+        2024,
+        2025
+      ],
+      "fire_firefighters": [
+        2018,
+        2019
+      ],
+      "police_civilian": [
+        2018,
+        2019
+      ]
+    }
+  },
+  "riverside": {
+    "unit": "05203301200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2015,
+        2016
+      ],
+      "police_sworn": [
+        2017
+      ],
+      "fire_firefighters": [
+        2018
+      ]
+    }
+  },
+  "irvine": {
+    "unit": "05203090100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "transit": [
+        2015,
+        2016
+      ],
+      "solid_waste": [
+        2015
+      ],
+      "welfare": [
+        2015
+      ]
+    }
+  },
+  "corpus-christi": {
+    "unit": "44217800300000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013
+      ],
+      "police_sworn": [
+        2024
+      ],
+      "airports": [
+        2020
+      ],
+      "health": [
+        2022
+      ]
+    }
+  },
+  "santa-ana": {
+    "unit": "05203001600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2020
+      ],
+      "police_sworn": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "finance_admin": [
+        2022
+      ],
+      "judicial_legal": [
+        2018
+      ]
+    }
+  },
+  "cincinnati": {
+    "unit": "36203100600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2018,
+        2024
+      ],
+      "finance_admin": [
+        2024
+      ]
+    }
+  },
+  "greensboro": {
+    "unit": "34204100200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2016,
+        2018,
+        2019
+      ],
+      "police_sworn": [
+        2020,
+        2021,
+        2025
+      ],
+      "fire_other": [
+        2020
+      ],
+      "solid_waste": [
+        2019
+      ]
+    }
+  },
+  "pittsburgh": {
+    "unit": "39200205600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014
+      ],
+      "police_sworn": [
+        2015,
+        2022
+      ],
+      "housing": [
+        2020
+      ]
+    }
+  },
+  "st-paul": {
+    "unit": "24206200900000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014
+      ],
+      "police_sworn": [
+        2016
+      ],
+      "fire_other": [
+        2017
+      ],
+      "police_civilian": [
+        2017
+      ]
+    }
+  },
+  "durham": {
+    "unit": "34203200100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2017,
+        2018,
+        2019,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "fire_firefighters": [
+        2019
+      ],
+      "fire_other": [
+        2019
+      ],
+      "sewerage": [
+        2015
+      ],
+      "judicial_legal": [
+        2019
+      ]
+    }
+  },
+  "jersey-city": {
+    "unit": "31200900600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "solid_waste": [
+        2015
+      ],
+      "housing": [
+        2022,
+        2023
+      ]
+    }
+  },
+  "lincoln": {
+    "unit": "28205500700000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2022
+      ]
+    }
+  },
+  "north-las-vegas": {
+    "unit": "29200200300000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2017,
+        2018,
+        2020
+      ],
+      "police_sworn": [
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "fire_other": [
+        2020,
+        2021
+      ]
+    }
+  },
+  "plano": {
+    "unit": "44204300900000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2013,
+        2014,
+        2015,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "fire_other": [
+        2016
+      ],
+      "corrections": [
+        2017
+      ]
+    }
+  },
+  "gilbert": {
+    "unit": "03200700500000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "fire_other": [
+        2014
+      ]
+    }
+  },
+  "anchorage": {
+    "unit": "02200200100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2018
+      ],
+      "electric": [
+        2025
+      ]
+    }
+  },
+  "madison": {
+    "unit": "50201301100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "*": [
+        2014
+      ]
+    }
+  },
+  "reno": {
+    "unit": "29201600100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015
+      ],
+      "police_sworn": [
+        2025
+      ],
+      "fire_other": [
+        2019,
+        2020
+      ]
+    }
+  },
+  "chandler": {
+    "unit": "03200700300000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2024
+      ],
+      "police_civilian": [
+        2024
+      ],
+      "solid_waste": [
+        2024
+      ],
+      "welfare": [
+        2025
+      ]
+    }
+  },
+  "st-louis": {
+    "unit": "26209600100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2015,
+        2019,
+        2025
+      ],
+      "police_sworn": [
+        2013,
+        2015,
+        2017,
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "fire_other": [
+        2017
+      ],
+      "fire_firefighters": [
+        2016,
+        2017
+      ],
+      "housing": [
+        2016,
+        2017
+      ],
+      "transit": [
+        2025
+      ],
+      "parks": [
+        2025
+      ],
+      "streets": [
+        2025
+      ],
+      "solid_waste": [
+        2025
+      ]
+    }
+  },
+  "chula-vista": {
+    "unit": "05203700200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2019,
+        2025
+      ],
+      "health": [
+        2025
+      ]
+    }
+  },
+  "fort-wayne": {
+    "unit": "15200200100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2019,
+        2020
+      ]
+    }
+  },
+  "buffalo": {
+    "unit": "33201500500000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2015,
+        2025
+      ]
+    }
+  },
+  "lubbock": {
+    "unit": "44215200200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "*": [
+        2016
+      ],
+      "all": [
+        2018,
+        2020,
+        2021
+      ],
+      "libraries": [
+        2024
+      ],
+      "police_sworn": [
+        2014
+      ],
+      "police_civilian": [
+        2014
+      ],
+      "health": [
+        2018
+      ],
+      "parks": [
+        2021,
+        2023
+      ]
+    }
+  },
+  "laredo": {
+    "unit": "44224000100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "judicial_legal": [
+        2017
+      ],
+      "airports": [
+        2017
+      ],
+      "police_civilian": [
+        2017
+      ]
+    }
+  },
+  "port-st-lucie": {
+    "unit": "10205650200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "finance_admin": [
+        2017
+      ],
+      "judicial_legal": [
+        2016
+      ]
+    }
+  },
+  "st-petersburg": {
+    "unit": "10205202000000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2016,
+        2017,
+        2018
+      ],
+      "finance_admin": [
+        2018
+      ],
+      "police_sworn": [
+        2018
+      ],
+      "police_civilian": [
+        2018
+      ],
+      "fire_firefighters": [
+        2018
+      ],
+      "sewerage": [
+        2018
+      ],
+      "libraries": [
+        2018
+      ],
+      "housing": [
+        2018
+      ]
+    }
+  },
+  "toledo": {
+    "unit": "36204800700000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013
+      ],
+      "streets": [
+        2014
+      ],
+      "solid_waste": [
+        2014
+      ],
+      "sewerage": [
+        2014
+      ],
+      "fire_other": [
+        2024
+      ]
+    }
+  },
+  "glendale": {
+    "unit": "03200700600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2015,
+        2016
+      ]
+    }
+  },
+  "winston-salem": {
+    "unit": "34203400200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "fire_other": [
+        2018,
+        2019
+      ],
+      "streets": [
+        2021
+      ]
+    }
+  },
+  "irving": {
+    "unit": "44205701600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "housing": [
+        2015,
+        2016,
+        2022,
+        2024
+      ],
+      "sewerage": [
+        2017
+      ],
+      "health": [
+        2022,
+        2024
+      ],
+      "water": [
+        2017,
+        2019,
+        2021
+      ],
+      "judicial_legal": [
+        2015
+      ]
+    }
+  },
+  "chesapeake": {
+    "unit": "47210570100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2023,
+        2025
+      ],
+      "schools_instructional": [
+        2025
+      ],
+      "schools_other": [
+        2025
+      ]
+    }
+  },
+  "garland": {
+    "unit": "44205701200000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013
+      ],
+      "fire_firefighters": [
+        2016
+      ],
+      "fire_other": [
+        2016,
+        2017,
+        2018
+      ]
+    }
+  },
+  "scottsdale": {
+    "unit": "03200701100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "fire_other": [
+        2013,
+        2014
+      ]
+    }
+  },
+  "boise": {
+    "unit": "13200100100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2015,
+        2016,
+        2018,
+        2023
+      ],
+      "police_sworn": [
+        2022
+      ],
+      "fire_other": [
+        2020
+      ],
+      "health": [
+        2017
+      ]
+    }
+  },
+  "richmond": {
+    "unit": "47212700100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2014,
+        2015,
+        2016,
+        2017,
+        2021
+      ],
+      "schools_instructional": [
+        2020,
+        2021
+      ],
+      "schools_other": [
+        2020,
+        2021
+      ],
+      "judicial_legal": [
+        2023
+      ]
+    }
+  },
+  "frisco": {
+    "unit": "44204300600000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "fire_other": [
+        2020
+      ]
+    }
+  },
+  "cape-coral": {
+    "unit": "10203680100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "police_sworn": [
+        2013,
+        2014,
+        2015
+      ],
+      "police_civilian": [
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "water": [
+        2015,
+        2016
+      ],
+      "sewerage": [
+        2015,
+        2016
+      ],
+      "welfare": [
+        2014,
+        2015,
+        2016
+      ],
+      "judicial_legal": [
+        2017
+      ],
+      "finance_admin": [
+        2017
+      ]
+    }
+  },
+  "mckinney": {
+    "unit": "44204300800000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2016
+      ],
+      "fire_other": [
+        2018
+      ]
+    }
+  },
+  "huntsville": {
+    "unit": "01204500100000",
+    "blank_flags": "ABDGJPQX",
+    "blank_pay": {
+      "all": [
+        2023,
+        2024
+      ],
+      "electric": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "solid_waste": [
+        2017
+      ],
+      "fire_firefighters": [
+        2023
+      ]
+    }
   }
 }

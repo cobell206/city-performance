@@ -1,6 +1,7 @@
 // School measures and the years shared by the city charts.
 import { median } from '../../lib/math.js';
-import { dataset, lastIndex } from '../../cities.js';
+import { prices, povertyFigures } from '../../observations.js';
+import { dataset, lastIndex, areaId } from '../../cities.js';
 
 export const REPORT_YEAR = 2024;
 export const FIRST_YEAR = 2013;
@@ -27,11 +28,13 @@ export const school = (id) => dataset.schools[id];
 export const tests = (id) => school(id)?.test || null;
 export const lastTest = (id) => lastIndex(tests(id)?.avg || []);
 export const score = (id) => tests(id)?.avg[LATEST] ?? null;
-export const testedCities = cityIds.filter((id) => score(id) != null);
+export const testedCities = cityIds.filter(
+  (id) => areaId(id, 'schools') === id && score(id) != null,
+);
 export const margin = (id) => MARGIN_FACTOR * tests(id).se[LATEST];
-export const poverty = (id) => school(id)?.poverty?.[yearCount - 1] ?? null;
+export const poverty = povertyFigures.value;
 export const pupilsPerTeacher = (id) => school(id)?.pupils ?? null;
-export const spendingPerStudent = (id) => spending.v[id]?.[REPORT_YEAR - spending.y0] ?? null;
+export const spendingPerStudent = prices.school.value;
 export const hasIncomeScores = (id) => tests(id)?.poor != null && tests(id).notpoor != null;
 
 export function adjustedSpending(id) {
@@ -67,7 +70,10 @@ export const formatScore = (value) => String(Math.round(value));
 export const formatPercent = (value) => Math.round(value) + '%';
 
 export const rawSpending = (id) => spending.v[id]?.slice(0, yearCount) || [];
-export const povertySeries = (id) => school(id)?.poverty?.slice(0, yearCount) || [];
+export const povertySeries = (id) => {
+  const values = school(id)?.poverty || [];
+  return values.slice(0, lastIndex(values) + 1);
+};
 export function spendingSeries(id) {
   const prices = dataset.costs.cpi;
   return Array.from({ length: yearCount }, (_, k) => {
@@ -78,10 +84,13 @@ export function spendingSeries(id) {
 }
 
 export function completePeers(id, series) {
+  const length = series(id).length;
   return cityIds.filter((city) => {
-    if (city === id) return false;
+    if (areaId(city, 'schools') !== city || city === areaId(id, 'schools')) return false;
     const values = series(city);
-    return values.length && values.every((value) => value != null);
+    return (
+      length && values.length >= length && values.slice(0, length).every((value) => value != null)
+    );
   });
 }
 
