@@ -249,8 +249,8 @@ export class Chrome {
     } else if (sweep) {
       await sleep(SWEEP_PACE);
       // Reduced-motion page sweeps need a completed route and a layout pass.
-      // Wait for ResizeObserver, then check the network for late nonprofit data.
-      const ready = await this.evaluate(async (hash) => {
+      // Wait for ResizeObserver, then for late nonprofit data to arrive and be drawn.
+      await this.evaluate(async (hash) => {
         if (location.hash !== '#' + hash) {
           const changed = new Promise((done) =>
             addEventListener('hashchange', done, { once: true }),
@@ -259,9 +259,16 @@ export class Chrome {
           await changed;
         }
         await new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done)));
-        return !document.getElementById('cn-l') && !document.querySelector('.cm-wait');
       }, address);
-      if (ready && !this.#inflight.size) return;
+      await this.waitFor(
+        () =>
+          !document.getElementById('cn-l') &&
+          !document.querySelector('.cm-wait') &&
+          (document.getElementById('np').hidden ||
+            document.getElementById('list').childElementCount),
+        { description: `${address} to be drawn`, timeout: 20_000 },
+      );
+      if (!this.#inflight.size) return;
     } else {
       await this.evaluate((hash) => {
         location.hash = hash;
