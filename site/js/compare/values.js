@@ -54,7 +54,7 @@ export function missingReason(topic, measure, id) {
       return (
         note.debt ||
         caveat?.split(/(?<=\.)\s+/).find((s) => /debt/i.test(s)) ||
-        'The reported balance differs from government accounts.'
+        'The reported balance is not shown because government accounts do not confirm it.'
       );
     return sentence(caveat || note.text);
   }

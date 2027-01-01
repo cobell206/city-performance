@@ -42,7 +42,7 @@ export function trendCard(measure) {
     <div class="cx-cv"><svg class="cx-tr" role="img"></svg></div></section>`;
 }
 
-function series(trend) {
+export function series(trend) {
   const { firstYear, lastYear, shared } = trend;
   const years = Array.from({ length: lastYear - firstYear + 1 }, (_, index) => firstYear + index);
   const own = years.map((year) => trend.value(selectedCity, year));
@@ -60,8 +60,14 @@ function series(trend) {
     return values.length >= minimum ? median(values) : null;
   });
   const breaks = trend.breaks?.(selectedCity) || [];
-  const joined = (index) =>
-    trend.level && medians[index - 1] != null && counts[index] > counts[index - 1] * MANY_MORE;
+  // Compare with the previous plotted median: some series, such as test scores, are not yearly.
+  // The count behind a supplied end value may have another basis, so it never starts a break.
+  const joined = (index) => {
+    if (!trend.level || (trend.end && index === years.length - 1)) return false;
+    let before = index - 1;
+    while (before >= 0 && medians[before] == null) before--;
+    return before >= 0 && counts[index] > counts[before] * MANY_MORE;
+  };
   const medianBreaks = years.filter(
     (year, index) =>
       joined(index) ||

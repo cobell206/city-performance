@@ -39,6 +39,8 @@ function testResults(key, title, format) {
       format,
       unit: '',
       at: 0.15,
+      // A level, so its median breaks when many districts join the sample.
+      level: true,
       solid: 2,
       dotted: 3,
       missing: 'no test scores',

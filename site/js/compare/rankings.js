@@ -259,8 +259,8 @@ export function drawLines(svg, pair) {
   const [left, right] = pair.map((measure, side) => endpoints(svg, measure, side, top));
   svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
   svg.innerHTML = cityIds
-    .filter((id) => !(left.get(id).gap && right.get(id).gap))
     .filter((id) => pair.every((measure) => isRanked(measure, id)))
+    .filter((id) => !(left.get(id).gap && right.get(id).gap))
     .sort((first, second) => (first === selectedCity) - (second === selectedCity))
     .map((id) => connection(id, left.get(id), right.get(id), width))
     .join('');

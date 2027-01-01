@@ -417,7 +417,8 @@
       "text": "Seven Counties Services includes $62.9 million from Medicare and Medicaid and $51.4 million in government contracts. KentuckianaWorks manages services through other providers."
     },
     "budget": {
-      "text": "The county serves the whole county, but the population excludes cities with their own governments. Sewer costs count once through the district."
+      "text": "The county serves the whole county, but the population excludes cities with their own governments. Sewer costs count once through the district.",
+      "debt": "It is not clear whether the balances include debt reported separately by other agencies."
     }
   },
   "portland": {
@@ -1614,6 +1615,9 @@
       "district": true,
       "transit": " County bus service replaced the earlier operator in 2021.",
       "missingFire": "The city reports no fire payroll."
+    },
+    "budget": {
+      "debt": "The Census figure leaves out two development districts that have debt."
     }
   },
   "st-petersburg": {

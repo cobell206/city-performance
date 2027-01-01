@@ -30,10 +30,28 @@ function rate(id, key) {
   return (reports / population) * 100_000;
 }
 
+// The violent total is withheld when the components with a disputed comparison make up at least half
+// of its reports in the later year. The reason shown is that of the largest such component.
+export function violentChangeReason(id, since, year) {
+  const later = Math.max(since, year);
+  const disputed = VIOLENT_CRIMES.map((offense) => ({
+    reason: crimeChangeReason(id, offense, since, year),
+    reports: reportCount(id, offense, later) ?? 0,
+  })).filter((part) => part.reason);
+  const total = reportCount(id, 'vio', later);
+  if (!disputed.length || total == null) return '';
+  const share = disputed.reduce((sum, part) => sum + part.reports, 0);
+  if (share * 2 < total) return '';
+  return disputed.reduce((a, b) => (b.reports > a.reports ? b : a)).reason;
+}
+
 export function crimeMeasure(key, name) {
   const total = key === 'all';
   const offense = total ? 'ALL' : key;
-  const reason = (id, since, year) => crimeChangeReason(id, offense, since, year);
+  const reason =
+    key === 'vio'
+      ? violentChangeReason
+      : (id, since, year) => crimeChangeReason(id, offense, since, year);
   const previous = (id) => (dataset.crime[id]?.crimeStart ? '' : reason(id, YEAR - 1, YEAR));
   return {
     key,

@@ -411,6 +411,83 @@ it('keeps the rate and other years when the 2019 comparison is withheld', async 
   }
 });
 
+it('withholds the violent-crime change only where disputed components make up half of it', async () => {
+  const { crimeMeasure, violentChangeReason } = await import('../site/js/compare/crime.js');
+  const measure = crimeMeasure('vio', 'Violent crime');
+  const withheld = (since) => CITY_IDS.filter((id) => violentChangeReason(id, since, 2025)).sort();
+  assert.deepEqual(withheld(2019), ['jersey-city', 'port-st-lucie']);
+  assert.deepEqual(withheld(2024), ['buffalo', 'irvine', 'jersey-city', 'richmond']);
+  for (const id of ['toledo', 'madison', 'lexington', 'chandler'])
+    assert.equal(withheld(2024).includes(id), false, id);
+  for (const id of ['port-st-lucie', 'irvine', 'buffalo', 'richmond']) {
+    const since = id === 'port-st-lucie' ? 2019 : 2024;
+    const why = violentChangeReason(id, since, 2025);
+    assert.ok(
+      data.crime[id].omitChange.some((item) => item.reason === why),
+      id,
+    );
+    chooseCity(id);
+    if (since === 2019) {
+      assert.equal(measure.change.forCity(id).text, '–');
+      assert.equal(measure.trend.value(id, 2025), null);
+    } else {
+      assert.deepEqual(measure.trend.breaks(id), [2025]);
+      assert.ok(measure.previousOmission(id).includes(why));
+    }
+  }
+  assert.deepEqual(crimeMeasure('vio', 'Violent crime').trend.breaks('toledo'), []);
+});
+
+it('breaks a level median where many districts join, comparing with the previous plotted year', async () => {
+  const { series } = await import('../site/js/compare/trend.js');
+  chooseCity('chicago');
+  const topic = prepareTopic('schools', schools);
+  for (const key of ['score', 'basic']) {
+    const data = series(topic.by[key].trend);
+    assert.ok(data.counts[data.years.indexOf(2009)] > data.counts[data.years.indexOf(2007)] * 1.15);
+    assert.ok(data.medianBreaks.includes(2009), key);
+  }
+  // Yearly level trends keep their breaks, except where the year before had no median.
+  const level = [costs, schools].flatMap((definition) =>
+    prepareTopic('costs', definition).measures.filter((m) => m.trend?.level),
+  );
+  assert.ok(level.length > 2);
+  for (const measure of level) {
+    const now = series(measure.trend);
+    const before = now.years.filter(
+      (_, i) => i > 0 && now.medians[i - 1] != null && now.counts[i] > now.counts[i - 1] * 1.15,
+    );
+    for (const year of before) assert.ok(now.medianBreaks.includes(year), measure.key);
+    if (!measure.test)
+      assert.ok(
+        now.medianBreaks.every((y) => before.includes(y) || y === 2019),
+        measure.key,
+      );
+  }
+});
+
+it('gives a true reason for each missing debt figure', async () => {
+  const { missingReason } = await import('../site/js/compare/values.js');
+  const measure = prepareTopic('budget', budget).by.debt;
+  const reason = (id) => missingReason('budget', measure, id);
+  assert.match(reason('port-st-lucie'), /two development districts that have debt/);
+  assert.match(reason('louisville'), /not clear whether the balances include debt/);
+  for (const [id] of data.order) {
+    if (measure.value(id) == null)
+      assert.doesNotMatch(reason(id), /^The reported balance differs/, id);
+  }
+});
+
+it('puts every city in exactly one group of the city menu', async () => {
+  const { cityOptions } = await import('../site/js/lib/city-menu.js');
+  const html = cityOptions('');
+  for (const [id, name] of data.order) {
+    assert.equal(html.split('value="' + id + '"').length - 1, 1, id);
+    assert.match(name, /^[A-Z]/, id);
+  }
+  assert.equal(html.split('<option').length - 1, data.order.length);
+});
+
 it('ends the poverty chart on the latest observation without extending spending', async () => {
   const { povertySeries, spendingSeries, yearlyValues } =
     await import('../site/js/city/schools/data.js');
