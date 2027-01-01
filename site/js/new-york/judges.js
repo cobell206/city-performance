@@ -121,6 +121,10 @@ function detailHeader(title, description) {
     <p class="aux" style="margin-bottom:12px">${description}</p>`;
 }
 
+// Shown for the average and for every judge, so a named judge's rates never appear without it.
+const RELEASE_NOTE =
+  '<p class="nt" style="margin:12px 0 0">A high release rate isn’t a mark against a judge. Many releases are required by law.</p>';
+
 // More releases alone can bring more rearrests, so only release rates carry a comparison color.
 const METRICS = [
   ['Released, all charges', 5, 60, 100, true],
@@ -171,7 +175,8 @@ function judgeDetail(judge) {
       <span><i class="dot" style="background:var(--mute)"></i>Actual, with likely range</span>
       <span><i class="tick"></i>Expected</span>
     </div>` +
-    METRICS.map((metric) => comparisonRow(judge, metric)).join('')
+    METRICS.map((metric) => comparisonRow(judge, metric)).join('') +
+    RELEASE_NOTE
   );
 }
 
@@ -186,7 +191,7 @@ function drawDetail() {
   detail.innerHTML =
     detailHeader('All 185 judges', 'Average. Select a judge to compare.') +
     METRICS.map(averageRow).join('') +
-    '<p class="nt" style="margin:12px 0 0">A high release rate isn’t a mark against a judge. Many releases are required by law.</p>';
+    RELEASE_NOTE;
 }
 
 function effectRow([label, actual, low, high]) {

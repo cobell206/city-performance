@@ -254,6 +254,8 @@ describe('New York', () => {
       await settle(() => chrome.click('#jt .o'));
       const heading = await chrome.evaluate(() => document.querySelector('#gd h2').textContent);
       assert.match(heading, new RegExp(expected[0]));
+      const note = await chrome.evaluate(() => document.querySelector('#gd .nt')?.textContent);
+      assert.match(note ?? '', /isn’t a mark against a judge/, 'the caution stays with a judge');
     });
   });
 });
