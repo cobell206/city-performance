@@ -28,8 +28,7 @@
     "cpi": {
       "name": "Consumer Price Index, U.S. city average",
       "by": "U.S. Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/cpi/",
-      "unchecked": true
+      "url": "https://www.bls.gov/cpi/"
     },
     "x-chi": {
       "name": "Crimes, 2001 to present",
@@ -99,8 +98,7 @@
     "x-milwaukee-2011": {
       "name": "2022 annual report",
       "by": "Milwaukee Police Department",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/mpdAuthors/PDFs/AR-2022-11162023.pdf#page=9",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/mpdAuthors/PDFs/AR-2022-11162023.pdf#page=9"
     },
     "x-milwaukee-2025": {
       "name": "Citywide crime counts, January 2, 2026",
@@ -120,8 +118,7 @@
     "x-fresno-2019": {
       "name": "Crime statistics, December 2020",
       "by": "Fresno Police Department",
-      "url": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3",
-      "unchecked": true
+      "url": "https://www.fresno.gov/wp-content/uploads/2023/02/122020.pdf#page=3"
     },
     "x-miami-2020": {
       "name": "2025 annual report, crime statistics",
@@ -166,14 +163,12 @@
     "hud-count": {
       "name": "Homeless counts by local area, yearly reports",
       "by": "U.S. Department of Housing and Urban Development",
-      "url": "https://www.huduser.gov/portal/datasets/ahar.html",
-      "unchecked": true
+      "url": "https://www.huduser.gov/portal/datasets/ahar.html"
     },
     "ntd": {
       "name": "National Transit Database",
       "by": "Federal Transit Administration",
-      "url": "https://www.transit.dot.gov/ntd",
-      "unchecked": true
+      "url": "https://www.transit.dot.gov/ntd"
     },
     "irs": {
       "name": "Form 990 tax returns and Exempt Organizations Business Master File",
@@ -208,14 +203,12 @@
     "propublica-org": {
       "name": "Nonprofit Explorer: this organization's filings",
       "by": "ProPublica",
-      "url": "https://projects.propublica.org/nonprofits/organizations/{ein}",
-      "unchecked": true
+      "url": "https://projects.propublica.org/nonprofits/organizations/{ein}"
     },
     "hud-beds": {
       "name": "Housing inventory by local area, yearly reports",
       "by": "U.S. Department of Housing and Urban Development",
-      "url": "https://www.huduser.gov/portal/datasets/ahar.html",
-      "unchecked": true
+      "url": "https://www.huduser.gov/portal/datasets/ahar.html"
     },
     "x-phl": {
       "name": "Crime incidents",
@@ -225,8 +218,7 @@
     "x-jx2": {
       "name": "Crime in the United States, table 8, Florida",
       "by": "FBI",
-      "url": "https://ucr.fbi.gov/crime-in-the-u.s",
-      "unchecked": true
+      "url": "https://ucr.fbi.gov/crime-in-the-u.s"
     },
     "albuquerque.budget.total.more.1": {
       "name": "Approved operating budget, FY 2027",
@@ -261,8 +253,7 @@
     "albuquerque.costs.schools.more.1": {
       "name": "Finance",
       "by": "Albuquerque Public Schools",
-      "url": "https://www.aps.edu/finance/finance-landing-page",
-      "unchecked": true
+      "url": "https://www.aps.edu/finance/finance-landing-page"
     },
     "albuquerque.schools.total.more.2": {
       "name": "NM Vistas",
@@ -327,32 +318,27 @@
     "albuquerque.jail.rate.data.1": {
       "name": "Jail inmates at midyear, 2008–2010 reports",
       "by": "U.S. Bureau of Justice Statistics",
-      "url": "https://bjs.ojp.gov/library/publications/jail-inmates-midyear-2010-statistical-tables",
-      "unchecked": true
+      "url": "https://bjs.ojp.gov/library/publications/jail-inmates-midyear-2010-statistical-tables"
     },
     "albuquerque.jail.rate.data.2": {
       "name": "State Criminal Alien Assistance Program funding",
       "by": "U.S. Bureau of Justice Assistance",
-      "url": "https://bja.ojp.gov/program/scaap/funding",
-      "unchecked": true
+      "url": "https://bja.ojp.gov/program/scaap/funding"
     },
     "albuquerque.jail.rate.data.3": {
       "name": "Metropolitan Detention Center, June 30, 2025, table 1",
       "by": "University of New Mexico, Institute for Social Research",
-      "url": "https://isr.unm.edu/reports/2025/bernalillo-county-metropolitan-detention-center-analysis-of-the-jail-population-june-30-2025.pdf",
-      "unchecked": true
+      "url": "https://web.archive.org/web/20260512032604/https://isr.unm.edu/reports/2025/bernalillo-county-metropolitan-detention-center-analysis-of-the-jail-population-june-30-2025.pdf"
     },
     "albuquerque.jail.total.more.1": {
       "name": "Metropolitan Detention Center",
       "by": "Bernalillo County",
-      "url": "https://www.bernco.gov/metropolitan-detention-center/",
-      "unchecked": true
+      "url": "https://www.bernco.gov/metropolitan-detention-center/"
     },
     "albuquerque.jail.total.more.2": {
       "name": "Metropolitan Detention Center jail population, December 2023",
       "by": "University of New Mexico",
-      "url": "https://isr.unm.edu/reports/2024/bernalillo-county-metropolitan-detention-center-analysis-of-the-jail-population-december-31-2023.pdf#page=3",
-      "unchecked": true
+      "url": "https://web.archive.org/web/20260512191743/https://isr.unm.edu/reports/2024/bernalillo-county-metropolitan-detention-center-analysis-of-the-jail-population-december-31-2023.pdf#page=3"
     },
     "albuquerque.crime.officers.more.1": {
       "name": "Staffing study, March 2025",
@@ -392,8 +378,7 @@
     "atlanta.budget.total.more.1": {
       "name": "Office of Budget and Fiscal Policy",
       "by": "City of Atlanta",
-      "url": "https://www.atlantaga.gov/government/departments/finance/office-of-budget-and-fiscal-policy",
-      "unchecked": true
+      "url": "https://www.atlantaga.gov/government/departments/finance/office-of-budget-and-fiscal-policy"
     },
     "atlanta.budget.total.more.2": {
       "name": "Open data hub",
@@ -403,32 +388,27 @@
     "atlanta.nonprofits.total.more.1": {
       "name": "Grants and Community Development",
       "by": "City of Atlanta",
-      "url": "https://www.atlantaga.gov/government/departments/grants-and-community-development",
-      "unchecked": true
+      "url": "https://www.atlantaga.gov/government/departments/grants-and-community-development"
     },
     "atlanta.nonprofits.total.more.2": {
       "name": "Emergency Solutions Grant",
       "by": "City of Atlanta",
-      "url": "https://www.atlantaga.gov/government/departments/grants-and-community-development/programs-and-certifications/esg",
-      "unchecked": true
+      "url": "https://www.atlantaga.gov/government/departments/grants-and-community-development/programs-and-certifications/esg"
     },
     "atlanta.costs.pay.more.1": {
       "name": "City pay schedule",
       "by": "Atlanta City Council",
-      "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/14452/638490267254200000#page=23",
-      "unchecked": true
+      "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/14452/638490267254200000#page=23"
     },
     "atlanta.costs.total.more.2": {
       "name": "Ridership",
       "by": "MARTA",
-      "url": "https://itsmarta.com/KPIRidership.aspx",
-      "unchecked": true
+      "url": "https://itsmarta.com/KPIRidership.aspx"
     },
     "atlanta.costs.schools.more.1": {
       "name": "Budget services",
       "by": "Atlanta Public Schools",
-      "url": "https://www.atlantapublicschools.us/about/departments/finance/budget-services",
-      "unchecked": true
+      "url": "https://www.atlantapublicschools.us/about/departments/finance/budget-services"
     },
     "atlanta.schools.total.more.2": {
       "name": "Georgia School Grades",
@@ -438,8 +418,7 @@
     "atlanta.crime.total.more.1": {
       "name": "Crime statistics",
       "by": "Atlanta Police Department",
-      "url": "https://www.atlantapd.org/community/crime-statistics",
-      "unchecked": true
+      "url": "https://www.atlantapd.org/community/crime-statistics"
     },
     "atlanta.crime.total.more.2": {
       "name": "Atlanta Police open data",
@@ -449,8 +428,7 @@
     "atlanta.budget.debt.more.1": {
       "name": "Financial reports",
       "by": "City of Atlanta",
-      "url": "https://www.atlantaga.gov/government/departments/finance/office-of-the-controller/financial-reports",
-      "unchecked": true
+      "url": "https://www.atlantaga.gov/government/departments/finance/office-of-the-controller/financial-reports"
     },
     "atlanta.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -470,8 +448,7 @@
     "atlanta.homelessness.total.more.2": {
       "name": "Resources for Atlantans experiencing homelessness",
       "by": "City of Atlanta",
-      "url": "https://www.atlantaga.gov/home/showpublisheddocument/49465/637460442414070000#page=24",
-      "unchecked": true
+      "url": "https://www.atlantaga.gov/home/showpublisheddocument/49465/637460442414070000#page=24"
     },
     "atlanta.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
@@ -491,8 +468,7 @@
     "atlanta.jail.rate.data.2": {
       "name": "State Criminal Alien Assistance Program awards",
       "by": "U.S. Bureau of Justice Assistance",
-      "url": "https://bja.ojp.gov/program/scaap/funding",
-      "unchecked": true
+      "url": "https://bja.ojp.gov/program/scaap/funding"
     },
     "atlanta.jail.rate.data.3": {
       "name": "Jail feasibility study, table 3",
@@ -502,8 +478,7 @@
     "atlanta.jail.total.more.1": {
       "name": "Inmate search",
       "by": "Fulton County Sheriff’s Office",
-      "url": "https://fcsoga.org/inmate-search/",
-      "unchecked": true
+      "url": "https://fcsoga.org/inmate-search/"
     },
     "atlanta.jail.total.more.2": {
       "name": "Daily jail population by location",
@@ -513,8 +488,7 @@
     "atlanta.crime.officers.more.1": {
       "name": "Police staffing briefing, 2025",
       "by": "Atlanta City Council",
-      "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/17349/638826473516770000#page=16",
-      "unchecked": true
+      "url": "https://citycouncil.atlantaga.gov/home/showpublisheddocument/17349/638826473516770000#page=16"
     },
     "atlanta.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -529,20 +503,17 @@
     "atlanta.mayors.data.3": {
       "name": "Mayoral inauguration",
       "by": "City of Atlanta",
-      "url": "https://www.atlantaga.gov/government/mayor-s-office/meet-the-mayor/mayor-dickens-inauguration",
-      "unchecked": true
+      "url": "https://www.atlantaga.gov/government/mayor-s-office/meet-the-mayor/mayor-dickens-inauguration"
     },
     "atlanta.mayors.more.1": {
       "name": "Office of the mayor",
       "by": "City of Atlanta",
-      "url": "https://www.atlantaga.gov/government/mayor-s-office",
-      "unchecked": true
+      "url": "https://www.atlantaga.gov/government/mayor-s-office"
     },
     "aurora.budget.total.more.1": {
       "name": "City budget",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/cms/one.aspx?objectId=16401631",
-      "unchecked": true
+      "url": "https://www.auroragov.org/cms/one.aspx?objectId=16401631"
     },
     "aurora.budget.total.more.2": {
       "name": "Open data",
@@ -552,32 +523,27 @@
     "aurora.nonprofits.total.more.1": {
       "name": "Spirit of Aurora funding",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/cms/One.aspx?pageId=20921403&portalId=16242704",
-      "unchecked": true
+      "url": "https://www.auroragov.org/cms/One.aspx?pageId=20921403&portalId=16242704"
     },
     "aurora.nonprofits.total.more.2": {
       "name": "Neighborhood grants",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/residents/neighborhood_resources/neighborhood_mini-_grant_program",
-      "unchecked": true
+      "url": "https://www.auroragov.org/residents/neighborhood_resources/neighborhood_mini-_grant_program"
     },
     "aurora.costs.pay.more.1": {
       "name": "City pay tables, 2026–27",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/common/pages/GetFile.ashx?key=ZFZHAdyo#page=5",
-      "unchecked": true
+      "url": "https://www.auroragov.org/common/pages/GetFile.ashx?key=ZFZHAdyo#page=5"
     },
     "aurora.costs.total.more.2": {
       "name": "Ridership",
       "by": "Regional Transportation District",
-      "url": "https://www.rtd-denver.com/public-information-dashboards/ridership",
-      "unchecked": true
+      "url": "https://www.rtd-denver.com/public-information-dashboards/ridership"
     },
     "aurora.costs.schools.more.1": {
       "name": "Financial transparency and budget",
       "by": "Aurora Public Schools",
-      "url": "https://www.aurorak12.org/about/financial_transparency_budget",
-      "unchecked": true
+      "url": "https://www.aurorak12.org/about/financial_transparency_budget"
     },
     "aurora.schools.total.more.2": {
       "name": "District performance framework",
@@ -592,8 +558,7 @@
     "aurora.crime.total.more.2": {
       "name": "Crime data",
       "by": "Aurora Police Department",
-      "url": "https://www.auroragov.org/residents/public_safety/police/crime_data",
-      "unchecked": true
+      "url": "https://www.auroragov.org/residents/public_safety/police/crime_data"
     },
     "aurora.crime.total.more.3": {
       "name": "Crime statistics",
@@ -603,8 +568,7 @@
     "aurora.budget.debt.more.1": {
       "name": "Financial statements, 2025",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/common/pages/GetFile.ashx?key=tklGAQ%2B3#page=1",
-      "unchecked": true
+      "url": "https://www.auroragov.org/common/pages/GetFile.ashx?key=tklGAQ%2B3#page=1"
     },
     "aurora.homelessness.beds.data.2": {
       "name": "Homeless count for this area, 2025",
@@ -624,14 +588,12 @@
     "aurora.homelessness.total.more.3": {
       "name": "Aurora Regional Navigation Campus",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/residents/community_development/homelessness_in_aurora/aurora_regional_navigation_campus",
-      "unchecked": true
+      "url": "https://www.auroragov.org/residents/community_development/homelessness_in_aurora/aurora_regional_navigation_campus"
     },
     "aurora.crime.bycrime.data.1": {
       "name": "Confirmed shooting victims",
       "by": "Aurora Police Department",
-      "url": "https://www.auroragov.org/cms/One.aspx?pageId=21299471&portalId=16242704",
-      "unchecked": true
+      "url": "https://www.auroragov.org/cms/One.aspx?pageId=21299471&portalId=16242704"
     },
     "aurora.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
@@ -681,20 +643,17 @@
     "aurora.jail.total.more.1": {
       "name": "Jail population",
       "by": "Colorado Division of Criminal Justice",
-      "url": "https://dcj.colorado.gov/dcj-offices/ors/dashb-jcs-jailpop",
-      "unchecked": true
+      "url": "https://dcj.colorado.gov/dcj-offices/ors/dashb-jcs-jailpop"
     },
     "aurora.jail.total.more.2": {
       "name": "Courts and detention",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/residents/public_safety/courts___detention",
-      "unchecked": true
+      "url": "https://www.auroragov.org/residents/public_safety/courts___detention"
     },
     "aurora.crime.officers.more.1": {
       "name": "Recommendations for the Aurora Police Department",
       "by": "21CP Solutions",
-      "url": "https://www.auroragov.org/UserFiles/Servers/Server_1881137/Image/Residents/Public%20Safety/21CP%20Solutions--Recommendations%20for%20the%20Aurora%20Police%20Department--August%202021%20.pdf#page=9",
-      "unchecked": true
+      "url": "https://www.auroragov.org/UserFiles/Servers/Server_1881137/Image/Residents/Public%20Safety/21CP%20Solutions--Recommendations%20for%20the%20Aurora%20Police%20Department--August%202021%20.pdf#page=9"
     },
     "aurora.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -704,14 +663,12 @@
     "aurora.mayors.data.1": {
       "name": "Mayor and City Council history",
       "by": "Aurora History Museum",
-      "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/City%20Hall/Mayor%20%26%20City%20Council/Mayor%20and%20Council%20Member/001648.pdf#page=3",
-      "unchecked": true
+      "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_1881137/File/City%20Hall/Mayor%20%26%20City%20Council/Mayor%20and%20Council%20Member/001648.pdf#page=3"
     },
     "aurora.mayors.data.2": {
       "name": "Running for office",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/city_hall/elections/running_for_office",
-      "unchecked": true
+      "url": "https://www.auroragov.org/city_hall/elections/running_for_office"
     },
     "aurora.mayors.data.3": {
       "name": "Mayor pro tem election",
@@ -736,8 +693,7 @@
     "aurora.mayors.data.7": {
       "name": "Elections archives",
       "by": "City of Aurora",
-      "url": "https://www.goaurora.org/cms/One.aspx?pageId=16439610&portalId=16242704",
-      "unchecked": true
+      "url": "https://www.goaurora.org/cms/One.aspx?pageId=16439610&portalId=16242704"
     },
     "aurora.mayors.data.8": {
       "name": "Council appoints a new mayor",
@@ -747,8 +703,7 @@
     "aurora.mayors.more.1": {
       "name": "Mayor",
       "by": "City of Aurora",
-      "url": "https://www.auroragov.org/city_hall/mayor___city_council/mayor___council_members/mike_coffman",
-      "unchecked": true
+      "url": "https://www.auroragov.org/city_hall/mayor___city_council/mayor___council_members/mike_coffman"
     },
     "austin.crime.total.more.1": {
       "name": "APD datasets and reports",
@@ -873,32 +828,27 @@
     "bakersfield.budget.total.more.1": {
       "name": "City budget",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/city-budget",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/city-budget"
     },
     "bakersfield.budget.total.more.2": {
       "name": "GIS mapping portal",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/gis-mapping-portal",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/gis-mapping-portal"
     },
     "bakersfield.nonprofits.total.more.1": {
       "name": "Entitlement grants",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/entitlement-grants-0",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/entitlement-grants-0"
     },
     "bakersfield.nonprofits.total.more.2": {
       "name": "Community development",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/community-development-0",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/community-development-0"
     },
     "bakersfield.costs.pay.more.1": {
       "name": "Classification and compensation",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/classification-compensation?contentId=150ec545-bb43-498a-aa1b-a99a8382010e",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/classification-compensation?contentId=150ec545-bb43-498a-aa1b-a99a8382010e"
     },
     "bakersfield.costs.total.more.2": {
       "name": "Ridership growth and system improvements",
@@ -908,8 +858,7 @@
     "bakersfield.costs.schools.more.1": {
       "name": "Budget",
       "by": "Bakersfield City School District",
-      "url": "https://www.bcsd.com/business-services/fiscal-services/budget",
-      "unchecked": true
+      "url": "https://www.bcsd.com/business-services/fiscal-services/budget"
     },
     "bakersfield.schools.total.more.2": {
       "name": "Bakersfield City summary",
@@ -929,8 +878,7 @@
     "bakersfield.budget.debt.more.1": {
       "name": "Annual comprehensive financial reports",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/annual-comprehensive-financial-reports",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/annual-comprehensive-financial-reports"
     },
     "bakersfield.homelessness.beds.data.2": {
       "name": "Homeless count, 2025",
@@ -950,8 +898,7 @@
     "bakersfield.homelessness.total.more.3": {
       "name": "Brundage Lane Navigation Center",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/brundage-lane-navigation-center-homelessness",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/brundage-lane-navigation-center-homelessness"
     },
     "bakersfield.homelessness.funding.data.1": {
       "name": "Homelessness grants, 2025",
@@ -1001,8 +948,7 @@
     "bakersfield.jail.total.more.2": {
       "name": "Jail Profile Survey dashboard",
       "by": "California Board of State and Community Corrections",
-      "url": "https://www.bscc.ca.gov/jps-dashboard/",
-      "unchecked": true
+      "url": "https://www.bscc.ca.gov/jps-dashboard/"
     },
     "bakersfield.crime.officers.more.1": {
       "name": "Reserve officers",
@@ -1017,8 +963,7 @@
     "bakersfield.mayors.data.1": {
       "name": "Harvey L. Hall",
       "by": "California State University",
-      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/harvey-l-hall.aspx",
-      "unchecked": true
+      "url": "https://www.calstate.edu/impact-of-the-csu/alumni/Honorary-Degrees/Pages/harvey-l-hall.aspx"
     },
     "bakersfield.mayors.data.2": {
       "name": "Karen Goh",
@@ -1033,8 +978,7 @@
     "bakersfield.mayors.more.1": {
       "name": "Meet our mayor",
       "by": "City of Bakersfield",
-      "url": "https://www.bakersfieldcity.us/meet-our-mayor",
-      "unchecked": true
+      "url": "https://www.bakersfieldcity.us/meet-our-mayor"
     },
     "baltimore.budget.total.more.1": {
       "name": "Bureau of the Budget and Management Research",
@@ -1047,22 +991,19 @@
       "url": "https://data.baltimorecity.gov/"
     },
     "baltimore.nonprofits.total.more.1": {
-      "name": "Community Catalyst Grants program",
+      "name": "Community Catalyst Grants",
       "by": "Baltimore Department of Housing and Community Development",
-      "url": "https://dhcd.baltimorecity.gov/sites/default/files/COMMUNITY%20CATALYST%20GRANTS%20PROGRAM-CAPITAL%20FUNDING-8-17-25.pdf#page=4",
-      "unchecked": true
+      "url": "https://www.baltimorecity.gov/dhcd/our-work/neighborhood-development/city-grant-opportunities/ccgrants"
     },
     "baltimore.nonprofits.total.more.2": {
       "name": "Financial grants",
       "by": "City of Baltimore",
-      "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/administrative-manual/400/AM-404-1",
-      "unchecked": true
+      "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/administrative-manual/400/AM-404-1"
     },
     "baltimore.costs.pay.more.1": {
       "name": "Salary policy",
       "by": "City of Baltimore",
-      "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/administrative-manual/200/AM-205-1",
-      "unchecked": true
+      "url": "https://codes.baltimorecity.gov/us/md/cities/baltimore/administrative-manual/200/AM-205-1"
     },
     "baltimore.costs.total.more.2": {
       "name": "Performance improvement",
@@ -1077,8 +1018,7 @@
     "baltimore.schools.total.more.2": {
       "name": "Districts and schools",
       "by": "Maryland State Department of Education",
-      "url": "https://reportcard.msde.maryland.gov/SchoolsList/Index?l=30",
-      "unchecked": true
+      "url": "https://reportcard.msde.maryland.gov/SchoolsList/Index?l=30"
     },
     "baltimore.crime.bycrime.data.1": {
       "name": "Part 1 crime",
@@ -1108,14 +1048,12 @@
     "baltimore.homelessness.inout.data.3": {
       "name": "2015 PIT and HIC results webinar",
       "by": "City of Baltimore",
-      "url": "https://homeless.baltimorecity.gov/sites/default/files/2015%20PIT-HIC%20Results%20Webinar.pdf#page=21",
-      "unchecked": true
+      "url": "https://web.archive.org/web/20220705133131/https://homeless.baltimorecity.gov/sites/default/files/2015%20PIT-HIC%20Results%20Webinar.pdf#page=21"
     },
     "baltimore.homelessness.inout.data.4": {
       "name": "FY 2016 Continuum of Care application",
       "by": "City of Baltimore",
-      "url": "https://homeless.baltimorecity.gov/sites/default/files/CoC%20Application%20-%20FINAL.pdf#page=34",
-      "unchecked": true
+      "url": "https://web.archive.org/web/20240622181518/https://homeless.baltimorecity.gov/sites/default/files/CoC%20Application%20-%20FINAL.pdf#page=34"
     },
     "baltimore.homelessness.total.more.1": {
       "name": "2025 Baltimore City PIT count report",
@@ -1133,46 +1071,39 @@
       "url": "https://files.hudexchange.info/reports/published/CoC_AwardComp_CoC_MD-501-2025_MD_2025.pdf"
     },
     "baltimore.homelessness.funding.more.1": {
-      "name": "2025 HUD Continuum of Care request for proposals",
+      "name": "Grant opportunities",
       "by": "Mayor’s Office of Homeless Services",
-      "url": "https://homeless.baltimorecity.gov/sites/default/files/Updated%20FY%202025%20CoC%20Baltimore%20City%20RFP.pdf#page=4",
-      "unchecked": true
+      "url": "https://www.baltimorecity.gov/homeless/resources-for-service-providers/grant-opportunities"
     },
     "baltimore.jail.rate.data.1": {
       "name": "FY 2021 annual average daily population, Total DPDS",
       "by": "Maryland Department of Public Safety and Correctional Services",
-      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/research/Annual%20ADP%20FY%202021.pdf",
-      "unchecked": true
+      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/research/Annual%20ADP%20FY%202021.pdf"
     },
     "baltimore.jail.rate.data.2": {
       "name": "FY 2022 annual average daily population, Total DPDS",
       "by": "Maryland Department of Public Safety and Correctional Services",
-      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202022.pdf",
-      "unchecked": true
+      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202022.pdf"
     },
     "baltimore.jail.rate.data.3": {
       "name": "FY 2023 annual average daily population, Total DPDS",
       "by": "Maryland Department of Public Safety and Correctional Services",
-      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202023.pdf",
-      "unchecked": true
+      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202023.pdf"
     },
     "baltimore.jail.rate.data.4": {
       "name": "FY 2024 annual average daily population, Total DPDS",
       "by": "Maryland Department of Public Safety and Correctional Services",
-      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202024.pdf",
-      "unchecked": true
+      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202024.pdf"
     },
     "baltimore.jail.rate.data.5": {
       "name": "FY 2025 annual average daily population, Total DPDS",
       "by": "Maryland Department of Public Safety and Correctional Services",
-      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202025.pdf",
-      "unchecked": true
+      "url": "https://dpscs.maryland.gov/publicinfo/publications/pdfs/Annual%20ADP%20FY%202025.pdf"
     },
     "baltimore.jail.total.more.1": {
       "name": "Pretrial detention",
       "by": "Maryland Department of Public Safety and Correctional Services",
-      "url": "https://dpscs.maryland.gov/pretrial-detention/index.shtml",
-      "unchecked": true
+      "url": "https://dpscs.maryland.gov/pretrial-detention/index.shtml"
     },
     "baltimore.jail.total.more.2": {
       "name": "Division of Pretrial Detention and Services, FY 2027",
@@ -1367,14 +1298,12 @@
     "charlotte.crime.officers.more.1": {
       "name": "CMPD 2025 annual report",
       "by": "Charlotte-Mecklenburg Police",
-      "url": "https://www.charlottenc.gov/files/assets/police/v/1/documents/reports/2025_cmpd_anlrpt-web.pdf",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/files/assets/police/v/1/documents/reports/2025_cmpd_anlrpt-web.pdf"
     },
     "charlotte.budget.total.more.1": {
       "name": "Strategy and Budget",
       "by": "City of Charlotte",
-      "url": "https://www.charlottenc.gov/City-Government/Departments/Strategy-Budget",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/City-Government/Departments/Strategy-Budget"
     },
     "charlotte.budget.total.more.2": {
       "name": "City of Charlotte open data portal",
@@ -1384,14 +1313,12 @@
     "charlotte.schools.spending.more.1": {
       "name": "Budgets",
       "by": "Charlotte-Mecklenburg Schools",
-      "url": "https://www.cmsk12.org/finance/budgets",
-      "unchecked": true
+      "url": "https://www.cmsk12.org/finance/budgets"
     },
     "charlotte.schools.total.more.2": {
       "name": "North Carolina school report cards",
       "by": "NC Department of Public Instruction",
-      "url": "https://ncreports.ondemand.sas.com/src/?county=Mecklenburg",
-      "unchecked": true
+      "url": "https://ncreports.ondemand.sas.com/src/?county=Mecklenburg"
     },
     "charlotte.homelessness.beds.data.2": {
       "name": "Homeless count for this area, 2025",
@@ -1406,32 +1333,27 @@
     "charlotte.nonprofits.total.more.1": {
       "name": "Financial partner program overview",
       "by": "City of Charlotte",
-      "url": "https://www.charlottenc.gov/files/sharedassets/city/v/2/city-government/departments/documents/budget/financial-partners/program-overview.pdf",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/files/sharedassets/city/v/2/city-government/departments/documents/budget/financial-partners/program-overview.pdf"
     },
     "charlotte.nonprofits.total.more.2": {
-      "name": "Nonprofit housing support grants",
+      "name": "Request for housing proposals",
       "by": "City of Charlotte",
-      "url": "https://www.charlottenc.gov/Growth-and-Development/Doing-Business/Contract-Opportunities/Housing-Grants",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/Streets-and-Neighborhoods/Housing/Resources-for-Developers-and-Contractors/Request-for-Proposals"
     },
     "charlotte.costs.pay.more.1": {
       "name": "City of Charlotte employee salaries",
       "by": "City of Charlotte",
-      "url": "https://data.charlottenc.gov/datasets/2eaeb9bbc40c4bc6816170ba08e71021",
-      "unchecked": true
+      "url": "https://data.charlottenc.gov/datasets/2eaeb9bbc40c4bc6816170ba08e71021"
     },
     "charlotte.costs.total.more.2": {
       "name": "Metropolitan Transit Commission packet with ridership report, Aug 2024",
       "by": "Charlotte Area Transit System",
-      "url": "https://www.charlottenc.gov/files/sharedassets/cats/v/1/mtc-meeting-summaries-amp-agendas/agenda-packets-2024/mtc-agenda-packet-for-wednesday-august-28-2024-meeting.pdf",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/files/sharedassets/cats/v/1/mtc-meeting-summaries-amp-agendas/agenda-packets-2024/mtc-agenda-packet-for-wednesday-august-28-2024-meeting.pdf"
     },
     "charlotte.crime.total.more.1": {
       "name": "Crime statistics report",
       "by": "Charlotte-Mecklenburg Police",
-      "url": "https://www.charlottenc.gov/cmpd/News-Information/Crime-Statistics-Report",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/cmpd/News-Information/Crime-Statistics-Report"
     },
     "charlotte.crime.total.more.2": {
       "name": "CMPD incidents",
@@ -1441,8 +1363,7 @@
     "charlotte.budget.debt.more.1": {
       "name": "Annual comprehensive financial reports",
       "by": "City of Charlotte Finance",
-      "url": "https://www.charlottenc.gov/City-Government/Departments/Finance/Publications",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/City-Government/Departments/Finance/Publications"
     },
     "charlotte.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -1467,14 +1388,12 @@
     "charlotte.jail.total.more.1": {
       "name": "Detention Center Central",
       "by": "Mecklenburg County Sheriff's Office",
-      "url": "https://www.mecksheriff.com/index.php/detention-center-central/",
-      "unchecked": true
+      "url": "https://www.mecksheriff.com/index.php/detention-center-central/"
     },
     "charlotte.jail.total.more.2": {
       "name": "Safety and Justice Challenge",
       "by": "Mecklenburg County Criminal Justice Services",
-      "url": "https://cjs.mecknc.gov/Safety-Justice-Challenge",
-      "unchecked": true
+      "url": "https://cjs.mecknc.gov/Safety-Justice-Challenge"
     },
     "charlotte.mayors.data.1": {
       "name": "Mayor of Charlotte, North Carolina",
@@ -1489,8 +1408,7 @@
     "charlotte.mayors.more.1": {
       "name": "Mayor and council history, 1991 to 2027",
       "by": "City of Charlotte",
-      "url": "https://www.charlottenc.gov/files/sharedassets/city/v/5/city-government/leadership/documents/council/mayor-council-history-1991-2027.pdf",
-      "unchecked": true
+      "url": "https://www.charlottenc.gov/files/sharedassets/city/v/5/city-government/leadership/documents/council/mayor-council-history-1991-2027.pdf"
     },
     "chicago.budget.debt.more.2": {
       "name": "Budget publications",
@@ -1530,8 +1448,7 @@
     "chicago.crime.total.more.1": {
       "name": "Reports, data and statistics",
       "by": "Chicago Police Department",
-      "url": "https://www.chicagopolice.org/data-statistics/",
-      "unchecked": true
+      "url": "https://www.chicagopolice.org/data-statistics/"
     },
     "chicago.nonprofits.orgs.data.1": {
       "name": "Payments",
@@ -1541,8 +1458,7 @@
     "chicago.budget.debt.more.1": {
       "name": "Annual comprehensive financial report, 2024",
       "by": "City of Chicago",
-      "url": "https://www.chicago.gov/content/dam/city/depts/fin/supp_info/CAFR/2024CAFR/ACFR_2024.pdf",
-      "unchecked": true
+      "url": "https://www.chicago.gov/content/dam/city/depts/fin/supp_info/CAFR/2024CAFR/ACFR_2024.pdf"
     },
     "chicago.homelessness.beds.data.2": {
       "name": "Homeless count for this area, 2025",
@@ -1552,14 +1468,12 @@
     "chicago.homelessness.total.more.1": {
       "name": "2025 homeless point-in-time count report",
       "by": "City of Chicago Department of Family and Support Services",
-      "url": "https://www.chicago.gov/content/dam/city/depts/fss/supp_info/Homeless/2025-Homeless-PointInTimeReport/2025%20Homeless%20Point-in-Time%20Count%20Report.pdf",
-      "unchecked": true
+      "url": "https://www.chicago.gov/content/dam/city/depts/fss/supp_info/Homeless/2025-Homeless-PointInTimeReport/2025%20Homeless%20Point-in-Time%20Count%20Report.pdf"
     },
     "chicago.homelessness.total.more.2": {
       "name": "2025 annual report on homelessness",
       "by": "City of Chicago Department of Family and Support Services",
-      "url": "https://www.chicago.gov/content/dam/city/depts/fss/supp_info/Homeless/2025-Homeless-PointInTimeReport/2025%20Annual%20Report%20on%20Homelessness.pdf",
-      "unchecked": true
+      "url": "https://www.chicago.gov/content/dam/city/depts/fss/supp_info/Homeless/2025-Homeless-PointInTimeReport/2025%20Annual%20Report%20on%20Homelessness.pdf"
     },
     "chicago.crime.bycrime.data.2": {
       "name": "Victims of homicides and non-fatal shootings",
@@ -1629,14 +1543,12 @@
     "colorado-springs.costs.schools.more.1": {
       "name": "District departments",
       "by": "Colorado Springs School District 11",
-      "url": "https://www.d11.org/departments",
-      "unchecked": true
+      "url": "https://www.d11.org/departments"
     },
     "colorado-springs.schools.total.more.2": {
-      "name": "SchoolView district framework",
+      "name": "SchoolView district data",
       "by": "Colorado Department of Education",
-      "url": "https://sites.cde.state.co.us/schoolview/frameworks/official/0100",
-      "unchecked": true
+      "url": "https://www.cde.state.co.us/schoolview/explore/welcome"
     },
     "colorado-springs.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -1651,8 +1563,7 @@
     "colorado-springs.homelessness.inout.data.3": {
       "name": "Point-in-time count comparison, 2011–2021",
       "by": "Pikes Peak Continuum of Care",
-      "url": "https://www.ppchp.org/wp-content/uploads/2021/08/PIT-HIC-ComparisonCharts-2011-thru-2021.pdf#page=1",
-      "unchecked": true
+      "url": "https://web.archive.org/web/20231208100641/https://www.ppchp.org/wp-content/uploads/2021/08/PIT-HIC-ComparisonCharts-2011-thru-2021.pdf#page=1"
     },
     "colorado-springs.homelessness.total.more.1": {
       "name": "Point-in-time count",
@@ -1752,8 +1663,7 @@
     "colorado-springs.mayors.data.3": {
       "name": "Bach’s inauguration",
       "by": "The Gazette",
-      "url": "https://gazette.com/2011/06/07/bach-our-best-days-are-ahead-f745b04c-ee56-54df-987c-3ab4be779b9e/",
-      "unchecked": true
+      "url": "https://gazette.com/2011/06/07/bach-our-best-days-are-ahead-f745b04c-ee56-54df-987c-3ab4be779b9e/"
     },
     "colorado-springs.mayors.data.4": {
       "name": "Suthers sworn in",
@@ -1773,8 +1683,7 @@
     "columbus.crime.total.more.1": {
       "name": "Police transparency",
       "by": "City of Columbus",
-      "url": "https://www.columbus.gov/Services/Public-Safety/Police/Police-Transparency",
-      "unchecked": true
+      "url": "https://www.columbus.gov/Services/Public-Safety/Police/Police-Transparency"
     },
     "columbus.crime.total.more.2": {
       "name": "Police incident reports",
@@ -1784,20 +1693,17 @@
     "columbus.budget.total.more.1": {
       "name": "Budget management",
       "by": "City of Columbus Finance and Management",
-      "url": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Budget-Management",
-      "unchecked": true
+      "url": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Budget-Management"
     },
     "columbus.budget.total.more.2": {
       "name": "Finance and Management document library",
       "by": "City of Columbus",
-      "url": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Finance-and-Management-Document-Library",
-      "unchecked": true
+      "url": "https://www.columbus.gov/Government/Departments/Finance-and-Management/Finance-and-Management-Document-Library"
     },
     "columbus.schools.spending.more.1": {
       "name": "Office of the Treasurer",
       "by": "Columbus City Schools",
-      "url": "https://www.ccsoh.us/our-district/treasurer",
-      "unchecked": true
+      "url": "https://www.ccsoh.us/our-district/treasurer"
     },
     "columbus.schools.total.more.2": {
       "name": "Ohio school report cards: Columbus City",
@@ -1812,44 +1718,37 @@
     "columbus.homelessness.total.more.1": {
       "name": "Point-in-time count report 2025",
       "by": "Community Shelter Board",
-      "url": "https://www.csb.org/cdn/CSB-2025-Point-in-Time-Count-Report-FINAL.pdf",
-      "unchecked": true
+      "url": "https://www.csb.org/cdn/CSB-2025-Point-in-Time-Count-Report-FINAL.pdf"
     },
     "columbus.homelessness.total.more.2": {
       "name": "2025 point-in-time count",
       "by": "Community Shelter Board",
-      "url": "https://www.csb.org/how-we-do-it/point-in-time-count-2025/",
-      "unchecked": true
+      "url": "https://www.csb.org/how-we-do-it/point-in-time-count-2025/"
     },
     "columbus.nonprofits.total.more.1": {
       "name": "Columbus announces 2026 nonprofit grants",
       "by": "City of Columbus",
-      "url": "https://www.columbus.gov/News-articles/Columbus-Announces-2026-Nonprofit-Grants",
-      "unchecked": true
+      "url": "https://www.columbus.gov/News-articles/Columbus-Announces-2026-Nonprofit-Grants"
     },
     "columbus.nonprofits.total.more.2": {
       "name": "Human services resources",
       "by": "City of Columbus Development",
-      "url": "https://www.columbus.gov/Government/Departments/Development/Human-Services-Resources",
-      "unchecked": true
+      "url": "https://www.columbus.gov/Government/Departments/Development/Human-Services-Resources"
     },
     "columbus.costs.pay.more.1": {
       "name": "Labor relations",
       "by": "City of Columbus Human Resources",
-      "url": "https://www.columbus.gov/Government/Departments/Human-Resources/Labor-Relations",
-      "unchecked": true
+      "url": "https://www.columbus.gov/Government/Departments/Human-Resources/Labor-Relations"
     },
     "columbus.costs.total.more.2": {
       "name": "COTA 2025 annual report",
       "by": "Central Ohio Transit Authority",
-      "url": "https://cota.com/2025-annual-report/",
-      "unchecked": true
+      "url": "https://cota.com/2025-annual-report/"
     },
     "columbus.budget.debt.more.1": {
       "name": "2025 annual comprehensive financial report",
       "by": "City of Columbus Auditor",
-      "url": "https://www.columbus.gov/files/sharedassets/city/v/1/city-auditor/acfr/accessible-acfr/pdfua-compliant-2025-city-of-columbus-acfr-final.pdf",
-      "unchecked": true
+      "url": "https://www.columbus.gov/files/sharedassets/city/v/1/city-auditor/acfr/accessible-acfr/pdfua-compliant-2025-city-of-columbus-acfr-final.pdf"
     },
     "columbus.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -1879,14 +1778,12 @@
     "columbus.jail.total.more.1": {
       "name": "Corrections",
       "by": "Franklin County Sheriff's Office",
-      "url": "https://sheriff.franklincountyohio.gov/About-Us/Divisions/Corrections",
-      "unchecked": true
+      "url": "https://sheriff.franklincountyohio.gov/About-Us/Divisions/Corrections"
     },
     "columbus.jail.total.more.2": {
       "name": "2024 annual report",
       "by": "Franklin County Sheriff's Office",
-      "url": "https://sheriff.franklincountyohio.gov/files/assets/sheriff/v/1/documents/annual-report/2024-annual-report-web-copy.pdf",
-      "unchecked": true
+      "url": "https://sheriff.franklincountyohio.gov/files/assets/sheriff/v/1/documents/annual-report/2024-annual-report-web-copy.pdf"
     },
     "columbus.mayors.data.1": {
       "name": "Mayor of Columbus, Ohio",
@@ -1896,8 +1793,7 @@
     "columbus.mayors.more.1": {
       "name": "About Mayor Andrew J. Ginther",
       "by": "City of Columbus",
-      "url": "https://www.columbus.gov/Government/Mayors-Office/About-Mayor-Andrew-J.-Ginther",
-      "unchecked": true
+      "url": "https://www.columbus.gov/Government/Mayors-Office/About-Mayor-Andrew-J.-Ginther"
     },
     "dallas.budget.total.more.1": {
       "name": "Budget office",
@@ -1942,8 +1838,7 @@
     "dallas.schools.total.more.2": {
       "name": "Public information portal",
       "by": "Dallas ISD",
-      "url": "https://www.dallasisd.org/about/public-information-portal",
-      "unchecked": true
+      "url": "https://www.dallasisd.org/about/public-information-portal"
     },
     "dallas.crime.total.more.1": {
       "name": "Call, crime and arrest dashboard",
@@ -2063,8 +1958,7 @@
     "denver.schools.spending.more.2": {
       "name": "Financial transparency",
       "by": "Denver Public Schools",
-      "url": "https://financialservices.dpsk12.org/page/financial-transparency/",
-      "unchecked": true
+      "url": "https://financialservices.dpsk12.org/page/financial-transparency/"
     },
     "denver.crime.total.more.1": {
       "name": "Crime information",
@@ -2109,8 +2003,7 @@
     "denver.jail.total.more.2": {
       "name": "Jail population data",
       "by": "Colorado Division of Criminal Justice",
-      "url": "https://dcj.colorado.gov/dcj-offices/ors/dashb-jcs-jailpop",
-      "unchecked": true
+      "url": "https://dcj.colorado.gov/dcj-offices/ors/dashb-jcs-jailpop"
     },
     "denver.crime.officers.more.1": {
       "name": "Police Department",
@@ -2140,26 +2033,22 @@
     "detroit.budget.total.more.1": {
       "name": "Office of Budget",
       "by": "City of Detroit",
-      "url": "https://detroitmi.gov/departments/office-chief-financial-officer/ocfo-divisions/office-budget",
-      "unchecked": true
+      "url": "https://detroitmi.gov/departments/office-chief-financial-officer/ocfo-divisions/office-budget"
     },
     "detroit.budget.total.more.2": {
       "name": "Detroit open data portal",
       "by": "City of Detroit",
-      "url": "https://data.detroitmi.gov/",
-      "unchecked": true
+      "url": "https://data.detroitmi.gov/"
     },
     "detroit.costs.schools.more.1": {
       "name": "Budget and salary transparency reporting",
       "by": "Detroit Public Schools Community District",
-      "url": "https://www.detroitk12.org/about-dpscd/transparency-reports/budget-and-salary-transparency-reporting",
-      "unchecked": true
+      "url": "https://www.detroitk12.org/about-dpscd/transparency-reports/budget-and-salary-transparency-reporting"
     },
     "detroit.schools.total.more.2": {
       "name": "Accountability scorecard",
       "by": "Michigan Center for Educational Performance and Information",
-      "url": "https://www.mischooldata.org/accountability-scorecard/",
-      "unchecked": true
+      "url": "https://www.mischooldata.org/accountability-scorecard/"
     },
     "detroit.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -2179,38 +2068,32 @@
     "detroit.homelessness.total.more.2": {
       "name": "Homelessness",
       "by": "City of Detroit",
-      "url": "https://detroitmi.gov/departments/human-homeless-and-family-services/homelessness",
-      "unchecked": true
+      "url": "https://detroitmi.gov/departments/human-homeless-and-family-services/homelessness"
     },
     "detroit.nonprofits.total.more.1": {
       "name": "Neighborhood Opportunity Fund",
       "by": "City of Detroit",
-      "url": "https://detroitmi.gov/departments/housing-and-revitalization-department/nonprofits-and-community-groups/neighborhood-opportunity-fund",
-      "unchecked": true
+      "url": "https://detroitmi.gov/departments/housing-and-revitalization-department/nonprofits-and-community-groups/neighborhood-opportunity-fund"
     },
     "detroit.nonprofits.total.more.2": {
       "name": "Looking for a grant?",
       "by": "City of Detroit",
-      "url": "https://detroitmi.gov/departments/office-chief-financial-officer/ocfo-divisions/office-development-and-grants/looking-grant",
-      "unchecked": true
+      "url": "https://detroitmi.gov/departments/office-chief-financial-officer/ocfo-divisions/office-development-and-grants/looking-grant"
     },
     "detroit.costs.pay.more.1": {
       "name": "FY 2027 official compensation schedule",
       "by": "City of Detroit",
-      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-04/FY27%20Official%20Compensation%20Schedule%20Transmittal%20and%20Resolution.pdf",
-      "unchecked": true
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-04/FY27%20Official%20Compensation%20Schedule%20Transmittal%20and%20Resolution.pdf"
     },
     "detroit.costs.total.more.2": {
       "name": "DDOT performance dashboard",
       "by": "Detroit Department of Transportation",
-      "url": "https://detroitmi.gov/departments/detroit-department-transportation/ddot-performance-dashboard",
-      "unchecked": true
+      "url": "https://detroitmi.gov/departments/detroit-department-transportation/ddot-performance-dashboard"
     },
     "detroit.crime.total.more.1": {
       "name": "Daily overview crime report",
       "by": "Detroit Police Department",
-      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/events/2025-12/251216%20DPD%20Stats.pdf",
-      "unchecked": true
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/events/2025-12/251216%20DPD%20Stats.pdf"
     },
     "detroit.crime.total.more.2": {
       "name": "RMS crime incidents",
@@ -2220,8 +2103,7 @@
     "detroit.budget.debt.more.1": {
       "name": "Annual comprehensive financial report, 2024",
       "by": "City of Detroit",
-      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-01/City%20of%20Detroit%20FY2024%20ACFR%20FINAL-R%20%2012.20.2024.pdf",
-      "unchecked": true
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/2025-01/City%20of%20Detroit%20FY2024%20ACFR%20FINAL-R%20%2012.20.2024.pdf"
     },
     "detroit.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -2271,8 +2153,7 @@
     "detroit.mayors.more.1": {
       "name": "Mayor",
       "by": "City of Detroit",
-      "url": "https://detroitmi.gov/government/mayors-office/mayor",
-      "unchecked": true
+      "url": "https://detroitmi.gov/government/mayors-office/mayor"
     },
     "el-paso.budget.total.more.1": {
       "name": "Office of Management and Budget",
@@ -2302,8 +2183,7 @@
     "el-paso.costs.total.more.2": {
       "name": "FY 2027 adopted budget, Sun Metro ridership",
       "by": "City of El Paso",
-      "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Adopted-Budget-Book-Final-Compressed.pdf#page=130",
-      "unchecked": true
+      "url": "https://www.elpasotexas.gov/assets/Documents/CoEP/OMB/FY27-Budget/FY-2027-Adopted-Budget-Book-Final-Compressed.pdf#page=130"
     },
     "el-paso.costs.schools.more.1": {
       "name": "Budget and external financial management",
@@ -2453,8 +2333,7 @@
     "fort-worth.schools.total.more.2": {
       "name": "Financial transparency",
       "by": "Fort Worth ISD",
-      "url": "https://www.fwisd.org/departments/financial-transparency",
-      "unchecked": true
+      "url": "https://www.fwisd.org/departments/financial-transparency"
     },
     "fort-worth.crime.total.more.1": {
       "name": "Crime Data Center",
@@ -2524,14 +2403,12 @@
     "fresno.budget.total.more.1": {
       "name": "City budget",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/finance/budget/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/finance/budget/"
     },
     "fresno.budget.total.more.2": {
       "name": "Geographic information system",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/informationservices/geographic-information-system-gis/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/informationservices/geographic-information-system-gis/"
     },
     "fresno.nonprofits.total.more.1": {
       "name": "Community development grants",
@@ -2546,20 +2423,17 @@
     "fresno.costs.pay.more.1": {
       "name": "Policies and memoranda of understanding",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/personnel/human-resources-support/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/personnel/human-resources-support/"
     },
     "fresno.costs.total.more.2": {
       "name": "2025 transit productivity evaluation",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/wp-content/uploads/2026/03/2025-Transit-Productivity-Evaluation-1-10w1405.pdf#page=14",
-      "unchecked": true
+      "url": "https://www.fresno.gov/wp-content/uploads/2026/03/2025-Transit-Productivity-Evaluation-1-10w1405.pdf#page=14"
     },
     "fresno.costs.schools.more.1": {
       "name": "Fiscal services",
       "by": "Fresno Unified School District",
-      "url": "https://www.fresnounified.org/departments/fiscal-services",
-      "unchecked": true
+      "url": "https://www.fresnounified.org/departments/fiscal-services"
     },
     "fresno.schools.total.more.2": {
       "name": "Fresno Unified summary",
@@ -2569,20 +2443,17 @@
     "fresno.crime.total.more.1": {
       "name": "2024 annual report",
       "by": "Fresno Police Department",
-      "url": "https://www.fresno.gov/wp-content/uploads/2025/09/68801-AnnualReport2024_Final.pdf#page=12",
-      "unchecked": true
+      "url": "https://www.fresno.gov/wp-content/uploads/2025/09/68801-AnnualReport2024_Final.pdf#page=12"
     },
     "fresno.crime.total.more.2": {
       "name": "PD transparency portal",
       "by": "Fresno Police Department",
-      "url": "https://www.fresno.gov/police/transparency-portal/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/police/transparency-portal/"
     },
     "fresno.budget.debt.more.1": {
       "name": "Financial reports",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/finance/financial-reports/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/finance/financial-reports/"
     },
     "fresno.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -2597,8 +2468,7 @@
     "fresno.homelessness.inout.data.3": {
       "name": "Fresno-Madera homeless count history",
       "by": "Madera County",
-      "url": "https://www.maderacounty.com/home/showpublisheddocument/35568/638296913393530000#page=12",
-      "unchecked": true
+      "url": "https://www.maderacounty.com/home/showpublisheddocument/35568/638296913393530000#page=12"
     },
     "fresno.homelessness.total.more.1": {
       "name": "Point-in-time count",
@@ -2608,8 +2478,7 @@
     "fresno.homelessness.total.more.2": {
       "name": "Housing services",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/planning/housing-community-development/housing-services/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/planning/housing-community-development/housing-services/"
     },
     "fresno.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
@@ -2649,8 +2518,7 @@
     "fresno.crime.officers.more.1": {
       "name": "FY 2027 adopted budget, sworn public safety positions",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/wp-content/uploads/2026/11/FY-2027-Adopted-Budget-Web-Version.pdf#page=31",
-      "unchecked": true
+      "url": "https://www.fresno.gov/wp-content/uploads/2026/11/FY-2027-Adopted-Budget-Web-Version.pdf#page=31"
     },
     "fresno.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -2660,8 +2528,7 @@
     "fresno.mayors.data.1": {
       "name": "Election information",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/cityclerk/election-information/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/cityclerk/election-information/"
     },
     "fresno.mayors.data.2": {
       "name": "Congressional Record, March 31, 2008",
@@ -2671,14 +2538,12 @@
     "fresno.mayors.data.3": {
       "name": "Inaugural ceremony at City Hall",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/news/mayor-brand-speech-highlights-inaugural-ceremony-at-city-hall/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/news/mayor-brand-speech-highlights-inaugural-ceremony-at-city-hall/"
     },
     "fresno.mayors.data.4": {
       "name": "Mayor",
       "by": "City of Fresno",
-      "url": "https://www.fresno.gov/mayor/",
-      "unchecked": true
+      "url": "https://www.fresno.gov/mayor/"
     },
     "fresno.mayors.data.5": {
       "name": "Mayor of Fresno",
@@ -2693,8 +2558,7 @@
     "houston.budget.total.more.2": {
       "name": "Open Finance",
       "by": "City of Houston",
-      "url": "https://data.houstontx.gov/pages/openfinance",
-      "unchecked": true
+      "url": "https://data.houstontx.gov/pages/openfinance"
     },
     "houston.nonprofits.total.more.1": {
       "name": "eVendor Disbursement",
@@ -2719,8 +2583,7 @@
     "houston.schools.spending.more.1": {
       "name": "Budgeting and financial planning",
       "by": "Houston Independent School District",
-      "url": "https://www.houstonisd.org/Page/31757",
-      "unchecked": true
+      "url": "https://www.houstonisd.org/our-district/budget-financial-planning"
     },
     "houston.schools.scores.more.1": {
       "name": "School report cards",
@@ -2800,8 +2663,7 @@
     "indianapolis.schools.spending.more.1": {
       "name": "Finance and doing business with IPS",
       "by": "Indianapolis Public Schools",
-      "url": "https://www.myips.org/central-services/finance-doing-business-with-ips",
-      "unchecked": true
+      "url": "https://www.myips.org/central-services/finance-doing-business-with-ips"
     },
     "indianapolis.schools.total.more.2": {
       "name": "Graduates Prepared to Succeed",
@@ -2931,8 +2793,7 @@
     "jacksonville.schools.spending.more.1": {
       "name": "Financial transparency",
       "by": "Duval County Public Schools",
-      "url": "https://www.duvalschools.org/page/financial-transparency/",
-      "unchecked": true
+      "url": "https://www.duvalschools.org/page/financial-transparency/"
     },
     "jacksonville.schools.total.more.2": {
       "name": "Know Your Schools",
@@ -3007,14 +2868,12 @@
     "kansas-city.crime.officers.more.1": {
       "name": "2021 annual report",
       "by": "Kansas City Police Department",
-      "url": "https://www.kcpd.org/media/4140/2021-annual.pdf#page=38",
-      "unchecked": true
+      "url": "https://www.kcpd.org/media/4140/2021-annual.pdf#page=38"
     },
     "kansas-city.budget.total.more.1": {
       "name": "Office of Management and Budget",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/city-hall/departments/finance/office-of-management-and-budget-omb",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/city-hall/departments/finance/office-of-management-and-budget-omb"
     },
     "kansas-city.budget.total.more.2": {
       "name": "Open Data KC",
@@ -3044,26 +2903,22 @@
     "kansas-city.homelessness.total.more.2": {
       "name": "Zero KC",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/city-hall/housing/zero-kc",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/city-hall/housing/zero-kc"
     },
     "kansas-city.nonprofits.total.more.1": {
       "name": "Neighborhood Empowerment Grant",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/city-hall/departments/neighborhood-services/neighborhood-empowerment-grant",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/city-hall/departments/neighborhood-services/neighborhood-empowerment-grant"
     },
     "kansas-city.nonprofits.total.more.2": {
       "name": "Neighborhood grant applications",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/city-hall/departments/neighborhood-services/neighborhood-empowerment-grant/apply",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/city-hall/departments/neighborhood-services/neighborhood-empowerment-grant/apply"
     },
     "kansas-city.costs.pay.more.1": {
       "name": "Compensation rules",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/home/showpublisheddocument/12650/638820599353430000#page=20",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/home/showpublisheddocument/12650/638820599353430000#page=20"
     },
     "kansas-city.costs.total.more.2": {
       "name": "Performance dashboard",
@@ -3083,8 +2938,7 @@
     "kansas-city.budget.debt.more.1": {
       "name": "Financial information, reports and policies",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/city-hall/departments/finance/financial-information-reports-and-policies",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/city-hall/departments/finance/financial-information-reports-and-policies"
     },
     "kansas-city.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -3139,14 +2993,12 @@
     "kansas-city.mayors.data.4": {
       "name": "City officials",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/city-hall/city-officials",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/city-hall/city-officials"
     },
     "kansas-city.mayors.more.1": {
       "name": "Mayors present and past",
       "by": "City of Kansas City",
-      "url": "https://www.kcmo.gov/city-hall/clerk",
-      "unchecked": true
+      "url": "https://www.kcmo.gov/city-hall/clerk"
     },
     "las-vegas.budget.total.more.1": {
       "name": "Finance and annual budgets",
@@ -3176,8 +3028,7 @@
     "las-vegas.costs.total.more.2": {
       "name": "Transit report card",
       "by": "Regional Transportation Commission of Southern Nevada",
-      "url": "https://www.rtcsnv.com/about/transparency-and-reports/transit-report-card/",
-      "unchecked": true
+      "url": "https://www.rtcsnv.com/about/transparency-and-reports/transit-report-card/"
     },
     "las-vegas.costs.schools.more.1": {
       "name": "School board meeting recap, May 18, 2026",
@@ -3247,14 +3098,12 @@
     "las-vegas.jail.rate.data.2": {
       "name": "Detention Services Division 2018 annual report, page 23",
       "by": "Las Vegas Metropolitan Police Department",
-      "url": "https://www.lvmpd.com/home/showpublisheddocument/656/638309992479830000",
-      "unchecked": true
+      "url": "https://www.lvmpd.com/home/showpublisheddocument/656/638309992479830000"
     },
     "las-vegas.jail.rate.data.3": {
       "name": "LVMPD 2022 annual report, Clark County Detention Center",
       "by": "Las Vegas Metropolitan Police Department",
-      "url": "https://www.lvmpd.com/home/showpublisheddocument/938/638324529563600000",
-      "unchecked": true
+      "url": "https://www.lvmpd.com/home/showpublisheddocument/938/638324529563600000"
     },
     "las-vegas.jail.rate.data.4": {
       "name": "Detention Services Division 2023 annual report, page 5",
@@ -3309,8 +3158,7 @@
     "long-beach.budget.total.more.1": {
       "name": "Financial management budget recommendations",
       "by": "City of Long Beach",
-      "url": "https://longbeach.legistar.com/View.ashx?GUID=2E05346D-1E1A-4A1D-9C86-87CA7C4EECA0&ID=12267741&M=F#page=2",
-      "unchecked": true
+      "url": "https://longbeach.legistar.com/View.ashx?GUID=2E05346D-1E1A-4A1D-9C86-87CA7C4EECA0&ID=12267741&M=F#page=2"
     },
     "long-beach.budget.total.more.2": {
       "name": "Long Beach open data",
@@ -3325,26 +3173,22 @@
     "long-beach.nonprofits.total.more.2": {
       "name": "Development services, grants administration",
       "by": "City of Long Beach",
-      "url": "https://longbeach.legistar.com/View.ashx?G=C4C9EF84-1F4F-4970-B63A-E2A64495FA07&GUID=33B7A6F1-0BC5-4722-96D7-D36B56B59AAE&ID=8830661&M=F#page=52",
-      "unchecked": true
+      "url": "https://longbeach.legistar.com/View.ashx?G=C4C9EF84-1F4F-4970-B63A-E2A64495FA07&GUID=33B7A6F1-0BC5-4722-96D7-D36B56B59AAE&ID=8830661&M=F#page=52"
     },
     "long-beach.costs.pay.more.1": {
       "name": "City salary resolution",
       "by": "City of Long Beach",
-      "url": "https://longbeach.legistar.com/ViewReport.ashx?Extra=WithText&GID=6&GUID=101033E7-9C3C-4DA7-8779-0E191A9711DF&ID=5567511&M=R&N=Master&Title=Legislation+Details+%28With+Text%29#page=1",
-      "unchecked": true
+      "url": "https://longbeach.legistar.com/ViewReport.ashx?Extra=WithText&GID=6&GUID=101033E7-9C3C-4DA7-8779-0E191A9711DF&ID=5567511&M=R&N=Master&Title=Legislation+Details+%28With+Text%29#page=1"
     },
     "long-beach.costs.total.more.2": {
       "name": "Board of directors meeting packet, May 2026",
       "by": "Long Beach Transit",
-      "url": "https://ridelbt.com/wp-content/uploads/2026/05/05-28-26-Board-Packet.pdf#page=72",
-      "unchecked": true
+      "url": "https://ridelbt.com/wp-content/uploads/2026/05/05-28-26-Board-Packet.pdf#page=72"
     },
     "long-beach.costs.schools.more.1": {
       "name": "Accounting and fiscal support",
       "by": "Long Beach Unified School District",
-      "url": "https://www.lbschools.net/departments/business-and-finance/fiscal-services/accounting-fiscal-support",
-      "unchecked": true
+      "url": "https://www.lbschools.net/departments/business-and-finance/fiscal-services/accounting-fiscal-support"
     },
     "long-beach.schools.total.more.2": {
       "name": "Long Beach Unified summary",
@@ -3394,8 +3238,7 @@
     "long-beach.homelessness.funding.more.1": {
       "name": "Continuum of Care grant application",
       "by": "City of Long Beach",
-      "url": "https://longbeach.legistar.com/LegislationDetail.aspx?GUID=97DAB45A-4C84-43D7-862B-AF92B8D26813&ID=1176213&Options=&Search=",
-      "unchecked": true
+      "url": "https://longbeach.legistar.com/LegislationDetail.aspx?GUID=97DAB45A-4C84-43D7-862B-AF92B8D26813&ID=1176213&Options=&Search="
     },
     "long-beach.jail.rate.data.3": {
       "name": "Custody Division population reports",
@@ -3405,8 +3248,7 @@
     "long-beach.jail.total.more.1": {
       "name": "Custody Division population reports",
       "by": "Los Angeles County Sheriff’s Department",
-      "url": "https://lasd.org/transparency/custodyreports/",
-      "unchecked": true
+      "url": "https://lasd.org/transparency/custodyreports/"
     },
     "long-beach.crime.officers.more.1": {
       "name": "City of Long Beach, law enforcement services",
@@ -3421,8 +3263,7 @@
     "long-beach.mayors.data.2": {
       "name": "New council off on a rosy honeymoon",
       "by": "Los Angeles Times",
-      "url": "https://www.latimes.com/archives/la-xpm-1994-07-21-hl-18408-story.html",
-      "unchecked": true
+      "url": "https://www.latimes.com/archives/la-xpm-1994-07-21-hl-18408-story.html"
     },
     "long-beach.mayors.data.3": {
       "name": "Rex Richardson",
@@ -3452,8 +3293,7 @@
     "los-angeles.crime.total.more.1": {
       "name": "Current crime statistics",
       "by": "Los Angeles Police Department",
-      "url": "https://www.lapdonline.org/current-crime-statistics/",
-      "unchecked": true
+      "url": "https://www.lapdonline.org/current-crime-statistics/"
     },
     "los-angeles.crime.bycrime.more.1": {
       "name": "LAPD NIBRS offenses dataset",
@@ -3463,8 +3303,7 @@
     "los-angeles.budget.total.more.1": {
       "name": "City of Los Angeles 2026-27 budget summary",
       "by": "Office of the City Administrative Officer",
-      "url": "https://cao.lacity.gov/content/budget/26-27/2026-27BudgetSummary.pdf",
-      "unchecked": true
+      "url": "https://cao.lacity.gov/content/budget/26-27/2026-27BudgetSummary.pdf"
     },
     "los-angeles.budget.total.more.2": {
       "name": "Checkbook L.A. data",
@@ -3494,14 +3333,12 @@
     "los-angeles.homelessness.total.more.2": {
       "name": "Supportive housing (Prop HHH)",
       "by": "Los Angeles Housing Department",
-      "url": "https://housing.lacity.gov/housing/housing-development/supportive-housing-prop-hhh",
-      "unchecked": true
+      "url": "https://housing.lacity.gov/housing/housing-development/supportive-housing-prop-hhh"
     },
     "los-angeles.nonprofits.total.more.2": {
       "name": "Funding programs",
       "by": "Los Angeles Housing Department",
-      "url": "https://housing.lacity.gov/partners/funding-programs",
-      "unchecked": true
+      "url": "https://housing.lacity.gov/partners/funding-programs"
     },
     "los-angeles.costs.pay.more.1": {
       "name": "City employee payroll",
@@ -3551,8 +3388,7 @@
     "louisville.budget.total.more.1": {
       "name": "FY 2026–27 approved detail budget",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/sites/default/files/2026-09/2026-2027%20LOUISVILLE%20METRO%20GOVERNMENT%20APPROVED%20DETAIL%20BUDGET%20V3%20ADA%20Final.pdf#page=4",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/sites/default/files/2026-09/2026-2027%20LOUISVILLE%20METRO%20GOVERNMENT%20APPROVED%20DETAIL%20BUDGET%20V3%20ADA%20Final.pdf#page=4"
     },
     "louisville.budget.total.more.2": {
       "name": "Louisville Kentucky open data",
@@ -3562,20 +3398,17 @@
     "louisville.nonprofits.total.more.1": {
       "name": "External Agency Fund",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/government/external-agency-fund",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/government/external-agency-fund"
     },
     "louisville.nonprofits.total.more.2": {
       "name": "HOPWA, ESG and CDBG information",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/government/office-social-services/hopwa-esg-and-cdbg-information",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/government/office-social-services/hopwa-esg-and-cdbg-information"
     },
     "louisville.costs.pay.more.1": {
       "name": "Compensation policies",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/sites/default/files/2023-07/Louisville%20Final%20Report%2007-26-2023.pdf#page=18",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/sites/default/files/2023-07/Louisville%20Final%20Report%2007-26-2023.pdf#page=18"
     },
     "louisville.costs.total.more.2": {
       "name": "2026 annual report at a glance",
@@ -3590,8 +3423,7 @@
     "louisville.schools.total.more.2": {
       "name": "School report card suite",
       "by": "Kentucky Department of Education",
-      "url": "https://www.education.ky.gov/Open-House/Pages/School-Report-Card-Suite.aspx",
-      "unchecked": true
+      "url": "https://www.education.ky.gov/Open-House/Pages/School-Report-Card-Suite.aspx"
     },
     "louisville.crime.bycrime.data.1": {
       "name": "Crime data, 2017",
@@ -3631,8 +3463,7 @@
     "louisville.crime.total.more.1": {
       "name": "Transparency reports",
       "by": "Louisville Metro Police Department",
-      "url": "https://www.lmpd.gov/800/Transparency-Reports",
-      "unchecked": true
+      "url": "https://www.lmpd.gov/800/Transparency-Reports"
     },
     "louisville.crime.total.more.2": {
       "name": "Crime data, 2026",
@@ -3642,8 +3473,7 @@
     "louisville.budget.debt.more.1": {
       "name": "Annual comprehensive financial report",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/government/management-budget/annual-comprehensive-financial-report",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/government/management-budget/annual-comprehensive-financial-report"
     },
     "louisville.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -3668,8 +3498,7 @@
     "louisville.homelessness.total.more.2": {
       "name": "Homeless services",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/government/homeless-services-division/homeless-services",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/government/homeless-services-division/homeless-services"
     },
     "louisville.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
@@ -3684,38 +3513,32 @@
     "louisville.jail.rate.data.2": {
       "name": "Annual financial report 2023, Metro Corrections",
       "by": "Louisville/Jefferson County Metro Government",
-      "url": "https://louisvilleky.gov/sites/default/files/2024-02/fy23_acfr.pdf#page=192",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/sites/default/files/2024-02/fy23_acfr.pdf#page=192"
     },
     "louisville.jail.rate.data.3": {
       "name": "Annual financial report 2024, Metro Corrections",
       "by": "Louisville/Jefferson County Metro Government",
-      "url": "https://louisvilleky.gov/sites/default/files/2025-01/fy24_acfr.pdf#page=194",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/sites/default/files/2025-01/fy24_acfr.pdf#page=194"
     },
     "louisville.jail.rate.data.4": {
       "name": "Jail population, 2025-06-26",
       "by": "Kentucky Department of Corrections",
-      "url": "https://corrections.ky.gov/public-information/researchandstats/Documents/Weekly%20Jail/2025/06-26-25.pdf",
-      "unchecked": true
+      "url": "https://corrections.ky.gov/public-information/researchandstats/Documents/Weekly%20Jail/2025/06-26-25.pdf"
     },
     "louisville.jail.total.more.1": {
       "name": "Director’s daily report",
       "by": "Louisville Metro Department of Corrections",
-      "url": "https://louisvilleky.gov/government/corrections/directors-daily-report",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/government/corrections/directors-daily-report"
     },
     "louisville.jail.total.more.2": {
       "name": "Weekly jail population report, December 10, 2026",
       "by": "Kentucky Department of Corrections",
-      "url": "https://corrections.ky.gov/public-information/researchandstats/Documents/Weekly%20Jail/2026/Weekly%20Jail%2012-10-26.pdf",
-      "unchecked": true
+      "url": "https://corrections.ky.gov/public-information/researchandstats/Documents/Weekly%20Jail/2026/Weekly%20Jail%2012-10-26.pdf"
     },
     "louisville.crime.officers.more.1": {
       "name": "First responder deployment and attrition factors",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/sites/default/files/2023-03/LMPD%20First%20Responder%20Deployment%20Attrition%20Factors.pdf#page=3",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/sites/default/files/2023-03/LMPD%20First%20Responder%20Deployment%20Attrition%20Factors.pdf#page=3"
     },
     "louisville.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -3725,8 +3548,7 @@
     "louisville.mayors.data.1": {
       "name": "2022–23 approved budget",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/sites/default/files/2022-08/2022-2023%20LOUISVILLE%20METRO%20APPROVED%20BUDGET.pdf#page=62",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/sites/default/files/2022-08/2022-2023%20LOUISVILLE%20METRO%20APPROVED%20BUDGET.pdf#page=62"
     },
     "louisville.mayors.data.2": {
       "name": "Greg Fischer",
@@ -3741,14 +3563,12 @@
     "louisville.mayors.more.1": {
       "name": "2023 inauguration speech",
       "by": "Louisville Metro Government",
-      "url": "https://louisvilleky.gov/news/mayor-greenbergs-2023-inauguration-speech",
-      "unchecked": true
+      "url": "https://louisvilleky.gov/news/mayor-greenbergs-2023-inauguration-speech"
     },
     "memphis.budget.total.more.1": {
       "name": "Finance documents",
       "by": "City of Memphis",
-      "url": "https://memphistn.gov/finance-files/",
-      "unchecked": true
+      "url": "https://memphistn.gov/finance-files/"
     },
     "memphis.budget.total.more.2": {
       "name": "Memphis open data hub",
@@ -3758,26 +3578,22 @@
     "memphis.nonprofits.total.more.1": {
       "name": "Milton Community Enhancement Grant Program",
       "by": "Shelby County",
-      "url": "https://www.shelbycountytn.gov/3185/Milton-Community-Enhancement-Grant-Progr",
-      "unchecked": true
+      "url": "https://www.shelbycountytn.gov/3185/Milton-Community-Enhancement-Grant-Progr"
     },
     "memphis.nonprofits.total.more.2": {
       "name": "Community Development Block Grant allocations",
       "by": "City of Memphis",
-      "url": "https://memphistn.gov/wp-content/uploads/2026/08/CDBG_Formula_Allocation_Updated_With_City_Trends-UPDATED.pdf#page=1",
-      "unchecked": true
+      "url": "https://memphistn.gov/wp-content/uploads/2026/08/CDBG_Formula_Allocation_Updated_With_City_Trends-UPDATED.pdf#page=1"
     },
     "memphis.costs.pay.more.1": {
       "name": "Compensation and data governance",
       "by": "City of Memphis",
-      "url": "https://totalrewards.memphistn.gov/compensation/",
-      "unchecked": true
+      "url": "https://totalrewards.memphistn.gov/compensation/"
     },
     "memphis.costs.total.more.2": {
       "name": "Performance measures",
       "by": "Memphis Area Transit Authority",
-      "url": "https://www.matatransit.com/about/performance-measures/",
-      "unchecked": true
+      "url": "https://www.matatransit.com/about/performance-measures/"
     },
     "memphis.costs.schools.more.1": {
       "name": "Budget and fiscal planning",
@@ -3792,8 +3608,7 @@
     "memphis.crime.total.more.1": {
       "name": "2025 crime reduction report",
       "by": "Memphis Police Department",
-      "url": "https://www.memphispolice.org/news/memphis-sees-significant-crime-reduction-in-2025-focus-shifts-to-sustaining-progress/",
-      "unchecked": true
+      "url": "https://www.memphispolice.org/news/memphis-sees-significant-crime-reduction-in-2025-focus-shifts-to-sustaining-progress/"
     },
     "memphis.crime.total.more.2": {
       "name": "CrimeInsight",
@@ -3803,8 +3618,7 @@
     "memphis.budget.debt.more.1": {
       "name": "Annual comprehensive financial report, 2025",
       "by": "City of Memphis",
-      "url": "https://www.memphistn.gov/wp-content/uploads/2026/01/Revised-FY25-COM-ACFR-1.pdf#page=11",
-      "unchecked": true
+      "url": "https://www.memphistn.gov/wp-content/uploads/2026/01/Revised-FY25-COM-ACFR-1.pdf#page=11"
     },
     "memphis.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -3819,20 +3633,17 @@
     "memphis.homelessness.total.more.1": {
       "name": "2026 Memphis/Shelby County sheltered PIT count summary",
       "by": "Community Alliance for the Homeless",
-      "url": "https://www.cafth.org/wp-content/uploads/2026/04/2026-Memphis_Shelby-County-Sheltered-PIT-Count-Summary.pdf#page=2",
-      "unchecked": true
+      "url": "https://www.cafth.org/wp-content/uploads/2026/04/2026-Memphis_Shelby-County-Sheltered-PIT-Count-Summary.pdf#page=2"
     },
     "memphis.homelessness.total.more.2": {
       "name": "Housing and Community Development",
       "by": "City of Memphis",
-      "url": "https://memphistn.gov/about-hcd/",
-      "unchecked": true
+      "url": "https://memphistn.gov/about-hcd/"
     },
     "memphis.crime.bycrime.more.1": {
       "name": "Public safety update, September 2026",
       "by": "Memphis Police Department",
-      "url": "https://memphistn.gov/wp-content/uploads/2026/09/Committee-Agenda-Documents-9.15.26.pdf#page=15",
-      "unchecked": true
+      "url": "https://memphistn.gov/wp-content/uploads/2026/09/Committee-Agenda-Documents-9.15.26.pdf#page=15"
     },
     "memphis.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
@@ -3842,32 +3653,27 @@
     "memphis.homelessness.funding.more.1": {
       "name": "FY 2026 CoC and YHDP funding opportunity",
       "by": "Community Alliance for the Homeless",
-      "url": "https://www.cafth.org/what-we-do/2026-nofo/",
-      "unchecked": true
+      "url": "https://www.cafth.org/what-we-do/2026-nofo/"
     },
     "memphis.jail.rate.data.3": {
       "name": "FY 2019 budget, public safety indicators",
       "by": "Shelby County Government",
-      "url": "https://www.shelbycountytn.gov/DocumentCenter/View/33015/Mayors-Letter-and-Intro-consolidated-for-website#page=25",
-      "unchecked": true
+      "url": "https://www.shelbycountytn.gov/DocumentCenter/View/33015/Mayors-Letter-and-Intro-consolidated-for-website#page=25"
     },
     "memphis.jail.rate.data.4": {
       "name": "FY 2023 budget, public safety indicators",
       "by": "Shelby County Government",
-      "url": "https://www.shelbycountytn.gov/DocumentCenter/View/40590/FY23-ADOPTED-BUDGET-BOOK-FINAL",
-      "unchecked": true
+      "url": "https://www.shelbycountytn.gov/DocumentCenter/View/40590/FY23-ADOPTED-BUDGET-BOOK-FINAL"
     },
     "memphis.jail.rate.data.5": {
       "name": "FY 2025 budget, Sheriff and Corrections",
       "by": "Shelby County Government",
-      "url": "https://www.shelbycountytn.gov/Archive/ViewFile/Item/14879",
-      "unchecked": true
+      "url": "https://www.shelbycountytn.gov/Archive/ViewFile/Item/14879"
     },
     "memphis.jail.rate.data.6": {
       "name": "FY 2026 budget, Sheriff and Corrections, pages 152 and 199",
       "by": "Shelby County Government",
-      "url": "https://www.shelbycountytn.gov/Archive/ViewFile/Item/15991",
-      "unchecked": true
+      "url": "https://www.shelbycountytn.gov/Archive/ViewFile/Item/15991"
     },
     "memphis.jail.total.more.1": {
       "name": "Jail and inmate information",
@@ -3877,14 +3683,12 @@
     "memphis.jail.total.more.2": {
       "name": "Jail summary reports",
       "by": "Tennessee Department of Correction",
-      "url": "https://www.tn.gov/correction/statistics/jail-summary-reports.html",
-      "unchecked": true
+      "url": "https://www.tn.gov/correction/statistics/jail-summary-reports.html"
     },
     "memphis.crime.officers.more.1": {
       "name": "Public safety update, October 2025",
       "by": "City of Memphis",
-      "url": "https://www.memphistn.gov/wp-content/uploads/2025/10/Public-Safety-Update-10-7-25.pdf#page=20",
-      "unchecked": true
+      "url": "https://www.memphistn.gov/wp-content/uploads/2025/10/Public-Safety-Update-10-7-25.pdf#page=20"
     },
     "memphis.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -3902,15 +3706,14 @@
       "url": "https://en.wikipedia.org/wiki/Myron_Lowery"
     },
     "memphis.mayors.data.3": {
-      "name": "A C Wharton, Jr.",
-      "by": "Rose Center",
-      "url": "https://danielrosecenter.org/people/ac-wharton/"
+      "name": "A C Wharton",
+      "by": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/A_C_Wharton"
     },
     "memphis.mayors.data.4": {
       "name": "Mayor",
       "by": "City of Memphis",
-      "url": "https://memphistn.gov/government-mayor/",
-      "unchecked": true
+      "url": "https://memphistn.gov/government-mayor/"
     },
     "memphis.mayors.data.5": {
       "name": "Jim Strickland",
@@ -3950,8 +3753,7 @@
     "mesa.homelessness.total.more.1": {
       "name": "2025 point-in-time count report",
       "by": "Maricopa Association of Governments",
-      "url": "https://azmag.gov/Portals/0/Documents/MagContent/2025-PIT-Count-Report-Final.pdf?ver=K1t8iP4AM8b9biH2JMJ7Mw%3D%3D#page=5",
-      "unchecked": true
+      "url": "https://azmag.gov/Portals/0/Documents/MagContent/2025-PIT-Count-Report-Final.pdf?ver=K1t8iP4AM8b9biH2JMJ7Mw%3D%3D#page=5"
     },
     "mesa.homelessness.total.more.2": {
       "name": "Homeless resources",
@@ -3976,8 +3778,7 @@
     "mesa.costs.total.more.2": {
       "name": "Reports",
       "by": "Valley Metro Regional Public Transportation Authority",
-      "url": "https://www.valleymetro.org/about/reports",
-      "unchecked": true
+      "url": "https://www.valleymetro.org/about/reports"
     },
     "mesa.crime.total.more.1": {
       "name": "Crime statistics",
@@ -4012,20 +3813,17 @@
     "mesa.homelessness.funding.more.1": {
       "name": "Funding opportunities",
       "by": "Maricopa Association of Governments",
-      "url": "https://azmag.gov/Programs/Community-Initiatives/Homelessness/Provider-Resources/Funding-Opportunities",
-      "unchecked": true
+      "url": "https://azmag.gov/Programs/Community-Initiatives/Homelessness/Provider-Resources/Funding-Opportunities"
     },
     "mesa.jail.total.more.1": {
       "name": "Jail facilities and population",
       "by": "Maricopa County",
-      "url": "https://mcid.maricopa.gov/ArchiveCenter/ViewFile/Item/6506#page=83",
-      "unchecked": true
+      "url": "https://mcid.maricopa.gov/ArchiveCenter/ViewFile/Item/6506#page=83"
     },
     "mesa.jail.total.more.2": {
       "name": "Average daily population",
       "by": "Maricopa County",
-      "url": "https://mcid.maricopa.gov/ArchiveCenter/ViewFile/Item/6506#page=85",
-      "unchecked": true
+      "url": "https://mcid.maricopa.gov/ArchiveCenter/ViewFile/Item/6506#page=85"
     },
     "mesa.mayors.data.1": {
       "name": "List of mayors of Mesa",
@@ -4100,8 +3898,7 @@
     "miami.costs.total.more.2": {
       "name": "Ridership technical reports",
       "by": "Miami-Dade County",
-      "url": "https://www.miamidade.gov/global/transportation/ridership-technical-reports.page",
-      "unchecked": true
+      "url": "https://www.miamidade.gov/global/transportation/ridership-technical-reports.page"
     },
     "miami.costs.schools.more.1": {
       "name": "District budget workshop",
@@ -4161,32 +3958,27 @@
     "miami.jail.rate.data.1": {
       "name": "2013 and 2014 corrections report",
       "by": "Miami-Dade Corrections and Rehabilitation Department",
-      "url": "https://www.miamidade.gov/resources/corrections/documents/biannual-report-2013-and-2014.pdf#page=27",
-      "unchecked": true
+      "url": "https://www.miamidade.gov/resources/corrections/documents/biannual-report-2013-and-2014.pdf#page=27"
     },
     "miami.jail.rate.data.2": {
       "name": "2024 financial report",
       "by": "Miami-Dade County",
-      "url": "https://www.miamidade.gov/resources/finance/documents/year-end-package/2024/annual-report.pdf#page=288",
-      "unchecked": true
+      "url": "https://www.miamidade.gov/resources/finance/documents/year-end-package/2024/annual-report.pdf#page=288"
     },
     "miami.jail.rate.data.3": {
       "name": "2025 performance measures report",
       "by": "Miami-Dade County Office of the Commission Auditor",
-      "url": "https://documents.miamidade.gov/commission-auditor/reports/2025/2025-performance-measures-report.pdf#page=14",
-      "unchecked": true
+      "url": "https://documents.miamidade.gov/commission-auditor/reports/2025/2025-performance-measures-report.pdf#page=14"
     },
     "miami.jail.total.more.1": {
       "name": "Inmate search",
       "by": "Miami-Dade Corrections and Rehabilitation",
-      "url": "https://www.miamidade.gov/Apps/mdcr/InmateSearch/",
-      "unchecked": true
+      "url": "https://www.miamidade.gov/Apps/mdcr/InmateSearch/"
     },
     "miami.jail.total.more.2": {
       "name": "Corrections reports",
       "by": "Miami-Dade Corrections and Rehabilitation",
-      "url": "https://www.miamidade.gov/global/corrections/corrections-reports.page",
-      "unchecked": true
+      "url": "https://www.miamidade.gov/global/corrections/corrections-reports.page"
     },
     "miami.crime.officers.more.1": {
       "name": "Police annual reports",
@@ -4221,8 +4013,7 @@
     "milwaukee.budget.total.more.1": {
       "name": "Budget and Management Division",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/doa/budget/about-us",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/doa/budget/about-us"
     },
     "milwaukee.budget.total.more.2": {
       "name": "Open data portal",
@@ -4232,20 +4023,17 @@
     "milwaukee.nonprofits.total.more.1": {
       "name": "Community Development Grants Administration",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/cdga/about-us",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/cdga/about-us"
     },
     "milwaukee.nonprofits.total.more.2": {
       "name": "Community improvement projects",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/dcd/nidc/cips",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/dcd/nidc/cips"
     },
     "milwaukee.costs.pay.more.1": {
-      "name": "2026 salary ordinance",
+      "name": "Wage rate calculators",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/Salary/2026-Salary-Ordinance-01.20.26-PP3.pdf#page=1",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/cityclerk/LRB/ordinances/tableofcontents/salary-calculator"
     },
     "milwaukee.costs.total.more.2": {
       "name": "MCTS Forward choices report",
@@ -4253,10 +4041,9 @@
       "url": "https://www.ridemcts.com/getattachment/Programs/MCTS-Forward-Spanish/MCTS-Choices-Report.pdf#page=47"
     },
     "milwaukee.costs.schools.more.1": {
-      "name": "Budget, organizational section",
+      "name": "Budget",
       "by": "Milwaukee Public Schools",
-      "url": "https://mps.milwaukee.k12.wi.us/MPS-English/CFO/Budget--Finance/2OrganizationalSection.pdf#page=43",
-      "unchecked": true
+      "url": "https://www.milwaukeepublicschools.org/about/directory/finance/budget-services"
     },
     "milwaukee.schools.total.more.2": {
       "name": "Report card portal",
@@ -4266,26 +4053,22 @@
     "milwaukee.crime.bycrime.data.2": {
       "name": "2026 plan and budget summary",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125"
     },
     "milwaukee.crime.total.more.1": {
       "name": "Crime maps and data",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/commoncouncil/council-members/dashboard-page-shares/crimemapsanddata",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/commoncouncil/council-members/dashboard-page-shares/crimemapsanddata"
     },
     "milwaukee.crime.total.more.2": {
       "name": "Part 1 crime data, 2020–2025",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125"
     },
     "milwaukee.budget.debt.more.1": {
       "name": "Annual comprehensive financial reports",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/comptroller/annual-comprehensive-financial",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/comptroller/annual-comprehensive-financial"
     },
     "milwaukee.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -4300,59 +4083,47 @@
     "milwaukee.homelessness.total.more.1": {
       "name": "Milwaukee point-in-time data",
       "by": "Milwaukee Continuum of Care",
-      "url": "https://milwaukeecoc.org/wp-content/uploads/2016/05/Milwaukee_Point_in_Time_Data1.pdf#page=2"
+      "url": "https://web.archive.org/web/20240906051502/http://milwaukeecoc.org/wp-content/uploads/2016/05/Milwaukee_Point_in_Time_Data1.pdf#page=2"
     },
     "milwaukee.homelessness.total.more.2": {
       "name": "Homeless services",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/commoncouncil/council-members/district6/dashboard/homelessservices",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/commoncouncil/council-members/district6/dashboard/homelessservices"
     },
     "milwaukee.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
       "by": "U.S. Department of Housing and Urban Development",
       "url": "https://files.hudexchange.info/reports/published/CoC_AwardComp_CoC_WI-501-2025_WI_2025.pdf"
     },
-    "milwaukee.homelessness.funding.more.1": {
-      "name": "Project ranking and selection process",
-      "by": "Milwaukee Continuum of Care",
-      "url": "https://milwaukeecoc.org/wp-content/uploads/2017/09/FY17-NOFA-Project-and-Ranking-Process.pdf#page=1"
-    },
     "milwaukee.jail.rate.data.1": {
       "name": "Sheriff incarceration audit, table 4",
       "by": "Milwaukee County",
-      "url": "https://county.milwaukee.gov/ImageLibrary/Groups/cntyAudit/2012Reports/2013-Reports/SheriffIncarceration-ORIGINAL12.pdf#page=37",
-      "unchecked": true
+      "url": "https://county.milwaukee.gov/ImageLibrary/Groups/cntyAudit/2012Reports/2013-Reports/SheriffIncarceration-ORIGINAL12.pdf#page=37"
     },
     "milwaukee.jail.rate.data.2": {
       "name": "2020 financial report, operating indicators",
       "by": "Milwaukee County",
-      "url": "https://county.milwaukee.gov/files/county/comptroller/Comprehensive-Annual-Financial-Report/2020MilwaukeeCountyWIparent-ACFRelectronicFINAL.pdf#page=235",
-      "unchecked": true
+      "url": "https://county.milwaukee.gov/files/county/comptroller/Comprehensive-Annual-Financial-Report/2020MilwaukeeCountyWIparent-ACFRelectronicFINAL.pdf#page=235"
     },
     "milwaukee.jail.rate.data.3": {
       "name": "2024 financial report, operating indicators",
       "by": "Milwaukee County",
-      "url": "https://county.milwaukee.gov/files/county/comptroller/Comprehensive-Annual-Financial-Report/2024-Annual-Comprehensive-Financial-Report1.pdf#page=248",
-      "unchecked": true
+      "url": "https://county.milwaukee.gov/files/county/comptroller/Comprehensive-Annual-Financial-Report/2024-Annual-Comprehensive-Financial-Report1.pdf#page=248"
     },
     "milwaukee.jail.total.more.1": {
       "name": "Inmate search",
       "by": "Milwaukee County Sheriff’s Office",
-      "url": "https://incustodysearch.milwaukeecountywi.gov/MCSO_Webpage.htm",
-      "unchecked": true
+      "url": "https://incustodysearch.milwaukeecountywi.gov/MCSO_Webpage.htm"
     },
     "milwaukee.jail.total.more.2": {
       "name": "Office of the Sheriff, 2026 adopted budget",
       "by": "Milwaukee County",
-      "url": "https://county.milwaukee.gov/files/county/administrative-services/PSB/BudgetsCopy-1/2026-Budget/Adopted-Operating/400---Office-of-the-Sheriff.pdf#page=14",
-      "unchecked": true
+      "url": "https://county.milwaukee.gov/files/county/administrative-services/PSB/BudgetsCopy-1/2026-Budget/Adopted-Operating/400---Office-of-the-Sheriff.pdf#page=14"
     },
     "milwaukee.crime.officers.more.1": {
       "name": "2026 plan and budget summary, police positions",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/doaBudgetOffice/2026-PLAN-AND-BUDGET-SUMMARY.pdf#page=125"
     },
     "milwaukee.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -4367,14 +4138,12 @@
     "milwaukee.mayors.data.2": {
       "name": "2022 bonds and notes, official statement",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/cityComptroller/Bonds/General-Obligation/Milwaukee2022BondsandNotesOfficialStatementN3B4T5T6FINAL.pdf#page=19",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/ImageLibrary/Groups/cityComptroller/Bonds/General-Obligation/Milwaukee2022BondsandNotesOfficialStatementN3B4T5T6FINAL.pdf#page=19"
     },
     "milwaukee.mayors.more.1": {
       "name": "Office of the mayor",
       "by": "City of Milwaukee",
-      "url": "https://city.milwaukee.gov/mayor",
-      "unchecked": true
+      "url": "https://city.milwaukee.gov/mayor"
     },
     "minneapolis.budget.total.more.1": {
       "name": "City budget",
@@ -4409,8 +4178,7 @@
     "minneapolis.costs.total.more.2": {
       "name": "Year-end ridership, 2025",
       "by": "Metropolitan Council",
-      "url": "https://metrocouncil.org/Council-Meetings/Committees/Transportation-Committee/2026/March-9%2C-2026/info.aspx#page=10",
-      "unchecked": true
+      "url": "https://metrocouncil.org/Council-Meetings/Committees/Transportation-Committee/2026/March-9%2C-2026/info.aspx#page=10"
     },
     "minneapolis.costs.schools.more.1": {
       "name": "Minnesota Report Card",
@@ -4495,8 +4263,7 @@
     "minneapolis.crime.officers.more.1": {
       "name": "Human resources key metrics",
       "by": "City of Minneapolis",
-      "url": "https://lims.minneapolismn.gov/Download/RCAV2/51162/Human-Resources-Key-Metrics-and-Processes-Presentation.pdf#page=9",
-      "unchecked": true
+      "url": "https://lims.minneapolismn.gov/Download/RCAV2/51162/Human-Resources-Key-Metrics-and-Processes-Presentation.pdf#page=9"
     },
     "minneapolis.homelessness.beds.data.1": {
       "name": "Housing inventory, 2025",
@@ -4549,10 +4316,9 @@
       "url": "https://www.nashville.gov/departments/finance/grants-and-accountability/grants"
     },
     "nashville.nonprofits.total.more.2": {
-      "name": "Community Partnership Fund",
-      "by": "Metro Nashville Public Health Department",
-      "url": "https://www.nashville.gov/departments/health/community-partnership-fund",
-      "unchecked": true
+      "name": "Community Partnership Fund grants",
+      "by": "Metro Nashville Finance Department",
+      "url": "https://www.nashville.gov/departments/finance/grants-and-accountability/grants/community-partnership-fund-grants"
     },
     "nashville.costs.pay.more.1": {
       "name": "Metro pay plan book, FY26",
@@ -4567,8 +4333,7 @@
     "nashville.schools.spending.more.1": {
       "name": "Budgets",
       "by": "Metro Nashville Public Schools",
-      "url": "https://www.mnps.org/departments/budgets",
-      "unchecked": true
+      "url": "https://www.mnps.org/departments/budgets"
     },
     "nashville.schools.total.more.2": {
       "name": "State report card",
@@ -4653,8 +4418,7 @@
     "nashville.mayors.more.1": {
       "name": "List of mayors of Nashville, 1806 to present",
       "by": "Metro Nashville Archives",
-      "url": "https://library.nashville.gov/sites/default/files/2022-04/mayors-of-nashville-updated-2021.pdf",
-      "unchecked": true
+      "url": "https://library.nashville.gov/sites/default/files/2022-04/mayors-of-nashville-updated-2021.pdf"
     },
     "new-york.ny.nonprofits.orgs.data.3": {
       "name": "Form 990 tax returns",
@@ -4664,8 +4428,7 @@
     "new-york.ny.nonprofits.org.data.3": {
       "name": "Tax returns for this organization",
       "by": "ProPublica Nonprofit Explorer",
-      "url": "https://projects.propublica.org/nonprofits/organizations/{ein}",
-      "unchecked": true
+      "url": "https://projects.propublica.org/nonprofits/organizations/{ein}"
     },
     "new-york.ny.nonprofits.total.data.1": {
       "name": "Checkbook NYC",
@@ -4680,8 +4443,7 @@
     "new-york.ny.budget.total.data.3": {
       "name": "Consumer Price Index, New York area",
       "by": "US Bureau of Labor Statistics",
-      "url": "https://www.bls.gov/regions/new-york-new-jersey/",
-      "unchecked": true
+      "url": "https://www.bls.gov/regions/new-york-new-jersey/"
     },
     "new-york.ny.nonprofits.total.more.1": {
       "name": "Mayor's Office of Contract Services",
@@ -4821,20 +4583,17 @@
     "new-york.schools.total.more.2": {
       "name": "School report card data",
       "by": "New York State Education Department",
-      "url": "https://data.nysed.gov/",
-      "unchecked": true
+      "url": "https://data.nysed.gov/"
     },
     "new-york.ny.rearrests.judges.data.1": {
       "name": "Pretrial release data",
       "by": "NYS Unified Court System",
-      "url": "https://www.nycourts.gov/division-technology-court-research/pretrial-release-data",
-      "unchecked": true
+      "url": "https://www.nycourts.gov/division-technology-court-research/pretrial-release-data"
     },
     "new-york.ny.rearrests.total.more.1": {
       "name": "Pretrial release data",
       "by": "New York State Unified Court System",
-      "url": "https://www.nycourts.gov/division-technology-court-research/pretrial-release-data",
-      "unchecked": true
+      "url": "https://www.nycourts.gov/division-technology-court-research/pretrial-release-data"
     },
     "new-york.ny.rearrests.total.more.2": {
       "name": "NYPD crime statistics",
@@ -4924,8 +4683,7 @@
     "oakland.schools.total.more.2": {
       "name": "Financial meetings calendar",
       "by": "Oakland Unified School District",
-      "url": "https://www.ousd.org/business-services/financial-meetings-calendar",
-      "unchecked": true
+      "url": "https://www.ousd.org/business-services/financial-meetings-calendar"
     },
     "oakland.crime.total.more.1": {
       "name": "CrimeWatch data",
@@ -5010,8 +4768,7 @@
     "oakland.mayors.data.2": {
       "name": "Council report, attachment B",
       "by": "Oakland City Council",
-      "url": "https://oakland.legistar.com/gateway.aspx?ID=d16074c4-685d-4d74-b726-2ce8b6fa1fe1.pdf&M=F#page=66",
-      "unchecked": true
+      "url": "https://oakland.legistar.com/gateway.aspx?ID=d16074c4-685d-4d74-b726-2ce8b6fa1fe1.pdf&M=F#page=66"
     },
     "oakland.mayors.data.3": {
       "name": "Barbara Lee sworn in as mayor",
@@ -5171,8 +4928,7 @@
     "omaha.budget.total.more.1": {
       "name": "General fund revenues and expenditures, 2026",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2026-0891.pdf#page=34",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2026-0891.pdf#page=34"
     },
     "omaha.budget.total.more.2": {
       "name": "DCGIS open data portal",
@@ -5182,20 +4938,17 @@
     "omaha.nonprofits.total.more.1": {
       "name": "Housing and Community Development Division",
       "by": "City of Omaha",
-      "url": "https://planning.omaha.gov/housing-and-community-development-division/",
-      "unchecked": true
+      "url": "https://planning.omaha.gov/housing-and-community-development-division/"
     },
     "omaha.nonprofits.total.more.2": {
       "name": "Housing affordability action plan progress update",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2025-0556.pdf#page=123",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2025-0556.pdf#page=123"
     },
     "omaha.costs.pay.more.1": {
       "name": "Police pay ordinance",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44626.pdf#page=5",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44626.pdf#page=5"
     },
     "omaha.costs.total.more.2": {
       "name": "May 2026 board packet",
@@ -5205,8 +4958,7 @@
     "omaha.costs.schools.more.1": {
       "name": "District budget",
       "by": "Omaha Public Schools",
-      "url": "https://www.ops.org/departments/budget",
-      "unchecked": true
+      "url": "https://www.ops.org/departments/budget"
     },
     "omaha.schools.total.more.2": {
       "name": "Nebraska Education Profile",
@@ -5221,8 +4973,7 @@
     "omaha.crime.total.more.1": {
       "name": "Police department crime trends",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44871.pdf#page=43",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44871.pdf#page=43"
     },
     "omaha.crime.total.more.2": {
       "name": "Arrest and offense data",
@@ -5232,8 +4983,7 @@
     "omaha.budget.debt.more.1": {
       "name": "Financial information and annual report",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2026-0891.pdf#page=29",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2026-0891.pdf#page=29"
     },
     "omaha.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -5248,8 +4998,7 @@
     "omaha.homelessness.inout.data.3": {
       "name": "Omaha and Council Bluffs plan",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2026-0025.pdf#page=13",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2026-0025.pdf#page=13"
     },
     "omaha.homelessness.total.more.1": {
       "name": "Point-in-time counts",
@@ -5259,8 +5008,7 @@
     "omaha.homelessness.total.more.2": {
       "name": "Poverty elimination action plan",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2025-0556.pdf#page=30",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/RES-2025-0556.pdf#page=30"
     },
     "omaha.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
@@ -5295,8 +5043,7 @@
     "omaha.crime.officers.more.1": {
       "name": "Police staffing",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44871.pdf#page=43",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44871.pdf#page=43"
     },
     "omaha.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -5326,8 +5073,7 @@
     "omaha.mayors.more.1": {
       "name": "Office of the mayor",
       "by": "City of Omaha",
-      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44872.pdf#page=1",
-      "unchecked": true
+      "url": "https://clerk.omaha.gov/wp-content/uploads/images/ORD-44872.pdf#page=1"
     },
     "philadelphia.budget.total.more.1": {
       "name": "FY2027 budget in brief",
@@ -5462,20 +5208,17 @@
     "phoenix.nonprofits.orgs.data.1": {
       "name": "City checkbook",
       "by": "City of Phoenix Open Data",
-      "url": "https://www.phoenixopendata.com/dataset/city-checkbook",
-      "unchecked": true
+      "url": "https://www.phoenixopendata.com/dataset/city-checkbook"
     },
     "phoenix.costs.pay.more.1": {
       "name": "Employee compensation",
       "by": "City of Phoenix Open Data",
-      "url": "https://www.phoenixopendata.com/dataset/employee-compensation",
-      "unchecked": true
+      "url": "https://www.phoenixopendata.com/dataset/employee-compensation"
     },
     "phoenix.costs.total.more.2": {
       "name": "Reports and ridership",
       "by": "Valley Metro",
-      "url": "https://www.valleymetro.org/about/reports",
-      "unchecked": true
+      "url": "https://www.valleymetro.org/about/reports"
     },
     "phoenix.schools.total.more.1": {
       "name": "AZ school report cards",
@@ -5485,8 +5228,7 @@
     "phoenix.schools.total.more.2": {
       "name": "School district spending analysis",
       "by": "Arizona Auditor General",
-      "url": "https://sdspending.azauditor.gov/svgs",
-      "unchecked": true
+      "url": "https://sdspending.azauditor.gov/svgs"
     },
     "phoenix.crime.total.more.1": {
       "name": "Crime maps and stats",
@@ -5496,14 +5238,12 @@
     "phoenix.crime.total.more.2": {
       "name": "Crime data",
       "by": "City of Phoenix Open Data",
-      "url": "https://www.phoenixopendata.com/dataset/crime-data",
-      "unchecked": true
+      "url": "https://www.phoenixopendata.com/dataset/crime-data"
     },
     "phoenix.nonprofits.paid.data.2": {
       "name": "City checkbook, current fiscal year",
       "by": "City of Phoenix Open Data",
-      "url": "https://www.phoenixopendata.com/dataset/city-checkbook26",
-      "unchecked": true
+      "url": "https://www.phoenixopendata.com/dataset/city-checkbook26"
     },
     "phoenix.budget.debt.more.1": {
       "name": "Annual comprehensive financial report 2024",
@@ -5518,14 +5258,12 @@
     "phoenix.homelessness.total.more.2": {
       "name": "2025 point-in-time count report",
       "by": "Maricopa Association of Governments",
-      "url": "https://azmag.gov/Portals/0/Documents/MagContent/2025-PIT-Count-Report-Final.pdf",
-      "unchecked": true
+      "url": "https://azmag.gov/Portals/0/Documents/MagContent/2025-PIT-Count-Report-Final.pdf"
     },
     "phoenix.crime.bycrime.data.1": {
       "name": "Crime data",
       "by": "City of Phoenix",
-      "url": "https://www.phoenixopendata.com/dataset/crime-data",
-      "unchecked": true
+      "url": "https://www.phoenixopendata.com/dataset/crime-data"
     },
     "phoenix.jail.total.more.1": {
       "name": "Custody Bureau and jails",
@@ -5575,8 +5313,7 @@
     "portland.costs.schools.more.1": {
       "name": "Annual budgets",
       "by": "Portland Public Schools",
-      "url": "https://www.pps.net/departments/budget-grant-accounting/annual-budgets",
-      "unchecked": true
+      "url": "https://www.pps.net/departments/budget-grant-accounting/annual-budgets"
     },
     "portland.schools.total.more.2": {
       "name": "Accountability details",
@@ -5701,8 +5438,7 @@
     "raleigh.budget.total.more.1": {
       "name": "Current city budget",
       "by": "City of Raleigh",
-      "url": "https://raleighnc.gov/grants-funding-and-relief/services/current-city-budget",
-      "unchecked": true
+      "url": "https://raleighnc.gov/grants-funding-and-relief/services/current-city-budget"
     },
     "raleigh.budget.total.more.2": {
       "name": "Open Data Raleigh",
@@ -5712,32 +5448,27 @@
     "raleigh.nonprofits.total.more.1": {
       "name": "Grant opportunities",
       "by": "City of Raleigh",
-      "url": "https://raleighnc.gov/grants-funding-and-relief/services/grant-opportunities",
-      "unchecked": true
+      "url": "https://raleighnc.gov/grants-funding-and-relief/services/grant-opportunities"
     },
     "raleigh.nonprofits.total.more.2": {
       "name": "Community Enhancement Grant",
       "by": "City of Raleigh",
-      "url": "https://raleighnc.gov/grants-funding-and-relief/services/community-enhancement-grant-ceg",
-      "unchecked": true
+      "url": "https://raleighnc.gov/grants-funding-and-relief/services/community-enhancement-grant-ceg"
     },
     "raleigh.costs.pay.more.1": {
       "name": "Pay and benefits",
       "by": "City of Raleigh",
-      "url": "https://raleighnc.gov/careers-jobs-and-volunteering/services/pay-and-benefits",
-      "unchecked": true
+      "url": "https://raleighnc.gov/careers-jobs-and-volunteering/services/pay-and-benefits"
     },
     "raleigh.costs.total.more.2": {
       "name": "Raleigh Transit Authority",
       "by": "Raleigh Transit Authority",
-      "url": "https://raleighnc.gov/raleigh-transit-authority",
-      "unchecked": true
+      "url": "https://raleighnc.gov/raleigh-transit-authority"
     },
     "raleigh.costs.schools.more.1": {
       "name": "2026–27 budget",
       "by": "Wake County Public School System",
-      "url": "https://www.wcpss.net/u/~board/updates/post/board-approves-2026-27-budget",
-      "unchecked": true
+      "url": "https://www.wcpss.net/u/~board/updates/post/board-approves-2026-27-budget"
     },
     "raleigh.schools.total.more.2": {
       "name": "North Carolina school report cards",
@@ -5767,8 +5498,7 @@
     "raleigh.crime.total.more.1": {
       "name": "Raleigh crime data",
       "by": "Raleigh Police Department",
-      "url": "https://raleighnc.gov/police/services/raleighs-crime-data",
-      "unchecked": true
+      "url": "https://raleighnc.gov/police/services/raleighs-crime-data"
     },
     "raleigh.crime.total.more.2": {
       "name": "Raleigh police incidents",
@@ -5778,8 +5508,7 @@
     "raleigh.budget.debt.more.1": {
       "name": "Financial reports",
       "by": "City of Raleigh",
-      "url": "https://raleighnc.gov/government/services/financial-reports",
-      "unchecked": true
+      "url": "https://raleighnc.gov/government/services/financial-reports"
     },
     "raleigh.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2025",
@@ -5794,14 +5523,12 @@
     "raleigh.homelessness.total.more.1": {
       "name": "2026 point-in-time data",
       "by": "Wake Continuum of Care",
-      "url": "https://wakenc507.org/point-in-time-data-2026/",
-      "unchecked": true
+      "url": "https://wakenc507.org/point-in-time-data-2026/"
     },
     "raleigh.homelessness.total.more.2": {
       "name": "Resources for housing crises and homelessness",
       "by": "City of Raleigh",
-      "url": "https://raleighnc.gov/housing/services/resources-housing-crises-and-homelessness",
-      "unchecked": true
+      "url": "https://raleighnc.gov/housing/services/resources-housing-crises-and-homelessness"
     },
     "raleigh.homelessness.funding.data.1": {
       "name": "Homelessness grants for this area, 2025",
@@ -5811,8 +5538,7 @@
     "raleigh.homelessness.funding.more.1": {
       "name": "FY 2026 CoC funding opportunity",
       "by": "Wake Continuum of Care",
-      "url": "https://wakenc507.org/fy26-coc-nofo/",
-      "unchecked": true
+      "url": "https://wakenc507.org/fy26-coc-nofo/"
     },
     "raleigh.jail.total.more.1": {
       "name": "Detention",
@@ -5827,8 +5553,7 @@
     "raleigh.crime.officers.more.1": {
       "name": "Police benefits and salary",
       "by": "Raleigh Police Department",
-      "url": "https://raleighnc.gov/police/services/rpd-benefits-and-salary",
-      "unchecked": true
+      "url": "https://raleighnc.gov/police/services/rpd-benefits-and-salary"
     },
     "raleigh.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -5853,14 +5578,12 @@
     "raleigh.mayors.data.5": {
       "name": "Raleigh swearing-in",
       "by": "ABC11",
-      "url": "https://abc11.com/amp/post/city-raleigh-swears-mayor-janet-cowell-council-members/15616723/",
-      "unchecked": true
+      "url": "https://abc11.com/amp/post/city-raleigh-swears-mayor-janet-cowell-council-members/15616723/"
     },
     "raleigh.mayors.more.1": {
       "name": "Mayor",
       "by": "City of Raleigh",
-      "url": "https://raleighnc.gov/city-council/janet-cowell",
-      "unchecked": true
+      "url": "https://raleighnc.gov/city-council/janet-cowell"
     },
     "sacramento.budget.total.more.1": {
       "name": "Budget Division",
@@ -5890,14 +5613,12 @@
     "sacramento.costs.total.more.2": {
       "name": "A decade of historic transformation and growth",
       "by": "Sacramento Regional Transit District",
-      "url": "https://www.sacrt.com/transformation/",
-      "unchecked": true
+      "url": "https://www.sacrt.com/transformation/"
     },
     "sacramento.costs.schools.more.1": {
       "name": "Budget Services Office",
       "by": "Sacramento City Unified School District",
-      "url": "https://www.scusd.edu/departments/business-and-operations/budget-services-office",
-      "unchecked": true
+      "url": "https://www.scusd.edu/departments/business-and-operations/budget-services-office"
     },
     "sacramento.crime.total.more.1": {
       "name": "Crime statistics",
@@ -5927,8 +5648,7 @@
     "sacramento.homelessness.inout.data.3": {
       "name": "Housing and homelessness program slides",
       "by": "Sacramento Steps Forward",
-      "url": "https://sacramentostepsforward.org/wp-content/uploads/2020/01/HEAP_HHAP-PP-Slides_Final.pdf#page=5",
-      "unchecked": true
+      "url": "https://web.archive.org/web/20220308044926/https://sacramentostepsforward.org/wp-content/uploads/2020/01/HEAP_HHAP-PP-Slides_Final.pdf#page=5"
     },
     "sacramento.homelessness.beds.data.3": {
       "name": "Homeless count for this area, 2024",
@@ -5938,8 +5658,7 @@
     "sacramento.homelessness.total.more.1": {
       "name": "Sacramento point-in-time count",
       "by": "Sacramento Steps Forward",
-      "url": "https://www.sacramentostepsforward.org/data-and-analytics/sacramento-point-in-time-count/",
-      "unchecked": true
+      "url": "https://www.sacramentostepsforward.org/data-and-analytics/sacramento-point-in-time-count/"
     },
     "sacramento.homelessness.total.more.2": {
       "name": "Responding to homelessness",
@@ -5954,14 +5673,12 @@
     "sacramento.homelessness.funding.more.1": {
       "name": "2026 CoC funding opportunity",
       "by": "Sacramento Steps Forward",
-      "url": "https://www.sacramentostepsforward.org/sacramento-continuum-of-care/2026-coc-program-competition-notice-of-funding-opportunity/",
-      "unchecked": true
+      "url": "https://www.sacramentostepsforward.org/sacramento-continuum-of-care/2026-coc-program-competition-notice-of-funding-opportunity/"
     },
     "sacramento.jail.rate.data.2": {
       "name": "Jail population trends, table 36",
       "by": "California Board of State and Community Corrections",
-      "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q3-2022.pdf",
-      "unchecked": true
+      "url": "https://www.bscc.ca.gov/wp-content/uploads/Jail-Pop-Trends-Through-Q3-2022.pdf"
     },
     "sacramento.jail.rate.data.3": {
       "name": "Adult criminal justice trends, page 20",
@@ -6056,8 +5773,7 @@
     "san-antonio.crime.total.more.2": {
       "name": "SAPD Offenses",
       "by": "City of San Antonio",
-      "url": "https://data.sanantonio.gov/dataset/sapd-offenses",
-      "unchecked": true
+      "url": "https://data.sanantonio.gov/dataset/sapd-offenses"
     },
     "san-antonio.budget.debt.more.1": {
       "name": "Annual comprehensive financial reports",
@@ -6187,8 +5903,7 @@
     "san-diego.jail.rate.more.1": {
       "name": "Jail data and reports",
       "by": "San Diego County Sheriff's Office",
-      "url": "https://www.sdsheriff.gov/resources/jail-population-data",
-      "unchecked": true
+      "url": "https://www.sdsheriff.gov/resources/jail-population-data"
     },
     "san-diego.costs.transit.more.1": {
       "name": "Annual performance monitoring report, FY2025",
@@ -6343,8 +6058,7 @@
     "san-jose.crime.total.more.1": {
       "name": "Crime statistics and maps",
       "by": "San José Police Department",
-      "url": "https://www.sjpd.org/records/crime-stats-maps",
-      "unchecked": true
+      "url": "https://www.sjpd.org/records/crime-stats-maps"
     },
     "san-jose.crime.total.more.2": {
       "name": "Police calls for service",
@@ -6354,14 +6068,12 @@
     "san-jose.budget.total.more.1": {
       "name": "2025-2026 adopted operating budget",
       "by": "City of San José",
-      "url": "https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/budget/budget-documents/2025-2026-budget-documents/2025-2026-adopted-operating-budget",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/budget/budget-documents/2025-2026-budget-documents/2025-2026-adopted-operating-budget"
     },
     "san-jose.budget.total.more.2": {
       "name": "Financial transparency portal",
       "by": "City of San José",
-      "url": "https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/budget/financial-transparency/financial-transparency-portal",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/budget/financial-transparency/financial-transparency-portal"
     },
     "san-jose.schools.total.more.2": {
       "name": "Santa Clara County Office of Education",
@@ -6376,26 +6088,22 @@
     "san-jose.homelessness.total.more.1": {
       "name": "Point-in-time count",
       "by": "County of Santa Clara Office of Supportive Housing",
-      "url": "https://osh.santaclaracounty.gov/data-and-reports/point-time-count",
-      "unchecked": true
+      "url": "https://osh.santaclaracounty.gov/data-and-reports/point-time-count"
     },
     "san-jose.homelessness.total.more.2": {
-      "name": "Data and key performance indicators",
+      "name": "Shelter system data",
       "by": "City of San José Housing Department",
-      "url": "https://www.sanjoseca.gov/your-government/departments-offices/housing/data-key-performance-indicators",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/housing/data/shelter-system-data"
     },
     "san-jose.nonprofits.total.more.1": {
       "name": "Community Development Block Grant",
       "by": "City of San José Housing Department",
-      "url": "https://www.sanjoseca.gov/your-government/departments-offices/housing/nonprofit-grant-programs/cdbg",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/housing/nonprofit-grant-programs/cdbg"
     },
     "san-jose.nonprofits.total.more.2": {
       "name": "Grants program",
       "by": "City of San José Office of Cultural Affairs",
-      "url": "https://www.sanjoseca.gov/your-government/departments-offices/cultural-affairs/grants-program",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/cultural-affairs/grants-program"
     },
     "san-jose.costs.pay.more.1": {
       "name": "Employee compensation plans",
@@ -6405,8 +6113,7 @@
     "san-jose.costs.pay.more.2": {
       "name": "Bargaining units and labor contracts",
       "by": "City of San José Employee Relations",
-      "url": "https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/employee-relations/labor-relations-information/bargaining-units-labor-contract-info",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/office-of-the-city-manager/employee-relations/labor-relations-information/bargaining-units-labor-contract-info"
     },
     "san-jose.costs.total.more.2": {
       "name": "Ridership report, bus and light rail",
@@ -6416,14 +6123,12 @@
     "san-jose.budget.debt.more.1": {
       "name": "Annual comprehensive financial reports",
       "by": "City of San José Finance Department",
-      "url": "https://www.sanjoseca.gov/your-government/departments-offices/finance/reports",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/departments-offices/finance/reports"
     },
     "san-jose.budget.debt.more.2": {
       "name": "External financial audits",
       "by": "City of San José City Auditor",
-      "url": "https://www.sanjoseca.gov/your-government/appointees/city-auditor/external-financial-audits",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/appointees/city-auditor/external-financial-audits"
     },
     "san-jose.homelessness.beds.data.1": {
       "name": "Housing inventory for this area, 2025",
@@ -6443,8 +6148,7 @@
     "san-jose.jail.total.more.1": {
       "name": "Custody Bureau",
       "by": "Santa Clara County Office of the Sheriff",
-      "url": "https://sheriff.santaclaracounty.gov/bureaus/custody-bureau",
-      "unchecked": true
+      "url": "https://sheriff.santaclaracounty.gov/bureaus/custody-bureau"
     },
     "san-jose.mayors.data.1": {
       "name": "Mayor of San Jose, California",
@@ -6459,20 +6163,17 @@
     "san-jose.mayors.more.2": {
       "name": "Office of Mayor Matt Mahan",
       "by": "City of San José",
-      "url": "https://www.sanjoseca.gov/your-government/mayor",
-      "unchecked": true
+      "url": "https://www.sanjoseca.gov/your-government/mayor"
     },
     "seattle.crime.officers.more.1": {
       "name": "Information and data",
       "by": "Seattle Police Department",
-      "url": "https://www.seattle.gov/police/information-and-data",
-      "unchecked": true
+      "url": "https://www.seattle.gov/police/information-and-data"
     },
     "seattle.budget.total.more.1": {
       "name": "Current budgets",
       "by": "City of Seattle City Budget Office",
-      "url": "https://www.seattle.gov/city-budget-office/current-budgets",
-      "unchecked": true
+      "url": "https://www.seattle.gov/city-budget-office/current-budgets"
     },
     "seattle.budget.total.more.2": {
       "name": "Seattle Open Budget",
@@ -6522,8 +6223,7 @@
     "seattle.costs.pay.more.2": {
       "name": "Labor relations: bargaining agreements",
       "by": "City of Seattle Human Resources",
-      "url": "https://www.seattle.gov/human-resources/about-us/labor-relations",
-      "unchecked": true
+      "url": "https://www.seattle.gov/human-resources/about-us/labor-relations"
     },
     "seattle.crime.bycrime.data.1": {
       "name": "SPD Crime Data: 2008 to present",
@@ -6578,8 +6278,7 @@
     "seattle.mayors.more.1": {
       "name": "Mayors, 1948 to present",
       "by": "Seattle Municipal Archives",
-      "url": "https://www.seattle.gov/city-archives/seattle-facts/city-officials/mayors/mayors-1948-present",
-      "unchecked": true
+      "url": "https://www.seattle.gov/city-archives/seattle-facts/city-officials/mayors/mayors-1948-present"
     },
     "seattle.costs.transit.more.1": {
       "name": "Metro data viewer",
@@ -6591,34 +6290,25 @@
       "by": "Sound Transit",
       "url": "https://www.soundtransit.org/get-to-know-us/documents-reports"
     },
-    "tampa.budget.total.more.1": {
-      "name": "Housing authority financial statements, 2020",
-      "by": "Housing Authority of the City of Tampa",
-      "url": "https://secure.thafl.com/uploads/Accounting/Financials-2020.pdf#page=18"
-    },
     "tampa.budget.total.more.2": {
       "name": "Budget operations",
       "by": "City of Tampa",
-      "url": "https://www.tampa.gov/departments/budget",
-      "unchecked": true
+      "url": "https://www.tampa.gov/departments/budget"
     },
     "tampa.budget.total.more.3": {
       "name": "Capital project detail report",
       "by": "City of Tampa",
-      "url": "https://stories.opengov.com/tampa/published/Jyny1BMREc",
-      "unchecked": true
+      "url": "https://stories.opengov.com/tampa/published/Jyny1BMREc"
     },
     "tampa.nonprofits.total.more.1": {
       "name": "Grant opportunities",
       "by": "City of Tampa",
-      "url": "https://www.tampa.gov/grants/city-of-tampa-grant-opportunities",
-      "unchecked": true
+      "url": "https://www.tampa.gov/grants/city-of-tampa-grant-opportunities"
     },
     "tampa.nonprofits.total.more.2": {
       "name": "About grants",
       "by": "City of Tampa",
-      "url": "https://www.tampa.gov/grants/about-us",
-      "unchecked": true
+      "url": "https://www.tampa.gov/grants/about-us"
     },
     "tampa.costs.pay.more.1": {
       "name": "Job class salary table",
@@ -6643,20 +6333,17 @@
     "tampa.crime.total.more.2": {
       "name": "Crime data",
       "by": "Tampa Police Department",
-      "url": "https://www.tampa.gov/police/crimedata",
-      "unchecked": true
+      "url": "https://www.tampa.gov/police/crimedata"
     },
     "tampa.crime.total.more.3": {
       "name": "Police calls for service",
       "by": "Tampa Police Department",
-      "url": "https://www.tampa.gov/service/police-calls-service?page=1",
-      "unchecked": true
+      "url": "https://www.tampa.gov/service/police-calls-service?page=1"
     },
     "tampa.budget.debt.more.1": {
       "name": "Annual comprehensive financial report",
       "by": "City of Tampa",
-      "url": "https://www.tampa.gov/accounting/annual-comprehensive-financial-report",
-      "unchecked": true
+      "url": "https://www.tampa.gov/accounting/annual-comprehensive-financial-report"
     },
     "tampa.homelessness.beds.data.2": {
       "name": "Homeless count, 2025",
@@ -6671,8 +6358,7 @@
     "tampa.homelessness.total.more.2": {
       "name": "Homeless resources",
       "by": "City of Tampa",
-      "url": "https://www.tampa.gov/homeless",
-      "unchecked": true
+      "url": "https://www.tampa.gov/homeless"
     },
     "tampa.homelessness.funding.data.1": {
       "name": "Homelessness grants, 2025",
@@ -6697,8 +6383,7 @@
     "tampa.crime.officers.more.1": {
       "name": "Annual report, 2024",
       "by": "Tampa Police Department",
-      "url": "https://www.tampa.gov/sites/default/files/document/2025/tampa-police-department-2024-annual-report-accessible.pdf#page=10",
-      "unchecked": true
+      "url": "https://www.tampa.gov/sites/default/files/document/2025/tampa-police-department-2024-annual-report-accessible.pdf#page=10"
     },
     "tampa.homelessness.beds.data.1": {
       "name": "Housing inventory, 2025",
@@ -6708,14 +6393,12 @@
     "tampa.mayors.data.1": {
       "name": "Previous Tampa mayors",
       "by": "City of Tampa",
-      "url": "https://www.tampa.gov/city-clerk/info/previous-mayors",
-      "unchecked": true
+      "url": "https://www.tampa.gov/city-clerk/info/previous-mayors"
     },
     "tampa.mayors.more.1": {
       "name": "Mayor’s office",
       "by": "City of Tampa",
-      "url": "https://www.tampa.gov/dept_mayor",
-      "unchecked": true
+      "url": "https://www.tampa.gov/dept_mayor"
     },
     "tucson.budget.total.more.1": {
       "name": "Budget Division",
@@ -6750,8 +6433,7 @@
     "tucson.costs.schools.more.1": {
       "name": "Desegregation budget presentations",
       "by": "Tucson Unified School District",
-      "url": "https://www.tusd1.org/notice-20250131-deseg-budget-presentations",
-      "unchecked": true
+      "url": "https://www.tusd1.org/notice-20250131-deseg-budget-presentations"
     },
     "tucson.crime.bycrime.data.1": {
       "name": "Crime in Arizona",
@@ -6871,32 +6553,27 @@
     "tucson.jail.rate.data.2": {
       "name": "Sheriff’s annual report, 2023",
       "by": "Pima County Sheriff's Department",
-      "url": "https://pimasheriff.org/application/files/4017/2176/5310/2023_PCSD_Annual_Report.pdf#page=8",
-      "unchecked": true
+      "url": "https://www.pimasheriff.org/utility/openPDF/pcsdaz/2023_Annual_Report.pdf?alt=media#page=8"
     },
     "tucson.jail.rate.data.3": {
       "name": "Sheriff’s annual report, 2024",
       "by": "Pima County Sheriff's Department",
-      "url": "https://pimasheriff.org/application/files/9417/4233/1500/2024_Annual_Report_digital.pdf#page=12",
-      "unchecked": true
+      "url": "https://www.pimasheriff.org/utility/openPDF/pcsdaz/2024_Annual_Report.pdf?alt=media#page=12"
     },
     "tucson.jail.rate.data.4": {
       "name": "Sheriff’s annual report, 2025",
       "by": "Pima County Sheriff's Department",
-      "url": "https://pimasheriff.org/application/files/5117/7585/7771/2025_Annual_Report_Final.pdf#page=11",
-      "unchecked": true
+      "url": "https://www.pimasheriff.org/utility/openPDF/pcsdaz/2025_Annual_Report.pdf?alt=media#page=11"
     },
     "tucson.jail.total.more.1": {
       "name": "Jail",
       "by": "Pima County Sheriff’s Department",
-      "url": "https://www.pimasheriff.org/jail",
-      "unchecked": true
+      "url": "https://www.pimasheriff.org/jail"
     },
     "tucson.jail.total.more.2": {
       "name": "Justice services",
       "by": "Pima County",
-      "url": "https://www.pima.gov/justice-services",
-      "unchecked": true
+      "url": "https://www.pima.gov/justice-services"
     },
     "tucson.crime.officers.more.1": {
       "name": "Police budget presentation, FY 2026",
@@ -6936,14 +6613,12 @@
     "tulsa.costs.schools.more.1": {
       "name": "Tulsa district report card",
       "by": "Oklahoma State Department of Education",
-      "url": "https://oklaschools.com/district/2026/72I001",
-      "unchecked": true
+      "url": "https://oklaschools.com/district/2026/72I001"
     },
     "tulsa.schools.total.more.2": {
       "name": "Finance",
       "by": "Tulsa Public Schools",
-      "url": "https://www.tulsaschools.org/about/teams/finance",
-      "unchecked": true
+      "url": "https://www.tulsaschools.org/about/teams/finance"
     },
     "tulsa.homelessness.beds.data.2": {
       "name": "Homeless count, 2025",
@@ -6953,8 +6628,7 @@
     "tulsa.homelessness.total.more.1": {
       "name": "PIT and HIC data",
       "by": "Housing Solutions Tulsa",
-      "url": "https://www.housingsolutionstulsa.org/reports-data/pit-hic/",
-      "unchecked": true
+      "url": "https://www.housingsolutionstulsa.org/reports-data/pit-hic/"
     },
     "tulsa.homelessness.total.more.2": {
       "name": "Homelessness services",
@@ -7019,8 +6693,7 @@
     "tulsa.homelessness.funding.more.1": {
       "name": "Funding opportunities",
       "by": "Housing Solutions Tulsa",
-      "url": "https://www.housingsolutionstulsa.org/awh4t-partner-portal/nofo/",
-      "unchecked": true
+      "url": "https://www.housingsolutionstulsa.org/awh4t-partner-portal/nofo/"
     },
     "tulsa.jail.total.more.1": {
       "name": "Detention",
@@ -7090,8 +6763,7 @@
     "virginia-beach.schools.total.more.2": {
       "name": "Budget",
       "by": "Virginia Beach City Public Schools",
-      "url": "https://www.vbschools.com/budget",
-      "unchecked": true
+      "url": "https://www.vbschools.com/budget"
     },
     "virginia-beach.crime.total.more.1": {
       "name": "2025 crime figures",
@@ -7171,8 +6843,7 @@
     "virginia-beach.jail.total.more.1": {
       "name": "About the Virginia Beach Correctional Center",
       "by": "Virginia Beach Sheriff’s Office",
-      "url": "https://vbso.net/about-vbcc",
-      "unchecked": true
+      "url": "https://vbso.net/about-vbcc"
     },
     "virginia-beach.jail.total.more.2": {
       "name": "Jail cost report, FY 2024",
@@ -7272,20 +6943,17 @@
     "washington.homelessness.inout.data.3": {
       "name": "Point-in-time count, 2016",
       "by": "DC Interagency Council on Homelessness",
-      "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/event_content/attachments/HNDOUT%20_2016%20PIT%20Count%20_2016%2005.pdf#page=1",
-      "unchecked": true
+      "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/event_content/attachments/HNDOUT%20_2016%20PIT%20Count%20_2016%2005.pdf#page=1"
     },
     "washington.homelessness.inout.data.4": {
       "name": "Point-in-time data, 2014",
       "by": "DC Interagency Council on Homelessness",
-      "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/publication/attachments/2014PointInTime%20Data.pdf#page=7",
-      "unchecked": true
+      "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/publication/attachments/2014PointInTime%20Data.pdf#page=7"
     },
     "washington.homelessness.inout.data.5": {
       "name": "Strategic plan, 2015",
       "by": "DC Interagency Council on Homelessness",
-      "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/page_content/attachments/PLN_ICH%20Strategic%20Plan_4-28-15%20Text%20PDF%20for%20website.pdf#page=10",
-      "unchecked": true
+      "url": "https://ich.dc.gov/sites/default/files/dc/sites/ich/page_content/attachments/PLN_ICH%20Strategic%20Plan_4-28-15%20Text%20PDF%20for%20website.pdf#page=10"
     },
     "washington.homelessness.total.more.1": {
       "name": "Homelessness in DC, facts and figures",
@@ -15655,11 +15323,6 @@
         ]
       },
       "homelessness.funding": {
-        "more": [
-          {
-            "ref": "milwaukee.homelessness.funding.more.1"
-          }
-        ],
         "data": [
           {
             "ref": "milwaukee.homelessness.funding.data.1",
@@ -20475,9 +20138,6 @@
       },
       "budget.total": {
         "more": [
-          {
-            "ref": "tampa.budget.total.more.1"
-          },
           {
             "ref": "tampa.budget.total.more.2"
           },

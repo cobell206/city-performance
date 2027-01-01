@@ -50,7 +50,7 @@ def registry_rows(registry):
         identity = (source["name"].strip(), source["by"].strip(), url)
         require(identity not in seen, f"sources.json: duplicate source {key}")
         seen.add(identity)
-        rows.append([*identity, *([1] if source.get("unchecked") else [])])
+        rows.append([*identity])
     return rows
 
 

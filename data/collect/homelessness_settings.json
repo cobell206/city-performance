@@ -221,8 +221,8 @@
       "2016": "City application gives the sheltered count date and reports 1,357 transitional and 20 Safe Haven, combined here."
     },
     "source": [
-      "https://homeless.baltimorecity.gov/sites/default/files/2015%20PIT-HIC%20Results%20Webinar.pdf#page=21",
-      "https://homeless.baltimorecity.gov/sites/default/files/CoC%20Application%20-%20FINAL.pdf#page=34"
+      "https://web.archive.org/web/20220705133131/https://homeless.baltimorecity.gov/sites/default/files/2015%20PIT-HIC%20Results%20Webinar.pdf#page=21",
+      "https://web.archive.org/web/20240622181518/https://homeless.baltimorecity.gov/sites/default/files/CoC%20Application%20-%20FINAL.pdf#page=34"
     ]
   },
   "milwaukee": {
@@ -337,7 +337,7 @@
         null
       ]
     },
-    "source": "https://sacramentostepsforward.org/wp-content/uploads/2020/01/HEAP_HHAP-PP-Slides_Final.pdf#page=5"
+    "source": "https://web.archive.org/web/20220308044926/https://sacramentostepsforward.org/wp-content/uploads/2020/01/HEAP_HHAP-PP-Slides_Final.pdf#page=5"
   },
   "atlanta": {
     "coc": "GA-500",
@@ -434,7 +434,7 @@
         null
       ]
     },
-    "source": "https://www.ppchp.org/wp-content/uploads/2021/08/PIT-HIC-ComparisonCharts-2011-thru-2021.pdf#page=1"
+    "source": "https://web.archive.org/web/20231208100641/https://www.ppchp.org/wp-content/uploads/2021/08/PIT-HIC-ComparisonCharts-2011-thru-2021.pdf#page=1"
   },
   "miami": {
     "coc": "FL-600",
