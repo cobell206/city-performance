@@ -184,6 +184,8 @@ export class Chrome {
         break;
       case 'Log.entryAdded': {
         const { level, text, url } = params.entry;
+        // Software 3D drawing, which the map tests switch on, reports this speed note on Linux.
+        if (/GPU stall due to ReadPixels/.test(text)) break;
         // Console calls arrive twice, as a log entry too. Only the browser's own reports count here.
         if (
           (level === 'error' || level === 'warning') &&
