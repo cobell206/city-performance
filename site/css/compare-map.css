@@ -168,6 +168,29 @@
     text-overflow: ellipsis;
   }
 }
+/* Between a tablet and a desktop the map takes the full width, with the figure and the strips below. */
+@media (min-width: 961px) and (max-width: 1180px) {
+  .cx-main.cm {
+    grid-column: 1/-1;
+  }
+  .cm-view {
+    flex: none;
+    height: clamp(420px, 40vw, 480px);
+  }
+  .cm ~ .cx-stack {
+    display: contents;
+  }
+  .cm ~ .cx-stack .cx-ti,
+  .cm ~ .cx-stack .cx-st {
+    grid-column: span 6;
+  }
+}
+@media (min-width: 961px) and (max-width: 1080px) {
+  .cm ~ .cx-stack .cx-ti,
+  .cm ~ .cx-stack .cx-st {
+    grid-column: span 3;
+  }
+}
 @media (max-width: 640px) {
   .cm-view {
     min-height: 300px;

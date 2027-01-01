@@ -96,6 +96,7 @@ export const jailTopic = {
       unit: 'Change in people since 2019',
       source: 'compare.jail.total',
       format: signedPercent,
+      signed: true,
       points: true,
       noZero: true,
       missing: '–',

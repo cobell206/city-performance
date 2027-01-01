@@ -17,9 +17,14 @@ EARTH = 63.71
 # difference in the trigonometry on another machine can't change the file.
 WORKING = 6
 PUBLISHED = 2
-# Centers of two neighbors are kept at least GAP apart. A tower is 0.8 wide, and a tower's corners
-# must stay within REACH of its center's land.
-GAP = 0.96
+# A tower is 0.8 wide. Two towers stand clear of each other when their centers are at least
+# TOWER + MARGIN apart along one axis, as published. The spreading aims a little past that, so that
+# rounding to PUBLISHED decimals can't bring a pair back inside it.
+TOWER = 0.8
+MARGIN = 0.05
+CLEAR = TOWER + MARGIN
+GAP = CLEAR + 0.02
+# A tower's corners, this far from its center, must be on land.
 REACH = 0.42
 PASSES = 900
 NUDGE = 0.02
@@ -70,19 +75,23 @@ def distance(a, b):
     return math.sqrt((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2)
 
 
+def clear_of(first, second, gap):
+    return max(abs(first[0] - second[0]), abs(first[1] - second[1])) >= gap
+
+
 def spread(places, outline, inland):
     """Moves places in the order given. Repeated passes settle the same way every time."""
     for _ in range(PASSES):
         for index, first in enumerate(places):
             for second in places[index + 1 :]:
-                apart = distance(first, second)
-                if apart >= GAP:
+                if clear_of(first, second, GAP):
                     continue
-                share = (GAP - apart) / 2 / (apart or 1)
-                for axis in (0, 1):
-                    shift = (second[axis] - first[axis]) * share
-                    first[axis] -= shift
-                    second[axis] += shift
+                # Push apart along the axis where the towers overlap least.
+                axis = 0 if abs(second[0] - first[0]) >= abs(second[1] - first[1]) else 1
+                delta = second[axis] - first[axis]
+                shift = (GAP - abs(delta)) / 2 * (1 if delta >= 0 else -1)
+                first[axis] -= shift
+                second[axis] += shift
         for index, place in enumerate(places):
             if keeps_tower_on_land(outline, *place):
                 continue
@@ -103,6 +112,7 @@ def build(settings):
     require(not unknown, f"map.json: unknown city {sorted(unknown)}")
 
     for city, config in settings.items():
+        require("location" in config, f"settings.json: {city} has no location")
         longitude, latitude = config["location"]
         (west, east), (south, north) = LAND_BOUNDS
         require(

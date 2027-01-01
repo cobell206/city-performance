@@ -278,13 +278,40 @@ export class Chrome {
   }
 
   /** Moves the mouse to a point of the window and clicks. */
-  async clickAt(x, y) {
-    const mouse = { x, y, button: 'left', pointerType: 'mouse' };
-    await this.#send('Input.dispatchMouseEvent', { ...mouse, type: 'mouseMoved' });
-    await this.#send('Input.dispatchMouseEvent', { ...mouse, type: 'mousePressed', clickCount: 1 });
+  async clickAt(x, y, button = 'left') {
+    await this.drag([[x, y]], button);
+  }
+
+  /**
+   * Presses a mouse button at the first point, moves through the others and releases at the last.
+   * A release can be outside the page's controls, as a visitor's can.
+   */
+  async drag(points, button = 'left') {
+    const held = button === 'right' ? 2 : 1;
+    const [start] = points;
+    const at = ([x, y]) => ({ x, y, button, pointerType: 'mouse' });
     await this.#send('Input.dispatchMouseEvent', {
-      ...mouse,
+      ...at(start),
+      type: 'mouseMoved',
+      button: 'none',
+    });
+    await this.#send('Input.dispatchMouseEvent', {
+      ...at(start),
+      type: 'mousePressed',
+      buttons: held,
+      clickCount: 1,
+    });
+    for (const point of points.slice(1)) {
+      await this.#send('Input.dispatchMouseEvent', {
+        ...at(point),
+        type: 'mouseMoved',
+        buttons: held,
+      });
+    }
+    await this.#send('Input.dispatchMouseEvent', {
+      ...at(points.at(-1)),
       type: 'mouseReleased',
+      buttons: 0,
       clickCount: 1,
     });
   }

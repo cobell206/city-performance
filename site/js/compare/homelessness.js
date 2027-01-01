@@ -164,6 +164,7 @@ export const homelessness = {
       unit: 'Change in people to the latest full count',
       source: 'compare.homelessness.total',
       format: signedPercent,
+      signed: true,
       points: true,
       noZero: true,
       tone: (value) => changeTone(value / 100),

@@ -29,6 +29,17 @@ function amount(id, key, index) {
   return included.reduce((total, item) => total + money.v[item][index], 0);
 }
 
+// The total split by type, each type adding the items it has, as the total does.
+function bands(id) {
+  const money = dataset.money[id];
+  return dataset.groups.map(([key, , color]) => [
+    color,
+    dataset.items
+      .filter(([, , group]) => group === key)
+      .reduce((sum, [item]) => sum + (money.v[item][LAST_INDEX] ?? 0), 0),
+  ]);
+}
+
 function doubtful(id, key, index) {
   const flags = dataset.doubt?.[id];
   const year = FIRST_YEAR + index;
@@ -73,6 +84,7 @@ function budgetMeasure(key, name, group, heading = name) {
     source: isType ? 'compare.budget.type' : 'compare.budget.total',
     format: formatDollars,
     value: (id) => amount(id, key, LAST_INDEX) ?? null,
+    bands: key === 'total' ? bands : undefined,
     exclusion: (id) => exclusion(id, key),
     change: { label: 'Since 2013', forCity: (id) => spendingChange(id, key) },
     trend: {

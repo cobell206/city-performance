@@ -3,6 +3,7 @@
 import assert from 'node:assert/strict';
 import { after, afterEach, before, describe, it } from 'node:test';
 
+import { unevenRows } from './support/inspect.mjs';
 import { changedShare, decodePng, describePicture } from './support/pixels.mjs';
 import { startBrowser } from './support/site.mjs';
 
@@ -62,6 +63,23 @@ describe('the map of a comparison', () => {
     }));
   const legend = async () => (await state()).legend;
 
+  /** Where the top of a city's tower is: the label of the chosen city stands just above it. */
+  const placeOf = async (id, name) => {
+    await act(() => site.chrome.select('#cx-me', id));
+    await site.chrome.waitFor(
+      (text) => document.querySelector('.cm-tag')?.textContent.includes(text),
+      {
+        args: [name],
+        description: `the label of ${name}`,
+      },
+    );
+    // The label stands just above the top of the selected city's tower.
+    return site.chrome.evaluate(() => {
+      const { x, width, bottom } = document.querySelector('.cm-tag').getBoundingClientRect();
+      return { x: x + width / 2, y: bottom + 8 + 14 };
+    });
+  };
+
   it('opens on the map, with the rankings as the second choice', async () => {
     await openMap('compare/budget');
     const page = await state();
@@ -85,21 +103,6 @@ describe('the map of a comparison', () => {
 
   it('chooses a city when its tower is clicked, in the menu, the figure and the strips', async () => {
     await openMap('compare/budget');
-    const placeOf = async (id, name) => {
-      await act(() => site.chrome.select('#cx-me', id));
-      await site.chrome.waitFor(
-        (text) => document.querySelector('.cm-tag')?.textContent.includes(text),
-        {
-          args: [name],
-          description: `the label of ${name}`,
-        },
-      );
-      // The label stands just above the top of the selected city's tower.
-      return site.chrome.evaluate(() => {
-        const { x, width, bottom } = document.querySelector('.cm-tag').getBoundingClientRect();
-        return { x: x + width / 2, y: bottom + 8 + 14 };
-      });
-    };
     const omaha = await placeOf('omaha', 'Omaha');
     await act(() => site.chrome.select('#cx-me', 'seattle'));
     const figure = () =>
@@ -155,6 +158,104 @@ describe('the map of a comparison', () => {
     );
     await act(() => site.chrome.select('#cx-0', 'sp'));
     assert.ok(!(await legend()).some((text) => /^Towers start/.test(text)));
+  });
+
+  const figure = () => site.chrome.evaluate(() => document.getElementById('cx-me').value);
+
+  it('never chooses a city on a right click, and lets a right drag move the map', async () => {
+    await openMap('compare/budget');
+    await act(() => site.chrome.select('#cx-filter', 'All cities'));
+    const omaha = await placeOf('omaha', 'Omaha');
+    await act(() => site.chrome.select('#cx-me', 'seattle'));
+    await site.chrome.clickAt(omaha.x, omaha.y, 'right');
+    await site.chrome.waitUntilStill();
+    assert.equal(await figure(), 'seattle', 'a right click chooses nothing');
+    assert.equal((await state()).resetOff, true);
+    // Panning needs a zoomed view.
+    await act(() => site.chrome.click('[data-do="in"]'));
+    await act(() => site.chrome.click('[data-do="in"]'));
+    const zoomed = await picture();
+    await site.chrome.drag(
+      [
+        [500, 500],
+        [520, 500],
+        [560, 500],
+      ],
+      'right',
+    );
+    await site.chrome.waitUntilStill();
+    assert.equal(await figure(), 'seattle');
+    assert.ok(
+      !looksSame((await picture()).image, zoomed.image),
+      'a right drag should move the map',
+    );
+    await act(() => site.chrome.click('[data-do="reset"]'));
+  });
+
+  it('chooses a city only when the press is released over it, and recovers from a release outside', async () => {
+    await openMap('compare/budget');
+    await act(() => site.chrome.select('#cx-filter', 'All cities'));
+    const omaha = await placeOf('omaha', 'Omaha');
+    await act(() => site.chrome.select('#cx-me', 'seattle'));
+    // Press on the tower and let go over the page's header.
+    await site.chrome.drag([
+      [omaha.x, omaha.y],
+      [omaha.x, 20],
+    ]);
+    await site.chrome.waitUntilStill();
+    assert.equal(await figure(), 'seattle', 'a release away from the map chooses nothing');
+    assert.equal(
+      await site.chrome.evaluate(() =>
+        document.querySelector('.cm-view').classList.contains('held'),
+      ),
+      false,
+      'the map is not left held',
+    );
+    // A later click works, and moving the mouse over the map without a button turns nothing.
+    await act(() => site.chrome.press('0'));
+    await site.chrome.moveTo(omaha.x + 40, omaha.y + 60);
+    await site.chrome.moveTo(omaha.x + 80, omaha.y + 60);
+    assert.equal(
+      (await state()).resetOff,
+      true,
+      'the map should not follow a mouse with no button',
+    );
+    await site.chrome.clickAt(omaha.x, omaha.y);
+    await site.chrome.waitUntilStill();
+    assert.equal(await figure(), 'omaha');
+  });
+
+  it('builds each tower from the same items as the total', async () => {
+    await openMap('compare/budget');
+    const gaps = await site.chrome.evaluate(async () => {
+      const { budget } = await import('./js/compare/budget.js');
+      const { dataset } = await import('./js/cities.js');
+      const total = budget.measures.find((measure) => measure.key === 'total');
+      return dataset.order
+        .map(([id]) => [
+          id,
+          total.value(id),
+          total.bands(id).reduce((sum, [, part]) => sum + part, 0),
+        ])
+        .filter(([, value, bands]) => value == null || Math.abs(value - bands) > 0.01)
+        .map(([id, value, bands]) => `${id}: total ${value}, bands ${bands}`);
+    });
+    assert.deepEqual(gaps, [], 'the bands should add up to the total for every city');
+  });
+
+  it('keeps up and down on a change when every city shown went up', async () => {
+    await openMap('compare/homelessness');
+    await act(() => site.chrome.select('#cx-0', 'chg'));
+    const group = await site.chrome.evaluate(
+      () =>
+        [...document.querySelectorAll('#cx-filter option')].find((o) =>
+          /750,000/.test(o.textContent),
+        ).value,
+    );
+    await act(() => site.chrome.select('#cx-filter', group));
+    assert.deepEqual((await legend()).slice(0, 2), ['Up', 'Down']);
+    await act(() => site.chrome.select('#cx-filter', 'All cities'));
+    assert.deepEqual((await legend()).slice(0, 2), ['Up', 'Down']);
   });
 
   it('draws only the cities of a region', async () => {
@@ -233,6 +334,31 @@ describe('the map of a comparison', () => {
     assert.equal((await state()).shown.find((button) => button.on).name, 'Map');
   });
 
+  it('spans the page from 961 to 1180 px and stands beside the figure from 1181', async () => {
+    try {
+      for (const width of [961, 1024, 1100, 1180, 1181]) {
+        await site.chrome.resize(width, 900);
+        await openMap('compare/budget');
+        const box = await site.chrome.evaluate(() => ({
+          map: document.querySelector('.cx-main').getBoundingClientRect().width,
+          tile: { top: document.querySelector('.cx-ti').getBoundingClientRect().top },
+          mapTop: document.querySelector('.cx-main').getBoundingClientRect().bottom,
+          wide: document.querySelector('main > .grid:not([hidden])').clientWidth,
+        }));
+        const full = box.map > box.wide * 0.95;
+        assert.equal(full, width <= 1180, `the map is ${box.map} of ${box.wide} px at ${width}`);
+        assert.equal(
+          box.tile.top >= box.mapTop,
+          width <= 1180,
+          `the figure is at ${box.tile.top}, the map ends at ${box.mapTop}, at ${width} px`,
+        );
+        assert.deepEqual(await site.chrome.evaluate(unevenRows), [], `rows at ${width} px`);
+      }
+    } finally {
+      await site.chrome.resize(1360, 900);
+    }
+  });
+
   it('fits a phone without scrolling sideways', async () => {
     await site.chrome.resize(390, 800);
     try {
@@ -300,10 +426,11 @@ describe('the map when it can’t be drawn', () => {
     assert.equal((await state(site)).rankings, 2);
   });
 
-  it('shows the rankings by themselves when the map file fails to load', async () => {
+  it('shows the rankings when the map file fails to load, and tries again when Map is pressed', async () => {
     const site = await start(`const fetchIt = window.fetch;
+      window.failMap = true;
       window.fetch = (input, ...rest) =>
-        String(input?.url ?? input).includes('map.json')
+        window.failMap && String(input?.url ?? input).includes('map.json')
           ? Promise.reject(new TypeError('offline'))
           : fetchIt(input, ...rest);`);
     await site.open('compare/budget');
@@ -314,9 +441,17 @@ describe('the map when it can’t be drawn', () => {
     await site.chrome.waitUntilStill();
     const page = await state(site);
     assert.equal(page.loading, false);
-    assert.equal(page.off, true);
-    assert.match(page.title, /could not be loaded/);
+    assert.equal(page.off, false, 'the Map button stays on');
     assert.equal(page.pressed, 'list');
+    await site.chrome.evaluate(() => {
+      window.failMap = false;
+    });
+    await site.chrome.click('.cx-lay [data-layout="map"]');
+    await site.chrome.waitFor(() => document.querySelector('.cm-view canvas'), {
+      description: 'the map after trying again',
+      timeout: 30_000,
+    });
+    assert.equal((await state(site)).pressed, 'map');
     assert.deepEqual(site.chrome.takeErrors(), []);
   });
 

@@ -3,7 +3,7 @@ import { cityNames, dataset } from '../cities.js';
 import { byId } from '../lib/dom.js';
 import { loadJson } from '../lib/data.js';
 import { escapeHtml } from '../lib/format.js';
-import { cityIds, chooseCity, giveUpMap, selectedCity } from './selection.js';
+import { cityIds, chooseCity, chooseLayout, selectedCity } from './selection.js';
 import { statistics, isRanked } from './statistics.js';
 import { clearHighlight, highlight, update } from './interactions.js';
 import { card as cityCard } from './navigation.js';
@@ -31,8 +31,8 @@ let current;
 
 // ---- What the towers show
 
-const isTotal = (topic, measure) => topic.id === 'budget' && measure.key === 'total';
-const isSigned = (measure) => statistics(measure).all.some((id) => measure.value(id) < 0);
+// A change has towers up and down, whichever cities are shown.
+const isSigned = (measure) => Boolean(measure.signed);
 
 // Test scores sit in a narrow range, so their towers start below the lowest score.
 function floor(measure) {
@@ -46,14 +46,10 @@ function towerBands(topic, measure, id) {
   if (value == null) return [[FLAT, 'flat']];
   const start = floor(measure);
   const highest = Math.max(...statistics(measure).all.map((city) => Math.abs(measure.value(city))));
-  const tallest = isTotal(topic, measure) ? TALLEST_TOTAL : TALLEST;
+  const tallest = measure.bands ? TALLEST_TOTAL : TALLEST;
   const scale = tallest / (highest - start || 1);
   const faded = isRanked(measure, id) ? '' : ' faded';
-  if (isTotal(topic, measure))
-    return dataset.groups.map(([key, , color]) => [
-      (topic.by['g:' + key].value(id) ?? 0) * scale,
-      color + faded,
-    ]);
+  if (measure.bands) return measure.bands(id).map(([color, part]) => [part * scale, color + faded]);
   let color = id === selectedCity ? 'soc' : 'edu';
   if (isSigned(measure)) color = value > 0 ? 'hea' : 'low';
   return [[Math.max(FLAT, (Math.abs(value) - start) * scale), color + faded]];
@@ -68,7 +64,7 @@ function towersFor(topic, measure) {
 function legend(topic, measure) {
   const { ranked, unranked, all } = statistics(measure);
   const items = [];
-  if (isTotal(topic, measure))
+  if (measure.bands)
     items.push(...dataset.groups.map(([, name, color]) => [name, `var(--${color})`]));
   else if (isSigned(measure)) items.push(['Up', 'var(--hea)'], ['Down', 'var(--low)']);
   if (unranked.length) items.push(['Faded: not ranked', '', 'faded']);
@@ -249,6 +245,8 @@ function cityAt([x, y], reach) {
 function bindPointer(view, { topic, measure }) {
   const pointers = new Map();
   let dragged = false;
+  // Only a press with the main button, or a touch, can choose a city.
+  let chooses = false;
   const local = (event) => {
     const box = view.getBoundingClientRect();
     return [event.clientX - box.left, event.clientY - box.top];
@@ -265,8 +263,13 @@ function bindPointer(view, { topic, measure }) {
 
   view.onpointerdown = (event) => {
     if (event.target.closest('.cm-tools')) return;
-    if (!pointers.size) dragged = false;
+    if (!pointers.size) {
+      dragged = false;
+      chooses = event.button === 0;
+    }
     pointers.set(event.pointerId, local(event));
+    // A release outside the map still reaches it.
+    view.setPointerCapture(event.pointerId);
   };
   view.onpointermove = (event) => {
     const before = pointers.get(event.pointerId);
@@ -280,7 +283,6 @@ function bindPointer(view, { topic, measure }) {
     if (!dragged) {
       dragged = true;
       clearHighlight();
-      view.setPointerCapture(event.pointerId);
       view.classList.add('held');
     }
     if (pointers.size === 1) {
@@ -300,11 +302,13 @@ function bindPointer(view, { topic, measure }) {
   const release = (event) => {
     if (!pointers.delete(event.pointerId) || pointers.size) return;
     view.classList.remove('held');
-    if (dragged || event.type === 'pointercancel') return;
-    const id = cityAt(local(event), event.pointerType === 'mouse' ? MOUSE_REACH : TOUCH_REACH);
+    if (dragged || !chooses || event.type !== 'pointerup') return;
+    const at = local(event);
+    if (at[0] < 0 || at[1] < 0 || at[0] > view.clientWidth || at[1] > view.clientHeight) return;
+    const id = cityAt(at, event.pointerType === 'mouse' ? MOUSE_REACH : TOUCH_REACH);
     if (id && id !== selectedCity) update(() => chooseCity(id), '.cm-view');
   };
-  view.onpointerup = view.onpointercancel = release;
+  view.onpointerup = view.onpointercancel = view.onlostpointercapture = release;
   view.onpointerleave = clearHighlight;
   view.oncontextmenu = (event) => event.preventDefault();
   // A trackpad pinch arrives as a wheel turn with Control held. Plain scrolling moves the page.
@@ -394,22 +398,6 @@ new MutationObserver(repaint).observe(document.documentElement, {
   attributeFilter: ['data-theme'],
 });
 
-// Why this browser can't draw the map, or empty when it can. Checked once.
-let support;
-export function whyNoMap() {
-  support ??= (() => {
-    try {
-      const context = document.createElement('canvas').getContext('webgl2');
-      context?.getExtension('WEBGL_lose_context')?.loseContext();
-      if (context) return '';
-    } catch {
-      // Treated as no 3D.
-    }
-    return 'This browser can’t draw in 3D.';
-  })();
-  return support;
-}
-
 export async function mountMap(root, topic, measure) {
   const view = root.querySelector('.cm-view');
   current = { view, topic, measure };
@@ -419,9 +407,8 @@ export async function mountMap(root, topic, measure) {
   } catch (error) {
     loading = null;
     console.info(error.message);
-    // Once: the rankings take over and the Map button stays off.
-    if (current.view === view && view.isConnected)
-      update(() => giveUpMap('The map could not be loaded.'));
+    // The rankings take over. The Map button stays on, so a click tries again.
+    if (current.view === view && view.isConnected) update(() => chooseLayout('list'));
     return;
   }
   // The visitor may have moved on while the map was loading.

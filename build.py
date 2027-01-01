@@ -8,11 +8,11 @@ from builder import (
     crime,
     homelessness,
     jail,
-    map,
     mayors,
     money,
     nonprofits,
     notes,
+    places,
     schools,
     sources,
     staff,
@@ -48,7 +48,7 @@ def build():
     notes.build(settings, cities)
     outputs = {
         "cities.json": cities,
-        "map.json": map.build(settings),
+        "map.json": places.build(settings),
         "sources.json": sources.build(settings),
     }
     for city, records in nonprofits.build(settings).items():

@@ -3,7 +3,7 @@ import { cityNames } from '../cities.js';
 import { escapeHtml, ordinal } from '../lib/format.js';
 import { dotLanes, nearestDot } from '../lib/strips.js';
 import { hover } from '../lib/ui.js';
-import { selectedCity, layout } from './selection.js';
+import { selectedCity, currentLayout } from './selection.js';
 import { statistics, rank, rankText } from './statistics.js';
 import { highlight, clearHighlight } from './interactions.js';
 import { missingLabel } from './values.js';
@@ -17,7 +17,7 @@ const MEDIAN_HALF_HEIGHT = 10;
 const SELECTED_RADIUS = 7;
 
 function rankingLabel(side) {
-  if (layout === 'map') return side ? 'Show on the map' : 'On the map';
+  if (currentLayout() === 'map') return side ? 'Show on the map' : 'On the map';
   if (side < 0) return 'Show in the right ranking';
   return side ? 'Right ranking' : 'Left ranking';
 }
@@ -46,7 +46,10 @@ function stripButton(measure, side) {
 export function strips(topic, pair) {
   const buttons = topic.rows.map((key) => {
     const measure = topic.by[key];
-    return stripButton(measure, (layout === 'map' ? pair.slice(0, 1) : pair).indexOf(measure));
+    return stripButton(
+      measure,
+      (currentLayout() === 'map' ? pair.slice(0, 1) : pair).indexOf(measure),
+    );
   });
   return `<section class="card cx-st"><div class="hd2"><h2>${topic.strips}</h2></div>
     <div class="cx-sl">${buttons.join('')}</div></section>`;

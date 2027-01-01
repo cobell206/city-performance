@@ -5,9 +5,8 @@ import { chartMotion } from '../lib/ui.js';
 import { currentPage } from '../router.js';
 import {
   filterMenu,
-  layout,
+  currentLayout,
   chooseLayout,
-  giveUpMap,
   filterCities,
   chooseCity,
   resetPositions,
@@ -15,7 +14,7 @@ import {
 } from './selection.js';
 import { restoreFocus, update } from './interactions.js';
 import { rankings, drawLines } from './rankings.js';
-import { mapCard, mountMap, whyNoMap } from './map.js';
+import { mapCard, mountMap } from './map.js';
 import { bindRankings } from './navigation.js';
 import { tile } from './tile.js';
 import { strips, drawStrip } from './strips.js';
@@ -54,7 +53,7 @@ function resizeCharts() {
 
 function mountCharts(root, topic, pair) {
   drawCharts = () => {
-    if (layout === 'list') drawLines(root.querySelector('.cx-lines'), pair);
+    if (currentLayout() === 'list') drawLines(root.querySelector('.cx-lines'), pair);
     for (const svg of root.querySelectorAll('.cx-sp svg')) drawStrip(svg, topic);
     drawTrend(root.querySelector('.cx-tr'), trendFor(pair[0]));
     drawScatter(root.querySelector('.cx-xy'), pair);
@@ -100,14 +99,9 @@ function prepareTopic(id, definition) {
 
 function pageMarkup(topic, pair) {
   const [left] = pair;
-  // A browser that can't draw in 3D opens on the rankings.
-  if (layout === 'map') {
-    const reason = whyNoMap();
-    if (reason) giveUpMap(reason);
-  }
   return [
     filterMenu(),
-    layout === 'map' ? mapCard(topic, left) : rankings(topic, pair),
+    currentLayout() === 'map' ? mapCard(topic, left) : rankings(topic, pair),
     `<div class="cx-stack">${tile(topic, left)}${strips(topic, pair)}</div>`,
     trendCard(left),
     scatterCard(pair),
@@ -131,7 +125,7 @@ function bindControls(root, keys) {
     button.onclick = () => update(() => chooseLayout(name), `.cx-lay [data-layout="${name}"]`);
   }
   restoreFocus(root);
-  const isMap = layout === 'map';
+  const isMap = currentLayout() === 'map';
   for (const side of isMap ? [0] : [0, 1]) {
     const selector = '#cx-' + side;
     root.querySelector(selector).onchange = (event) =>
@@ -164,7 +158,7 @@ export function comparisonPage(id, definition) {
       mountCharts(root, topic, measures);
       bindControls(root, keys);
       bindTable(root);
-      if (layout === 'map') mountMap(root, topic, measures[0]);
+      if (currentLayout() === 'map') mountMap(root, topic, measures[0]);
       else bindRankings(root, topic, measures);
     },
   };

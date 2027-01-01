@@ -26,7 +26,7 @@ The order of entries in `settings.json` sets the page order. Each entry gives th
 
 ## Map
 
-`map.json` holds the shapes for the model map. `outline` is the coast of the lower 48 states and `islands` any separate pieces, as rings of `[longitude, latitude]`. Both come from Natural Earth, thinned, with the land and lake borders drawn by hand. `inland` gives a `[longitude, latitude]` for a city that stands on a bay, which the build moves toward when a tower would hang over the sea. The build projects everything, pushes close cities apart and writes `site/data/map.json`. The settings in `builder/map.py` give the projection and the spacing.
+`map.json` holds the shapes for the model map. `outline` is the coast of the lower 48 states and `islands` any separate pieces, as rings of `[longitude, latitude]`. Both come from Natural Earth, thinned, with the land and lake borders drawn by hand. `inland` gives a `[longitude, latitude]` for a city that stands on a bay, which the build moves toward when a tower would hang over the sea. The build projects everything, pushes close cities apart and writes `site/data/map.json`. Two towers are clear of each other when their centers are at least 0.85 apart along one axis, which is the tower’s width and a margin. The constants in `builder/places.py` give the projection and the spacing.
 
 ## Spending and prices
 
