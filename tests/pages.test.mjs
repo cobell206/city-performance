@@ -22,7 +22,7 @@ describe('every page', () => {
         await site.chrome.resize(width);
         const problems = [];
         for (const address of addresses) {
-          await site.open(address);
+          await site.inspectPage(address);
           const where = `#${address} at ${width} px`;
           for (const error of site.chrome.takeErrors()) problems.push(`${where}: ${error}`);
           for (const problem of await site.chrome.evaluate(pageProblems)) {

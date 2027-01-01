@@ -19,16 +19,18 @@ from builder import (
 )
 from builder.inputs import ROOT, by_city, read, require
 
+CITY_COUNT = 100
+
 
 def build():
     settings = read("settings")
     require(
-        len(settings) == 50 and "new-york" in settings,
-        "settings.json: expected 50 cities including New York",
+        len(settings) == CITY_COUNT and "new-york" in settings,
+        f"settings.json: expected {CITY_COUNT} cities including New York",
     )
     for city, config in settings.items():
         require(
-            city == config["name"].lower().replace(" ", "-"),
+            city == config["name"].lower().replace(".", "").replace(" ", "-"),
             f"settings.json: invalid city ID {city}",
         )
     cities = {

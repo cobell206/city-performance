@@ -1,4 +1,4 @@
-# How 50 US cities compare
+# How 100 US cities compare
 
 ## Spending
 
@@ -20,13 +20,15 @@ Violent crime includes murder, robbery and aggravated assault. Property crime in
 
 Rates divide reports by the population the police department serves and multiply by 100,000. In 2024 Las Vegas police served 1.7 million people. The city had 0.68 million residents. Changes since 2019 use counts. The FBI warns against ranking cities by crime. Commuting, reporting habits and police recording practices affect the order.
 
+A dash marks a disputed change. The counts and their rates stay visible. A dispute can affect one offense and one starting year. It also blocks the total when it reverses the direction of the change. Jersey City compares only years from 2025 after an audit found recording errors.
+
 Preliminary 2026 comparisons use matching months. Indianapolis’s 2025 aggravated assaults are blank because the final months were incomplete and local definitions differed.
 
 ## Homelessness
 
 The US Department of Housing and Urban Development (HUD) publishes local counts, usually for one January night. Weather and survey methods affect outside counts.
 
-Rankings use the latest full count of people in shelters and outside. Rates use the count area’s 2025 population, often countywide, per 10,000 residents. Skipped or repeated outside counts are excluded, including 2021 everywhere. Seattle, San Francisco, Las Vegas, Detroit, Sacramento and Oakland last had full counts in 2024.
+Rankings use the latest full count of people in shelters and outside. Rates use the count area’s 2025 population, often countywide, per 10,000 residents. A figure carried forward from an earlier survey does not count as a new outside count. The 2021 outside counts for Boise, Richmond and Cape Coral come from local population reports. Boise’s count was partial. The 2021 group breakdowns cover shelters only and are omitted. Separate surveys can give the same result, as in Greensboro in 2024 and 2025.
 
 The change in people compares the latest full count with 2019 or the last earlier full count. A change in coverage between those dates leaves the comparison blank. In Portland, Multnomah County added people from service records in 2025.
 
@@ -38,7 +40,7 @@ Federal figures come from the Bureau of Justice Statistics through 2010. Later f
 
 Rates show the average number held each night per 100,000 residents. They use July Census estimates, usually countywide. Federal years end in June. Local years usually end in December. Hollow dots mark unranked single-day counts.
 
-Chicago, Philadelphia, Columbus and Oklahoma City are unranked because they lack annual averages since 2021. The change in people uses the 2019 average or the last earlier average. If coverage changed after 2019, the new series must start with an average by 2022. Baltimore starts in 2021 after adding a facility. Tucson starts in 2023, too late for a change. The comparison table excludes baselines before 2017 except in Denver and Boston.
+Cities without a yearly average from 2021 onward have no rank. The change in people uses the 2019 average or the last earlier average. If coverage changed after 2019, the new series must start with an average by 2022. Baltimore starts in 2021 after adding a facility. Boise starts in 2021 when Ada County switched to calendar years. Tucson starts in 2023, too late for a change. The comparison table excludes baselines before 2017 except in Denver and Boston.
 
 ## Schools
 
@@ -46,7 +48,7 @@ The National Assessment of Educational Progress (NAEP) samples students in urban
 
 Only 2024 scores rank. Memphis and Fresno show earlier results. Charter coverage varies by district. Family income also matters, so scores alone cannot measure school quality.
 
-The Census Bureau supplies current spending per pupil and district child poverty. The National Center for Education Statistics supplies pupils per teacher. To adjust spending for local prices, divide by the Bureau of Economic Analysis metro price index divided by 100.
+The Census Bureau supplies current spending per pupil and district child poverty. Each city shows its latest poverty estimate with the year. The National Center for Education Statistics supplies pupils per teacher. To adjust spending for local prices, divide by the Bureau of Economic Analysis metro price index divided by 100.
 
 ## Costs
 
@@ -62,7 +64,9 @@ City charts use each year’s dollars. Comparisons adjust for inflation using th
 
 Outside New York, IRS Form 990 returns cover groups based in or mainly serving the city. Public funding combines government grants and identifiable fees, including charter school payments per pupil. Contracts reported as program income may be missed.
 
-Lists include up to 150 groups per city with at least $1 million in public funding. Hospitals, universities, research institutes, grant makers and mainly national groups are excluded. Returns cover different years. Top pay includes benefits and one-time payments for continuing staff.
+Each group appears once, with at least $1 million in public funding on its newest return ending in 2023 or later. There is no limit on list length. We include groups responsible for arranging regional services. Totals can count the same money twice when these groups pay listed providers. Hospitals, universities, research institutes, grant makers and mainly national groups are excluded. Returns cover different years. Top pay includes benefits and one-time payments for continuing staff.
+
+We count a school network’s full return once. We assign it to another of the 99 cities only when more than half its pupils attend there. If pupil counts are unavailable, we use the same test for campuses. We count all locations, including those outside the 99. Otherwise we keep the filing city only if it is covered and the network operates a campus or its head office there. “Schools in several cities” marks these networks. We exclude schools with no campus in any covered city. A mailing address alone does not qualify.
 
 ## New York’s own pages
 
@@ -84,7 +88,11 @@ City offices, Wikipedia and news reports supply term dates. Charts omit interim 
 
 The map draws one tower for each city and one measure at a time. A tower’s height is proportional to the measure’s size, so a tower twice as tall stands for twice the figure. Total spending is split into bands by group. A change shows up in one color and down in another, with height for the size of the change. Test scores would look alike on a scale from zero, so their towers start below the lowest score, and the legend gives the start value. A faded tower has a figure that is not ranked. A flat tower has no figure.
 
-Cities stand at the longitude and latitude in `data/settings.json`, in an equal-area projection of the lower 48 states. Towers that would overlap are pushed apart, along whichever direction needs the least movement, until they stand clear with a small gap, and a tower that would hang over the sea is moved inland. Half the cities move less than 5 km and none moves more than 100 km. Crowded coasts move most, so a tower shows the region and not the exact spot. The coast is from Natural Earth, simplified, with the land and lake borders drawn by hand.
+Each city starts at the longitude and latitude in `data/settings.json`. The mainland uses an Albers equal-area projection. Alaska and Hawaii appear southwest of the mainland at smaller scales. Alaska omits the far Aleutians. Oahu is enlarged to hold a tower. The same tower width and height scale apply everywhere.
+
+The coast comes from Natural Earth. The outlines are simplified. Land and lake borders are drawn by hand.
+
+The build tries nearby positions on a grid, then moves towers closer in smaller steps. It gives the most weight to keeping the largest city in each group in place. Every tower must fit on land with a gap to its neighbors. Cities in a group keep their east–west or north–south order when they differ by at least 5 km in that direction. Diagonal pairs also keep both directions when the smaller offset exceeds half the larger one. Positions are approximate.
 
 ## Rules used everywhere
 
@@ -102,5 +110,5 @@ Cities stand at the longitude and latitude in `data/settings.json`, in an equal-
 - Tulsa changed how police record offenses, so its 2026 comparison is blank.
 - Oakland debt combines water and sewer borrowing. Washington’s figures exceed its audits. Both series are omitted.
 - Virginia Beach lists only seven nonprofits. Their funding cannot establish a citywide total.
-- NAEP covers only 23 of the 50 cities in 2024.
+- NAEP covers only 26 of the 100 cities in 2024.
 - New York State court data covers 185 judges with at least 500 decisions in 2021 through 2025. Violent-charge rates require 100 cases. The model adjusts for case mix, but assignment may differ by shift or court part. Only the first rearrest is recorded. Killings cannot be isolated.

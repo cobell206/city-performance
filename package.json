@@ -1,7 +1,7 @@
 {
   "name": "city-performance",
   "version": "1.0.0",
-  "description": "How 50 US cities compare: spending, crime, homelessness, jails, schools, costs and nonprofit funding.",
+  "description": "How 100 US cities compare: spending, crime, homelessness, jails, schools, costs and nonprofit funding.",
   "private": true,
   "type": "module",
   "license": "MIT",

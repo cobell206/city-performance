@@ -1,6 +1,6 @@
-# How 50 US cities compare
+# How 100 US cities compare
 
-Spending, crime, homelessness, jail, schools, costs and nonprofits in the 50 largest US cities, from public records.
+Spending, crime, homelessness, jail, schools, costs and nonprofits in the 100 largest US cities, from public records.
 
 ![A 3D map of the lower 48 states with a stacked tower for each city showing total spending per resident, beside New York's figures](docs/images/map.jpg)
 
@@ -46,6 +46,8 @@ agency downloads  →  collect/  →  data/  →  build.py  →  site/data/  →
 | [`builder/`](builder)                | One module per topic, and one that places the cities on the map, run by `build.py`.                                                                                                            |
 | [`collect/`](collect)                | Scripts that turn the original downloads into `data/`: [cities](collect/cities), [New York](collect/new_york).                                                                                 |
 | [`tests/`](tests), [`tools/`](tools) | Browser and data tests, the local server, and a tool that compares two copies of the site page by page.                                                                                        |
+
+When a new city count is ready to publish, run `node tools/update-count.mjs` after the build. It updates the page metadata, package description and documentation from the built data.
 
 To change a figure, edit the file in `data/`, run `npm run build` and commit both. Two parts need the original downloads, which are not in the repository:
 
