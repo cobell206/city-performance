@@ -46,6 +46,20 @@ export let selectedCity = NEW_YORK;
 export let scope = ALL_CITIES;
 export let cityIds = allCities;
 export let positions = [];
+// 'map' or 'list' for the two rankings. The map is the first choice.
+export let layout = 'map';
+// Why the map can't be shown in this browser, or empty while it can.
+export let mapProblem = '';
+
+export function chooseLayout(name) {
+  layout = name;
+}
+
+// Shows the rankings from now on and turns the map button off.
+export function giveUpMap(reason) {
+  mapProblem = reason;
+  layout = 'list';
+}
 
 export function resetPositions() {
   positions = [];
@@ -107,7 +121,10 @@ function groupOption(name) {
 }
 
 export function filterMenu() {
+  const option = (name, label, off = '') =>
+    `<button type="button" data-layout="${name}" aria-pressed="${layout === name}"${off ? ` disabled title="${escapeHtml(off)}"` : ''}>${label}</button>`;
   return `<div hidden data-tools>
+    <div class="seg cx-lay" role="group" aria-label="Show as">${option('map', 'Map', mapProblem)}${option('list', 'Rankings')}</div>
     <label class="cx-filter">Cities<select id="cx-filter">
         ${groupOption(ALL_CITIES)}
         <optgroup label="Region">${byRegion.map(([name]) => groupOption(name)).join('')}</optgroup>

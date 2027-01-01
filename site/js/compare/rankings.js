@@ -145,7 +145,7 @@ function ranking(topic, measure, side) {
   return `<ol class="cx-side cx-s${side}" aria-label="${escapeHtml(measure.name)}, highest first">${buttons.join('')}</ol>`;
 }
 
-function menu(topic, selected) {
+export function menu(topic, selected) {
   let group = '';
   let html = '';
   for (const measure of topic.menu) {

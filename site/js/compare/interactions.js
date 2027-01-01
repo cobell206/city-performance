@@ -19,8 +19,8 @@ export function restoreFocus(root) {
   focusSelector = '';
   if (!selector) return;
   // The router moves the filter into the navigation bar after ready returns.
-  if (selector === '#cx-filter') {
-    queueMicrotask(() => byId('cx-filter')?.focus({ preventScroll: true }));
+  if (selector === '#cx-filter' || selector.startsWith('.cx-lay')) {
+    queueMicrotask(() => byId('ctools').querySelector(selector)?.focus({ preventScroll: true }));
     return;
   }
   root.querySelector(selector)?.focus({ preventScroll: true });

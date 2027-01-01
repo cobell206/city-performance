@@ -80,6 +80,12 @@ State pretrial records count cases. Releases include bail paid within five days.
 
 City offices, Wikipedia and news reports supply term dates. Charts omit interim terms under three months. Timing alone cannot establish cause.
 
+## Map
+
+The map draws one tower for each city and one measure at a time. A tower’s height is proportional to the measure’s size, so a tower twice as tall stands for twice the figure. Total spending is split into bands by group. A change shows up in one color and down in another, with height for the size of the change. Test scores would look alike on a scale from zero, so their towers start below the lowest score, and the legend gives the start value. A faded tower has a figure that is not ranked. A flat tower has no figure.
+
+Cities stand at the longitude and latitude in `data/settings.json`, in an equal-area projection of the lower 48 states. Cities closer than a tower’s width are pushed apart by the smallest distance that lets towers stand side by side, and a tower that would hang over the sea is moved inland. Half the cities move less than 5 km and none moves more than 100 km. Crowded coasts move most, so a tower shows the region and not the exact spot. The coast is from Natural Earth, simplified, with the land and lake borders drawn by hand.
+
 ## Rules used everywhere
 
 - Dotted lines connect available years across blanks. Spending totals can include estimates for missing Census returns.

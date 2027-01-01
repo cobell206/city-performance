@@ -1,0 +1,195 @@
+/* The map view of a comparison. */
+.cx-lay {
+  border-radius: 22px;
+  margin-left: -12px;
+}
+.cx-lay button {
+  border-radius: 20px;
+  min-height: 38px;
+}
+.cx-lay button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.cm {
+  --cm-top: light-dark(#dde2e8, #34373d);
+  --cm-stripe: light-dark(#8f99a6, #202226);
+  --cm-base: light-dark(#c3cad3, #4a4e56);
+  --cm-flat: light-dark(#a9adb5, #6a6e77);
+  --cm-edu: var(--edu);
+  --cm-soc: var(--soc);
+  --cm-hea: var(--hea);
+  --cm-saf: var(--saf);
+  --cm-ben: var(--ben);
+  --cm-env: var(--env);
+  --cm-debt: var(--debt);
+  --cm-gov: var(--gov);
+  --cm-low: var(--low);
+  --cm-edu-faded: color-mix(in srgb, var(--edu) 32%, var(--cm-top));
+  --cm-soc-faded: color-mix(in srgb, var(--soc) 32%, var(--cm-top));
+  --cm-hea-faded: color-mix(in srgb, var(--hea) 32%, var(--cm-top));
+  --cm-saf-faded: color-mix(in srgb, var(--saf) 32%, var(--cm-top));
+  --cm-ben-faded: color-mix(in srgb, var(--ben) 32%, var(--cm-top));
+  --cm-env-faded: color-mix(in srgb, var(--env) 32%, var(--cm-top));
+  --cm-debt-faded: color-mix(in srgb, var(--debt) 32%, var(--cm-top));
+  --cm-gov-faded: color-mix(in srgb, var(--gov) 32%, var(--cm-top));
+  --cm-low-faded: color-mix(in srgb, var(--low) 32%, var(--cm-top));
+}
+.cm-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+}
+.cm-head select {
+  min-width: min(260px, 100%);
+  font-weight: 600;
+}
+.cm-view {
+  position: relative;
+  flex: 1;
+  min-height: 460px;
+  margin: 8px -14px 0;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.cm-view.over {
+  cursor: pointer;
+}
+.cm-view.held {
+  cursor: grabbing;
+}
+.cm-view:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -2px;
+}
+.cm-view canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cm-wait {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--mute);
+}
+.cm-tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 3px 10px;
+  border-radius: 14px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 14px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.cm-tools {
+  position: absolute;
+  right: 12px;
+  bottom: 8px;
+  display: grid;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: default;
+}
+.cm-tools button {
+  all: unset;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+.cm-tools button + button {
+  border-top: 1px solid var(--line);
+}
+.cm-tools button:hover {
+  background: var(--soft);
+}
+.cm-tools button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.cm-tools button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: -3px;
+}
+.cm-tools svg {
+  width: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.cm-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 8px;
+  color: var(--mute);
+  font-size: 14px;
+}
+.cm-key:empty {
+  display: none;
+}
+.cm-key span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.cm-key i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+.cm-key i.faded {
+  background: color-mix(in srgb, var(--mute) 45%, var(--card));
+}
+.cm-key i.flat {
+  height: 4px;
+  background: var(--cm-flat);
+}
+@media (min-width: 1081px) and (max-width: 1240px) {
+  #ctools .cx-filter select {
+    width: 104px;
+    text-overflow: ellipsis;
+  }
+}
+@media (max-width: 640px) {
+  .cm-view {
+    min-height: 300px;
+  }
+  .cm-head select {
+    width: 100%;
+  }
+  #ctools:has(.cx-lay) {
+    flex-wrap: wrap;
+    padding: 6px;
+    border-radius: 28px;
+  }
+  .cx-lay {
+    width: 100%;
+    margin: 0;
+  }
+  .cx-lay button {
+    flex: 1;
+    justify-content: center;
+    min-height: 44px;
+  }
+  #ctools .cx-filter {
+    padding-left: 10px;
+  }
+}

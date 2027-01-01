@@ -37,7 +37,7 @@ function addMeasure(rows, reasons, measure, id) {
   for (const reason of [measure.exclusion?.(id), change?.why]) if (reason) reasons.add(reason);
 }
 
-function card(topic, pair, id) {
+export function card(topic, pair, id) {
   const rows = [];
   const reasons = new Set();
   for (const measure of pair) addMeasure(rows, reasons, measure, id);

@@ -35,6 +35,19 @@ describe('comparing cities', () => {
   after(() => site?.close());
   afterEach(() => assert.deepEqual(site.chrome.takeErrors(), [], 'errors in the page'));
 
+  // The map comes first in a browser that can draw it. These tests are about the rankings.
+  const openRankings = async (address) => {
+    await site.open(address);
+    const map = await site.chrome.evaluate(
+      () =>
+        document.querySelector('.cx-lay [data-layout="map"]').getAttribute('aria-pressed') ===
+        'true',
+    );
+    if (map) {
+      await site.chrome.click('.cx-lay [data-layout="list"]');
+      await site.chrome.waitUntilStill();
+    }
+  };
   const read = () => site.chrome.evaluate(readPage);
   const act = async (action) => {
     await action();
@@ -44,7 +57,7 @@ describe('comparing cities', () => {
 
   for (const topic of COMPARE_TOPICS) {
     it(`ranks the cities in order on ${topic}`, async () => {
-      await site.open(`compare/${topic}`);
+      await openRankings(`compare/${topic}`);
       const page = await read();
       page.sides.forEach((rows, index) => {
         assert.ok(
@@ -67,7 +80,7 @@ describe('comparing cities', () => {
   }
 
   it('changes the measure of one ranking, and exchanges them when the other one is chosen', async () => {
-    await site.open('compare/crime');
+    await openRankings('compare/crime');
     const before = await read();
     assert.deepEqual(before.measures, ['all', 'HOM']);
 
@@ -86,7 +99,7 @@ describe('comparing cities', () => {
   });
 
   it('swaps the two rankings', async () => {
-    await site.open('compare/crime');
+    await openRankings('compare/crime');
     const before = await read();
     const swapped = await act(() => site.chrome.click('.cx-swap'));
     assert.deepEqual(swapped.measures, [...before.measures].reverse());
@@ -96,7 +109,7 @@ describe('comparing cities', () => {
   });
 
   it('highlights the chosen city in both rankings, and keeps it across topics', async () => {
-    await site.open('compare/budget');
+    await openRankings('compare/budget');
     const chosen = await act(() => site.chrome.select('#cx-me', 'seattle'));
     assert.equal(chosen.city, 'seattle');
     for (const [index, rows] of chosen.sides.entries()) {
@@ -111,12 +124,12 @@ describe('comparing cities', () => {
     );
     assert.equal(clicked.city, first.id, `a click on ${first.name}`);
 
-    await site.open('compare/schools');
+    await openRankings('compare/schools');
     assert.equal((await read()).city, first.id, 'the city should stay when the topic changes');
   });
 
   it('names the jail area only beside jail figures', async () => {
-    await site.open('compare/jail');
+    await openRankings('compare/jail');
     const caption = () => site.chrome.evaluate(() => document.querySelector('.cx-pc')?.textContent);
     await act(() => site.chrome.select('#cx-me', 'phoenix'));
     assert.match(await caption(), /Maricopa County/);
@@ -129,7 +142,7 @@ describe('comparing cities', () => {
   });
 
   it('limits the comparison to the cities of a group', async () => {
-    await site.open('compare/crime');
+    await openRankings('compare/crime');
     const everyone = await read();
     const groups = await site.chrome.evaluate(() =>
       [...document.querySelectorAll('#cx-filter option')].map((option) => [
@@ -158,7 +171,7 @@ describe('comparing cities', () => {
 
   it('opens a gap to show the cities it hides', async () => {
     // The filter and the city stay when the address changes, so start from all 50.
-    await site.open('compare/crime');
+    await openRankings('compare/crime');
     await site.chrome.select('#cx-filter', 'All cities');
     await site.chrome.waitUntilStill();
     const before = await read();
