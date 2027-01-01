@@ -1,7 +1,7 @@
 {
   "new-york": {
     "name": "New York",
-    "location": [-74.0, 40.7],
+    "location": [-74.00, 40.70],
     "district": "New York City",
     "homelessArea": 0,
     "mayorTerms": [
@@ -30,7 +30,7 @@
   },
   "los-angeles": {
     "name": "Los Angeles",
-    "location": [-118.3, 34.1],
+    "location": [-118.30, 34.10],
     "district": "Los Angeles Unified",
     "homelessArea": "Los Angeles County, except Long Beach, Pasadena and Glendale",
     "firstMayor": ["Hahn", 2001.5],
@@ -47,7 +47,7 @@
   },
   "chicago": {
     "name": "Chicago",
-    "location": [-87.7, 41.85],
+    "location": [-87.70, 41.85],
     "district": "Chicago",
     "homelessArea": 0,
     "includeShootings": true,
@@ -84,7 +84,7 @@
   },
   "houston": {
     "name": "Houston",
-    "location": [-95.4, 29.8],
+    "location": [-95.40, 29.80],
     "district": "Houston",
     "homelessArea": "Harris, Fort Bend and Montgomery counties",
     "firstMayor": ["Brown", 1998.01],
@@ -111,7 +111,7 @@
   },
   "phoenix": {
     "name": "Phoenix",
-    "location": [-112.1, 33.5],
+    "location": [-112.10, 33.50],
     "district": "17 districts",
     "homelessArea": "Maricopa County",
     "poolDistricts": true,
@@ -133,7 +133,7 @@
   },
   "san-antonio": {
     "name": "San Antonio",
-    "location": [-98.5, 29.4],
+    "location": [-98.50, 29.40],
     "district": "San Antonio",
     "homelessArea": "Bexar County",
     "keepFbi": [
@@ -147,7 +147,7 @@
   },
   "san-diego": {
     "name": "San Diego",
-    "location": [-117.1, 32.8],
+    "location": [-117.10, 32.80],
     "district": "San Diego Unified",
     "homelessArea": "San Diego County",
     "firstMayor": ["Murphy", 2000.93],
@@ -177,7 +177,7 @@
   },
   "dallas": {
     "name": "Dallas",
-    "location": [-96.8, 32.8],
+    "location": [-96.80, 32.80],
     "district": "Dallas",
     "homelessArea": "Dallas and Collin counties",
     "fbiAgency": "TXDPD0000"
@@ -186,12 +186,14 @@
     "name": "Fort Worth",
     "location": [-97.35, 32.75],
     "district": "Fort Worth",
-    "homelessArea": "Tarrant County",
-    "fbiAgency": "TX2201200"
+    "homelessArea": "Tarrant and Parker counties",
+    "fbiAgency": "TX2201200",
+    "homelessPopulation": 2433233,
+    "reason": "The Texas map assigns both counties to the area surveyed on January 23, 2025. Their July populations were 2,248,466 and 184,767. The federal report gives no county split."
   },
   "jacksonville": {
     "name": "Jacksonville",
-    "location": [-81.7, 30.3],
+    "location": [-81.70, 30.30],
     "district": "Duval County",
     "homelessArea": "Duval, Clay and Nassau counties",
     "policePopulation2019": 909142,
@@ -223,7 +225,7 @@
   },
   "austin": {
     "name": "Austin",
-    "location": [-97.75, 30.3],
+    "location": [-97.75, 30.30],
     "district": "Austin",
     "homelessArea": "Travis County",
     "firstMayor": ["Garcia", 2001.86],
@@ -236,7 +238,7 @@
   },
   "san-jose": {
     "name": "San Jose",
-    "location": [-121.9, 37.3],
+    "location": [-121.90, 37.30],
     "district": "13 districts",
     "homelessArea": "Santa Clara County",
     "poolDistricts": true,
@@ -253,7 +255,7 @@
   },
   "charlotte": {
     "name": "Charlotte",
-    "location": [-80.8, 35.2],
+    "location": [-80.80, 35.20],
     "district": "Charlotte-Mecklenburg",
     "homelessArea": "Mecklenburg County",
     "uncertain": {
@@ -267,7 +269,8 @@
   },
   "columbus": {
     "name": "Columbus",
-    "location": [-83.0, 40.0],
+    "policeCountsDiffer": true,
+    "location": [-83.00, 40.00],
     "district": "Columbus City",
     "homelessArea": "Franklin County",
     "schoolStart": 2022,
@@ -285,11 +288,12 @@
       "order": 4
     },
     "fbiAgency": "OHCOP0000",
-    "reason": "Payments to other school systems stopped being subtracted."
+    "reason": "Payments to other school systems stopped being subtracted.",
+    "display": "Columbus, Ohio"
   },
   "indianapolis": {
     "name": "Indianapolis",
-    "location": [-86.15, 39.8],
+    "location": [-86.15, 39.80],
     "district": "9 districts",
     "homelessArea": "Marion County",
     "poolDistricts": true,
@@ -316,7 +320,7 @@
   },
   "san-francisco": {
     "name": "San Francisco",
-    "location": [-122.4, 37.8],
+    "location": [-122.40, 37.80],
     "district": "San Francisco Unified",
     "homelessArea": 0,
     "schoolStart": 2019,
@@ -354,7 +358,7 @@
   },
   "seattle": {
     "name": "Seattle",
-    "location": [-122.3, 47.6],
+    "location": [-122.30, 47.60],
     "district": "Seattle",
     "homelessArea": "King County",
     "localComparison": true,
@@ -378,7 +382,7 @@
   },
   "nashville": {
     "name": "Nashville",
-    "location": [-86.8, 36.15],
+    "location": [-86.80, 36.15],
     "district": "Metro Nashville",
     "homelessArea": "Davidson County",
     "uncertain": {
@@ -397,7 +401,8 @@
   },
   "oklahoma-city": {
     "name": "Oklahoma City",
-    "location": [-97.5, 35.5],
+    "policeCountsDiffer": true,
+    "location": [-97.50, 35.50],
     "district": "Oklahoma City",
     "homelessArea": 0,
     "uncertain": {
@@ -417,7 +422,8 @@
   },
   "washington": {
     "name": "Washington",
-    "location": [-77.0, 38.9],
+    "policeCountsDiffer": true,
+    "location": [-77.00, 38.90],
     "district": "DC Public Schools",
     "homelessArea": 0,
     "display": "Washington, DC",
@@ -476,7 +482,8 @@
   },
   "el-paso": {
     "name": "El Paso",
-    "location": [-106.4, 31.8],
+    "policeCountsDiffer": true,
+    "location": [-106.40, 31.80],
     "district": "El Paso",
     "homelessArea": "El Paso County",
     "uncertain": {
@@ -514,7 +521,8 @@
   },
   "las-vegas": {
     "name": "Las Vegas",
-    "location": [-115.15, 36.2],
+    "policeCountsDiffer": true,
+    "location": [-115.15, 36.20],
     "district": "Clark County",
     "homelessArea": "Clark County",
     "widerPoliceArea": true,
@@ -549,7 +557,8 @@
   },
   "boston": {
     "name": "Boston",
-    "location": [-71.1, 42.35],
+    "policeCountsDiffer": true,
+    "location": [-71.10, 42.35],
     "district": "Boston",
     "homelessArea": 0,
     "uncertain": {
@@ -625,7 +634,7 @@
   },
   "detroit": {
     "name": "Detroit",
-    "location": [-83.1, 42.4],
+    "location": [-83.10, 42.40],
     "homelessArea": "Detroit, Hamtramck and Highland Park",
     "district": "Detroit Public Schools Community District",
     "allowZeroMurderMonths": true,
@@ -689,7 +698,7 @@
   },
   "louisville": {
     "name": "Louisville",
-    "location": [-85.75, 38.2],
+    "location": [-85.75, 38.20],
     "homelessArea": "Jefferson County",
     "district": "Jefferson County",
     "allowZeroMurderMonths": true,
@@ -705,7 +714,7 @@
       "rev": {
         "othertax": [2024]
       },
-      "note": "The city’s 2024 accounts show $30 million for libraries and $200 million for police, where the source shows none and $106 million. Some interest may count twice, so debt is blank from 2020.",
+      "note": "City accounts show $200 million for police against $106 million here.",
       "reason": "The 2013 figure is an estimate. Police spending is low and other taxes exceed the audit. The records do not establish whether interest overlaps. The 2024 library and police gaps together are below 4% of total spending."
     },
     "omitYears": [
@@ -861,11 +870,15 @@
       }
     ],
     "fbiAgency": "KY0568000",
-    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records."
+    "zeroMonthReason": "Months with zero murders count as reported when the annual total agrees with local records.",
+    "unranked": {
+      "items": ["total"],
+      "note": "The total is incomplete because it leaves out city library spending in 2024."
+    }
   },
   "portland": {
     "name": "Portland",
-    "location": [-122.65, 45.5],
+    "location": [-122.65, 45.50],
     "homelessArea": "Multnomah County",
     "district": "Portland Public Schools",
     "allowZeroMurderMonths": true,
@@ -908,7 +921,8 @@
   },
   "memphis": {
     "name": "Memphis",
-    "location": [-90.0, 35.1],
+    "policeCountsDiffer": true,
+    "location": [-90.00, 35.10],
     "homelessArea": "Shelby County",
     "district": "Memphis-Shelby County",
     "allowZeroMurderMonths": true,
@@ -963,7 +977,7 @@
   },
   "baltimore": {
     "name": "Baltimore",
-    "location": [-76.6, 39.3],
+    "location": [-76.60, 39.30],
     "homelessArea": 0,
     "district": "Baltimore City",
     "allowZeroMurderMonths": true,
@@ -1258,7 +1272,7 @@
   },
   "albuquerque": {
     "name": "Albuquerque",
-    "location": [-106.6, 35.1],
+    "location": [-106.60, 35.10],
     "homelessArea": 0,
     "district": "Albuquerque Public Schools",
     "allowZeroMurderMonths": true,
@@ -1322,7 +1336,7 @@
   },
   "fresno": {
     "name": "Fresno",
-    "location": [-119.8, 36.75],
+    "location": [-119.80, 36.75],
     "homelessArea": "Fresno and Madera counties",
     "district": "Fresno Unified",
     "allowZeroMurderMonths": true,
@@ -1418,7 +1432,7 @@
   },
   "tucson": {
     "name": "Tucson",
-    "location": [-110.9, 32.2],
+    "location": [-110.90, 32.20],
     "fbiAgency": "AZ0100300",
     "homelessArea": "Pima County",
     "district": "Tucson Unified",
@@ -1547,7 +1561,8 @@
   },
   "sacramento": {
     "name": "Sacramento",
-    "location": [-121.5, 38.6],
+    "policeCountsDiffer": true,
+    "location": [-121.50, 38.60],
     "fbiAgency": "CA0340400",
     "homelessArea": "Sacramento County",
     "district": "Sacramento City Unified",
@@ -1601,7 +1616,7 @@
   },
   "atlanta": {
     "name": "Atlanta",
-    "location": [-84.4, 33.75],
+    "location": [-84.40, 33.75],
     "fbiAgency": "GAAPD0000",
     "homelessArea": 0,
     "district": "Atlanta Public Schools",
@@ -1665,7 +1680,8 @@
   },
   "kansas-city": {
     "name": "Kansas City",
-    "location": [-94.55, 39.1],
+    "policeCountsDiffer": true,
+    "location": [-94.55, 39.10],
     "fbiAgency": "MOKPD0000",
     "homelessArea": "Jackson County, Missouri, and Wyandotte County, Kansas",
     "district": "Kansas City Public Schools",
@@ -1718,7 +1734,8 @@
   },
   "mesa": {
     "name": "Mesa",
-    "location": [-111.7, 33.4],
+    "policeCountsDiffer": true,
+    "location": [-111.70, 33.40],
     "fbiAgency": "AZ0071700",
     "homelessArea": "Maricopa County",
     "district": "Mesa Public Schools",
@@ -1742,7 +1759,8 @@
   },
   "raleigh": {
     "name": "Raleigh",
-    "location": [-78.65, 35.8],
+    "policeCountsDiffer": true,
+    "location": [-78.65, 35.80],
     "fbiAgency": "NC0920100",
     "homelessArea": "Wake County",
     "district": "Wake County",
@@ -1781,7 +1799,8 @@
   },
   "colorado-springs": {
     "name": "Colorado Springs",
-    "location": [-104.8, 38.85],
+    "policeCountsDiffer": true,
+    "location": [-104.80, 38.85],
     "fbiAgency": "CO0210100",
     "homelessArea": "El Paso County, Colorado",
     "district": "Colorado Springs District 11",
@@ -1844,7 +1863,7 @@
   },
   "miami": {
     "name": "Miami",
-    "location": [-80.2, 25.8],
+    "location": [-80.20, 25.80],
     "fbiAgency": "FL0130600",
     "homelessArea": "Miami-Dade County",
     "district": "Miami-Dade County",
@@ -1983,7 +2002,7 @@
   },
   "omaha": {
     "name": "Omaha",
-    "location": [-96.0, 41.25],
+    "location": [-96.00, 41.25],
     "fbiAgency": "NB0280200",
     "homelessArea": "Douglas and Sarpy counties, Nebraska, and Pottawattamie County, Iowa",
     "district": "Omaha Public Schools",
@@ -2025,7 +2044,8 @@
   },
   "virginia-beach": {
     "name": "Virginia Beach",
-    "location": [-76.0, 36.8],
+    "policeCountsDiffer": true,
+    "location": [-76.00, 36.80],
     "fbiAgency": "VA1280000",
     "homelessArea": 0,
     "district": "Virginia Beach City Public Schools",
@@ -2057,7 +2077,7 @@
   },
   "long-beach": {
     "name": "Long Beach",
-    "location": [-118.15, 33.8],
+    "location": [-118.15, 33.80],
     "fbiAgency": "CA0194100",
     "homelessArea": 0,
     "district": "Long Beach Unified",
@@ -2142,7 +2162,7 @@
   },
   "oakland": {
     "name": "Oakland",
-    "location": [-122.2, 37.8],
+    "location": [-122.20, 37.80],
     "fbiAgency": "CA0010900",
     "homelessArea": "Alameda County",
     "district": "Oakland Unified",
@@ -2257,6 +2277,7 @@
   },
   "minneapolis": {
     "name": "Minneapolis",
+    "policeCountsDiffer": true,
     "location": [-93.25, 44.95],
     "fbiAgency": "MN0271100",
     "homelessArea": "Hennepin County",
@@ -2291,7 +2312,8 @@
   },
   "bakersfield": {
     "name": "Bakersfield",
-    "location": [-119.0, 35.35],
+    "policeCountsDiffer": true,
+    "location": [-119.00, 35.35],
     "fbiAgency": "CA0150200",
     "homelessArea": "Kern County",
     "district": "14 districts including Kern High",
@@ -2345,7 +2367,8 @@
   },
   "tulsa": {
     "name": "Tulsa",
-    "location": [-95.95, 36.1],
+    "policeCountsDiffer": true,
+    "location": [-95.95, 36.10],
     "fbiAgency": "OK0720500",
     "homelessArea": "Tulsa County",
     "district": "Tulsa Public Schools",
@@ -2456,7 +2479,8 @@
   },
   "aurora": {
     "name": "Aurora",
-    "location": [-104.7, 39.7],
+    "policeCountsDiffer": true,
+    "location": [-104.70, 39.70],
     "fbiAgency": "CO0010100",
     "homelessArea": "Denver and six surrounding counties",
     "district": "Aurora Public Schools",
@@ -2477,6 +2501,7 @@
     "includeShootings": true,
     "omitMayors": ["Berzins"],
     "shareHomeless": "denver",
+    "shareTransit": "denver",
     "omitComparison": [
       {
         "offense": "LAR"
@@ -2496,5 +2521,1856 @@
     "reason": "The county calendar averages start in 2015. The shared homeless count covers seven counties.",
     "shootingLabel": "Confirmed shooting victims",
     "display": "Aurora, Colorado"
+  },
+  "arlington": {
+    "name": "Arlington",
+    "location": [-97.11, 32.74],
+    "fbiAgency": "TX2200100",
+    "district": "Arlington Independent",
+    "homelessArea": "Tarrant and Parker counties",
+    "expectedSchoolCost2024": 12690,
+    "display": "Arlington, Texas",
+    "shareBoth": "fort-worth",
+    "uncertain": {
+      "items": {
+        "parks": [2020, 2021],
+        "total": [2020, 2021]
+      },
+      "rev": {
+        "misc": [2020, 2021],
+        "total": [2020, 2021]
+      },
+      "note": "In 2020 and 2021, reported parks construction exceeded all city construction spending. Other receipts also look high."
+    },
+    "definitionChanges": {
+      "parks": 2022,
+      "rev:misc": 2022
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2017, 2018, 2019, 2020, 2022, 2023, 2024], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."}
+    ]
+  },
+  "wichita": {
+    "name": "Wichita",
+    "policeCountsDiffer": true,
+    "location": [-97.34, 37.69],
+    "fbiAgency": "KS0870300",
+    "district": "Wichita Public Schools",
+    "homelessArea": "Sedgwick County, Kansas",
+    "expectedSchoolCost2024": 16000,
+    "uncertain": {
+      "items": {
+        "interest": [2008]
+      },
+      "rev": {
+        "sales": [2019, 2020],
+        "othertax": [2019, 2020]
+      },
+      "note": "Interest in 2008 may include payments for private borrowers. Some sales tax appears under licenses in 2019 and 2020."
+    },
+    "definitionChanges": {
+      "rev:sales": 2020,
+      "rev:othertax": 2021
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks."
+  },
+  "cleveland": {
+    "name": "Cleveland",
+    "policeCountsDiffer": true,
+    "location": [-81.69, 41.50],
+    "fbiAgency": "OHCLP0000",
+    "district": "Cleveland Metropolitan",
+    "homelessArea": "Cuyahoga County, Ohio",
+    "expectedSchoolCost2024": 24642,
+    "uncertain": {
+      "items": {
+        "total": [2024],
+        "police": [2024],
+        "jails": [2023, 2024],
+        "roads": [2024],
+        "health": [2024],
+        "welfare": [2024],
+        "admin": [2024]
+      },
+      "rev": {
+        "property": [2024],
+        "sales": [2024],
+        "othertax": [2024]
+      },
+      "note": "Most county jail spending is missing in 2023. Several county services look low in 2024, when most county taxes move to other taxes."
+    },
+    "definitionChanges": {
+      "total": 2024,
+      "health": 2024,
+      "welfare": 2024,
+      "jails": 2023,
+      "roads": 2024,
+      "police": 2024,
+      "admin": 2024,
+      "rev:property": 2024,
+      "rev:sales": 2024,
+      "rev:othertax": 2024
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2018, 2021, 2022, 2023, 2024], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."},
+      {"series": "HOM", "years": [2015], "reason": "The local count agrees in 2016 but differs by over 9% in 2014."},
+      {"series": "ASS", "years": [2015], "reason": "The local count agrees in 2016 but differs by over 9% in 2014."}
+    ],
+    "fillGaps": [
+      {"offenses": ["ROB", "BUR", "MVT"], "years": [2015], "reason": "Annual counts agree within 9% in the nearest comparable years."}
+    ],
+    "omitComparison": [
+      {"offense": "RPE", "reason": "The September police survey shows the opposite trend."},
+      {"offense": "ASS", "reason": "The September police survey shows the opposite trend."}
+    ]
+  },
+  "new-orleans": {
+    "name": "New Orleans",
+    "location": [-90.07, 29.95],
+    "fbiAgency": "LANPD0000",
+    "district": "Orleans Parish",
+    "homelessArea": "Orleans and Jefferson parishes, Louisiana",
+    "expectedSchoolCost2024": 50343,
+    "uncertain": {
+      "items": {
+        "schools": [2019, 2020, 2021, 2022, 2023, 2024],
+        "total": [2019, 2020, 2021, 2022, 2023, 2024],
+        "jails": [2018, 2021, 2022, 2023, 2024],
+        "police": [2021]
+      },
+      "note": "Most charter school costs are missing, and jail spending largely disappears in 2021. Population was still recovering after Hurricane Katrina in 2006–10."
+    },
+    "definitionChanges": {
+      "schools": 2018,
+      "jails": 2021,
+      "police": 2021
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2024], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."},
+      {"series": "school", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "The district excludes most charter schools."},
+      {"series": "teach", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "The district excludes most charter schools."},
+      {"series": "officers", "years": [2006], "reason": "Police used the pre-Katrina population."},
+      {"series": "pupils", "years": [2025], "reason": "Staffing covers only a small part of the parish."}
+    ],
+    "schoolStart": 2019,
+    "skipPopulationCheck": [2006, 2007],
+    "homelessBaseline": 2009,
+    "countStart": 2009,
+    "jailBaseline": 2022,
+    "reason": "Police populations lagged the loss and return of residents after Katrina. Homeless counts agree from 2009. Jail averages resume in 2022 after five missing years.",
+    "includeShootings": true,
+    "shootingLabel": "Nonfatal shooting victims",
+    "fillGaps": [
+      {"offenses": ["HOM", "MVT"], "years": [2024], "reason": "Annual counts agree within 9% in the nearest comparable years."}
+    ],
+    "omitComparison": [
+      {"offense": "HOM", "reason": "No matching federal months."},
+      {"offense": "RPE", "reason": "No matching federal months."},
+      {"offense": "ROB", "reason": "No matching federal months."},
+      {"offense": "ASS", "reason": "No matching federal months."},
+      {"offense": "BUR", "reason": "No matching federal months."},
+      {"offense": "LAR", "reason": "No matching federal months."},
+      {"offense": "MVT", "reason": "No matching federal months."}
+    ]
+  },
+  "henderson": {
+    "name": "Henderson",
+    "location": [-114.98, 36.04],
+    "fbiAgency": "NV0020300",
+    "district": "Clark County",
+    "homelessArea": "Clark County",
+    "expectedSchoolCost2024": 14774,
+    "shareBoth": "las-vegas",
+    "shareSchools": "las-vegas",
+    "shareTransit": "las-vegas",
+    "uncertain": {
+      "items": {},
+      "note": "The county share includes the airport and hospital. Reported housing debt fell from $90 million to $1 million in 2023."
+    },
+    "definitionChanges": {
+      "housing": 2010,
+      "rev:federal": 2010
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2023, 2024], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."}
+    ],
+    "omitComparison": [
+      {"offense": "HOM", "reason": "Police and federal trends differ or reverse at a later cutoff."},
+      {"offense": "RPE", "reason": "Police and federal trends differ or reverse at a later cutoff."},
+      {"offense": "LAR", "reason": "Police and federal trends differ or reverse at a later cutoff."}
+    ],
+    "reason": "Clark County school and regional transit figures match Las Vegas. District test results appear under Las Vegas only."
+  },
+  "honolulu": {
+    "name": "Honolulu",
+    "policeCountsDiffer": true,
+    "location": [-157.86, 21.31],
+    "fbiAgency": "HI0020000",
+    "district": "Hawaii statewide",
+    "homelessArea": "City and County of Honolulu (Oahu)",
+    "expectedSchoolCost2024": 23878,
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "property": [2023, 2024]
+      },
+      "note": "The city reported $1.69 billion in property taxes in 2024 against $1.56 billion here."
+    },
+    "definitionChanges": {
+      "rev:sales": 2009
+    },
+    "unranked": {
+      "items": ["total", "schools", "college", "hospitals", "health", "welfare", "jails", "roads", "rev:total", "rev:property", "rev:state", "rev:federal", "rev:sales", "rev:othertax", "rev:charges", "rev:misc"],
+      "note": "The City and County covers all of Oahu, and the state runs schools and jails, so the local total has no rank."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "school", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "Statewide figures only."},
+      {"series": "teach", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "Statewide figures only."},
+      {"series": "ROB", "years": [2013, 2014], "reason": "The second official count exceeds twice the reported federal count."},
+      {"series": "BUR", "years": [2013, 2014], "reason": "The second official count exceeds twice the reported federal count."},
+      {"series": "MVT", "years": [2013, 2014], "reason": "The second official count exceeds twice the reported federal count."},
+      {"series": "pupils", "years": [2025], "reason": "Statewide schools only."},
+      {"series": "poverty", "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], "reason": "Statewide schools only."}
+    ],
+    "inset": "hawaii",
+    "estimatedStaff": true,
+    "mayorTerms": [
+      ["Harris", 1994.55],
+      ["Hannemann", 2005.01],
+      ["Carlisle", 2010.78],
+      ["Caldwell", 2013.01],
+      ["Blangiardi", 2021.01]
+    ],
+    "reason": "Statewide schools are for context only. The interim mayor served less than three months.",
+    "fillGaps": [
+      {"offenses": ["HOM", "ASS", "LAR"], "years": [2013, 2014], "reason": "Annual counts agree within 9% in the nearest comparable years."}
+    ],
+    "omitComparison": [
+      {"offense": "HOM", "reason": "Early 2026 reports look incomplete."},
+      {"offense": "RPE", "reason": "Early 2026 reports look incomplete."},
+      {"offense": "ROB", "reason": "Early 2026 reports look incomplete."},
+      {"offense": "ASS", "reason": "Early 2026 reports look incomplete."},
+      {"offense": "BUR", "reason": "Early 2026 reports look incomplete."},
+      {"offense": "LAR", "reason": "Early 2026 reports look incomplete."},
+      {"offense": "MVT", "reason": "Early 2026 reports look incomplete."}
+    ],
+    "omitChange": [
+      {"offense": "RPE", "since": 2024, "reason": "Official reports disagree on the change in rape from 2024 to 2025."}
+    ]
+  },
+  "anaheim": {
+    "name": "Anaheim",
+    "location": [-117.91, 33.84],
+    "policeCountsDiffer": true,
+    "fbiAgency": "CA0300100",
+    "district": "four districts",
+    "homelessArea": "Orange County, California",
+    "expectedSchoolCost2024": 20962,
+    "uncertain": {
+      "items": {},
+      "note": "The budget counts both elementary and high school districts where they overlap."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."},
+      {"series": "RPE", "years": [2021], "reason": "Federal reporting covered only part of the year."},
+      {"series": "ROB", "years": [2021], "reason": "The second official count exceeds twice the reported federal count."},
+      {"series": "BUR", "years": [2021], "reason": "The second official count exceeds twice the reported federal count."},
+      {"series": "MVT", "years": [2021], "reason": "The second official count exceeds twice the reported federal count."}
+    ],
+    "schoolStart": 2019,
+    "poolDistricts": true,
+    "homelessBaseline": 2019,
+    "jailBaseline": 2023,
+    "replaceCounts": [
+      {"offense": "ASS", "values": {"2020": 680, "2021": 1396, "2022": 2124, "2023": 1770, "2024": 1480, "2025": 1472}, "sources": {"2020": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2021": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2022": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2023": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2024": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2025": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv"}, "reason": "California matches the federal count in 2020 and 2025 and covers the missing months of 2021. The federal counts run low in 2022 and 2023."}
+    ],
+    "fillGaps": [
+      {"offenses": ["HOM", "LAR"], "years": [2021], "reason": "Annual counts agree within 9% in the nearest comparable years."}
+    ],
+    "reason": "The school series pools four districts. The county changed its homeless survey in 2019 and switched to jail years ending in June in 2023."
+  },
+  "orlando": {
+    "name": "Orlando",
+    "location": [-81.38, 28.54],
+    "fbiAgency": "FL0480400",
+    "district": "Orange County Public Schools",
+    "homelessArea": "Orange, Osceola and Seminole counties, Florida",
+    "expectedSchoolCost2024": 12678,
+    "uncertain": {
+      "items": {
+        "housing": [2006, 2008],
+        "interest": [2021, 2022, 2023]
+      },
+      "rev": {
+        "federal": [2006, 2008]
+      },
+      "note": "The housing authority is missing in 2006 and 2008. Airport interest appears a year late in 2022 and 2023."
+    },
+    "definitionChanges": {
+      "interest": 2022,
+      "admin": 2022
+    },
+    "omitYears": [
+      {"series": "debt", "years": [2006, 2008], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."}
+    ],
+    "omitMayors": ["Page"],
+    "mergeConsecutiveTerms": true,
+    "jailBaseline": 2019,
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "reason": "Annual city tables cover missing monthly reports."}
+    ],
+    "omitComparison": [
+      {"offense": "HOM", "reason": "No usable 2025 federal counts."},
+      {"offense": "RPE", "reason": "No usable 2025 federal counts."},
+      {"offense": "ROB", "reason": "No usable 2025 federal counts."},
+      {"offense": "ASS", "reason": "No usable 2025 federal counts."},
+      {"offense": "BUR", "reason": "No usable 2025 federal counts."},
+      {"offense": "LAR", "reason": "No usable 2025 federal counts."},
+      {"offense": "MVT", "reason": "No usable 2025 federal counts."}
+    ]
+  },
+  "lexington": {
+    "name": "Lexington",
+    "policeCountsDiffer": true,
+    "location": [-84.50, 38.05],
+    "fbiAgency": "KY0340200",
+    "district": "Fayette County Public Schools",
+    "homelessArea": "Lexington and Fayette County",
+    "expectedSchoolCost2024": 18742,
+    "display": "Lexington, Kentucky",
+    "uncertain": {
+      "items": {
+        "police": [2024],
+        "fire": [2024],
+        "admin": [2024],
+        "housing": [2024],
+        "total": [2024]
+      },
+      "rev": {
+        "property": [2024]
+      },
+      "note": "In 2024 Lexington reports $109 million for police against $23 million here. Reported police and fire spending fell as administration rose."
+    },
+    "definitionChanges": {
+      "admin": 2024,
+      "police": 2024,
+      "fire": 2024,
+      "housing": 2024
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2008, 2022, 2023, 2024], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."}
+    ],
+    "includeShootings": true,
+    "shootingLabel": "Nonfatal shooting victims",
+    "omitComparison": [
+      {"offense": "RPE", "reason": "The direction changes with the definition of rape."},
+      {"offense": "HOM", "reason": "Through September 2026, police counted nine murders against three federally."},
+      {"offense": "ASS", "reason": "Through September 2026, police counted 488 aggravated assaults against 250 federally."}
+    ],
+    "omitChange": [
+      {"offense": "HOM", "since": 2024, "reason": "Official reports disagree on the change in murder from 2024 to 2025."}
+    ]
+  },
+  "stockton": {
+    "name": "Stockton",
+    "location": [-121.29, 37.96],
+    "fbiAgency": "CA0390500",
+    "district": "Stockton Unified",
+    "homelessArea": "San Joaquin County, California",
+    "expectedSchoolCost2024": 22768,
+    "uncertain": {
+      "items": {
+        "admin": [2006, 2008],
+        "housing": [2015, 2016]
+      },
+      "rev": {
+        "sales": [2006, 2008, 2023, 2024],
+        "federal": [2008, 2024]
+      },
+      "note": "The transportation council is missing in 2006 and 2008. Most of its sales tax is missing from 2023."
+    },
+    "definitionChanges": {
+      "roads": 2014,
+      "admin": 2014,
+      "rev:sales": 2023
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2006, 2008, 2015, 2016, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "The balances do not reconcile with the government accounts. See the finance settings for each period."},
+      {"series": "RPE", "years": [2021], "reason": "Federal reporting covered only part of the year."}
+    ],
+    "schoolStart": 2019,
+    "homelessBaseline": 2024,
+    "jailBaseline": 2023,
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2021], "reason": "Annual counts agree within 9% in the nearest comparable years."}
+    ],
+    "reason": "Use Stockton Unified for all school figures. The county changed its street survey in 2024. The 2023 jail claim ends in June."
+  },
+  "newark": {
+    "name": "Newark",
+    "policeCountsDiffer": true,
+    "location": [-74.17, 40.74],
+    "fbiAgency": "NJNPD0000",
+    "district": "Newark Public Schools",
+    "homelessArea": "Essex County, New Jersey",
+    "expectedSchoolCost2024": 29694,
+    "display": "Newark, New Jersey",
+    "definitionChanges": {
+      "schools": 2020,
+      "rev:property": 2024,
+      "rev:othertax": 2022,
+      "rev:sales": 2021
+    },
+    "uncertain": {
+      "items": {
+        "schools": [2020, 2021],
+        "admin": [2023]
+      },
+      "rev": {
+        "federal": [2017],
+        "total": [2017],
+        "property": [2024]
+      },
+      "note": "Newark regained control of its schools in July 2020. In 2024 the district reported property taxes previously counted as local aid."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2021, 2023, 2024], "reason": "City debt $149m in 2021 between $518m and $413m. The 2025 city budget lists $354m water debt alone, $178m municipal bonds, $56m notes and $9m loans vs $326m and $317m reported in 2023 and 2024. https://www.newarknj.gov/DocumentCenter/View/2724/2025-User-Friendly-Budget-PDF#page=13"}
+    ],
+    "schoolStart": 2021,
+    "jailBaseline": 2011,
+    "countStart": 2007,
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "MVT"], "years": [2015], "reason": "Police or state totals agree within 9% in nearby comparable years."}
+    ],
+    "reason": "The 2006 report describes a January 2005 count. Jail claims replace the survey from 2011.",
+    "omitChange": [
+      {"offense": "RPE", "since": 2024, "reason": "Official reports disagree on the change in rape from 2024 to 2025."}
+    ],
+    "omitComparison": [
+      {"offense": "RPE", "reason": "The police and federal counts for January through September disagree."}
+    ]
+  },
+  "riverside": {
+    "name": "Riverside",
+    "location": [-117.38, 33.98],
+    "fbiAgency": "CA0331300",
+    "district": "Riverside Unified",
+    "homelessArea": "Riverside County, California",
+    "expectedSchoolCost2024": 18387,
+    "display": "Riverside, California",
+    "definitionChanges": {
+      "rev:sales": 2017,
+      "housing": 2024,
+      "rev:federal": 2024
+    },
+    "uncertain": {
+      "items": {
+        "admin": [2006, 2008],
+        "fire": [2020],
+        "housing": [2019, 2020, 2021, 2023]
+      },
+      "rev": {
+        "sales": [2006, 2008],
+        "federal": [2019, 2020, 2021, 2023],
+        "charges": [2015]
+      },
+      "note": "County transportation costs are missing in 2006 and 2008. County housing figures are missing in 2019–21 and 2023."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2015, 2017, 2018, 2019, 2020, 2021, 2022, 2023], "reason": "City debt differs from primary government debt by more than 5% of the local total. The 2015 audit also shows $1.29bn more than 2016. https://www.riversideca.gov/finance/acfr/pdf/2024%20ACFR/ACFR%20Final%20FY24.pdf"},
+      {"series": "RPE", "years": [2021], "reason": "Missing months prevent a full federal count."}
+    ],
+    "schoolStart": 2019,
+    "jailBaseline": 2023,
+    "homelessBaseline": 2023,
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2021], "reason": "Police or state totals agree within 9% in nearby comparable years."}
+    ],
+    "estimatedStaff": true
+  },
+  "irvine": {
+    "name": "Irvine",
+    "location": [-117.83, 33.68],
+    "fbiAgency": "CA0302600",
+    "district": "Irvine Unified",
+    "homelessArea": "Orange County, California",
+    "expectedSchoolCost2024": 17163,
+    "shareBoth": "anaheim",
+    "shareTransit": "anaheim",
+    "definitionChanges": {
+      "rev:othertax": 2024
+    },
+    "uncertain": {
+      "items": {
+        "total": [2023, 2024],
+        "interest": [2024]
+      },
+      "rev": {
+        "othertax": [2024]
+      },
+      "note": "Construction costs exceed city accounts in 2023 and 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "Water and sewer borrowing combined in the district return. No separate sewer balance."},
+      {"series": "RPE", "years": [2021], "reason": "Missing months prevent a full federal count."},
+      {"series": "ROB", "years": [2021], "reason": "California and the federal reports differ by more than 9% in 2022. The city corroborates the federal counts."},
+      {"series": "ASS", "years": [2021], "reason": "California and the federal reports differ by more than 9% in 2022. The city corroborates the federal counts."}
+    ],
+    "schoolStart": 2019,
+    "annualCountsThrough": 2012,
+    "fillGaps": [
+      {"offenses": ["HOM"], "years": [2010, 2014, 2018, 2025], "reason": "California confirms zero murders in all four years."},
+      {"offenses": ["HOM", "LAR", "MVT"], "years": [2021], "reason": "Police or state totals agree within 9% in nearby comparable years."}
+    ],
+    "replaceCounts": [
+      {"offense": "BUR", "values": {"2020": 828, "2021": 802, "2022": 833, "2023": 808, "2024": 627, "2025": 547}, "sources": {"2020": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2021": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2022": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2023": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2024": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv", "2025": "https://data-openjustice.doj.ca.gov/sites/default/files/dataset/2026-07/Crimes_and_Clearances_with_Arson-1985-2025.csv"}, "reason": "California matches the 2020 count and supplies a continuous series across the 2021 gap and disputed 2022 figure."}
+    ],
+    "omitChange": [
+      {"offense": "ASS", "since": 2024, "reason": "Official reports disagree on the change in aggravated assault from 2024 to 2025."}
+    ],
+    "policeCountsDiffer": true
+  },
+  "corpus-christi": {
+    "name": "Corpus Christi",
+    "location": [-97.40, 27.80],
+    "fbiAgency": "TX1780200",
+    "district": "Corpus Christi Independent",
+    "homelessArea": "214 Texas counties including Nueces, excluding Amarillo",
+    "expectedSchoolCost2024": 12440,
+    "definitionChanges": {
+      "hospitals": 2022,
+      "housing": 2024,
+      "rev:federal": 2024
+    },
+    "uncertain": {
+      "items": {
+        "housing": [2006, 2008, 2024],
+        "hospitals": [2022, 2023, 2024]
+      },
+      "rev": {
+        "federal": [2006, 2008, 2024]
+      },
+      "note": "County hospital costs nearly disappear in 2022. Housing authority figures are missing in 2006, 2008 and 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitMayors": ["Vaughn", "Rubio"],
+    "reason": "The federal area groups Nueces with 213 other Texas counties. Acting mayors served under three months.",
+    "omitHomelessness": true
+  },
+  "santa-ana": {
+    "name": "Santa Ana",
+    "location": [-117.87, 33.75],
+    "fbiAgency": "CA0301900",
+    "district": "Santa Ana Unified",
+    "homelessArea": "Orange County, California",
+    "expectedSchoolCost2024": 24720,
+    "shareBoth": "anaheim",
+    "shareTransit": "anaheim",
+    "definitionChanges": {
+      "admin": 2018
+    },
+    "uncertain": {
+      "items": {
+        "admin": [2022],
+        "fire": [2024]
+      },
+      "note": "The county provides fire service. Debt is blank in 2024 because two school districts reported unusually low balances."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2024], "reason": "Garden Grove Unified debt $525m to zero and Orange Unified $291m to $8m. Orange reports $284m in bonds. https://ocauditor.gov/wp-content/uploads/2025/06/Orange-Unified-School-District-1.pdf#page=15"},
+      {"series": "RPE", "years": [2021, 2022], "reason": "Missing months prevent a full federal count."}
+    ],
+    "schoolStart": 2019,
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2021], "reason": "Police or state totals agree within 9% in nearby comparable years."}
+    ]
+  },
+  "cincinnati": {
+    "name": "Cincinnati",
+    "policeCountsDiffer": true,
+    "location": [-84.51, 39.10],
+    "fbiAgency": "OHCIP0000",
+    "district": "Cincinnati Public Schools",
+    "homelessArea": "Hamilton County, Ohio",
+    "expectedSchoolCost2024": 20236,
+    "definitionChanges": {
+      "sewers": 2018,
+      "housing": 2024,
+      "jails": 2024,
+      "rev:othertax": 2023
+    },
+    "uncertain": {
+      "items": {
+        "total": [2017],
+        "sewers": [2017, 2023],
+        "interest": [2023, 2024],
+        "jails": [2024],
+        "fire": [2022, 2023],
+        "housing": [2018, 2019, 2020, 2021, 2022, 2023]
+      },
+      "rev": {
+        "federal": [2023]
+      },
+      "note": "The city and county both reported sewer costs in 2017. County jail costs almost disappear in 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024], "reason": "City borrowing differs from primary government debt by over 5% of local debt. In 2021 the city shows $2.83bn vs $1.28bn. https://www.cincinnati-oh.gov/sites/retirement/assets/GASB%20Reports/City_of_Cincinnati_24_Hamilton.pdf"}
+    ],
+    "schoolStart": 2022,
+    "jailBaseline": 2018,
+    "omitComparison": [
+      {"offense": "ASS", "reason": "The police and federal counts for January through September disagree."}
+    ]
+  },
+  "greensboro": {
+    "name": "Greensboro",
+    "location": [-79.79, 36.07],
+    "fbiAgency": "NC0410200",
+    "district": "Guilford County Schools",
+    "homelessArea": "Guilford County, North Carolina",
+    "expectedSchoolCost2024": 14307,
+    "definitionChanges": {
+      "parks": 2022,
+      "rev:charges": 2022
+    },
+    "uncertain": {
+      "items": {},
+      "note": "County figures include schools and colleges. Parks spending includes the Coliseum."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "City debt differs from the audit by 5.7–30.3% of local debt. In 2024 the comparison is $1,151m vs $971m. https://www.greensboro-nc.gov/home/showpublisheddocument/61216/638694328341270000#page=342"}
+    ],
+    "homelessBaseline": 2024,
+    "testStart": 2017,
+    "fillGaps": [
+      {"offenses": ["ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2011], "reason": "Police or state totals agree within 9% in nearby comparable years."}
+    ],
+    "omitComparison": [
+      {"offense": "RPE", "reason": "January reporting appears incomplete."},
+      {"offense": "ROB", "reason": "January reporting appears incomplete."},
+      {"offense": "ASS", "reason": "January reporting appears incomplete."},
+      {"offense": "BUR", "reason": "January reporting appears incomplete."},
+      {"offense": "LAR", "reason": "January reporting appears incomplete."},
+      {"offense": "MVT", "reason": "January reporting appears incomplete."}
+    ],
+    "comparisonMonths": [2, 3, 4, 5, 6, 7, 8, 9],
+    "policeCountsDiffer": true
+  },
+  "pittsburgh": {
+    "name": "Pittsburgh",
+    "location": [-80.00, 40.44],
+    "fbiAgency": "PAPPD0000",
+    "district": "Pittsburgh Public Schools",
+    "homelessArea": "Allegheny County, Pennsylvania",
+    "expectedSchoolCost2024": 25747,
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "sales": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      "note": "Sales taxes exceed the city’s reported parking, amusement and regional taxes."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "Water and sewer borrowing combined in the district return. No separate sewer balance."},
+      {"series": "RPE", "years": [2019, 2021, 2022], "reason": "Missing months prevent a full federal count."},
+      {"series": "BUR", "years": [2019, 2021, 2022], "reason": "The 2022 police total exceeds the federal count by more than 9%. No closer match before reporting changed."},
+      {"series": "MVT", "years": [2019, 2021, 2022], "reason": "The 2022 police total exceeds the federal count by more than 9%. No closer match before reporting changed."}
+    ],
+    "omitMayors": ["Zober"],
+    "mayorNames": ["Murphy", "Bob O’Connor", "Ravenstahl", "Peduto", "Gainey", "Corey O’Connor"],
+    "homelessBaseline": 2025,
+    "jailBaseline": 2015,
+    "includeShootings": true,
+    "shootingLabel": "Nonfatal shooting victims",
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "LAR"], "years": [2019, 2021, 2022], "reason": "Police totals agree within 9% in 2018 and even against eleven months in 2022. Reporting changed in 2023."}
+    ],
+    "omitComparison": [
+      {"offense": "HOM", "reason": "Police and federal changes disagree through September."},
+      {"offense": "BUR", "reason": "Police and federal changes disagree through September."},
+      {"offense": "LAR", "reason": "Police and federal changes disagree through September."},
+      {"offense": "ASS", "reason": "Removing suspect months reverses the trend from a rise to a fall."}
+    ],
+    "comparisonMonths": [1, 2, 3, 5, 8, 9],
+    "omitChange": [
+      {"offense": "LAR", "since": 2024, "reason": "Police reported fewer thefts in 2025 but federal counts rose."},
+      {"offense": "RPE", "since": 2024, "reason": "Police and federal reports disagree on the change in rape from 2024 to 2025."},
+      {"offense": "ALL", "since": 2024, "reason": "The two theft counts give opposite trends for the total since 2024."}
+    ],
+    "policeCountsDiffer": true
+  },
+  "st-paul": {
+    "name": "St. Paul",
+    "policeCountsDiffer": true,
+    "location": [-93.09, 44.95],
+    "fbiAgency": "MN0620900",
+    "district": "Saint Paul Public Schools",
+    "homelessArea": "Ramsey County, Minnesota",
+    "expectedSchoolCost2024": 23301,
+    "shareTransit": "minneapolis",
+    "annualCountsThrough": 2012,
+    "reason": "The police grouped annual reports into June and December through 2011 and December alone in 2012.",
+    "definitionChanges": {
+      "jails": 2022,
+      "admin": 2022,
+      "rev:sales": 2022
+    },
+    "uncertain": {
+      "items": {
+        "housing": [2021, 2022, 2023, 2024],
+        "jails": [2022, 2023, 2024]
+      },
+      "rev": {
+        "federal": [2021, 2022, 2023, 2024]
+      },
+      "note": "The figures exclude the public housing agency. From 2022 the county reports less for jails and more for administration."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2014, 2015, 2016, 2024], "reason": "City borrowing drops from $666m to $330m, $347m and $260m then returns to $681m. Private bonds rise to $1.4–1.8bn in 2014–16. The city reports $500m bonds and notes vs $909m in 2024. https://www.stpaul.gov/sites/default/files/financial-services/city-saint-paul-2024-annual-comprehensive-financial-report.pdf"}
+    ],
+    "jailBaseline": 2019,
+    "omitComparison": [
+      {"offense": "HOM", "reason": "Police and federal changes disagree through November."},
+      {"offense": "RPE", "reason": "Police and federal changes disagree through November."},
+      {"offense": "LAR", "reason": "The police and federal counts for January through September disagree."},
+      {"offense": "MVT", "reason": "The police and federal counts for January through September disagree."}
+    ]
+  },
+  "durham": {
+    "name": "Durham",
+    "policeCountsDiffer": true,
+    "location": [-78.90, 35.99],
+    "fbiAgency": "NC0320100",
+    "district": "Durham Public Schools",
+    "homelessArea": "Durham County, North Carolina",
+    "expectedSchoolCost2024": 15851,
+    "definitionChanges": {
+      "rev:state": 2010,
+      "rev:federal": 2010,
+      "rev:total": 2010
+    },
+    "uncertain": {
+      "items": {
+        "interest": [2021]
+      },
+      "note": "The county includes schools and colleges. In 2010 it stopped counting state payments made directly to residents."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2016, 2018, 2022, 2023], "reason": "City borrowing differs from audit by over 5% of local debt. Census $263m and $237m in 2022 and 2023 vs $672m and $632m. https://www.durhamnc.gov/DocumentCenter/View/64607/CITY-OF-DURHAM-FY24-ACFR---FINAL#page=173"},
+      {"series": "ROB", "years": [2007], "reason": "The state reports over twice the federal count."},
+      {"series": "BUR", "years": [2007], "reason": "The state reports over twice the federal count."},
+      {"series": "MVT", "years": [2007], "reason": "The state reports over twice the federal count."}
+    ],
+    "homelessBaseline": 2016,
+    "jailBaseline": 2019,
+    "includeShootings": true,
+    "shootingLabel": "People shot",
+    "omitComparison": [
+      {"offense": "RPE", "reason": "Local and federal trends disagree through October."}
+    ]
+  },
+  "jersey-city": {
+    "name": "Jersey City",
+    "crimeStart": 2025,
+    "location": [-74.04, 40.72],
+    "fbiAgency": "NJ0090600",
+    "district": "Jersey City Public Schools",
+    "homelessArea": "Hudson County, New Jersey",
+    "expectedSchoolCost2024": 29234,
+    "shareTransit": "newark",
+    "definitionChanges": {
+      "rev:property": 2024,
+      "rev:total": 2024
+    },
+    "uncertain": {
+      "items": {
+        "housing": [2023, 2024],
+        "total": [2023]
+      },
+      "rev": {
+        "property": [2013, 2017, 2018, 2020, 2021, 2022, 2023],
+        "federal": [2023, 2024],
+        "total": [2017, 2018, 2020, 2022, 2023]
+      },
+      "note": "Property taxes look low in 2013, and the district first reported school taxes separately in 2024. Housing costs and federal aid look low from 2023."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2018, 2019, 2020, 2021, 2023, 2024], "reason": "Census city debt $444m, $373m, $104m, $315m, $528m, $520m. Issued statutory borrowing plus emergency notes and, from 2021, installment purchases: $525m, $475m, unavailable for 2020, $747m, $772m, $785m. 2020 is below either adjacent year by over a quarter of local debt. https://www.jerseycitynj.gov/UserFiles/Servers/Server_6189660/File/City%20Hall/City%20Clerk/Public%20Notices/Audits/19%20COJC%20AUDIT%20%28released%2012152020%29.pdf https://www.jerseycitynj.gov/UserFiles/Servers/Server_6189660/File/City%20Hall/Finance/Audits/22%20COJC%20AUDIT%20%28Released%2009212023%29.pdf https://www.jerseycitynj.gov/UserFiles/Servers/Server_6189660/File/City%20Hall/Finance/Audits/2023%20COJC%20AUDIT%20%28Released%2009202024%29.pdf https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_6189660/File/City%20Hall/Finance/Audits/2024%20COJC%20Audit%20%28Released%2009292025%29%20%281%29.pdf"}
+    ],
+    "schoolStart": 2024,
+    "estimatedStaff": true,
+    "reason": "First full fiscal year after local control returned. The city recommends comparing crime from 2025 after finding entry errors in 2021–24."
+  },
+  "lincoln": {
+    "name": "Lincoln",
+    "location": [-96.70, 40.81],
+    "fbiAgency": "NB0550100",
+    "district": "Lincoln Public Schools",
+    "homelessArea": "Lancaster County, Nebraska",
+    "expectedSchoolCost2024": 14781,
+    "display": "Lincoln, Nebraska",
+    "definitionChanges": {
+      "interest": 2015
+    },
+    "uncertain": {
+      "items": {
+        "interest": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      "note": "Reported interest falls short of city payments from 2015. Debt is blank from 2019 because the city reports much more borrowing."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2019, 2020, 2021, 2022, 2023, 2024], "reason": "Census city debt $70m, $63m, $68m, $68m, $54m, $45m. Audit $1,399m, $1,337m, $1,308m, $1,235m, $1,219m and $1,089m (2024 gross bonds, notes and loans only). https://www.lincoln.ne.gov/files/sharedassets/public/v/1/finance/accounting/2023acfr.pdf#page=205 https://www.lincoln.ne.gov/files/sharedassets/public/v/1/finance/accounting/2024-acfr.pdf"},
+      {"series": "HOM", "years": [2017], "reason": "The preceding count differs by 10% (11 police, 10 federal)."},
+      {"series": "RPE", "years": [2017, 2020], "reason": "Two months missing."}
+    ],
+    "schoolStart": 2019,
+    "countStart": 2007,
+    "reason": "Nebraska revised school accounting in 2019. The 2006 homeless report is dated 2005.",
+    "fillGaps": [
+      {"offenses": ["ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2017, 2020], "reason": "Two FBI months missing. Police counts agree within 9% in 2018 and 2019. Burglary combines residential and commercial."},
+      {"offenses": ["HOM"], "years": [2020], "reason": "Two FBI months missing. Police counts agree within 9% in 2018 and 2019. Burglary combines residential and commercial."}
+    ],
+    "omitComparison": [
+      {"offense": "RPE", "reason": "Police and federal rape trends differ."}
+    ],
+    "omitChange": [
+      {"offense": "RPE", "since": 2024, "reason": "Official reports disagree on the change in rape from 2024 to 2025."}
+    ],
+    "policeCountsDiffer": true
+  },
+  "north-las-vegas": {
+    "name": "North Las Vegas",
+    "location": [-115.12, 36.20],
+    "fbiAgency": "NV0020200",
+    "district": "Clark County",
+    "homelessArea": "Clark County",
+    "expectedSchoolCost2024": 14774,
+    "shareBoth": "las-vegas",
+    "shareTransit": "las-vegas",
+    "definitionChanges": {
+      "housing": 2010
+    },
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "federal": [2024]
+      },
+      "note": "Clark County runs the airport and hospital. Reported federal aid in 2024 falls short of pandemic relief alone."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "shareSchools": "las-vegas",
+    "estimatedStaff": true,
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2010], "reason": "December 2010 and July–December 2011 are missing. The Nevada agency table matches all six FBI totals in 2012."},
+      {"offenses": ["HOM", "ASS", "LAR", "MVT"], "years": [2011], "reason": "December 2010 and July–December 2011 are missing. The Nevada agency table matches all six FBI totals in 2012."}
+    ],
+    "omitYears": [
+      {"series": "ROB", "years": [2011], "reason": "Nevada reports 376, over twice the federal 184."},
+      {"series": "BUR", "years": [2011], "reason": "Nevada reports 1831, over twice the federal 861."}
+    ]
+  },
+  "plano": {
+    "name": "Plano",
+    "location": [-96.70, 33.02],
+    "fbiAgency": "TX0430600",
+    "district": "Plano Independent",
+    "homelessArea": "Dallas and Collin counties",
+    "expectedSchoolCost2024": 12149,
+    "shareHomeless": "dallas",
+    "shareTransit": "dallas",
+    "uncertain": {
+      "items": {
+        "housing": [2006, 2008, 2009, 2010, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024]
+      },
+      "rev": {
+        "federal": [2006, 2008, 2009, 2010, 2011, 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2023, 2024],
+        "misc": [2023, 2024]
+      },
+      "note": "Housing authority spending appears only in 2007, 2012 and 2022. Most city investment income is missing in 2023 and 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2015, 2016, 2021, 2022, 2024], "reason": "Census city debt $241m, $188m, $420m, $385m, $571m vs primary government $339m, $375m, $618m, $658m, $800m. See Table 9. https://content.civicplus.com/api/assets/tx-plano/808dc693-6862-468d-96fc-077342c4fb19?cache=1800#page=184"}
+    ],
+    "annualCountsThrough": 2025,
+    "jailBaseline": 2019,
+    "reason": "Other violent crimes confirm the robbery zero in November. County averages from 2019 cover years ending in September.",
+    "omitComparison": [
+      {"offense": "RPE", "reason": "Police and federal changes disagree."},
+      {"offense": "ROB", "reason": "Police and federal changes disagree."}
+    ],
+    "policeCountsDiffer": true
+  },
+  "gilbert": {
+    "name": "Gilbert",
+    "policeCountsDiffer": true,
+    "location": [-111.79, 33.35],
+    "fbiAgency": "AZ0071100",
+    "district": "Gilbert Public Schools",
+    "homelessArea": "Maricopa County",
+    "expectedSchoolCost2024": 10767,
+    "shareBoth": "phoenix",
+    "shareTransit": "mesa",
+    "definitionChanges": {
+      "rev:othertax": 2021
+    },
+    "uncertain": {
+      "items": {
+        "interest": [2022, 2023]
+      },
+      "note": "Interest payments look low in 2022 and 2023. Reported debt falls short of town accounts in 2019 through 2021."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2019, 2020, 2021], "reason": "City debt $308m, $214m, $302m vs audited $380m, $1,033m, $1,008m. Schedule 8. https://www.gilbertaz.gov/home/showpublisheddocument/50901/638741678615000000"}
+    ],
+    "annualCountsThrough": 2025,
+    "reason": "Violent totals and other reports support zero robbery months and zero murders in 2008 and 2014. Use the main district for spending, poverty and staffing. Gilbert Police Department populations match the employee rates but exceed Census estimates by 12% and 14% before converging within 1% in 2010. The rate chart uses the 2010 anchor.",
+    "skipPopulationCheck": [2008, 2009]
+  },
+  "anchorage": {
+    "name": "Anchorage",
+    "location": [-149.90, 61.22],
+    "fbiAgency": "AK0010100",
+    "district": "Anchorage",
+    "homelessArea": 0,
+    "expectedSchoolCost2024": 17246,
+    "definitionChanges": {
+      "rev:state": 2022,
+      "rev:federal": 2022
+    },
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "misc": [2021],
+        "total": [2021],
+        "federal": [2023, 2024]
+      },
+      "note": "In 2023 and 2024 federal aid to schools alone exceeded the reported city total. Asset sales raised receipts in 2021."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2023, 2024], "reason": "2023 city return $1,299m vs governmental and business debt $616m and $632m plus district school bonds $429m. 2024 $1,235m vs $878m GO bonds alone, with 2023 business debt $632m. https://web.archive.org/web/20251108001020/https://www.muni.org/Departments/Assembly/SiteAssets/Pages/MunicipalAuditCommittee/2025-0904%20MAC%20-%202.%20Municipality%20of%20Anchorage%20-%20ACFR%2023%20%28S%29.pdf#page=82 https://web.archive.org/web/20260416025610/https://www.muni.org/Departments/Assembly/Clerk/Elections/Documents/Notices/2025%20Notice%20of%20Bonded%20Indebtedness_Final.pdf#page=1"},
+      {"series": "RPE", "years": [2021], "reason": "No monthly reports."}
+    ],
+    "inset": "alaska",
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2021], "reason": "No FBI months. Alaska matches in 2020 and 2022. Assault sums the four aggravated categories."}
+    ]
+  },
+  "madison": {
+    "name": "Madison",
+    "policeCountsDiffer": true,
+    "location": [-89.38, 43.07],
+    "fbiAgency": "WI0130100",
+    "district": "Madison Metropolitan",
+    "homelessArea": "Dane County, Wisconsin",
+    "expectedSchoolCost2024": 18827,
+    "display": "Madison, Wisconsin",
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "misc": [2023]
+      },
+      "note": "City interest income is missing in 2023. Reported debt exceeds city accounts from 2022."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2022, 2023, 2024], "reason": "City return $1,148m, $1,126m and $1,114m. 2022–24 bonds, notes, leases and subscriptions $814m, $828m and $863m. https://www.cityofmadison.com/finance/documents/financials/2022/ACFR22.pdf#page=49 https://www.cityofmadison.com/finance/documents/financials/2024FS-ACFR.pdf"}
+    ],
+    "annualCountsThrough": 2024,
+    "reason": "Violent totals confirm the robbery zero. October 2024 reporting looks short.",
+    "omitComparison": [
+      {"offense": "HOM", "reason": "April reporting dropped from 521 to 96 non-murder offenses. Police and federal robbery trends differ."},
+      {"offense": "ROB", "reason": "April reporting dropped from 521 to 96 non-murder offenses. Police and federal robbery trends differ."},
+      {"offense": "ASS", "reason": "April reporting dropped from 521 to 96 non-murder offenses. Police and federal robbery trends differ."},
+      {"offense": "BUR", "reason": "April reporting dropped from 521 to 96 non-murder offenses. Police and federal robbery trends differ."},
+      {"offense": "LAR", "reason": "April reporting dropped from 521 to 96 non-murder offenses. Police and federal robbery trends differ."},
+      {"offense": "MVT", "reason": "April reporting dropped from 521 to 96 non-murder offenses. Police and federal robbery trends differ."},
+      {"offense": "RPE", "reason": "April reporting dropped from 521 to 96 non-murder offenses. Police and federal robbery trends differ."}
+    ],
+    "omitChange": [
+      {"offense": "ROB", "since": 2024, "reason": "Police and federal counts moved in opposite directions for robbery from 2024 to 2025."},
+      {"offense": "LAR", "since": 2024, "reason": "Police and federal counts moved in opposite directions for theft from 2024 to 2025."},
+      {"offense": "ALL", "since": 2024, "reason": "Police and federal counts moved in opposite directions for the total from 2024 to 2025."}
+    ]
+  },
+  "reno": {
+    "name": "Reno",
+    "location": [-119.81, 39.53],
+    "fbiAgency": "NV0160100",
+    "district": "Washoe County",
+    "homelessArea": "Washoe County, Nevada",
+    "expectedSchoolCost2024": 13902,
+    "uncertain": {
+      "items": {
+        "housing": [2022],
+        "interest": [2024]
+      },
+      "rev": {
+        "federal": [2022]
+      },
+      "note": "Housing assistance and federal grants look low in 2022. The city paid more interest in 2024 than shown here."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitComparison": [
+      {"offense": "HOM", "reason": "Only January appears complete."},
+      {"offense": "ROB", "reason": "Only January appears complete."},
+      {"offense": "ASS", "reason": "Only January appears complete."},
+      {"offense": "BUR", "reason": "Only January appears complete."},
+      {"offense": "LAR", "reason": "Only January appears complete."},
+      {"offense": "MVT", "reason": "Only January appears complete."},
+      {"offense": "RPE", "reason": "Only January appears complete."}
+    ]
+  },
+  "chandler": {
+    "name": "Chandler",
+    "policeCountsDiffer": true,
+    "location": [-111.84, 33.31],
+    "fbiAgency": "AZ0070500",
+    "district": "five districts serving Chandler",
+    "homelessArea": "Maricopa County",
+    "expectedSchoolCost2024": 11473,
+    "shareBoth": "phoenix",
+    "shareTransit": "mesa",
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "state": [2013, 2014, 2015],
+        "total": [2013, 2014, 2015],
+        "misc": [2024]
+      },
+      "note": "State aid looks high in 2013 through 2015. Debt is blank from 2017 because the city reports more borrowing."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "Census city debt $319m, $341m, $308m, $305m, $272m, $279m, $236m, $298m vs audited primary government $569m, $625m, $579m, $581m, $534m, $525m, $465m, $591m. Schedule 10. https://www.chandleraz.gov/sites/default/files/departments/management-services/City-of-Chandler-2023-24-Annual-Comprehensive-Financial-Report.pdf"}
+    ],
+    "poolDistricts": true,
+    "omitChange": [
+      {"offense": "HOM", "since": 2024, "reason": "From 2024 to 2025 police homicides rose from two to four and federal murders from two to five."}
+    ]
+  },
+  "st-louis": {
+    "name": "St. Louis",
+    "location": [-90.20, 38.63],
+    "fbiAgency": "MOSPD0000",
+    "district": "Saint Louis Public Schools",
+    "homelessArea": 0,
+    "expectedSchoolCost2024": 23121,
+    "definitionChanges": {
+      "police": 2023,
+      "rev:property": 2023,
+      "rev:misc": 2023
+    },
+    "uncertain": {
+      "items": {
+        "police": [2023, 2024],
+        "total": [2024]
+      },
+      "rev": {
+        "property": [2023, 2024],
+        "misc": [2024],
+        "total": [2024],
+        "federal": [2024]
+      },
+      "note": "Police spending exceeds city accounts in 2023 and 2024. Other receipts look high and federal aid looks low in 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2024], "reason": "City balance $1,527m vs primary government $1,875m including airport $840m. https://www.stlouis-mo.gov/government/departments/comptroller/documents/upload/F_659832AC-1A_CityofStLouisMissouri_ACFR.pdf#page=233"}
+    ],
+    "schoolStart": 2020,
+    "homelessBaseline": 2025,
+    "includeShootings": true,
+    "shootingLabel": "Shooting victims",
+    "reason": "The elected board returned in 2019. More outreach changed the outdoor count in 2025. The independent city police population in 2008 exceeds the Census estimate by 12%. The rate chart uses the 2010 anchor.",
+    "skipPopulationCheck": [2008]
+  },
+  "chula-vista": {
+    "name": "Chula Vista",
+    "location": [-117.08, 32.64],
+    "fbiAgency": "CA0370200",
+    "district": "Chula Vista Elementary and Sweetwater Union High",
+    "homelessArea": "San Diego County",
+    "expectedSchoolCost2024": 17235,
+    "shareBoth": "san-diego",
+    "definitionChanges": {
+      "rev:property": 2020
+    },
+    "uncertain": {
+      "items": {
+        "admin": [2024],
+        "interest": [2023, 2024],
+        "total": [2021, 2023, 2024],
+        "police": [2021],
+        "fire": [2021]
+      },
+      "rev": {
+        "property": [2020, 2021, 2022, 2023, 2024]
+      },
+      "note": "In 2021 the Census Bureau lists $298 million for police and fire against $131 million in city public safety expenses. College taxes look low from 2020 and construction and interest high from 2023."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024], "reason": "City debt exceeds the 2024 audit by $621m. Southwestern College has no debt reported after 2020 despite $831m in 2024 bonds. https://www.swccd.edu/administration/business-and-financial-affairs/_files/swc_district_2024_final_financial_statements.pdf"}
+    ],
+    "poolDistricts": true,
+    "policeCountsDiffer": true,
+    "schoolStart": 2019,
+    "shareTransit": "san-diego",
+    "annualCountsThrough": 2020,
+    "reason": "California separated many charter schools in 2019. Violent totals confirm zero rapes in December 2018 and February 2020.",
+    "omitComparison": [
+      {"offense": "LAR", "reason": "September looks short (193→112)."}
+    ]
+  },
+  "fort-wayne": {
+    "name": "Fort Wayne",
+    "location": [-85.14, 41.08],
+    "fbiAgency": "IN0020100",
+    "district": "Fort Wayne Community Schools",
+    "homelessArea": "Indiana outside Marion County (91 counties, including Allen County)",
+    "expectedSchoolCost2024": 14349,
+    "definitionChanges": {
+      "sewers": 2021,
+      "rev:charges": 2021,
+      "rev:total": 2021
+    },
+    "uncertain": {
+      "items": {
+        "sewers": [2022, 2023, 2024],
+        "total": [2023, 2024]
+      },
+      "rev": {
+        "charges": [2021, 2022, 2023, 2024],
+        "total": [2021, 2022, 2023, 2024]
+      },
+      "note": "City reports to the Census Bureau omit sewer charges from 2021 onward."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2024], "reason": "City debt $690m vs $1,044m bonds and loans."},
+      {"series": "debt", "years": [2023], "reason": "City $662m vs $1,067m including loans and bonds."}
+    ],
+    "policeCountsDiffer": true,
+    "omitHomelessness": true,
+    "omitMayors": ["Bandemer"],
+    "jailBaseline": 2023,
+    "reason": "The count covers 91 Indiana counties. The jail series switches to a federal claim in 2023. Bandemer served under a month.",
+    "omitComparison": [
+      {"offense": "RPE", "reason": "February police 8 vs Federal counts 4."},
+      {"offense": "ROB", "reason": "February police 3 vs Federal counts 2."},
+      {"offense": "ASS", "reason": "February police 37 vs Federal counts 15."},
+      {"offense": "BUR", "reason": "February police 21 vs Federal counts 12."},
+      {"offense": "LAR", "reason": "February police 242 vs Federal counts 107."},
+      {"offense": "MVT", "reason": "February police 30 vs Federal counts 15."}
+    ],
+    "unranked": {
+      "items": ["total"],
+      "note": "The total is incomplete because it leaves out city sewer construction in 2023 and 2024."
+    }
+  },
+  "buffalo": {
+    "name": "Buffalo",
+    "location": [-78.88, 42.89],
+    "fbiAgency": "NY0140100",
+    "district": "Buffalo Public Schools",
+    "homelessArea": "Erie, Niagara, Orleans, Genesee and Wyoming counties, New York",
+    "expectedSchoolCost2024": 31111,
+    "definitionChanges": {
+      "housing": 2014,
+      "rev:property": 2014,
+      "rev:federal": 2014
+    },
+    "uncertain": {
+      "items": {
+        "housing": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+        "sewers": [2015, 2016]
+      },
+      "rev": {
+        "property": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+        "charges": [2015, 2016],
+        "federal": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2024]
+      },
+      "note": "The city includes schools. From 2014 housing costs largely disappear and property tax falls short of city accounts."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2016, 2024], "reason": "City debt $1,371m in 2016, $543m in 2024. Audit 2024 $372m, including board and stability authority."},
+      {"series": "debt", "years": [2021], "reason": "City $464m vs primary government debt $332m including leases and subscriptions."}
+    ],
+    "policeCountsDiffer": true,
+    "includeShootings": true,
+    "shootingLabel": "People shot",
+    "omitChange": [
+      {"offense": "ASS", "since": 2024, "reason": "Buffalo’s monthly counts rose while state and federal counts fell from 2024 to 2025."},
+      {"offense": "BUR", "since": 2024, "reason": "Buffalo’s monthly counts rose while state and federal counts fell from 2024 to 2025."}
+    ],
+    "homelessBaseline": 2017,
+    "reason": "The five-county merger was complete by 2017. Police assaults and burglaries rose in 2025 while federal counts fell.",
+    "omitComparison": [
+      {"offense": "ASS", "reason": "City August 25 update down 7% vs Federal counts through May 535→559."}
+    ]
+  },
+  "lubbock": {
+    "name": "Lubbock",
+    "location": [-101.85, 33.58],
+    "fbiAgency": "TX1520200",
+    "district": "Lubbock Independent School District",
+    "homelessArea": "Lubbock County, Texas",
+    "expectedSchoolCost2024": 13031,
+    "uncertain": {
+      "items": {
+        "housing": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2023, 2024]
+      },
+      "rev": {
+        "federal": [2009, 2010, 2011, 2013, 2014, 2015, 2016, 2018, 2019, 2020, 2021, 2023, 2024],
+        "misc": [2023]
+      },
+      "note": "The county includes the hospital. Missing housing reports leave gaps in spending and federal aid."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "policeCountsDiffer": true,
+    "countStart": 2025,
+    "groupsStart": 2025,
+    "homelessBaseline": 2025,
+    "reason": "First separate Lubbock County count.",
+    "omitComparison": [
+      {"offense": "BUR", "reason": "April and August look short (106→40 and 132→53)."}
+    ]
+  },
+  "laredo": {
+    "name": "Laredo",
+    "location": [-99.51, 27.51],
+    "fbiAgency": "TX2400100",
+    "district": "Laredo Independent School District",
+    "homelessArea": "214 Texas counties including Nueces, excluding Amarillo",
+    "expectedSchoolCost2024": 13574,
+    "shareHomeless": "corpus-christi",
+    "uncertain": {
+      "items": {
+        "housing": [2009, 2010, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      "rev": {
+        "federal": [2009, 2010, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+      },
+      "note": "Housing reports are scarce. In 2022 the housing agency reported under $200,000 in spending against $18 million in its audit."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2017, 2018, 2019, 2020, 2021], "reason": "City debt goes from $680m in 2016 to zero in 2021, then $874m in 2022."}
+    ],
+    "omitHomelessness": true,
+    "reason": "The shared Corpus Christi area covers 214 counties."
+  },
+  "port-st-lucie": {
+    "name": "Port St. Lucie",
+    "location": [-80.35, 27.27],
+    "fbiAgency": "FL0560200",
+    "district": "St. Lucie Public Schools",
+    "homelessArea": "St. Lucie, Indian River and Martin counties, Florida",
+    "expectedSchoolCost2024": 12594,
+    "definitionChanges": {
+      "health": 2023,
+      "sewers": 2023
+    },
+    "uncertain": {
+      "items": {
+        "health": [2018, 2019, 2020, 2021, 2022],
+        "sewers": [2018, 2019, 2020, 2021, 2022, 2024],
+        "parks": [2023, 2024]
+      },
+      "rev": {
+        "property": [2015, 2017]
+      },
+      "note": "Trash costs appear under health from 2018 through 2022. Two development districts disappear in 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2024], "reason": "LTC Ranch West and Veranda II absent from Census. Both have outstanding debt. City series alone agrees with audit."},
+      {"series": "RPE", "years": [2021], "reason": "No federal reports."},
+      {"series": "RPE", "years": [2024], "reason": "Reports start in June."},
+      {"series": "bus", "years": [2015, 2016, 2017, 2018, 2019, 2020], "reason": "The county took over in 2021. The earlier provider is a separate series."},
+      {"series": "para", "years": [2015, 2016, 2017, 2018, 2019, 2020], "reason": "The county took over in 2021. The earlier provider is a separate series."},
+      {"series": "hour", "years": [2015, 2016, 2017, 2018, 2019, 2020], "reason": "The county took over in 2021. The earlier provider is a separate series."}
+    ],
+    "annualCountsThrough": 2025,
+    "reason": "Monthly reports began in June 2024. Violent totals confirm 2025 zero months. State jail averages replace lower local counts in 2023. Kelly’s brief acting term is unconfirmed.",
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2021], "reason": "Police counts match all six federal totals in 2020 and 2022."}
+    ],
+    "omitMayors": ["Kelly"],
+    "jailBaseline": 2023,
+    "omitComparison": [
+      {"offense": "MVT", "reason": "Federal counts shows zero then one through July. Police counted 59 in the first half of 2024."}
+    ],
+    "omitChange": [
+      {"offense": "HOM", "since": 2019, "reason": "Police changed how they count offenses on June 25, 2024."},
+      {"offense": "ROB", "since": 2019, "reason": "Police changed how they count offenses on June 25, 2024."},
+      {"offense": "ASS", "since": 2019, "reason": "Police changed how they count offenses on June 25, 2024."},
+      {"offense": "BUR", "since": 2019, "reason": "Police changed how they count offenses on June 25, 2024."},
+      {"offense": "LAR", "since": 2019, "reason": "Police changed how they count offenses on June 25, 2024."},
+      {"offense": "RPE", "since": 2019, "reason": "Police changed how they count offenses on June 25, 2024."}
+    ]
+  },
+  "st-petersburg": {
+    "name": "St. Petersburg",
+    "location": [-82.64, 27.77],
+    "fbiAgency": "FL0521400",
+    "district": "Pinellas County Schools",
+    "homelessArea": "Pinellas County, Florida",
+    "expectedSchoolCost2024": 13166,
+    "definitionChanges": {
+      "jails": 2022,
+      "police": 2022,
+      "admin": 2022
+    },
+    "uncertain": {
+      "items": {
+        "jails": [2022, 2023, 2024],
+        "police": [2022, 2023, 2024],
+        "admin": [2022, 2023, 2024],
+        "fire": [2024]
+      },
+      "note": "Pinellas County appears to count much of its jail spending under police from 2022. City administration costs also look high."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "policeCountsDiffer": true,
+    "annualCountsThrough": 2025,
+    "reason": "Reports group annual counts in June and December through 2016 and in December thereafter.",
+    "omitYears": [
+      {"series": "RPE", "years": [2021], "reason": "No federal reports."}
+    ],
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2021], "reason": "Police counts match all six federal totals in 2020 and 2022."}
+    ]
+  },
+  "toledo": {
+    "name": "Toledo",
+    "location": [-83.54, 41.65],
+    "fbiAgency": "OH0480700",
+    "district": "Toledo Public Schools",
+    "homelessArea": "Lucas County, Ohio",
+    "expectedSchoolCost2024": 21943,
+    "definitionChanges": {
+      "police": 2021,
+      "fire": 2021,
+      "roads": 2021,
+      "sewers": 2021,
+      "total": 2021,
+      "welfare": 2022,
+      "health": 2023,
+      "rev:charges": 2021,
+      "rev:federal": 2021
+    },
+    "uncertain": {
+      "items": {
+        "police": [2021, 2022, 2023, 2024],
+        "fire": [2021, 2022, 2023, 2024],
+        "roads": [2021, 2022, 2023, 2024],
+        "sewers": [2021, 2022, 2023, 2024],
+        "interest": [2021, 2023, 2024],
+        "welfare": [2022, 2023, 2024],
+        "health": [2023, 2024],
+        "total": [2021, 2022, 2023, 2024]
+      },
+      "rev": {
+        "property": [2022],
+        "income": [2022, 2023, 2024],
+        "charges": [2021, 2023, 2024],
+        "federal": [2021, 2022, 2023, 2024]
+      },
+      "note": "The city reports about $620 per resident for police and fire alone in 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2021, 2022, 2023, 2024], "reason": "Municipal debt $12m or less from 2021 vs about $1bn in 2024 bonds and loans."},
+      {"series": "officers", "years": [2011], "reason": "The unexplained count of 413 falls between 566 and 569."},
+      {"series": "budget:fire", "years": [2021, 2022, 2023, 2024], "reason": "Missing city fire spending was reported as zero."}
+    ],
+    "policeCountsDiffer": true,
+    "includeShootings": true,
+    "shootingLabel": "People shot",
+    "omitChange": [
+      {"offense": "ROB", "since": 2024, "reason": "Police reported a 26% fall in robbery in 2025 against a 10% fall federally."}
+    ],
+    "schoolStart": 2022,
+    "reason": "Ohio began paying community schools directly in 2022. The 2025 robbery decline differs by more than 15 points.",
+    "omitComparison": [
+      {"offense": "MVT", "reason": "Police through September 903→845 vs Federal counts through July 552→571."}
+    ],
+    "unranked": {
+      "items": ["total"],
+      "note": "The total is incomplete because it leaves out city police, fire and road spending from 2021."
+    }
+  },
+  "glendale": {
+    "name": "Glendale",
+    "location": [-112.19, 33.54],
+    "fbiAgency": "AZ0071300",
+    "district": "Glendale Elementary, Glendale Union High, Peoria Unified and Washington Elementary",
+    "homelessArea": "Maricopa County",
+    "expectedSchoolCost2024": 11410,
+    "display": "Glendale, Arizona",
+    "estimatedStaff": true,
+    "shareBoth": "phoenix",
+    "uncertain": {
+      "items": {
+        "sewers": [2022, 2023, 2024]
+      },
+      "rev": {
+        "sales": [2022, 2023, 2024],
+        "misc": [2023, 2024]
+      },
+      "note": "City sales taxes look low from 2022. The 2022 spending jump includes a $251 million pension payment."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2020, 2021, 2024], "reason": "City estimates. 2024 $701m vs $896m in the audit."},
+      {"series": "debt", "years": [2023], "reason": "City $828m vs $897m in the audit."},
+      {"series": "RPE", "years": [2021], "reason": "Only four months reported."}
+    ],
+    "poolDistricts": true,
+    "policeCountsDiffer": true,
+    "omitComparison": [
+      {"offense": "HOM", "reason": "Through July police 4→14 vs Federal counts 7→7."},
+      {"offense": "RPE", "reason": "Through July police 108→140 vs Federal counts 99→68."},
+      {"offense": "ROB", "reason": "Through July police 75→185 vs Federal counts 82→82."},
+      {"offense": "ASS", "reason": "Through July police 398→738 vs Federal counts 568→457."},
+      {"offense": "BUR", "reason": "Through July police 326→531 vs Federal counts 337→298."},
+      {"offense": "LAR", "reason": "Through July police 2,720→3,539 vs Federal counts 2,737→2,596."},
+      {"offense": "MVT", "reason": "Through July police 522→728 vs Federal counts 535→338."}
+    ]
+  },
+  "winston-salem": {
+    "name": "Winston-Salem",
+    "location": [-80.24, 36.10],
+    "fbiAgency": "NC0340200",
+    "district": "Winston-Salem/Forsyth County Schools",
+    "homelessArea": "Forsyth County, North Carolina",
+    "expectedSchoolCost2024": 13477,
+    "definitionChanges": {
+      "health": 2015
+    },
+    "uncertain": {
+      "items": {
+        "health": [2012, 2013, 2014],
+        "total": [2013, 2014]
+      },
+      "note": "Forsyth County includes schools. Reported health costs look high in 2012 through 2014."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months without murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2023, 2024], "reason": "City $836m and $779m against $1,024m and $974m in primary government debt including contracts, loans and leases."},
+      {"series": "RPE", "years": [2017], "reason": "February is missing."}
+    ],
+    "homelessBaseline": 2024,
+    "reason": "The city added volunteers and staff to the outdoor count in 2024.",
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2007, 2017], "reason": "North Carolina agrees within 9% in 2008, 2014 and 2018. May and June 2015 and December 2016 are incomplete across offenses, including rows with small nonzero counts."},
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "MVT"], "years": [2015], "reason": "North Carolina agrees within 9% in 2008, 2014 and 2018. May and June 2015 and December 2016 are incomplete across offenses, including rows with small nonzero counts."},
+      {"offenses": ["HOM", "ROB"], "years": [2016], "reason": "North Carolina agrees within 9% in 2008, 2014 and 2018. May and June 2015 and December 2016 are incomplete across offenses, including rows with small nonzero counts."}
+    ],
+    "replaceCounts": [
+      {"offense": "ASS", "values": {"2016": 1419}, "sources": {"2016": "https://www.ncsbi.gov/Services/SBI-Statistics/SBI-Uniform-Crime-Reports/2017-Annual-Summary.aspx#page=3"}, "reason": "North Carolina agrees within 9% in 2008, 2014 and 2018. May and June 2015 and December 2016 are incomplete across offenses, including rows with small nonzero counts."},
+      {"offense": "BUR", "values": {"2016": 3233}, "sources": {"2016": "https://www.ncsbi.gov/Services/SBI-Statistics/SBI-Uniform-Crime-Reports/2017-Annual-Summary.aspx#page=3"}, "reason": "North Carolina agrees within 9% in 2008, 2014 and 2018. May and June 2015 and December 2016 are incomplete across offenses, including rows with small nonzero counts."},
+      {"offense": "LAR", "values": {"2015": 8961, "2016": 8723}, "sources": {"2015": "https://www.ncsbi.gov/Services/SBI-Statistics/SBI-Uniform-Crime-Reports/2016-Annual-Summary.aspx#page=3", "2016": "https://www.ncsbi.gov/Services/SBI-Statistics/SBI-Uniform-Crime-Reports/2017-Annual-Summary.aspx#page=3"}, "reason": "North Carolina agrees within 9% in 2008, 2014 and 2018. May and June 2015 and December 2016 are incomplete across offenses, including rows with small nonzero counts."},
+      {"offense": "MVT", "values": {"2016": 723}, "sources": {"2016": "https://www.ncsbi.gov/Services/SBI-Statistics/SBI-Uniform-Crime-Reports/2017-Annual-Summary.aspx#page=3"}, "reason": "North Carolina agrees within 9% in 2008, 2014 and 2018. May and June 2015 and December 2016 are incomplete across offenses, including rows with small nonzero counts."}
+    ],
+    "omitComparison": [
+      {"offense": "RPE", "reason": "Police through November 81→91 vs Federal counts through September 74→72."}
+    ]
+  },
+  "irving": {
+    "name": "Irving",
+    "location": [-96.95, 32.81],
+    "fbiAgency": "TX0571500",
+    "district": "Irving Independent School District",
+    "homelessArea": "Dallas and Collin counties",
+    "expectedSchoolCost2024": 12400,
+    "shareBoth": "dallas",
+    "shareTransit": "dallas",
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "misc": [2023]
+      },
+      "note": "Dallas County includes hospital costs. A tollway payment raised road spending in 2008."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2023, 2024], "reason": "City $1,009m/$995m vs $1,079m/$1,212m. https://www.muniauction.com/pma/Irving.TX.GO.25.pos/Irving.TX.GO.25.POS.pdf#page=83"}
+    ],
+    "annualCountsThrough": 2018,
+    "reason": "Monthly violent crime totals confirm months with zero rape reports.",
+    "estimatedStaff": true
+  },
+  "chesapeake": {
+    "name": "Chesapeake",
+    "location": [-76.25, 36.71],
+    "fbiAgency": "VA1030000",
+    "district": "Chesapeake Public Schools",
+    "homelessArea": "Chesapeake, Franklin, Norfolk and Suffolk and the counties of Isle of Wight and Southampton, Virginia",
+    "expectedSchoolCost2024": 16117,
+    "shareTransit": "virginia-beach",
+    "definitionChanges": {
+      "rev:federal": 2022
+    },
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "federal": [2022, 2023, 2024]
+      },
+      "note": "The hospital adds nearly $2,000 per resident in 2024. From 2022 federal aid to schools alone exceeds the reported total for federal aid."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2019], "reason": "City debt falls from $555m to $421m then rebounds to $679m. The 2019 number is inconsistent with subsequent returns."}
+    ],
+    "policeCountsDiffer": true,
+    "jailBaseline": 2008,
+    "countStart": 2012,
+    "groupsStart": 2012,
+    "homelessBaseline": 2012,
+    "reason": "First full year after the regional merger in July 2011."
+  },
+  "garland": {
+    "name": "Garland",
+    "location": [-96.64, 32.91],
+    "fbiAgency": "TX0571100",
+    "district": "Garland Independent School District",
+    "homelessArea": "Dallas and Collin counties",
+    "expectedSchoolCost2024": 13440,
+    "shareBoth": "dallas",
+    "shareTransit": "dallas",
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "sales": [2023],
+        "misc": [2023]
+      },
+      "note": "Dallas County includes hospital costs. Sales tax and interest receipts look low in 2023."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2019, 2021, 2022, 2024], "reason": "City $878m/$898m/$1,325m/$1,471m vs $1,087m/$1,367m/$1,424m/$1,641m. https://www.garlandtx.gov/ArchiveCenter/ViewFile/Item/566#page=160"}
+    ],
+    "annualCountsThrough": 2024,
+    "reason": "Monthly violent crime totals confirm months with zero rape reports."
+  },
+  "scottsdale": {
+    "name": "Scottsdale",
+    "location": [-111.93, 33.49],
+    "fbiAgency": "AZ0072500",
+    "district": "Scottsdale Unified School District",
+    "homelessArea": "Maricopa County",
+    "expectedSchoolCost2024": 12000,
+    "shareBoth": "phoenix",
+    "definitionChanges": {
+      "police": 2024
+    },
+    "uncertain": {
+      "items": {
+        "police": [2024],
+        "fire": [2024],
+        "total": [2024]
+      },
+      "note": "In 2024 the Census Bureau lists $307 million for police and fire. The city reports $210 million for all public safety spending."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2017, 2018, 2019, 2020, 2021, 2022], "reason": "City balances exceed the audit by $187m–$253m in 2017–22. https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/finance/annual-comprehensive-financial-reports/fy2024-annual-comprehensive-financial-report.pdf#page=209"}
+    ],
+    "estimatedStaff": true
+  },
+  "boise": {
+    "name": "Boise",
+    "location": [-116.20, 43.62],
+    "policeCountsDiffer": true,
+    "fbiAgency": "ID0010100",
+    "district": "Boise School District",
+    "verifiedOutside2021": true,
+    "homelessArea": "Ada County, Idaho",
+    "expectedSchoolCost2024": 14138,
+    "definitionChanges": {
+      "sewers": 2022
+    },
+    "uncertain": {
+      "items": {
+        "police": [2022, 2023, 2024],
+        "fire": [2023, 2024],
+        "sewers": [2022, 2023, 2024],
+        "housing": [2024],
+        "total": [2024]
+      },
+      "rev": {
+        "misc": [2023, 2024],
+        "property": [2024]
+      },
+      "note": "In 2024 the city reported higher police and fire costs and lower property taxes than the Census Bureau. Sewer costs also differ."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2006, 2007, 2008, 2009, 2010, 2011, 2013, 2014], "reason": "The reported debt conflicts with city accounts."},
+      {"series": "debt", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2022, 2024], "reason": "The reported debt conflicts with city accounts."}
+    ],
+    "countStart": 2007,
+    "jailBaseline": 2021,
+    "omitMayors": ["Mapp"],
+    "reason": "The first two homeless counts differ sharply without explanation. Jail averages switch to calendar years in 2021. Mapp served four days."
+  },
+  "richmond": {
+    "name": "Richmond",
+    "location": [-77.44, 37.54],
+    "fbiAgency": "VA1220000",
+    "district": "Richmond Public Schools",
+    "verifiedOutside2021": true,
+    "homelessArea": "Richmond and the counties of Charles City, Chesterfield, Goochland, Hanover, Henrico, New Kent and Powhatan, Virginia",
+    "expectedSchoolCost2024": 23712,
+    "display": "Richmond, Virginia",
+    "definitionChanges": {
+      "rev:sales": 2018,
+      "police": 2023,
+      "fire": 2023
+    },
+    "uncertain": {
+      "items": {
+        "police": [2023, 2024],
+        "fire": [2023, 2024]
+      },
+      "note": "City spending includes schools. Police and fire costs exceed the city’s general fund figures in 2023 and 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2019], "reason": "City debt fell from $1,514m to $946m and rebounded to $1,755m. The survey omits a substantial share of debt in 2019. https://www.rva.gov/sites/default/files/2025-02/FY24%20ACFR%20-%20FINAL_0.pdf#page=186"},
+      {"series": "officers", "years": [2020], "reason": "The federal count exceeds both the payroll and police counts."}
+    ],
+    "policeCountsDiffer": true,
+    "annualCountsThrough": 2024,
+    "reason": "Monthly violent crime totals confirm months with zero rape reports.",
+    "jailBaseline": 2008,
+    "schoolStart": 2022,
+    "includeShootings": true,
+    "shootingLabel": "People shot in robberies and assaults",
+    "omitChange": [
+      {"offense": "ALL", "since": 2024, "reason": "Police and federal reports disagree on the change from 2024 to 2025."},
+      {"offense": "ROB", "since": 2024, "reason": "Police and federal reports disagree on the change from 2024 to 2025."},
+      {"offense": "ASS", "since": 2024, "reason": "Police and federal reports disagree on the change from 2024 to 2025."},
+      {"offense": "RPE", "since": 2024, "reason": "Police counts through December 28 fell while full-year federal counts rose."},
+      {"offense": "LAR", "since": 2024, "reason": "Police and federal reports disagree on the change from 2024 to 2025."}
+    ],
+    "estimatedStaff": true
+  },
+  "frisco": {
+    "name": "Frisco",
+    "location": [-96.82, 33.15],
+    "fbiAgency": "TX0430400",
+    "skipPopulationCheck": [2006],
+    "reason": "Both federal police series use about 72,800 people in 2006. Census estimates 87,042. The gap falls below 6% in 2007.",
+    "district": "Frisco Independent School District",
+    "homelessArea": "Dallas and Collin counties",
+    "expectedSchoolCost2024": 10604,
+    "shareHomeless": "dallas",
+    "shareJail": "plano",
+    "definitionChanges": {
+      "rev:sales": 2022
+    },
+    "uncertain": {
+      "items": {},
+      "rev": {
+        "sales": [2013, 2014, 2015, 2016, 2021, 2022, 2023, 2024],
+        "misc": [2023, 2024],
+        "total": [2023, 2024]
+      },
+      "note": "The budget includes two counties and four school districts. Sales tax may include two development corporations in some years."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2022, 2023, 2024], "reason": "City $794m/$1,016m/$896m vs $976m/$1,081m/$1,164m. https://www.friscotexas.gov/Archive/ViewFile/Item/3656#page=185"}
+    ],
+    "policeCountsDiffer": true,
+    "omitChange": [
+      {"offense": "LAR", "since": 2024, "reason": "Police theft categories differ between reports."}
+    ]
+  },
+  "cape-coral": {
+    "name": "Cape Coral",
+    "location": [-81.95, 26.56],
+    "fbiAgency": "FL0360200",
+    "district": "School District of Lee County",
+    "verifiedOutside2021": true,
+    "homelessArea": "Lee County, Florida",
+    "expectedSchoolCost2024": 12384,
+    "definitionChanges": {
+      "sewers": 2024
+    },
+    "uncertain": {
+      "items": {
+        "fire": [2024]
+      },
+      "rev": {
+        "property": [2024]
+      },
+      "note": "The county hospital became private after 2024. City trash costs reappear in 2024 after nine years without reported spending."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2024], "reason": "City $753m vs $1,090m in the audit. https://flauditor.gov/pages/mun_efile%20rpts/2024%20cape%20coral.pdf#page=214"},
+      {"series": "RPE", "years": [2021, 2023, 2024, 2025], "reason": "No complete federal count."}
+    ],
+    "policeCountsDiffer": true,
+    "homelessBaseline": 2023,
+    "jailBaseline": 2017,
+    "annualCountsThrough": 2022,
+    "reason": "Grouped reports through 2020. Violent totals confirm the April 2022 rape count. Wider outdoor survey and jail records from 2023. Calendar jail averages from 2017.",
+    "fillGaps": [
+      {"offenses": ["HOM", "ROB", "ASS", "BUR", "LAR", "MVT"], "years": [2021], "reason": "Florida supplies the missing year. Police and federal violent and property totals agree within 1% in 2019 and 2020."}
+    ],
+    "estimatedStaff": true
+  },
+  "mckinney": {
+    "name": "McKinney",
+    "location": [-96.62, 33.20],
+    "fbiAgency": "TX0430500",
+    "district": "McKinney Independent School District",
+    "homelessArea": "Dallas and Collin counties",
+    "expectedSchoolCost2024": 11965,
+    "shareHomeless": "dallas",
+    "shareJail": "plano",
+    "uncertain": {
+      "items": {
+        "total": [2006, 2008],
+        "police": [2006, 2008],
+        "fire": [2006, 2008],
+        "roads": [2006, 2008],
+        "parks": [2006, 2008],
+        "sewers": [2006, 2008],
+        "interest": [2006, 2008],
+        "admin": [2006, 2008],
+        "college": [2006, 2008]
+      },
+      "rev": {
+        "total": [2006, 2008],
+        "property": [2006, 2008],
+        "othertax": [2006, 2008],
+        "charges": [2006, 2008],
+        "misc": [2006, 2008],
+        "sales": [2006, 2008, 2023, 2024]
+      },
+      "note": "Only other governments reported spending in 2006 and 2008. Sales taxes look high in 2023 and 2024."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2006, 2008], "reason": "Municipal returns absent. https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/1533 https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/156"},
+      {"series": "debt", "years": [2024], "reason": "City $696m vs $810m. https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/2754"}
+    ],
+    "policeCountsDiffer": true,
+    "annualCountsThrough": 2024,
+    "reason": "Monthly violent crime totals confirm months with zero rape reports.",
+    "omitComparison": [
+      {"offense": "MVT", "reason": "Police and federal counts through November move in opposite directions."}
+    ],
+    "estimatedStaff": true
+  },
+  "huntsville": {
+    "name": "Huntsville",
+    "location": [-86.59, 34.73],
+    "fbiAgency": "AL0470100",
+    "district": "Huntsville City Schools",
+    "homelessArea": "Limestone, Madison and Morgan counties, Alabama",
+    "expectedSchoolCost2024": 14207,
+    "display": "Huntsville, Alabama",
+    "definitionChanges": {
+      "rev:property": 2023
+    },
+    "uncertain": {
+      "items": {
+        "housing": [2009, 2010, 2011, 2013]
+      },
+      "rev": {
+        "federal": [2009, 2010, 2011, 2013],
+        "property": [2022, 2023],
+        "misc": [2023, 2024]
+      },
+      "note": "The hospital network extends into Tennessee and is excluded. Housing reports are missing in 2009 through 2011 and 2013."
+    },
+    "allowZeroMurderMonths": true,
+    "zeroMonthReason": "Other offenses were reported in months with no murders. Incomplete years follow the annual checks.",
+    "omitYears": [
+      {"series": "debt", "years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023], "reason": "City balances differ from the audit by $88m–$185m in 2015–23. In 2023 the survey shows $983m vs $1,157m in the audit. https://www.huntsvilleal.gov/wp-content/uploads/2025/06/Annual-Comprehensive-Financial-Report-09-30-2024-City-of-Huntsvllle-Alabama.pdf#page=155"},
+      {"series": "RPE", "years": [2018, 2019, 2020, 2021, 2022], "reason": "Reports are incomplete across offenses."},
+      {"series": "officers", "years": [2016, 2017], "reason": "Officer counts disagree in 2016 and the 2017 return is missing."}
+    ],
+    "policeCountsDiffer": true,
+    "annualCountsThrough": 2010,
+    "reason": "June and December combine six months apiece through 2010."
   }
 }

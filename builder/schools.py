@@ -1,6 +1,6 @@
 """Combine district statistics and NAEP scores into school comparisons."""
 
-from builder.inputs import by_city, check_length, read, require
+from builder.inputs import by_city, check_length, omitted, read, require, shared_series
 
 YEARS = [2003, 2005, 2007, 2009, 2011, 2013, 2015, 2017, 2019, 2022, 2024]
 SUBJECTS = ("math4", "math8", "read4", "read8")
@@ -30,19 +30,21 @@ def scores(data, start=0):
     return result
 
 
-def comparisons(settings, pairs):
+def comparisons(settings, pairs, owners):
     same = {}
     for left, right, significant in pairs:
         require(
             left in settings and right in settings, f"naep.json: unknown district {left} or {right}"
         )
-        if not significant:
+        left, right = owners.get(left, left), owners.get(right, right)
+        if left != right and not significant and right not in same.get(left, []):
             same.setdefault(left, []).append(right)
             same.setdefault(right, []).append(left)
     return same
 
 
 def build(settings, cities):
+    owners = shared_series(settings, "shareSchools")
     districts = by_city("schools", settings)
     tests = read("naep")
     results = tests["districts"]
@@ -50,20 +52,29 @@ def build(settings, cities):
         "years": YEARS,
         "national": scores(results["_national"]),
         "large": scores(results["_large_city"]),
-        "same": comparisons(settings, tests["pairs2024"]),
+        "same": comparisons(settings, tests["pairs2024"], owners),
     }
     cities["schools"] = {}
     for city, config in settings.items():
+        if city in owners:
+            continue
         record = districts[city]
         poverty = check_length(record["poverty"], 13, f"schools.json: {city} poverty")
+        missing_poverty = omitted(config, "poverty")
+        teachers = record["teachers"]
+        missing_staff = teachers["year"] in omitted(config, "pupils")
         cities["schools"][city] = {
             "district": config["district"],
             "test": scores(results[city], config.get("testStart", 0)) if city in results else None,
             "poverty": [
-                None if year < config.get("povertyStart", 0) else value and round(value, 1)
+                None
+                if year < config.get("povertyStart", 0) or year in missing_poverty
+                else value and round(value, 1)
                 for year, value in enumerate(poverty, 2013)
             ],
             "price": round(record["price2024"], 1),
-            "pupils": record["teachers"]["pupils_per_teacher"],
-            "pupilsYear": record["teachers"]["year"],
+            "pupils": None if missing_staff else teachers["pupils_per_teacher"],
+            "pupilsYear": None if missing_staff else teachers["year"],
         }
+    for city, owner in owners.items():
+        cities["schools"][city] = cities["schools"][owner]

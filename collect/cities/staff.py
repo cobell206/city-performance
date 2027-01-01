@@ -68,7 +68,9 @@ def city_staff(config, records, estimated):
     for job in FUNCTIONS.values():
         key = config["unit"], job
         history = {year: records[year].get(key, (0, 0, "")) for year in YEARS}
-        if history[2025][0] < 20:
+        # Annual price series need a row even where the city has no such payroll.
+        # The worker table separately applies the minimum staff count.
+        if job not in ANNUAL and history[2025][0] < 20:
             continue
         if estimated and job not in ANNUAL:
             continue

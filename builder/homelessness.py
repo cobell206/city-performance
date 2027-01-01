@@ -22,7 +22,8 @@ def counts(city, data, config):
             outside is None or sheltered + outside == total,
             f"homelessness.json: {city} {year} sheltered and outside counts disagree with total",
         )
-        if row.get("outsideRepeated") or year == 2021 or year in gaps:
+        unverified = year == 2021 and not config.get("verifiedOutside2021")
+        if row.get("outsideRepeated") or unverified or year in gaps:
             outside = None
         rows.append([year, sheltered, outside])
     result = {
@@ -30,6 +31,13 @@ def counts(city, data, config):
         "pop": config.get("homelessPopulation", data["population"]),
         "rows": rows,
     }
+    carried = [
+        int(year)
+        for year, row in sorted(data["counts"].items())
+        if row.get("outsideRepeated") and int(year) >= config.get("countStart", 0)
+    ]
+    if carried:
+        result["carriedOutside"] = carried
     if "homelessBaseline" in config:
         result["base"] = config["homelessBaseline"]
     return result
@@ -67,7 +75,8 @@ def beds(data, field):
 
 
 def details(city, data, config, rows):
-    complete = {year for year, _, outside in rows if outside is not None}
+    # Even where the outside count was verified, 2021 group figures cover shelters only.
+    complete = {year for year, _, outside in rows if outside is not None and year != 2021}
     groups = {
         key: [
             data["groups"].get(str(year), {}).get(key)
@@ -99,6 +108,18 @@ def build(settings, cities):
     cities["hmore"] = {}
     for city, data in records.items():
         config = settings[city]
+        if config.get("omitHomelessness"):
+            # A regional count can cover most of a state. Its service data use
+            # the same boundary, so withhold those series and the denominator too.
+            data = {
+                "population": None,
+                "counts": {},
+                "groups": {},
+                "beds": {},
+                "outcomes": {},
+                "awards": [None] * len(YEARS),
+            }
+            config = {"homelessArea": 0}
         record = counts(city, data, config)
         cities["homeless"][city] = record
         cities["hmore"][city] = details(city, data, config, record["rows"])

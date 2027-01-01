@@ -52,7 +52,7 @@ def district_scores(rows, start):
     return {"scores": scores, "income2024": income}
 
 
-def comparisons(districts):
+def comparisons(districts, cities):
     scores = {
         city: data["scores"]["2024"]
         for city, data in districts.items()
@@ -63,7 +63,17 @@ def comparisons(districts):
     results = []
     previous = []
     earlier = []
-    for size in (12, 15, 20, 22, 23):
+    sizes = [12, 15, 20, 22, 23]
+    # Later batches add ten cities at a time. Only participating districts
+    # enter the cutoff, and an earlier batch's decisions stay fixed.
+    count = 0
+    for index, city in enumerate(cities, 1):
+        count += city in scores
+        if index % 10 == 0 and count > sizes[-1]:
+            sizes.append(count)
+    if len(scores) > sizes[-1]:
+        sizes.append(len(scores))
+    for size in sizes:
         names = list(scores)[:size]
         new = []
         for first, second in itertools.combinations(names, 2):
@@ -94,7 +104,7 @@ def main():
         city: district_scores(records[code], page.get(city, {}).get("testStart", 2003))
         for city, code in settings.items()
     }
-    result = {"districts": districts, "pairs2024": comparisons(districts)}
+    result = {"districts": districts, "pairs2024": comparisons(districts, page)}
     write_json(OUTPUT / "naep.json", result)
 
 

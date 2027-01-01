@@ -314,5 +314,334 @@
     ["Berzins, Marsha (acting)", "2018-05-13"],
     ["LeGare, Bob (appointed)", "2018-06-25"],
     ["Coffman, Mike", "2019-12-02"]
+  ],
+  "arlington": [
+    ["Odom, Elzie", "1997-05-06"],
+    ["Cluck, Robert", "2003-05-03"],
+    ["Williams, Jeff", "2015-05-26"],
+    ["Ross, Jim", "2021-06-29"]
+  ],
+  "wichita": [
+    ["Knight, Robert G.", "1995-04-11"],
+    ["Mayans, Carlos", "2003-04-08"],
+    ["Brewer, Carl", "2007-04-10"],
+    ["Longwell, Jeff", "2015-04-14"],
+    ["Whipple, Brandon", "2020-01-13"],
+    ["Wu, Lily", "2024-01-08"]
+  ],
+  "cleveland": [
+    ["Campbell, Jane L.", "2002-01-07"],
+    ["Jackson, Frank G.", "2006-01-02"],
+    ["Bibb, Justin M.", "2022-01-03"]
+  ],
+  "new-orleans": [
+    ["Nagin, C. Ray", "2002-05-06"],
+    ["Landrieu, Mitch", "2010-05-03"],
+    ["Cantrell, LaToya", "2018-05-07"],
+    ["Moreno, Helena", "2026-01-12"]
+  ],
+  "henderson": [
+    ["Gibson, Jim", "1997-06-24"],
+    ["Hafen, Andy", "2009-06-16"],
+    ["March, Debra", "2017-06-20"],
+    ["Romero, Michelle", "2023-01-03"]
+  ],
+  "anaheim": [
+    ["Pringle, Curt", "2002-12-03"],
+    ["Tait, Tom", "2010-12-07"],
+    ["Sidhu, Harry", "2018-12-04"],
+    ["O’Neil, Trevor (mayor pro tem performing duties)", "2022-05-17"],
+    ["Aitken, Ashleigh", "2022-12-06"]
+  ],
+  "orlando": [
+    ["Hood, Glenda", "1992-11-01"],
+    ["Dyer, Buddy", "2003-03-01"],
+    ["Page, Ernest (interim)", "2005-03-11"],
+    ["Dyer, Buddy", "2005-04-20"]
+  ],
+  "lexington": [
+    ["Miller, Pam", "1993-01-04"],
+    ["Isaac, Teresa", "2003-01-06"],
+    ["Newberry, Jim", "2007-01-01"],
+    ["Gray, Jim", "2011-01-03"],
+    ["Gorton, Linda", "2019-01-07"]
+  ],
+  "stockton": [
+    ["Podesto, Gary", "1997-01-06"],
+    ["Chavez, Edward", "2005-01-01"],
+    ["Johnston, Ann", "2009-01-01"],
+    ["Silva, Anthony", "2013-01-01"],
+    ["Tubbs, Michael", "2017-01-01"],
+    ["Lincoln, Kevin", "2021-01-01"],
+    ["Fugazi, Christina", "2025-01-01"]
+  ],
+  "newark": [
+    ["James, Sharpe", "1986-07-01"],
+    ["Booker, Cory", "2006-07-01"],
+    ["Quintana, Luis A. (acting, then appointed)", "2013-10-31"],
+    ["Baraka, Ras J.", "2014-07-01"]
+  ],
+  "riverside": [
+    ["Loveridge, Ronald O.", "1994-01-01"],
+    ["Bailey, William R. (Rusty)", "2012-12-11"],
+    ["Lock Dawson, Patricia", "2020-12-08"]
+  ],
+  "irvine": [
+    ["Agran, Larry", "2000-11-07"],
+    ["Krom, Beth", "2004-12-14"],
+    ["Kang, Sukhee", "2008-12-09"],
+    ["Choi, Steven S.", "2012-12-11"],
+    ["Wagner, Donald P.", "2016-12-13"],
+    ["Shea, Christina L. (appointed)", "2019-04-03"],
+    ["Khan, Farrah N.", "2020-12-08"],
+    ["Agran, Larry", "2024-12-10"]
+  ],
+  "corpus-christi": [
+    ["Neal, Samuel Loyd Jr.", "1997-04-01"],
+    ["Garrett, Henry", "2005-04-01"],
+    ["Adame, Joe", "2009-05-19"],
+    ["Martinez, Nelda", "2012-12-18"],
+    ["McQueen, Dan", "2016-12-13"],
+    ["Vaughn, Carolyn (acting)", "2017-01-18"],
+    ["Rubio, Lucy (acting)", "2017-03-28"],
+    ["McComb, Joe", "2017-05-18"],
+    ["Guajardo, Paulette M.", "2021-01-12"]
+  ],
+  "santa-ana": [
+    ["Pulido, Miguel A.", "1994-11-30"],
+    ["Sarmiento, Vicente", "2020-12-08"],
+    ["Amezcua, Valerie", "2022-12-13"],
+    ["Shimell, Dan", "2026-12-08"]
+  ],
+  "cincinnati": [
+    ["Luken, Charles J.", "1999-12-01"],
+    ["Mallory, Mark", "2005-12-01"],
+    ["Cranley, John", "2013-12-01"],
+    ["Pureval, Aftab", "2022-01-04"]
+  ],
+  "greensboro": [
+    ["Holliday, Keith", "1999-12-07"],
+    ["Johnson, Yvonne", "2007-12-04"],
+    ["Knight, William H.", "2009-12-01"],
+    ["Perkins, Robbie", "2011-12-06"],
+    ["Vaughan, Nancy", "2013-12-03"],
+    ["Abuzuaiter, Marikay", "2025-12-02"]
+  ],
+  "pittsburgh": [
+    ["Murphy, Thomas J.", "1994-01-03"],
+    ["O’Connor, Bob", "2006-01-03"],
+    ["Zober, Yarone (acting)", "2006-08-06"],
+    ["Ravenstahl, Luke", "2006-09-01"],
+    ["Peduto, William", "2014-01-06"],
+    ["Gainey, Ed", "2022-01-03"],
+    ["O’Connor, Corey", "2026-01-05"]
+  ],
+  "st-paul": [
+    ["Kelly, Randy", "2002-01-04"],
+    ["Coleman, Chris", "2006-01-03"],
+    ["Carter, Melvin III", "2018-01-02"],
+    ["Her, Kaohly", "2026-01-02"]
+  ],
+  "durham": [
+    ["Bell, William V.", "2001-12-03"],
+    ["Schewel, Steve", "2017-12-04"],
+    ["O’Neal, Elaine", "2021-12-06"],
+    ["Williams, Leonardo", "2023-12-04"]
+  ],
+  "jersey-city": [
+    ["Cunningham, Glenn", "2001-07-01"],
+    ["Smith, L. Harvey (acting)", "2004-05-25"],
+    ["Healy, Jerramiah T. (acting to July 2005)", "2004-11-12"],
+    ["Fulop, Steven", "2013-07-01"],
+    ["Solomon, James Slater", "2026-01-15"]
+  ],
+  "lincoln": [
+    ["Wesely, Don", "1999-05-17"],
+    ["Seng, Coleen J.", "2003-05-19"],
+    ["Beutler, Chris", "2007-05-14"],
+    ["Gaylor Baird, Leirion", "2019-05-20"]
+  ],
+  "north-las-vegas": [
+    ["Montandon, Michael", "1997-07-01"],
+    ["Buck, Shari", "2009-07-01"],
+    ["Lee, John Jay", "2013-07-01"],
+    ["Goynes-Brown, Pamela", "2022-12-01"],
+    ["Monroe-Moreno, Daniele", "2026-12-01"]
+  ],
+  "plano": [
+    ["Evans, Pat (election date)", "2002-05-04"],
+    ["Dyer, Phil (election date)", "2009-05-09"],
+    ["LaRosiliere, Harry", "2013-05-20"],
+    ["Muns, John B.", "2021-05-10"]
+  ],
+  "gilbert": [
+    ["Berman, Steven", "2001-06-12"],
+    ["Lewis, John", "2009-06-16"],
+    ["Daniels, Jenn", "2016-07-19"],
+    ["Anderson, Scott (interim)", "2020-08-18"],
+    ["Peterson, Brigette", "2021-01-12"],
+    ["Anderson, Scott", "2025-01-07"]
+  ],
+  "anchorage": [
+    ["Wuerch, George P.", "2000-07-01"],
+    ["Begich, Mark", "2003-07-01"],
+    ["Claman, Matthew (acting)", "2009-01-03"],
+    ["Sullivan, Dan", "2009-07-02"],
+    ["Berkowitz, Ethan A.", "2015-07-01"],
+    ["Quinn-Davidson, Austin (acting)", "2020-10-23"],
+    ["Bronson, David", "2021-07-01"],
+    ["LaFrance, Suzanne M.", "2024-07-01"]
+  ],
+  "madison": [
+    ["Bauman, Susan J. M.", "1997-04-15"],
+    ["Cieslewicz, Dave", "2003-04-22"],
+    ["Soglin, Paul", "2011-04-19"],
+    ["Rhodes-Conway, Satya", "2019-04-16"]
+  ],
+  "reno": [
+    ["Cashell, Robert Alan", "2002-11-13"],
+    ["Schieve, Hillary Louise", "2014-11-12"],
+    ["Marshall, Kate M.", "2026-11-13"]
+  ],
+  "chandler": [
+    ["Dunn, Boyd (month only)", "2002-06-01"],
+    ["Tibshraeny, Jay", "2011-01-13"],
+    ["Hartke, Kevin", "2019-01-10"]
+  ],
+  "st-louis": [
+    ["Slay, Francis G.", "2001-04-17"],
+    ["Krewson, Lyda", "2017-04-18"],
+    ["Jones, Tishaura O.", "2021-04-20"],
+    ["Spencer, Cara", "2025-04-15"]
+  ],
+  "chula-vista": [
+    ["Padilla, Steve", "2002-12-01"],
+    ["Cox, Cheryl", "2006-12-01"],
+    ["Salas, Mary", "2014-12-09"],
+    ["McCann, John", "2022-12-13"]
+  ],
+  "fort-wayne": [
+    ["Richard, Graham", "2000-01-01"],
+    ["Henry, Tom", "2008-01-01"],
+    ["Bandemer, Karl (acting)", "2024-03-29"],
+    ["Tucker, Sharon", "2024-04-23"]
+  ],
+  "buffalo": [
+    ["Masiello, Anthony", "1994-01-01"],
+    ["Brown, Byron", "2006-01-01"],
+    ["Scanlon, Christopher P. (acting)", "2024-10-15"],
+    ["Ryan, Sean", "2026-01-01"]
+  ],
+  "lubbock": [
+    ["McDougal, Marc", "2002-05-04"],
+    ["Miller, David A.", "2006-05-13"],
+    ["Martin, Tom", "2008-05-10"],
+    ["Robertson, Glen", "2012-05-12"],
+    ["Pope, Dan", "2016-05-07"],
+    ["Payne, Tray", "2022-05-17"],
+    ["McBrayer, Mark", "2024-06-25"]
+  ],
+  "laredo": [
+    ["Flores, Elizabeth G.", "1998-01-01"],
+    ["Salinas, Raul G.", "2006-06-21"],
+    ["Saenz, Pete", "2014-11-12"],
+    ["Treviño, Victor", "2022-12-28"]
+  ],
+  "port-st-lucie": [
+    ["Minsky, Robert E.", "2000-11-01"],
+    ["Christensen, Patricia", "2006-11-01"],
+    ["Kelly, Jack (acting, provisional)", "2010-09-24"],
+    ["Faiella, JoAnn", "2010-11-15"],
+    ["Oravec, Gregory", "2014-11-01"],
+    ["Martin, Shannon (acting, elected September 2021)", "2021-07-01"],
+    ["Giordano, Steven", "2026-11-23"]
+  ],
+  "st-petersburg": [
+    ["Baker, Rick", "2001-04-01"],
+    ["Foster, Bill", "2010-01-02"],
+    ["Kriseman, Rick", "2014-01-02"],
+    ["Welch, Ken", "2022-01-06"]
+  ],
+  "toledo": [
+    ["Ford, Jack", "2002-01-01"],
+    ["Finkbeiner, Carty", "2006-01-03"],
+    ["Bell, Michael P.", "2010-01-04"],
+    ["Collins, D. Michael", "2014-01-02"],
+    ["Hicks-Hudson, Paula (acting, elected November 2015)", "2015-02-01"],
+    ["Kapszukiewicz, Wade", "2018-01-02"]
+  ],
+  "glendale": [
+    ["Scruggs, Elaine", "1993-01-01"],
+    ["Weiers, Jerry", "2013-01-15"]
+  ],
+  "winston-salem": [
+    ["Joines, Allen", "2001-12-03"]
+  ],
+  "irving": [
+    ["Putnam, Joe", "1999-05-01"],
+    ["Gears, Herbert", "2005-06-11"],
+    ["Van Duyne, Beth", "2011-06-28"],
+    ["Stopfer, Rick", "2017-05-06"],
+    ["Zapanta, Albert C.", "2026-05-13"]
+  ],
+  "chesapeake": [
+    ["Ward, William E.", "1990-10-04"],
+    ["Edge, Dalton S.", "2004-07-01"],
+    ["Krasnoff, Alan P.", "2008-07-01"],
+    ["West, Richard W. (acting, then elected)", "2017-11-14"]
+  ],
+  "garland": [
+    ["Day, Bob", "2002-05-04"],
+    ["Jones, Ronald E.", "2007-06-16"],
+    ["Athas, Douglas", "2013-05-21"],
+    ["Dodson, Lori Barnett", "2018-05-15"],
+    ["LeMay, Scott", "2019-05-15"],
+    ["Hedrick, Dylan", "2025-06-17"]
+  ],
+  "scottsdale": [
+    ["Manross, Mary", "2000-06-01"],
+    ["Lane, W. J. \"Jim\"", "2009-01-13"],
+    ["Ortega, David", "2021-01-12"],
+    ["Borowsky, Lisa", "2025-01-14"]
+  ],
+  "boise": [
+    ["Coles, H. Brent", "1993-01-05"],
+    ["Mapp, Jerome (acting)", "2003-02-14"],
+    ["Terteling-Payne, Carolyn (appointed)", "2003-02-18"],
+    ["Bieter, David H.", "2004-01-06"],
+    ["McLean, Lauren", "2020-01-07"]
+  ],
+  "richmond": [
+    ["McCollum, Rudolph C. Jr.", "2001-09-11"],
+    ["Wilder, L. Douglas", "2005-01-02"],
+    ["Jones, Dwight C.", "2009-01-01"],
+    ["Stoney, Levar", "2017-01-01"],
+    ["Avula, Danny", "2025-01-01"]
+  ],
+  "frisco": [
+    ["Simpson, Mike", "2002-01-01"],
+    ["Maso, Maher", "2008-05-10"],
+    ["Cheney, Jeff", "2017-05-16"],
+    ["Hill, Mark", "2026-07-07"]
+  ],
+  "cape-coral": [
+    ["Kempe, Arnold E.", "2000-11-01"],
+    ["Feichthaler, Eric P.", "2005-04-11"],
+    ["Burch, Jim (appointed)", "2008-11-17"],
+    ["Sullivan, John", "2009-11-09"],
+    ["Sawicki, Marni", "2013-11-18"],
+    ["Coviello, Joseph", "2017-11-20"],
+    ["Gunter, John (acting, then appointed and elected)", "2021-01-13"],
+    ["Erickson, Rick", "2026-11-18"]
+  ],
+  "mckinney": [
+    ["Whitfield, Bill", "2000-01-01"],
+    ["Loughmiller, Brian", "2009-05-09"],
+    ["Fuller, George", "2017-06-05"],
+    ["Cox, Bill", "2025-06-17"]
+  ],
+  "huntsville": [
+    ["Spencer, Loretta", "1996-10-04"],
+    ["Battle, Tommy", "2008-11-03"]
   ]
 }

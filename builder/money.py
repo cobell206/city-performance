@@ -105,7 +105,8 @@ def finance_record(city, columns, config):
             revenue[key].append(round(value, 1))
         split.append(governments)
     for key, values in spending.items():
-        for year in omitted(config, key):
+        # A missing service in the budget need not mean missing pay for its workers.
+        for year in omitted(config, key) | omitted(config, f"budget:{key}"):
             values[year - YEARS.start] = None
     debt_gaps = omitted(config, "debt")
     return {

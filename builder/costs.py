@@ -1,6 +1,6 @@
 """Build school, transit and pay comparisons, police staffing rates and annual CPI."""
 
-from builder.inputs import by_city, check_length, omitted, read, require
+from builder.inputs import by_city, check_length, omitted, read, require, shared_series
 from builder.staff import pay_series
 
 PRICES = [
@@ -51,12 +51,29 @@ def price_series(city, config, costs, staff, key, start, end):
 
 def build(settings, staff, cities):
     costs = by_city("costs", settings)
+    transit = shared_series(settings, "shareTransit")
+    schools = shared_series(settings, "shareSchools")
+    if transit:
+        cities["sharedTransit"] = transit
+    if schools:
+        cities["sharedSchools"] = schools
     prices = []
     for key, label, unit, start, end in PRICES:
         values = {
             city: price_series(city, config, costs[city], staff[city], key, start, end)
             for city, config in settings.items()
         }
+        owners = {}
+        if key in ("school", "teach"):
+            owners = schools
+        elif key in ("bus", "rail", "para", "hour"):
+            owners = transit
+        for city, owner in owners.items():
+            require(
+                values[city] == values[owner] or all(v is None for v in values[city]),
+                f"costs.json: {city} and {owner} disagree on {key}",
+            )
+            values[city] = values[owner]
         prices.append({"k": key, "n": label, "u": unit, "y0": start, "v": values})
     cities["prices"] = prices
     by_key = {price["k"]: price["v"] for price in prices}

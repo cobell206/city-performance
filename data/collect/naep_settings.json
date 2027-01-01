@@ -24,6 +24,9 @@
   "atlanta": "XA",
   "miami": "XI",
   "tampa": "XO",
+  "cleveland": "XV",
+  "orlando": "YB",
+  "greensboro": "XG",
   "_national": "NP",
   "_large_city": "NL"
 }

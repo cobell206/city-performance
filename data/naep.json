@@ -1824,6 +1824,164 @@
         "read8": {"disadvantaged": 244.93, "not": 263.84}
       }
     },
+    "cleveland": {
+      "scores": {
+        "2003": {
+          "read8": {"basic": 48.1, "score": 240.33, "se": 1.75, "proficient": 9.7},
+          "math8": {"basic": 37.5, "proficient": 6.1, "score": 252.67, "se": 1.27},
+          "math4": {"proficient": 9.5, "basic": 50.9, "score": 214.72, "se": 1.34},
+          "read4": {"score": 195.23, "se": 1.6, "basic": 35.0, "proficient": 9.4},
+          "avg": 225.74,
+          "se": 0.75
+        },
+        "2005": {
+          "read8": {"basic": 48.9, "score": 239.66, "se": 1.87, "proficient": 10.2},
+          "math8": {"basic": 34.5, "proficient": 6.4, "score": 249.08, "se": 1.63},
+          "math4": {"proficient": 12.9, "basic": 60.3, "score": 220.02, "se": 1.12},
+          "read4": {"score": 197.14, "se": 2.17, "basic": 37.5, "proficient": 9.8},
+          "avg": 226.47,
+          "se": 0.87
+        },
+        "2007": {
+          "read8": {"basic": 56.2, "score": 246.34, "se": 1.5, "proficient": 11.0},
+          "math8": {"basic": 44.8, "proficient": 6.9, "score": 256.53, "se": 1.71},
+          "math4": {"proficient": 10.0, "basic": 53.2, "score": 215.39, "se": 1.64},
+          "read4": {"score": 198.01, "se": 1.66, "basic": 38.5, "proficient": 9.1},
+          "avg": 229.07,
+          "se": 0.81
+        },
+        "2009": {
+          "read8": {"basic": 51.7, "score": 242.4, "se": 1.55, "proficient": 10.5},
+          "math8": {"basic": 42.3, "proficient": 7.6, "score": 255.81, "se": 0.98},
+          "math4": {"proficient": 8.3, "basic": 50.9, "score": 213.48, "se": 1.03},
+          "read4": {"score": 193.75, "se": 1.97, "basic": 33.7, "proficient": 8.1},
+          "avg": 226.36,
+          "se": 0.72
+        },
+        "2011": {
+          "read8": {"basic": 48.0, "score": 240.13, "se": 1.73, "proficient": 11.3},
+          "math8": {"basic": 40.6, "proficient": 10.2, "score": 255.98, "se": 2.09},
+          "math4": {"proficient": 10.6, "basic": 53.1, "score": 215.82, "se": 0.71},
+          "read4": {"score": 192.54, "se": 0.9, "basic": 32.0, "proficient": 7.9},
+          "avg": 226.12,
+          "se": 0.74
+        },
+        "2013": {
+          "read8": {"basic": 49.2, "score": 238.76, "se": 1.63, "proficient": 11.2},
+          "math8": {"basic": 38.7, "proficient": 9.2, "score": 252.73, "se": 1.27},
+          "math4": {"proficient": 12.8, "basic": 54.0, "score": 216.27, "se": 0.94},
+          "read4": {"score": 189.66, "se": 1.86, "basic": 32.6, "proficient": 9.1},
+          "avg": 224.35,
+          "se": 0.73
+        },
+        "2015": {
+          "read8": {"basic": 48.2, "score": 240.16, "se": 1.63, "proficient": 10.6},
+          "math8": {"basic": 40.0, "proficient": 9.4, "score": 254.32, "se": 1.49},
+          "math4": {"proficient": 13.2, "basic": 58.1, "score": 219.15, "se": 1.31},
+          "read4": {"score": 196.81, "se": 2.04, "basic": 39.0, "proficient": 11.0},
+          "avg": 227.61,
+          "se": 0.82
+        },
+        "2017": {
+          "read8": {"basic": 44.7, "score": 237.43, "se": 1.81, "proficient": 9.9},
+          "math8": {"basic": 43.3, "proficient": 11.2, "score": 257.22, "se": 1.51},
+          "math4": {"proficient": 10.5, "basic": 49.4, "score": 214.37, "se": 1.25},
+          "read4": {"score": 196.41, "se": 1.82, "basic": 37.8, "proficient": 11.3},
+          "avg": 226.36,
+          "se": 0.81
+        },
+        "2019": {
+          "read8": {"basic": 50.9, "score": 242.17, "se": 1.94, "proficient": 13.2},
+          "math8": {"basic": 37.9, "proficient": 8.2, "score": 253.14, "se": 1.44},
+          "math4": {"proficient": 12.7, "basic": 55.3, "score": 217.7, "se": 1.0},
+          "read4": {"score": 196.03, "se": 2.1, "basic": 38.9, "proficient": 12.6},
+          "avg": 227.26,
+          "se": 0.84
+        },
+        "2022": {
+          "read8": {"basic": 43.8, "score": 235.03, "se": 2.02, "proficient": 10.0},
+          "math8": {"basic": 28.3, "proficient": 6.9, "score": 244.72, "se": 2.08},
+          "math4": {"proficient": 4.0, "basic": 33.9, "score": 202.83, "se": 1.65},
+          "read4": {"score": 179.54, "se": 2.5, "basic": 24.6, "proficient": 7.1},
+          "avg": 215.53,
+          "se": 1.04
+        },
+        "2024": {
+          "read8": {"basic": 40.4, "score": 231.41, "se": 2.33, "proficient": 8.3},
+          "math8": {"basic": 27.1, "proficient": 5.8, "score": 241.72, "se": 2.28},
+          "math4": {"proficient": 9.3, "basic": 40.7, "score": 206.33, "se": 1.69},
+          "read4": {"score": 183.58, "se": 2.29, "basic": 28.2, "proficient": 8.2},
+          "avg": 215.76,
+          "se": 1.08
+        }
+      },
+      "income2024": {
+        "math4": {"disadvantaged": 206.44},
+        "math8": {"disadvantaged": 241.72},
+        "read8": {"disadvantaged": 231.42},
+        "read4": {"disadvantaged": 183.57}
+      }
+    },
+    "orlando": {
+      "scores": {
+        "2024": {
+          "read8": {"proficient": 24.0, "score": 250.54, "se": 1.73, "basic": 59.9},
+          "math8": {"basic": 53.2, "score": 266.07, "se": 1.47, "proficient": 20.4},
+          "read4": {"basic": 60.3, "score": 217.69, "se": 1.86, "proficient": 34.8},
+          "math4": {"proficient": 41.6, "score": 240.64, "se": 1.63, "basic": 79.4},
+          "avg": 243.73,
+          "se": 0.84
+        }
+      },
+      "income2024": {
+        "read8": {"disadvantaged": 241.98, "not": 258.39},
+        "math4": {"disadvantaged": 233.83, "not": 247.77},
+        "read4": {"disadvantaged": 208.48, "not": 228.29},
+        "math8": {"disadvantaged": 256.01, "not": 274.72}
+      }
+    },
+    "greensboro": {
+      "scores": {
+        "2017": {
+          "read8": {"basic": 69.5, "proficient": 30.0, "score": 259.77, "se": 1.25},
+          "math8": {"proficient": 30.5, "basic": 61.0, "score": 276.48, "se": 1.3},
+          "math4": {"score": 240.03, "se": 1.04, "basic": 79.0, "proficient": 41.6},
+          "read4": {"score": 222.03, "se": 1.26, "basic": 67.3, "proficient": 36.9},
+          "avg": 249.58,
+          "se": 0.61
+        },
+        "2019": {
+          "read8": {"basic": 68.1, "proficient": 27.7, "score": 258.02, "se": 1.3},
+          "math8": {"proficient": 33.2, "basic": 67.1, "score": 280.32, "se": 1.31},
+          "math4": {"score": 236.11, "se": 1.18, "basic": 77.4, "proficient": 34.7},
+          "read4": {"score": 218.4, "se": 1.55, "basic": 64.5, "proficient": 32.5},
+          "avg": 248.21,
+          "se": 0.67
+        },
+        "2022": {
+          "read8": {"basic": 61.3, "proficient": 22.9, "score": 251.94, "se": 1.47},
+          "math8": {"proficient": 22.2, "basic": 57.2, "score": 270.22, "se": 1.53},
+          "math4": {"score": 228.94, "se": 1.46, "basic": 67.1, "proficient": 28.1},
+          "read4": {"score": 211.34, "se": 1.83, "basic": 55.7, "proficient": 26.7},
+          "avg": 240.61,
+          "se": 0.79
+        },
+        "2024": {
+          "read8": {"basic": 62.5, "proficient": 25.5, "score": 252.93, "se": 1.55},
+          "math8": {"proficient": 25.1, "basic": 54.0, "score": 269.01, "se": 1.51},
+          "math4": {"score": 237.43, "se": 1.45, "basic": 75.2, "proficient": 40.0},
+          "read4": {"score": 211.55, "se": 2.07, "basic": 56.5, "proficient": 29.8},
+          "avg": 242.73,
+          "se": 0.83
+        }
+      },
+      "income2024": {
+        "read8": {"disadvantaged": 241.98, "not": 265.47},
+        "math8": {"disadvantaged": 254.8, "not": 286.92},
+        "math4": {"disadvantaged": 227.81, "not": 249.22},
+        "read4": {"disadvantaged": 198.26, "not": 228.77}
+      }
+    },
     "_national": {
       "scores": {
         "2003": {
@@ -2274,6 +2432,78 @@
     ["milwaukee", "tampa", true],
     ["albuquerque", "tampa", true],
     ["atlanta", "tampa", true],
-    ["miami", "tampa", false]
+    ["miami", "tampa", false],
+    ["new-york", "cleveland", true],
+    ["new-york", "orlando", true],
+    ["los-angeles", "cleveland", true],
+    ["los-angeles", "orlando", true],
+    ["chicago", "cleveland", true],
+    ["chicago", "orlando", true],
+    ["houston", "cleveland", true],
+    ["houston", "orlando", true],
+    ["philadelphia", "cleveland", true],
+    ["philadelphia", "orlando", true],
+    ["san-diego", "cleveland", true],
+    ["san-diego", "orlando", true],
+    ["dallas", "cleveland", true],
+    ["dallas", "orlando", true],
+    ["fort-worth", "cleveland", true],
+    ["fort-worth", "orlando", true],
+    ["austin", "cleveland", true],
+    ["austin", "orlando", false],
+    ["charlotte", "cleveland", true],
+    ["charlotte", "orlando", false],
+    ["denver", "cleveland", true],
+    ["denver", "orlando", false],
+    ["jacksonville", "cleveland", true],
+    ["jacksonville", "orlando", true],
+    ["washington", "cleveland", true],
+    ["washington", "orlando", true],
+    ["las-vegas", "cleveland", true],
+    ["las-vegas", "orlando", true],
+    ["boston", "cleveland", true],
+    ["boston", "orlando", true],
+    ["detroit", "cleveland", true],
+    ["detroit", "orlando", true],
+    ["louisville", "cleveland", true],
+    ["louisville", "orlando", true],
+    ["baltimore", "cleveland", true],
+    ["baltimore", "orlando", true],
+    ["milwaukee", "cleveland", false],
+    ["milwaukee", "orlando", true],
+    ["albuquerque", "cleveland", true],
+    ["albuquerque", "orlando", true],
+    ["atlanta", "cleveland", true],
+    ["atlanta", "orlando", true],
+    ["miami", "cleveland", true],
+    ["miami", "orlando", true],
+    ["tampa", "cleveland", true],
+    ["tampa", "orlando", false],
+    ["cleveland", "orlando", true],
+    ["new-york", "greensboro", false],
+    ["los-angeles", "greensboro", true],
+    ["chicago", "greensboro", true],
+    ["houston", "greensboro", true],
+    ["philadelphia", "greensboro", true],
+    ["san-diego", "greensboro", true],
+    ["dallas", "greensboro", true],
+    ["fort-worth", "greensboro", true],
+    ["austin", "greensboro", true],
+    ["charlotte", "greensboro", true],
+    ["denver", "greensboro", false],
+    ["jacksonville", "greensboro", true],
+    ["washington", "greensboro", true],
+    ["las-vegas", "greensboro", true],
+    ["boston", "greensboro", true],
+    ["detroit", "greensboro", true],
+    ["louisville", "greensboro", true],
+    ["baltimore", "greensboro", true],
+    ["milwaukee", "greensboro", true],
+    ["albuquerque", "greensboro", true],
+    ["atlanta", "greensboro", true],
+    ["miami", "greensboro", true],
+    ["tampa", "greensboro", false],
+    ["cleveland", "greensboro", true],
+    ["orlando", "greensboro", false]
   ]
 }

@@ -3193,5 +3193,3460 @@
         "The Aerotropolis return is missing."
       ]
     ]
+  },
+  "Arlington": {
+    "state": "TX",
+    "place": "4804000",
+    "pid": "194811",
+    "counties": [
+      "48439"
+    ],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) TX. FY2024 audit. https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/annual-financial-reports/annual-comprehensive-financial-reports/fy-2024-annual-comprehensive-financial-report-archived.pdf",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html 48439 48439 48439 48439",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "colleges": [
+      [
+        "135795",
+        [
+          "48439"
+        ],
+        "Tarrant County College, county share. https://www2.census.gov/programs-surveys/gov-finances (hist.zip, Individual State Descriptions 2012)"
+      ]
+    ],
+    "special": [
+      [
+        "207264",
+        "city",
+        "City housing authority. https://www.arlingtontx.gov/News-Articles/2026/October/New-Tool-Helps-Arlington-Residents-Find-Rental-Housing"
+      ],
+      [
+        "214086",
+        [
+          "48085",
+          "48113",
+          "48121",
+          "48439"
+        ],
+        "Collin, Dallas, Denton and Tarrant counties. https://ntta.org/about-us/board-of-directors"
+      ],
+      [
+        "114135",
+        [
+          "48113",
+          "48439",
+          "48139",
+          "48349",
+          "48071",
+          "48001",
+          "48161",
+          "48213",
+          "48225",
+          "48257",
+          "48289",
+          "48291",
+          "48313",
+          "48373",
+          "48407",
+          "48455",
+          "48471"
+        ],
+        "All or part of 17 counties of the Trinity basin. https://sunset.texas.gov/public/uploads/2024-11/~Trinity%20River%20Authority%20of%20Texas%20Staff%20Report_11-15-24.pdf"
+      ],
+      [
+        "158295",
+        [
+          "48439"
+        ],
+        "Tarrant County 9-1-1. https://www2.census.gov/programs-surveys/gov-finances (hist.zip, Individual State Descriptions 2012)"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "debt",
+        "City debt is $543m to $1,359m vs $775m to $1,622m in the accounts. https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/annual-financial-reports/annual-comprehensive-financial-reports/fy-2024-annual-comprehensive-financial-report-archived.pdf#page=174"
+      ],
+      [
+        [
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City debt $2.35–2.38bn vs $1.59–1.65bn in accounts. https://www.arlingtontx.gov/files/assets/city/v/3/finance/documents/annual-financial-reports/annual-comprehensive-financial-reports/fy-2024-annual-comprehensive-financial-report-archived.pdf#page=174"
+      ]
+    ]
+  },
+  "Wichita": {
+    "state": "KS",
+    "place": "2079000",
+    "pid": "201810",
+    "counties": [
+      "20173"
+    ],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) KS. FY2024 audit. https://www.wichita.gov/DocumentCenter/View/34150/2024-Annual-Comprehensive-Financial-Report-PDF https://www.wichita.gov/ArchiveCenter/ViewFile/Item/11743#page=50",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html 20173 20173 20173 20173",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer"
+  },
+  "Cleveland": {
+    "state": "OH",
+    "place": "3916000",
+    "pid": "172358",
+    "counties": [
+      "39035"
+    ],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) OH. FY2024 audit. https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf#page=219",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html 39035 39035 39035 https://cuyahogacms.blob.core.windows.net/home/docs/default-source/fiscal-library/financial-audit-reports/2024-financialaudit.pdf#page=72 39035",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "colleges": [
+      [
+        "181915",
+        [
+          "39035"
+        ],
+        "Cuyahoga Community College. https://www.tri-c.edu/administrative-departments/procurement/documents/rfq-for-underwriting-services.pdf#page=2"
+      ]
+    ],
+    "special": [
+      [
+        "132813",
+        [
+          "39035"
+        ],
+        "Cuyahoga County proxy, also covers Hinckley Township. https://www.clevelandmetroparks.com/about/cleveland-metroparks-organization/finance-reports/purchasing-bid-information/conducting-business-with-cleveland-metroparks"
+      ],
+      [
+        "132815",
+        [
+          "of",
+          "39035",
+          0.77
+        ],
+        "Cuyahoga County scaled to 957,046 residents in 2024, including suburbs beyond the county. https://www.neorsd.org/I_Library.php?LIBRARY_RECORD_ID=8017&SOURCE=library%2F2024+Budget+Book.pdf&a=download_file#page=101"
+      ],
+      [
+        "183715",
+        [
+          "39035"
+        ],
+        "County housing authority. https://applications.cmha.net/"
+      ],
+      [
+        "206988",
+        [
+          "39035"
+        ],
+        "Cleveland-Cuyahoga County Port Authority. https://www.portofcleveland.com/maritime-logistics/tariffs/"
+      ],
+      [
+        "250386",
+        [
+          "39035"
+        ],
+        "County arts district. https://www.cacgrants.org/about-us/discover/",
+        2022
+      ]
+    ],
+    "excluded": {
+      "206987": "County library district excludes the city, which has its own library.",
+      "154065": "Regional transit.",
+      "237433": "Suburban schools insurance."
+    },
+    "blank": [
+      [
+        [
+          2018,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City liabilities differ from the audited debt series by 11–24% of the local balance. https://www.clevelandohio.gov/sites/clevelandohio/files/finance-docs/REVISED%20HINKLE%20ACFR%202024%2006262025%20250PM%20FINAL.pdf#page=234"
+      ]
+    ]
+  },
+  "New Orleans": {
+    "state": "LA",
+    "place": "2255000",
+    "pid": "166094",
+    "counties": [],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) LA. FY2024 audit. https://nola.gov/nola/media/Finance/2024-Annual-Comprehensive-Financial-Report.pdf Parish and city coextensive. Airport and sewer board appear in the city return. https://nola.gov/nola/media/Finance/2024-Annual-Comprehensive-Financial-Report.pdf#page=71",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer Charter pass-throughs. https://app.lla.la.gov/publicreports.nsf/0/93a7067aed40fe6486258d1600540428/%24file/00008ce6.pdf#page=78",
+    "excluded": {
+      "149231": "Regional transit."
+    },
+    "blank": [
+      [
+        [
+          2024
+        ],
+        "debt",
+        "City $620m vs $834m in primary government alone. The airport and sewer board are also in the Census return. https://nola.gov/nola/media/Finance/2024-Annual-Comprehensive-Financial-Report.pdf#page=67"
+      ]
+    ]
+  },
+  "Henderson": {
+    "state": "NV",
+    "place": "3231900",
+    "pid": "169987",
+    "counties": [
+      "32003"
+    ],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) NV. FY2024 audit. https://www.cityofhenderson.com/home/showpublisheddocument/14995/638687490682500000 https://www.cityofhenderson.com/home/showpublisheddocument/14995/638687490682500000#page=35",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html 32003 32003 32003 32003",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "included_in_parent": {
+      "169979": [
+        "108903",
+        "121324",
+        "121325",
+        "225031",
+        "189217"
+      ]
+    },
+    "excluded": {
+      "186508": "Las Vegas Valley Water District is a water utility.",
+      "186509": "Southern Nevada Water Authority is a water utility."
+    },
+    "special": [
+      [
+        "139233",
+        "city",
+        "Henderson District Public Libraries. https://www2.census.gov/programs-surveys/gov-finances (hist.zip, Individual State Descriptions 2012)"
+      ],
+      [
+        "130695",
+        [
+          "32003"
+        ],
+        "County authority, regional from 2010. https://www.snvrha.org/applicants/applicant-overview"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2023,
+          2024
+        ],
+        "debt",
+        "Regional housing debt falls from $90m to $1m and then $131,000."
+      ]
+    ]
+  },
+  "Honolulu": {
+    "state": "HI",
+    "place": "15003",
+    "pid": "183701",
+    "counties": [],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) HI. FY2024 audit. https://www.honolulu.gov/oca/wp-content/uploads/sites/39/2025/01/ACFR-2024.pdf Oahu. State schools and corrections. https://budget.hawaii.gov/budget/state-of-hawaii-background-information/ https://dcr.hawaii.gov/about/divisions/corrections/occc/",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "dependent_schools": true,
+    "population_county": "15003",
+    "excluded": {
+      "137838": "Statewide Office of Hawaiian Affairs."
+    }
+  },
+  "Anaheim": {
+    "state": "CA",
+    "place": "0602000",
+    "pid": "183836",
+    "counties": [
+      "06059"
+    ],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) CA. FY2024 audit. https://www.anaheim.net/Archive/ViewFile/Item/949",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html 06059 06059 06059 06059",
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "school_population_year": 2021,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "123411",
+        [
+          "of",
+          "06059",
+          0.82
+        ],
+        "Central and northwest Orange County, about 2.6 million residents, 82% of county. https://ocsan.gov/service-area/"
+      ],
+      [
+        "211914",
+        [
+          "06059"
+        ],
+        "Orange County mosquito district. https://www.ocvector.org/about-the-district"
+      ],
+      [
+        "137359",
+        [
+          "06037",
+          "06059",
+          "06065",
+          "06071"
+        ],
+        "Air district for Los Angeles, Orange, Riverside and San Bernardino counties. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "142579",
+        [
+          "06059"
+        ],
+        "Orange County proxy for regional toll roads. https://www.thetollroads.com/"
+      ],
+      [
+        "142580",
+        [
+          "06059"
+        ],
+        "Orange County proxy for regional toll roads. https://www.thetollroads.com/"
+      ]
+    ],
+    "excluded": {
+      "123404": "Anaheim has its own fire department.",
+      "205980": "Transit authority.",
+      "142587": "Water utility."
+    },
+    "colleges": [
+      [
+        "178309",
+        [
+          "lea",
+          [
+            "0602630",
+            "0630660"
+          ]
+        ],
+        "Anaheim Union and Placentia-Yorba Linda areas. https://www.nocccd.edu/about-district"
+      ],
+      [
+        "178315",
+        [
+          "lea",
+          [
+            "0628650"
+          ]
+        ],
+        "Orange Unified area including Anaheim Hills. https://rsccd.edu/about/"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City debt 5–26% away from the audited balance as a share of local debt. https://www.anaheim.net/Archive/ViewFile/Item/949#page=193"
+      ]
+    ]
+  },
+  "Orlando": {
+    "state": "FL",
+    "place": "1253000",
+    "pid": "161665",
+    "counties": [
+      "12095"
+    ],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) FL. FY2024 audit. https://www.orlando.gov/files/sharedassets/public/v/2/documents/obfs/annual-report/city-of-orlando-2024-acfr.pdf",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html 12095 12095 12095 12095",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "colleges": [
+      [
+        "178623",
+        [
+          "12095",
+          "12097"
+        ],
+        "Orange and Osceola counties. https://valenciacollege.edu/about/board-of-trustees/documents/2024-12-05-president-report-review-of-mission-statement.pdf#page=12"
+      ]
+    ],
+    "special": [
+      [
+        "124354",
+        "city",
+        "City airports operated by the aviation authority. https://www.orlando.gov/files/sharedassets/public/v/2/documents/obfs/annual-report/city-of-orlando-2024-acfr.pdf#page=154"
+      ],
+      [
+        "124353",
+        "city",
+        "Orlando housing authority. https://www.orlando.gov/files/sharedassets/public/v/2/documents/obfs/annual-report/city-of-orlando-2024-acfr.pdf#page=81"
+      ]
+    ],
+    "excluded": {
+      "216756": "Disney resort district outside the city.",
+      "144613": "Transit.",
+      "144614": "Utility.",
+      "137776": "West Orange health district."
+    },
+    "missing": {
+      "124353": [
+        2006,
+        2008
+      ]
+    },
+    "blank": [
+      [
+        [
+          2006,
+          2008
+        ],
+        "debt",
+        "City housing authority return missing."
+      ]
+    ]
+  },
+  "Lexington": {
+    "state": "KY",
+    "place": "2146027",
+    "pid": "165831",
+    "counties": [],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) KY. FY2024 audit. https://emma.msrb.org/P11918483.pdf FY2024 figures in FY2025 audit. https://www.lexingtonky.gov/news/lexington-commemorate-50th-anniversary-merged-government",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "blank": [
+      [
+        [
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City debt $534m, $678m and $962m vs $597m, $590m and $589m. https://emma.msrb.org/P11918483.pdf#page=191"
+      ],
+      [
+        [
+          2008
+        ],
+        "debt",
+        "City debt $234m between $686m and $704m after removing private bonds."
+      ]
+    ]
+  },
+  "Stockton": {
+    "state": "CA",
+    "place": "0675000",
+    "pid": "211214",
+    "counties": [
+      "06077"
+    ],
+    "city_evidence": "Municipal government in https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ (Fin_PID_2024.txt) CA. FY2024 audit. https://cms3.revize.com/revize/stockton/Documents/Government/Budget%20And%20Financial%20Reports/Financial%20Reports/ACFR/2024_ACFR.pdf",
+    "county_evidence": "Census SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html 06077 06077 06077 06077",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "school_evidence": "2020 Census blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "142921",
+        [
+          "06077"
+        ],
+        "County proxy, city and county appoint the board. https://www.portofstockton.com/commission/"
+      ],
+      [
+        "123515",
+        [
+          "06077"
+        ],
+        "San Joaquin County housing authority. https://www2.census.gov/programs-surveys/gov-finances (hist.zip, Individual State Descriptions 2012)"
+      ],
+      [
+        "137496",
+        [
+          "06077"
+        ],
+        "San Joaquin County council of governments, roads. https://www2.census.gov/programs-surveys/gov-finances (hist.zip, Individual State Descriptions 2012)"
+      ],
+      [
+        "206036",
+        [
+          "06077"
+        ],
+        "County mosquito district. https://www2.census.gov/programs-surveys/gov-finances (hist.zip, Individual State Descriptions 2012)"
+      ]
+    ],
+    "colleges": [
+      [
+        "137085",
+        [
+          "06077"
+        ],
+        "San Joaquin County proxy, with small areas outside. https://www.deltacollege.edu/about/district-map"
+      ]
+    ],
+    "excluded": {
+      "245679": "River Islands, Lathrop.",
+      "216464": "Rail transit."
+    },
+    "missing": {
+      "137496": [
+        2006,
+        2008
+      ]
+    },
+    "blank": [
+      [
+        [
+          2006,
+          2008
+        ],
+        "debt",
+        "San Joaquin Council of Governments return missing."
+      ],
+      [
+        [
+          2015,
+          2016,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City debt above the audited balance by 7–36% of local debt. The audit includes bankruptcy settlements. https://cms3.revize.com/revize/stockton/Documents/Government/Budget%20And%20Financial%20Reports/Financial%20Reports/ACFR/2024_ACFR.pdf#page=237"
+      ]
+    ]
+  },
+  "Newark": {
+    "place": "3451000",
+    "state": "NJ",
+    "pid": "130835",
+    "counties": [
+      "34013"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, NJ. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.newarknj.gov/Archive/37 City housing spending is in the municipal return. The separate housing authority has no finance return here. School district classified separately from 2020 after state control. https://nj.gov/education/news/2020/Murphy%20Administration%20Announces%20Newark%20School%20District%20Return%20to%20Full%20Local%20Control.pdf#page=1",
+    "school_population_year": 2021,
+    "school_layers": [
+      12
+    ],
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html School district 3411340. https://www2.census.gov/programs-surveys/school-finances/tables/2012/secondary-education-finance/elsec12.txt",
+    "special": [
+      [
+        "153103",
+        [
+          "36005",
+          "36047",
+          "36061",
+          "36081",
+          "36085",
+          "36119",
+          "36059",
+          "36087",
+          "34003",
+          "34013",
+          "34017",
+          "34023",
+          "34025",
+          "34027",
+          "34031",
+          "34035",
+          "34039"
+        ],
+        "Port District: all or part of 17 counties. https://www.panynj.gov/content/dam/corporate/annual-reports/annual-report-2024.pdf"
+      ],
+      [
+        "152333",
+        [
+          "of",
+          "34013",
+          1.8
+        ],
+        "Passaic Valley sewerage serves over 1.6m in five counties. Scale Essex by 1.8 at 2024 population. https://nj.gov/pvsc/who/index.html"
+      ]
+    ],
+    "excluded": {
+      "202165": "Water supply."
+    },
+    "school_returns": {
+      "227284": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ]
+    },
+    "blank": [
+      [
+        [
+          2021,
+          2023,
+          2024
+        ],
+        "debt",
+        "City debt $149m in 2021 between $518m and $413m. The 2025 city budget lists $354m water debt alone, $178m municipal bonds, $56m notes and $9m loans vs $326m and $317m reported in 2023 and 2024. https://www.newarknj.gov/DocumentCenter/View/2724/2025-User-Friendly-Budget-PDF#page=13"
+      ]
+    ]
+  },
+  "Riverside": {
+    "place": "0662000",
+    "state": "CA",
+    "pid": "207594",
+    "counties": [
+      "06065"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, CA. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.riversideca.gov/finance/acfr/pdf/2024%20ACFR/ACFR%20Final%20FY24.pdf",
+    "school_population_year": 2021,
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "137359",
+        [
+          "06037",
+          "06059",
+          "06065",
+          "06071"
+        ],
+        "Air district for Los Angeles, Orange, Riverside and San Bernardino counties. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "216843",
+        [
+          "06065"
+        ],
+        "Countywide transportation commission, including toll roads. https://www.rctc.org/about/"
+      ],
+      [
+        "123447",
+        [
+          "06065"
+        ],
+        "County housing authority. https://rivcohws.org/sites/g/files/aldnop131/files/2025-07/2025-2026%20One%20Year%20Action%20Plan%20of%20the%202024-2029%20ConPlan%2071625.pdf#page=66"
+      ],
+      [
+        "214897",
+        [
+          "of",
+          "06065",
+          0.8
+        ],
+        "Western Riverside Council of Governments, more than two million residents. https://www.epa.gov/system/files/documents/2024-03/5d-98t76601-riverside-san-bernardino-ontario-pcap.pdf#page=15"
+      ],
+      [
+        "218285",
+        [
+          "of",
+          "06065",
+          0.8
+        ],
+        "Western county proxy for regional conservation authority. https://www.wrc-rca.org/faqs/"
+      ]
+    ],
+    "missing": {
+      "216843": [
+        2006,
+        2008
+      ],
+      "123447": [
+        2019,
+        2020,
+        2021,
+        2023
+      ],
+      "214897": [
+        2006,
+        2008,
+        2014,
+        2015,
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ],
+      "218285": [
+        2006,
+        2014,
+        2015,
+        2016,
+        2018,
+        2024
+      ]
+    },
+    "excluded": {
+      "204049": "Transit.",
+      "142665": "Employee benefits.",
+      "142658": "San Gorgonio, outside city.",
+      "142697": "Coachella Valley.",
+      "142667": "Western Riverside regional wastewater plant in Eastvale, not city service.",
+      "213302": "Water utility, separate city sewer system."
+    },
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "colleges": [
+      [
+        "210066",
+        [
+          "lea",
+          [
+            "0602430",
+            "0609850",
+            "0619260",
+            "0625800",
+            "0633150",
+            "0691135"
+          ]
+        ],
+        "Alvord, Corona-Norco, Jurupa, Moreno Valley, Riverside and Val Verde. https://rccd.edu/bot/archived-meetings/2011/09132011_Special.pdf#page=4"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2015,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "debt",
+        "City debt differs from primary government debt by more than 5% of the local total. The 2015 audit also shows $1.29bn more than 2016. https://www.riversideca.gov/finance/acfr/pdf/2024%20ACFR/ACFR%20Final%20FY24.pdf"
+      ]
+    ]
+  },
+  "Irvine": {
+    "place": "0636770",
+    "state": "CA",
+    "pid": "161229",
+    "counties": [
+      "06059"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, CA. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/",
+    "school_population_year": 2021,
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "123411",
+        [
+          "of",
+          "06059",
+          0.82
+        ],
+        "Central and northwest Orange County, about 2.6 million residents, 82% of county. https://ocsan.gov/service-area/"
+      ],
+      [
+        "211914",
+        [
+          "06059"
+        ],
+        "Orange County mosquito district. https://www.ocvector.org/about-the-district"
+      ],
+      [
+        "137359",
+        [
+          "06037",
+          "06059",
+          "06065",
+          "06071"
+        ],
+        "Air district for Los Angeles, Orange, Riverside and San Bernardino counties. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "142579",
+        [
+          "06059"
+        ],
+        "Orange County proxy for regional toll roads. https://www.thetollroads.com/"
+      ],
+      [
+        "142580",
+        [
+          "06059"
+        ],
+        "Orange County proxy for regional toll roads. https://www.thetollroads.com/"
+      ],
+      [
+        "123404",
+        [
+          "of",
+          "06059",
+          0.57
+        ],
+        "Fire authority, 1.8 million residents including Irvine. Orange County Fire Authority, Demographics, p. 1."
+      ],
+      [
+        "142587",
+        [
+          "of",
+          "06059",
+          0.141
+        ],
+        "Irvine Ranch Water District sewer service, 446,365 people in 2024. Water operations excluded, combined debt withheld. https://www.irwd.com/wp-content/uploads/2026/12/IRWD-ACFR-FY2026_FINAL_Protected.pdf#page=126"
+      ]
+    ],
+    "excluded": {
+      "205980": "Transit."
+    },
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "colleges": [
+      [
+        "123693",
+        [
+          "lea",
+          [
+            "0607440",
+            "0620370",
+            "0633860",
+            "0684500"
+          ]
+        ],
+        "Irvine, Laguna Beach, Capistrano and Saddleback Valley proxy for South Orange, about a million residents. https://www.socccd.edu/why-socccd/district-history"
+      ],
+      [
+        "178315",
+        [
+          "lea",
+          [
+            "0635310",
+            "0640150",
+            "0628650"
+          ]
+        ],
+        "Santa Ana, Tustin and Orange school areas proxy for Rancho Santiago. Includes parts of Irvine. https://rsccd.edu/Documents/Uploads/Cities-of-RSCCD.pdf#page=1"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "Water and sewer borrowing combined in the district return. No separate sewer balance."
+      ]
+    ]
+  },
+  "Corpus Christi": {
+    "place": "4817000",
+    "state": "TX",
+    "pid": "176325",
+    "counties": [
+      "48355"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, TX. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.corpuschristitx.gov/media/gkfokikl/city-of-corpus-christi-2024-acfr-final.pdf County hospital costs fell sharply in 2022. A separate district makes healthcare payments. https://www.nchdcc.org/Fiscal%20Year%202023%20Financial%20Report.pdf#page=16",
+    "school_population_year": 2021,
+    "excluded_counties": {
+      "48007": "Aransas",
+      "48273": "Kleberg",
+      "48409": "San Patricio"
+    },
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "158176",
+        [
+          "48355",
+          "48409"
+        ],
+        "Navigation district, Nueces and San Patricio counties. https://portofcc.com/wp-content/uploads/2024_Annual_Comprehensive_Financial_Report-1.pdf#page=44"
+      ],
+      [
+        "158174",
+        "city",
+        "City housing authority. https://hacc.org/about-us/"
+      ]
+    ],
+    "missing": {
+      "158174": [
+        2006,
+        2008,
+        2024
+      ]
+    },
+    "excluded": {
+      "135675": "Transit."
+    },
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "colleges": [
+      [
+        "183086",
+        [
+          "lea",
+          [
+            "4815270",
+            "4845120",
+            "4812420",
+            "4843350",
+            "4819380"
+          ]
+        ],
+        "Del Mar College, five school districts as proxy for the taxing area. https://delmar.edu/regents-and-community/board-of-regents/_resources/documents/dmc-district-service-plan-for-risd.pdf#page=1"
+      ]
+    ]
+  },
+  "Santa Ana": {
+    "place": "0669000",
+    "state": "CA",
+    "pid": "100711",
+    "counties": [
+      "06059"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, CA. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://storage.googleapis.com/proudcity/santaanaca/2024/12/2024-Annual-Comprehensive-Financial-Report.pdf",
+    "school_population_year": 2021,
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "123411",
+        [
+          "of",
+          "06059",
+          0.82
+        ],
+        "Central and northwest Orange County, about 2.6 million residents, 82% of county. https://ocsan.gov/service-area/"
+      ],
+      [
+        "211914",
+        [
+          "06059"
+        ],
+        "Orange County mosquito district. https://www.ocvector.org/about-the-district"
+      ],
+      [
+        "137359",
+        [
+          "06037",
+          "06059",
+          "06065",
+          "06071"
+        ],
+        "Air district for Los Angeles, Orange, Riverside and San Bernardino counties. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "142579",
+        [
+          "06059"
+        ],
+        "Orange County proxy for regional toll roads. https://www.thetollroads.com/"
+      ],
+      [
+        "142580",
+        [
+          "06059"
+        ],
+        "Orange County proxy for regional toll roads. https://www.thetollroads.com/"
+      ]
+    ],
+    "excluded": {
+      "205980": "Transit.",
+      "123404": "City reports fire costs including the OCFA contract after April 2012. https://home.treasury.gov/system/files/136/Santa-Ana-City-California_2024-Recovery-Plan_SLT-2703.pdf#page=35",
+      "142587": "Irvine Ranch, city reports own collection costs."
+    },
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "colleges": [
+      [
+        "178315",
+        [
+          "lea",
+          [
+            "0635310",
+            "0640150",
+            "0628650"
+          ]
+        ],
+        "Santa Ana, Tustin and Orange school areas proxy for Rancho Santiago. Includes parts of Irvine. https://rsccd.edu/Documents/Uploads/Cities-of-RSCCD.pdf#page=1"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2024
+        ],
+        "debt",
+        "Garden Grove Unified debt $525m to zero and Orange Unified $291m to $8m. Orange reports $284m in bonds. https://ocauditor.gov/wp-content/uploads/2025/06/Orange-Unified-School-District-1.pdf#page=15"
+      ]
+    ]
+  },
+  "Cincinnati": {
+    "place": "3915000",
+    "state": "OH",
+    "pid": "191166",
+    "counties": [
+      "39061"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, OH. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cincinnati-oh.gov/sites/retirement/assets/GASB%20Reports/City_of_Cincinnati_24_Hamilton.pdf",
+    "school_population_year": 2021,
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html Metropolitan Sewer District serves city and county. https://www.cincinnati-oh.gov/water/news/five-regional-organizations-highlight-importance-of-protecting-the-ohio-river/",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "154102",
+        [
+          "39061"
+        ],
+        "Metropolitan housing authority, Hamilton County. https://cmhanet.com/media/documents/CMHA_2024%20ACOP%20Manual.012624.1.pdf#page=24"
+      ],
+      [
+        "154103",
+        [
+          "39061"
+        ],
+        "Public library, Hamilton County. https://chpl.org/about/collection-development-policy/"
+      ],
+      [
+        "154104",
+        [
+          "39061"
+        ],
+        "Great Parks, Hamilton County. https://www.greatparks.org/about"
+      ],
+      [
+        "154105",
+        [
+          "39061"
+        ],
+        "Port development authority, Hamilton County. https://www.cincinnatiport.org/wp-content/uploads/Port_of_Greater_Cincinnati_Dev_Authority_2024-Hamilton_FINAL-1.pdf#page=21"
+      ]
+    ],
+    "missing": {
+      "154102": [
+        2023
+      ],
+      "154105": [
+        2006,
+        2008,
+        2023,
+        2024
+      ],
+      "154104": [
+        2014,
+        2015,
+        2016,
+        2018
+      ]
+    },
+    "excluded": {
+      "237477": "Insurance pool."
+    },
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "blank": [
+      [
+        [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "debt",
+        "City borrowing differs from primary government debt by over 5% of local debt. In 2021 the city shows $2.83bn vs $1.28bn. https://www.cincinnati-oh.gov/sites/retirement/assets/GASB%20Reports/City_of_Cincinnati_24_Hamilton.pdf"
+      ]
+    ]
+  },
+  "Greensboro": {
+    "place": "3728000",
+    "state": "NC",
+    "pid": "171207",
+    "counties": [
+      "37081"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, NC. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.greensboro-nc.gov/home/showpublisheddocument/61216/638694328341270000",
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html Schools and college reported by the county in the Census finance files. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/",
+    "school_evidence": "Schools and college reported by the county in the Census finance files. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/",
+    "special": [
+      [
+        "131806",
+        "city",
+        "City housing authority. https://www.gha-nc.org/about-us/default.aspx"
+      ],
+      [
+        "153476",
+        [
+          "37081",
+          "37067"
+        ],
+        "Piedmont Triad airport, Guilford and Forsyth counties. https://flyfrompti.com/authority/"
+      ]
+    ],
+    "dependent_schools": true,
+    "blank": [
+      [
+        [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City debt differs from the audit by 5.7–30.3% of local debt. In 2024 the comparison is $1,151m vs $971m. https://www.greensboro-nc.gov/home/showpublisheddocument/61216/638694328341270000#page=342"
+      ]
+    ]
+  },
+  "Pittsburgh": {
+    "place": "4261000",
+    "state": "PA",
+    "pid": "133470",
+    "counties": [
+      "42003"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, PA. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/city-of-pittsburgh-acfr-final-2024-5.pdf",
+    "school_population_year": 2021,
+    "school_layers": [
+      12
+    ],
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "133925",
+        "city",
+        "City housing authority. https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/performance-audits/pittsburgh_housing_authority_april_2013.pdf#page=8"
+      ],
+      [
+        "133935",
+        "city",
+        "City parking authority. https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/performance-audits/24441_pittsburgh_parking_authority_march_2024.pdf#page=7"
+      ],
+      [
+        "155142",
+        "city",
+        "Pittsburgh Water, city proxy for collection. Water operations excluded, combined debt withheld. https://www.pgh2o.com/your-water/learn-where-we-provide-our-services"
+      ],
+      [
+        "112330",
+        [
+          "of",
+          "42003",
+          0.73
+        ],
+        "ALCOSAN treats wastewater for nearly 900,000 people. Scale county by 0.73. https://www.alcosan.org/about-us/service-area-facilities"
+      ],
+      [
+        "194746",
+        [
+          "42003"
+        ],
+        "Sports and exhibition authority, city and county. https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/performance-audits/sports_exhibition_and_stadium_authority_direct_revenue_december_2015.pdf#page=5"
+      ],
+      [
+        "183664",
+        [
+          "42003"
+        ],
+        "County airport authority. https://www.pittsburghpa.gov/files/assets/city/v/1/controller/documents/city-of-pittsburgh-acfr-final-2024-5.pdf"
+      ]
+    ],
+    "excluded": {
+      "155123": "County housing authority outside city, separate city housing authority."
+    },
+    "colleges": [
+      [
+        "134374",
+        [
+          "42003"
+        ],
+        "Community College of Allegheny County. https://www.ccac.edu/about/procurement.php"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "Water and sewer borrowing combined in the district return. No separate sewer balance."
+      ]
+    ]
+  },
+  "St. Paul": {
+    "place": "2758000",
+    "state": "MN",
+    "pid": "167605",
+    "counties": [
+      "27123"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, MN. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.stpaul.gov/sites/default/files/financial-services/city-saint-paul-2024-annual-comprehensive-financial-report.pdf Public Housing Agency is separate and absent from the local finance files. https://www.stpha.org/images/reports/SPPHA26_ACFR.pdf#page=20",
+    "school_population_year": 2021,
+    "school_layers": [
+      12
+    ],
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and school boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer 2021 district populations. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "186140",
+        [
+          "27003",
+          "27019",
+          "27037",
+          "27053",
+          "27123",
+          "27139",
+          "27163"
+        ],
+        "Seven counties, Metropolitan Airports Commission. https://metroairports.org/sites/default/files/2025-06/Annual%20Comprehensive%20Financial%20Report%20Ended%20December%2031%2C%202024%20And%202023.pdf#page=21"
+      ],
+      [
+        "195690",
+        "city",
+        "Capitol Region Watershed District, city proxy for part of St. Paul and four adjoining cities. https://www.capitolregionwd.org/wp-content/uploads/2025/03/CRWD-Professional-Services-RFQ-Information-Session-Transcript.pdf#page=2",
+        2017
+      ]
+    ],
+    "missing": {
+      "195690": [
+        2018
+      ]
+    },
+    "blank": [
+      [
+        [
+          2014,
+          2015,
+          2016,
+          2024
+        ],
+        "debt",
+        "City borrowing drops from $666m to $330m, $347m and $260m then returns to $681m. Private bonds rise to $1.4–1.8bn in 2014–16. The city reports $500m bonds and notes vs $909m in 2024. https://www.stpaul.gov/sites/default/files/financial-services/city-saint-paul-2024-annual-comprehensive-financial-report.pdf"
+      ]
+    ]
+  },
+  "Durham": {
+    "place": "3719000",
+    "state": "NC",
+    "pid": "208963",
+    "counties": [
+      "37063"
+    ],
+    "city_evidence": "Municipal government in Fin_PID_2024.txt, NC. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.durhamnc.gov/DocumentCenter/View/64607/CITY-OF-DURHAM-FY24-ACFR---FINAL",
+    "excluded_counties": {
+      "37135": "Orange",
+      "37183": "Wake"
+    },
+    "county_evidence": "Annual Census county and place-by-county estimates, SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html Schools and college reported by the county in the Census finance files. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/",
+    "school_evidence": "Schools and college reported by the county in the Census finance files. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/",
+    "special": [
+      [
+        "110146",
+        "city",
+        "City housing authority. https://www.durhamnc.gov/1408/Housing-Authority"
+      ],
+      [
+        "131846",
+        [
+          "37063",
+          "37183"
+        ],
+        "Wake and Durham. https://www.rdu.com/about-us/raleigh-durham-airport-authority"
+      ]
+    ],
+    "dependent_schools": true,
+    "blank": [
+      [
+        [
+          2016,
+          2018,
+          2022,
+          2023
+        ],
+        "debt",
+        "City borrowing differs from audit by over 5% of local debt. Census $263m and $237m in 2022 and 2023 vs $672m and $632m. https://www.durhamnc.gov/DocumentCenter/View/64607/CITY-OF-DURHAM-FY24-ACFR---FINAL#page=173"
+      ]
+    ]
+  },
+  "Jersey City": {
+    "state": "NJ",
+    "place": "3436000",
+    "pid": "193734",
+    "counties": [
+      "34017"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, NJ Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_6189660/File/City%20Hall/Finance/Audits/2024%20COJC%20Audit%20%28Released%2009292025%29%20%281%29.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "State control ended in September 2022. https://www.nj.gov/education/sboe/meetings/agenda/2022/September/public/5c1a_ItemC_Resolution_to_Return_Jersey_City_Public_Shools_to_Local_Control.pdf F-33 2006–24. https://www.census.gov/programs-surveys/school-finances/data/tables.html",
+    "school_returns": {
+      "227478": [
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    "school_names": {
+      "227478": "JERSEY CITY PUBLIC SCHOOLS"
+    },
+    "special": [
+      [
+        "153103",
+        [
+          "36005",
+          "36047",
+          "36061",
+          "36081",
+          "36085",
+          "36119",
+          "36059",
+          "36087",
+          "34003",
+          "34013",
+          "34017",
+          "34023",
+          "34025",
+          "34027",
+          "34031",
+          "34035",
+          "34039"
+        ],
+        "Port District: all or part of 17 counties. https://www.panynj.gov/content/dam/corporate/annual-reports/annual-report-2024.pdf"
+      ],
+      [
+        "152333",
+        [
+          "of",
+          "34017",
+          2.2
+        ],
+        "Jersey City is served. Scale Hudson County to about 1.6 million people in 2024. https://nj.gov/pvsc/who/municipalities/ https://nj.gov/pvsc/who/index.html"
+      ]
+    ],
+    "excluded": {
+      "Jersey City Housing Authority": "No separate return in the local finance files. https://www.jerseycityha.org/plans-reports-policies"
+    },
+    "blank": [
+      [
+        [
+          2018,
+          2019,
+          2020,
+          2021,
+          2023,
+          2024
+        ],
+        "debt",
+        "Census city debt $444m, $373m, $104m, $315m, $528m, $520m. Issued statutory borrowing plus emergency notes and, from 2021, installment purchases: $525m, $475m, unavailable for 2020, $747m, $772m, $785m. 2020 is below either adjacent year by over a quarter of local debt. https://www.jerseycitynj.gov/UserFiles/Servers/Server_6189660/File/City%20Hall/City%20Clerk/Public%20Notices/Audits/19%20COJC%20AUDIT%20%28released%2012152020%29.pdf https://www.jerseycitynj.gov/UserFiles/Servers/Server_6189660/File/City%20Hall/Finance/Audits/22%20COJC%20AUDIT%20%28Released%2009212023%29.pdf https://www.jerseycitynj.gov/UserFiles/Servers/Server_6189660/File/City%20Hall/Finance/Audits/2023%20COJC%20AUDIT%20%28Released%2009202024%29.pdf https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_6189660/File/City%20Hall/Finance/Audits/2024%20COJC%20Audit%20%28Released%2009292025%29%20%281%29.pdf"
+      ]
+    ]
+  },
+  "Lincoln": {
+    "state": "NE",
+    "place": "3128000",
+    "pid": "169646",
+    "counties": [
+      "31109"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, NE Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.lincoln.ne.gov/files/sharedassets/public/v/1/finance/accounting/2024-acfr.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "151795",
+        "city",
+        "Lincoln housing. https://www.lincoln.ne.gov/files/sharedassets/public/v/2/aging-partners/services-and-resources/subsidizedhousingllc.pdf"
+      ],
+      [
+        "190845",
+        [
+          "31109"
+        ],
+        "Lancaster County proxy for the Lincoln airport. https://www.lincoln.ne.gov/files/sharedassets/public/planning/reports-tools-amp-references/airport/far_ch1a.pdf#page=10"
+      ],
+      [
+        "108681",
+        [
+          "31109",
+          "31025",
+          "31159",
+          "31155",
+          "31131",
+          "31023"
+        ],
+        "Lancaster and Cass, parts of four others. Whole counties proxy. https://www.lpsnrd.org/sites/default/files/file-uploads/2023-1-1_all_lakes.pdf#page=1"
+      ]
+    ],
+    "colleges": [
+      [
+        "180957",
+        [
+          "31025",
+          "31059",
+          "31067",
+          "31095",
+          "31097",
+          "31109",
+          "31127",
+          "31131",
+          "31133",
+          "31147",
+          "31151",
+          "31155",
+          "31159",
+          "31169",
+          "31185"
+        ],
+        "15 counties. https://www.southeast.edu/about/leadership-and-governance/files/SCC_2021_Redistricting_Area_Map.pdf"
+      ]
+    ],
+    "schools": [
+      [
+        "180956",
+        [
+          "lea",
+          [
+            "3172840"
+          ]
+        ],
+        "Lincoln schools service unit, district proxy. https://educdirsrc.education.ne.gov/QuickDisplay.aspx?code=alld&sort=esu"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "Census city debt $70m, $63m, $68m, $68m, $54m, $45m. Audit $1,399m, $1,337m, $1,308m, $1,235m, $1,219m and $1,089m (2024 gross bonds, notes and loans only). https://www.lincoln.ne.gov/files/sharedassets/public/v/1/finance/accounting/2023acfr.pdf#page=205 https://www.lincoln.ne.gov/files/sharedassets/public/v/1/finance/accounting/2024-acfr.pdf"
+      ]
+    ]
+  },
+  "North Las Vegas": {
+    "state": "NV",
+    "place": "3251800",
+    "pid": "208734",
+    "counties": [
+      "32003"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "city_evidence": "Municipal government, NV Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityofnorthlasvegas.com/home/showpublisheddocument/10305/638682166898370000",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "108912",
+        "city",
+        "North Las Vegas before merger. https://files.clarkcountynv.gov/CC_MasterPlan_Appendices_web.pdf#page=154",
+        null,
+        2009
+      ],
+      [
+        "130695",
+        [
+          "32003"
+        ],
+        "Clark County authority, merged with Las Vegas and North Las Vegas in 2010. https://files.clarkcountynv.gov/CC_MasterPlan_Appendices_web.pdf#page=154",
+        2010
+      ]
+    ],
+    "included_in_parent": {
+      "169979": [
+        "108903",
+        "121324",
+        "121325",
+        "225031",
+        "189217"
+      ]
+    },
+    "excluded": {
+      "186508": "Las Vegas Valley Water District is a water utility.",
+      "186509": "Southern Nevada Water Authority is a water utility.",
+      "130699": "Library district excludes North Las Vegas. Clark County except Boulder City, Henderson and North Las Vegas. https://www.clarkcountynv.gov/adobe/assets/urn%3Aaaid%3Aaem%3A53a1ff8a-380e-4652-9912-15813075340b/original/as/CC_MasterPlan-10-21-26.pdf#page=112"
+    }
+  },
+  "Plano": {
+    "state": "TX",
+    "place": "4858016",
+    "pid": "176053",
+    "counties": [
+      "48085",
+      "48121"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, TX Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://content.civicplus.com/api/assets/tx-plano/808dc693-6862-468d-96fc-077342c4fb19?cache=1800",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "214086",
+        [
+          "48085",
+          "48113",
+          "48121",
+          "48439"
+        ],
+        "Collin, Dallas, Denton and Tarrant counties. https://ntta.org/about-us/board-of-directors"
+      ],
+      [
+        "135365",
+        "city",
+        "Plano Housing Authority. https://www.planoha.org/files/2024/12/tx128v01-Final-Draft-Five-Year-and-Annual-PHA-Plan-all-files.pdf"
+      ]
+    ],
+    "colleges": [
+      [
+        "140570",
+        [
+          "48085"
+        ],
+        "Collin County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "missing": {
+      "135365": [
+        2006,
+        2008,
+        2009,
+        2010,
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ]
+    },
+    "excluded": {
+      "187713": "Water utility with combined water and sewer accounts."
+    },
+    "blank": [
+      [
+        [
+          2015,
+          2016,
+          2021,
+          2022,
+          2024
+        ],
+        "debt",
+        "Census city debt $241m, $188m, $420m, $385m, $571m vs primary government $339m, $375m, $618m, $658m, $800m. See Table 9. https://content.civicplus.com/api/assets/tx-plano/808dc693-6862-468d-96fc-077342c4fb19?cache=1800#page=184"
+      ]
+    ]
+  },
+  "Gilbert": {
+    "state": "AZ",
+    "place": "0427400",
+    "pid": "160831",
+    "counties": [
+      "04013"
+    ],
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, AZ Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.gilbertaz.gov/home/showpublisheddocument/50901/638741678615000000",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "216109",
+        [
+          "04013"
+        ],
+        "Maricopa County hospital district. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "198286",
+        [
+          "04013"
+        ],
+        "Second airport of the Phoenix area; Phoenix is a member. https://www.gatewayairport.com [area not checked on a page]"
+      ]
+    ],
+    "colleges": [
+      [
+        "100315",
+        [
+          "04013"
+        ],
+        "Maricopa County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "schools": [
+      [
+        "188128",
+        [
+          "lea",
+          [
+            "0400790",
+            "0400001",
+            "0401870",
+            "0403040",
+            "0403400",
+            "0404970",
+            "0406810",
+            "0407570",
+            "0408340",
+            "0403780",
+            "0403990"
+          ]
+        ],
+        "East Valley Institute of Technology. Member school areas, Tempe Union for Tempe. https://www.evit.edu/about-evit/frequently-asked-questions/what-is-evit"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2019,
+          2020,
+          2021
+        ],
+        "debt",
+        "City debt $308m, $214m, $302m vs audited $380m, $1,033m, $1,008m. Schedule 8. https://www.gilbertaz.gov/home/showpublisheddocument/50901/638741678615000000"
+      ]
+    ]
+  },
+  "Anchorage": {
+    "state": "AK",
+    "place": "0203000",
+    "pid": "194463",
+    "counties": [],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "city_evidence": "Municipal government, AK Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.muni.org/departments/finance/controller/controller_acfr.php",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "Municipal return includes schools. https://web.archive.org/web/20251108001020/https://www.muni.org/Departments/Assembly/SiteAssets/Pages/MunicipalAuditCommittee/2025-0904%20MAC%20-%202.%20Municipality%20of%20Anchorage%20-%20ACFR%2023%20%28S%29.pdf#page=40",
+    "population_county": "02020",
+    "dependent_schools": true,
+    "special": [
+      [
+        "141310",
+        [
+          "02020",
+          "02170",
+          "02122"
+        ],
+        "Anchorage, Mat-Su and Kenai proxy. https://www.cookinlethousing.org/housing/"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2023,
+          2024
+        ],
+        "debt",
+        "2023 city return $1,299m vs governmental and business debt $616m and $632m plus district school bonds $429m. 2024 $1,235m vs $878m GO bonds alone, with 2023 business debt $632m. https://web.archive.org/web/20251108001020/https://www.muni.org/Departments/Assembly/SiteAssets/Pages/MunicipalAuditCommittee/2025-0904%20MAC%20-%202.%20Municipality%20of%20Anchorage%20-%20ACFR%2023%20%28S%29.pdf#page=82 https://web.archive.org/web/20260416025610/https://www.muni.org/Departments/Assembly/Clerk/Elections/Documents/Notices/2025%20Notice%20of%20Bonded%20Indebtedness_Final.pdf#page=1"
+      ]
+    ]
+  },
+  "Madison": {
+    "state": "WI",
+    "place": "5548000",
+    "pid": "209777",
+    "counties": [
+      "55025"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, WI Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityofmadison.com/finance/documents/financials/2024FS-ACFR.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "159645",
+        [
+          "of",
+          "55025",
+          0.72
+        ],
+        "Scale Dane County to 424,000 served. https://www.madsewer.org/wp-content/uploads/2024/12/2025-Budget-Adopted-FINAL-12122024.pdf#page=141"
+      ],
+      [
+        "220201",
+        "city",
+        "Madison Cultural Arts District before returns ended. https://www2.census.gov/programs-surveys/gov-finances/tables/2015/",
+        2007,
+        2015
+      ]
+    ],
+    "colleges": [
+      [
+        "115431",
+        [
+          "55021",
+          "55025",
+          "55055",
+          "55077",
+          "55111"
+        ],
+        "Five core counties proxy for the district. https://madisoncollege.edu/files/media-document/2025-12/2025-annual-comprehensive-financial-report-final.pdf#page=7"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City return $1,148m, $1,126m and $1,114m. 2022–24 bonds, notes, leases and subscriptions $814m, $828m and $863m. https://www.cityofmadison.com/finance/documents/financials/2022/ACFR22.pdf#page=49 https://www.cityofmadison.com/finance/documents/financials/2024FS-ACFR.pdf"
+      ]
+    ]
+  },
+  "Reno": {
+    "state": "NV",
+    "place": "3260600",
+    "pid": "169993",
+    "counties": [
+      "32031"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2020,
+    "city_evidence": "Municipal government, NV Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://epubs.nsla.nv.gov/statepubs/epubs/62190-2024.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "130726",
+        [
+          "32031"
+        ],
+        "Washoe County proxy. https://www.renoairport.com/airport-authority/about/"
+      ],
+      [
+        "152153",
+        [
+          "32031"
+        ],
+        "Reno, Sparks and Washoe. https://www.renoha.org/about/"
+      ]
+    ]
+  },
+  "Chandler": {
+    "state": "AZ",
+    "place": "0412000",
+    "pid": "100249",
+    "counties": [
+      "04013"
+    ],
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, AZ Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.chandleraz.gov/sites/default/files/departments/management-services/City-of-Chandler-2023-24-Annual-Comprehensive-Financial-Report.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "216109",
+        [
+          "04013"
+        ],
+        "Maricopa County hospital district. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "198286",
+        [
+          "04013"
+        ],
+        "Second airport of the Phoenix area; Phoenix is a member. https://www.gatewayairport.com [area not checked on a page]"
+      ]
+    ],
+    "colleges": [
+      [
+        "100315",
+        [
+          "04013"
+        ],
+        "Maricopa County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "schools": [
+      [
+        "188128",
+        [
+          "lea",
+          [
+            "0400790",
+            "0400001",
+            "0401870",
+            "0403040",
+            "0403400",
+            "0404970",
+            "0406810",
+            "0407570",
+            "0408340",
+            "0403780",
+            "0403990"
+          ]
+        ],
+        "East Valley Institute of Technology. Member school areas, Tempe Union for Tempe. https://www.evit.edu/about-evit/frequently-asked-questions/what-is-evit"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "Census city debt $319m, $341m, $308m, $305m, $272m, $279m, $236m, $298m vs audited primary government $569m, $625m, $579m, $581m, $534m, $525m, $465m, $591m. Schedule 10. https://www.chandleraz.gov/sites/default/files/departments/management-services/City-of-Chandler-2023-24-Annual-Comprehensive-Financial-Report.pdf"
+      ]
+    ]
+  },
+  "St. Louis": {
+    "state": "MO",
+    "place": "2965000",
+    "pid": "169159",
+    "counties": [],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, MO Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.stlouis-mo.gov/government/departments/comptroller/documents/upload/F_659832AC-1A_CityofStLouisMissouri_ACFR.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer",
+    "special": [
+      [
+        "108006",
+        "city",
+        "City housing. https://www.stlouis-mo.gov/government/about/city-government-structure.cfm"
+      ],
+      [
+        "150972",
+        "city",
+        "City library. https://www.stlouis-mo.gov/government/about/city-government-structure.cfm"
+      ],
+      [
+        "129933",
+        [
+          "29510",
+          "29189"
+        ],
+        "City and 90% of county. Approximate with whole county. https://msdprojectclear.org/glossary/service-area/"
+      ],
+      [
+        "215583",
+        [
+          "29510",
+          "29189",
+          "29183"
+        ],
+        "Great Rivers Greenway. https://greatriversgreenway.org/landsandwaters/",
+        2017
+      ],
+      [
+        "150971",
+        [
+          "29510",
+          "29189"
+        ],
+        "City and county. https://www.stlouis-mo.gov/government/boards/public-board-detail.cfm?groupID=2058281203",
+        2007
+      ],
+      [
+        "211779",
+        [
+          "29510",
+          "29189",
+          "29183"
+        ],
+        "Regional convention and sports complex. City, St. Louis and St. Charles counties. https://www.stlouis-mo.gov/government/boards/public-board-detail.cfm?groupID=2092212465"
+      ]
+    ],
+    "colleges": [
+      [
+        "180486",
+        [
+          "29510",
+          "29189"
+        ],
+        "City and county proxy. Parts of Franklin and Jefferson also served. https://stlcc.edu/locations/"
+      ]
+    ],
+    "excluded": {
+      "108007": "Transit utility.",
+      "150967": "Administrative expenses below threshold, payments to cultural organizations excluded.",
+      "129934": "Small and intermittent arts commission returns."
+    },
+    "blank": [
+      [
+        [
+          2024
+        ],
+        "debt",
+        "City balance $1,527m vs primary government $1,875m including airport $840m. https://www.stlouis-mo.gov/government/departments/comptroller/documents/upload/F_659832AC-1A_CityofStLouisMissouri_ACFR.pdf#page=233"
+      ]
+    ]
+  },
+  "Chula Vista": {
+    "state": "CA",
+    "place": "0613392",
+    "pid": "211212",
+    "counties": [
+      "06073"
+    ],
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.chulavistaca.gov/ArchiveCenter/ViewFile/Item/71",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "213705",
+        [
+          "06073"
+        ],
+        "County airport authority. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "204066",
+        [
+          "06073"
+        ],
+        "County planning and transport agency. https://www.sandag.org/about"
+      ],
+      [
+        "123502",
+        [
+          "places",
+          [
+            "0666000",
+            "0613392",
+            "0616378",
+            "0636294",
+            "0650398"
+          ]
+        ],
+        "San Diego, Chula Vista, Coronado, Imperial Beach and National City. https://www.portofsandiego.org/about-port-san-diego"
+      ],
+      [
+        "192402",
+        [
+          "06073"
+        ],
+        "San Diego Regional Building Authority. County proxy. https://www2.census.gov/programs-surveys/gov-finances/tables/"
+      ],
+      [
+        "194753",
+        [
+          "06073"
+        ],
+        "San Diego Workforce Partnership. County proxy. https://workforce.org/about"
+      ]
+    ],
+    "colleges": [
+      [
+        "210079",
+        [
+          "lea",
+          [
+            "0638640",
+            "0609870"
+          ]
+        ],
+        "Southwestern College. Sweetwater Union High and Coronado Unified approximate the southern service area. https://www.swccd.edu/administration/institutional-research-and-planning/_files/external-internal-scan-25.pdf#page=4"
+      ]
+    ],
+    "cite_school_evidence": true,
+    "blank": [
+      [
+        [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City debt exceeds the 2024 audit by $621m. Southwestern College has no debt reported after 2020 despite $831m in 2024 bonds. https://www.swccd.edu/administration/business-and-financial-affairs/_files/swc_district_2024_final_financial_statements.pdf"
+      ]
+    ]
+  },
+  "Fort Wayne": {
+    "state": "IN",
+    "place": "1825000",
+    "pid": "163465",
+    "counties": [
+      "18003"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityoffortwayne.in.gov/Archive/ViewFile/Item/213",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "104047",
+        "city",
+        "Fort Wayne Housing Authority. https://fwha.org/about/fwha/"
+      ],
+      [
+        "126301",
+        [
+          "18003"
+        ],
+        "Allen County Public Library. https://www.acpl.lib.in.us/about/acpl-story"
+      ]
+    ],
+    "remove_overlap": [
+      [
+        "163420",
+        2008,
+        [
+          "libraries"
+        ],
+        "Both Allen County and the library report library costs. Use the library return in 2008–11.",
+        2011
+      ],
+      [
+        "163420",
+        2012,
+        [
+          "E52",
+          "F52",
+          "G52"
+        ],
+        "Both report library costs. Use the library return in 2012–14. County library costs cease in 2015.",
+        2014
+      ]
+    ],
+    "cite_school_evidence": true,
+    "blank": [
+      [
+        [
+          2024
+        ],
+        "debt",
+        "City debt $690m vs $1,044m bonds and loans."
+      ],
+      [
+        [
+          2023
+        ],
+        "debt",
+        "City $662m vs $1,067m including loans and bonds."
+      ]
+    ]
+  },
+  "Buffalo": {
+    "state": "NY",
+    "place": "3611000",
+    "pid": "186634",
+    "counties": [
+      "36029"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://buffalocomptrollerny.gov/DocumentCenter/View/603/2023-2024-City-of-Buffalo-Comprehensive-Annual-Financial-Report Includes schools. The Board of Education is a component unit. See the city report pp. 32, 114.",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "dependent_schools": true,
+    "special": [
+      [
+        "139420",
+        [
+          "36029"
+        ],
+        "Buffalo and Erie County Public Library. https://www.buffalolib.org/budget-previous-years/2024-budget"
+      ]
+    ],
+    "excluded": {
+      "238012": "Buffalo Housing Authority reports at most $171,000. No separate return identified for the municipal housing authority. https://www.buffalony.gov/DocumentCenter/View/7355/Section-3---Buffalo-Municipal-Housing-Authority"
+    },
+    "blank": [
+      [
+        [
+          2016,
+          2024
+        ],
+        "debt",
+        "City debt $1,371m in 2016, $543m in 2024. Audit 2024 $372m, including board and stability authority."
+      ],
+      [
+        [
+          2021
+        ],
+        "debt",
+        "City $464m vs primary government debt $332m including leases and subscriptions."
+      ]
+    ]
+  },
+  "Lubbock": {
+    "state": "TX",
+    "place": "4845000",
+    "pid": "212233",
+    "counties": [
+      "48303"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.mylubbock.us/Archive/ViewFile/Item/157",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "140476",
+        [
+          "48303",
+          "48305",
+          "48219",
+          "48079",
+          "48107"
+        ],
+        "StarCare mental health and disability service area. Substance use services cover a wider area. https://www.starcarelubbock.org/about-us/"
+      ],
+      [
+        "187752",
+        "city",
+        "Lubbock city housing authority, spelled LUBBOOK in the finance file. https://www2.census.gov/programs-surveys/gov-finances/tables/"
+      ]
+    ],
+    "colleges": [
+      [
+        "211011",
+        [
+          "48017",
+          "48279",
+          "48189",
+          "48153",
+          "48345",
+          "48079",
+          "48219",
+          "48303",
+          "48107",
+          "48501",
+          "48445",
+          "48305",
+          "48169",
+          "48165",
+          "48125"
+        ],
+        "South Plains College service area including Dickens and all of Gaines as a proxy. Tax district narrower. https://www.southplainscollege.edu/about/institutional_effectiveness/SPC-Institutional-Plan-2021-2026-FINAL.pdf#page=24"
+      ]
+    ],
+    "missing": {
+      "187752": [
+        2009,
+        2010,
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ]
+    },
+    "cite_school_evidence": true
+  },
+  "Laredo": {
+    "state": "TX",
+    "place": "4841464",
+    "pid": "135293",
+    "counties": [
+      "48479"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityoflaredo.com/home/showpublisheddocument/22019/639014149661630000#page=46",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "colleges": [
+      [
+        "211076",
+        [
+          "48479",
+          "48247",
+          "48505"
+        ],
+        "Laredo College service area, Webb, Jim Hogg and Zapata counties. https://www.laredo.edu/about/administration/board-of-trustees/_files/2018/Minutes/Minutes%20-%20June%205%2C%202018.pdf"
+      ]
+    ],
+    "special": [
+      [
+        "158385",
+        "city",
+        "Laredo housing authority, spelled LOREDO in the finance file. https://larha.org/index.php/contact-us-2/ https://larha.org/wp-content/uploads/2024/03/LHA_Audit_for_2023_final_12-13-2023.pdf"
+      ]
+    ],
+    "missing": {
+      "158385": [
+        2009,
+        2010,
+        2011,
+        2013,
+        2014,
+        2015,
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ]
+    },
+    "cite_school_evidence": true,
+    "blank": [
+      [
+        [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021
+        ],
+        "debt",
+        "City debt goes from $680m in 2016 to zero in 2021, then $874m in 2022."
+      ]
+    ]
+  },
+  "Port St. Lucie": {
+    "state": "FL",
+    "place": "1258715",
+    "pid": "161710",
+    "counties": [
+      "12111"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityofpsl.com/files/assets/public/v/2/departments/finance/financial-reports/annual-comprehensive-financial-reports/annual-comprehensive-financial-report-2024.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "schools": [
+      [
+        "178629",
+        [
+          "12111"
+        ],
+        "Countywide district. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/"
+      ]
+    ],
+    "dependent_schools": true,
+    "special": [
+      [
+        "184782",
+        [
+          "12111"
+        ],
+        "St. Lucie County Fire District. https://slcfd.com/about/index.php"
+      ],
+      [
+        "144676",
+        [
+          "12111"
+        ],
+        "Children’s Services Council of St. Lucie County. https://www.cscslc.org/AgendaCenter/ViewFile/Item/1303?fileID=6166#page=13"
+      ],
+      [
+        "216966",
+        [
+          "12111",
+          "12061",
+          "12085"
+        ],
+        "Treasure Coast workforce area. https://careersourcerc.com/wp-content/uploads/2026/02/RFP-26-001-YWS-Final.pdf#page=5"
+      ],
+      [
+        "214067",
+        "city",
+        "Tradition 1 development district. City annexations. https://www.cityofpsl.com/files/assets/public/v/3/departments/planning-zoning/documents/2010-evaluation-and-appraisal-report.pdf#page=19",
+        2007,
+        null
+      ],
+      [
+        "217897",
+        "city",
+        "Verano Center development district. City annexations. https://www.cityofpsl.com/files/assets/public/v/3/departments/planning-zoning/documents/2010-evaluation-and-appraisal-report.pdf#page=19",
+        2007,
+        2017
+      ],
+      [
+        "217893",
+        "city",
+        "Verano 2 development district. City annexations. https://www.cityofpsl.com/files/assets/public/v/3/departments/planning-zoning/documents/2010-evaluation-and-appraisal-report.pdf#page=19",
+        2022,
+        null
+      ],
+      [
+        "248938",
+        "city",
+        "Veranda II development district. https://www.flauditor.gov/Pages/specialdistricts_efile%20rpts/2023%20veranda%20community%20development%20district%20ii.pdf",
+        2019,
+        2023
+      ],
+      [
+        "250357",
+        "city",
+        "LTC Ranch West Residential development district. https://www.flauditor.gov/Pages/specialdistricts_efile%20rpts/2023%20ltc%20ranch%20west%20residential%20community%20development%20district.pdf",
+        2023,
+        2023
+      ]
+    ],
+    "colleges": [
+      [
+        "124399",
+        [
+          "12111",
+          "12061",
+          "12085",
+          "12093"
+        ],
+        "Indian River State College, four counties with campuses. https://irsc.edu/about/campuses/"
+      ]
+    ],
+    "excluded": {
+      "251703": "Eagle Bend is in the unincorporated county. Eagle Bend Community Development District, Ordinance EB-24-004.",
+      "251766": "Solaeris is a county district. No city coverage verified. https://solaeriscdd.net/about",
+      "144679": "Fort Pierce Housing Authority. No city coverage verified.",
+      "144675": "St. Lucie West water and sewer system. Combined borrowing. https://www.slwsd.org/Organization/About-Us/Who-We-Are",
+      "251768": "Southern Grove 10 2024 audit expenditures $251k, below threshold. Census imputation excluded. https://www.flauditor.gov/Pages/specialdistricts_efile%20rpts/2024%20southern%20grove%20community%20development%20district%20no%2010.pdf#page=10",
+      "251769": "Southern Grove 7 2024 audit expenditures $270k, below threshold. Census imputation excluded. https://www.flauditor.gov/Pages/specialdistricts_efile%20rpts/2024%20southern%20grove%20community%20development%20district%20no%207.pdf#page=10"
+    },
+    "blank": [
+      [
+        [
+          2024
+        ],
+        "debt",
+        "LTC Ranch West and Veranda II absent from Census. Both have outstanding debt. City series alone agrees with audit."
+      ]
+    ]
+  },
+  "St. Petersburg": {
+    "state": "FL",
+    "place": "1263000",
+    "pid": "161693",
+    "counties": [
+      "12103"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://cms5.revize.com/revize/stpete/2024%20City%20of%20St.%20Petersburg%20ACFR.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "schools": [
+      [
+        "124398",
+        [
+          "12103"
+        ],
+        "Countywide district. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/"
+      ]
+    ],
+    "dependent_schools": true,
+    "special": [
+      [
+        "137784",
+        [
+          "12103"
+        ],
+        "Juvenile Welfare Board of Pinellas County. https://www.jwbpinellas.org/"
+      ],
+      [
+        "144651",
+        "city",
+        "St. Petersburg Housing Authority. https://www.stpeteha.org/"
+      ],
+      [
+        "144656",
+        [
+          "12103"
+        ],
+        "Pinellas County Housing Authority. County proxy for voucher jurisdiction. https://www.pinellashousing.com/Documents/Compliance/Admin%20Plan%20Update%20Clarification%202.27.2026%20v2.pdf?t=202602181208410#page=14"
+      ],
+      [
+        "216960",
+        [
+          "12103"
+        ],
+        "Pinellas workforce board. The 2024 return uses the former county area as the fiscal year ends before the merger. https://careersourceflorida.com/wp-content/uploads/2024/11/csf-annual-report-2023-2024.pdf#page=15"
+      ]
+    ],
+    "colleges": [
+      [
+        "191923",
+        [
+          "12103"
+        ],
+        "St. Petersburg College, Pinellas campuses. https://www.spcollege.edu/friends-partners/about/locations"
+      ]
+    ],
+    "excluded": {
+      "144652": "Housing finance authority. Conduit bonds rather than direct housing services."
+    }
+  },
+  "Toledo": {
+    "state": "OH",
+    "place": "3977000",
+    "pid": "205133",
+    "counties": [
+      "39095"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://cdn.toledo.oh.gov/uploads/documents/City_of_Toledo_2025_ACFR.pdf#page=39",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "111086",
+        [
+          "39095"
+        ],
+        "Lucas Metropolitan Housing. County proxy. https://www.lucasmha.org/"
+      ],
+      [
+        "154162",
+        [
+          "39095"
+        ],
+        "Toledo-Lucas County Port Authority. County proxy. https://www.toledoport.org/media-room"
+      ],
+      [
+        "154164",
+        [
+          "39095"
+        ],
+        "Toledo Lucas County Public Library. https://www.toledolibrary.org/about-us/"
+      ],
+      [
+        "205167",
+        [
+          "39095"
+        ],
+        "Metroparks Toledo. https://metroparkstoledo.com/discover/blog/posts/metroparks-toledo-is-new-name-for-regional-park-district/"
+      ]
+    ],
+    "cite_school_evidence": true,
+    "blank": [
+      [
+        [
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "Municipal debt $12m or less from 2021 vs about $1bn in 2024 bonds and loans."
+      ]
+    ]
+  },
+  "Glendale": {
+    "state": "AZ",
+    "place": "0427820",
+    "pid": "207535",
+    "counties": [
+      "04013"
+    ],
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.glendaleaz.gov/files/assets/city/v/1/budget-amp-finance/documents/financial-reports/fy24-annual-comprehensive-financial-report.pdf",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "special": [
+      [
+        "216109",
+        [
+          "04013"
+        ],
+        "Maricopa County hospital district. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ],
+      [
+        "198286",
+        [
+          "04013"
+        ],
+        "Second airport of the Phoenix area; Phoenix is a member. https://www.gatewayairport.com [area not checked on a page]"
+      ]
+    ],
+    "colleges": [
+      [
+        "100315",
+        [
+          "04013"
+        ],
+        "Maricopa County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "schools": [
+      [
+        "215044",
+        [
+          "lea",
+          [
+            "0400450",
+            "0401410",
+            "0407750",
+            "0402690",
+            "0403310",
+            "0403450",
+            "0405460",
+            "0405930",
+            "0406250",
+            "0407170",
+            "0408520"
+          ]
+        ],
+        "West-MEC member high school districts. https://www.west-mec.edu/about-us/what-is-west-mec"
+      ]
+    ],
+    "cite_school_evidence": true,
+    "blank": [
+      [
+        [
+          2020,
+          2021,
+          2024
+        ],
+        "debt",
+        "City estimates. 2024 $701m vs $896m in the audit."
+      ],
+      [
+        [
+          2023
+        ],
+        "debt",
+        "City $828m vs $897m in the audit."
+      ]
+    ]
+  },
+  "Winston-Salem": {
+    "state": "NC",
+    "place": "3775000",
+    "pid": "194744",
+    "counties": [
+      "37067"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "city_evidence": "Municipal government, Fin_PID_2024.txt. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityofws.org/DocumentCenter/View/38382/ACFR-City-of-Winston-Salem-NC---June-30-2024---Final-May-15-2025",
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html Includes county school and college spending. https://webservices.ncleg.gov/ViewDocSiteFile/15116#page=15",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "dependent_schools": true,
+    "special": [
+      [
+        "153462",
+        "city",
+        "Winston-Salem Housing Authority. https://www.cityofws.org/909/Aspire"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2023,
+          2024
+        ],
+        "debt",
+        "City $836m and $779m against $1,024m and $974m in primary government debt including contracts, loans and leases."
+      ]
+    ]
+  },
+  "Irving": {
+    "state": "TX",
+    "place": "4837000",
+    "pid": "176079",
+    "counties": [
+      "48113"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.muniauction.com/pma/Irving.TX.GO.25.pos/Irving.TX.GO.25.POS.pdf",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "214086",
+        [
+          "48085",
+          "48113",
+          "48121",
+          "48439"
+        ],
+        "Collin, Dallas, Denton and Tarrant counties. https://ntta.org/about-us/board-of-directors"
+      ],
+      [
+        "114135",
+        [
+          "48113",
+          "48439",
+          "48139",
+          "48349",
+          "48071",
+          "48001",
+          "48161",
+          "48213",
+          "48225",
+          "48257",
+          "48289",
+          "48291",
+          "48313",
+          "48373",
+          "48407",
+          "48455",
+          "48471"
+        ],
+        "All or part of 17 counties of the Trinity basin. https://sunset.texas.gov/public/uploads/2024-11/~Trinity%20River%20Authority%20of%20Texas%20Staff%20Report_11-15-24.pdf"
+      ]
+    ],
+    "colleges": [
+      [
+        "182915",
+        [
+          "48113"
+        ],
+        "Dallas County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "excluded": {
+      "187713": "North Texas water and sewer operations combined.",
+      "157327": "Hospital authority returns intermittent after 2013, no separate hospital operations in recent surveys.",
+      "135380": "Utility and reclamation district, no complete service share.",
+      "113814": "Flood control district below $5 per city resident in a typical survey."
+    },
+    "blank": [
+      [
+        [
+          2023,
+          2024
+        ],
+        "debt",
+        "City $1,009m/$995m vs $1,079m/$1,212m. https://www.muniauction.com/pma/Irving.TX.GO.25.pos/Irving.TX.GO.25.POS.pdf#page=83"
+      ]
+    ]
+  },
+  "Chesapeake": {
+    "state": "VA",
+    "place": "5116000",
+    "pid": "114563",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "dependent_schools": true,
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityofchesapeake.net/Archive/ViewFile/Item/888 Independent city including schools, see https://www2.census.gov/programs-surveys/school-finances/tables/2024/secondary-education-finance/elsec24.txt https://www.cityofchesapeake.net/Archive/ViewFile/Item/906#page=48",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "136089",
+        [
+          "51550",
+          "51650",
+          "51700",
+          "51710",
+          "51735",
+          "51740",
+          "51800",
+          "51810",
+          "51830",
+          "51001",
+          "51073",
+          "51093",
+          "51095",
+          "51097",
+          "51101",
+          "51115",
+          "51119",
+          "51131",
+          "51181",
+          "51199"
+        ],
+        "HRSD, full population of 20 jurisdictions including partial service areas. https://www.hrsd.com/sites/default/files/assets/Documents/pdfs/EPA/HRSD_MOM_Program_UpdatedJuly2024.pdf#page=15"
+      ],
+      [
+        "140679",
+        [
+          "51550",
+          "51620",
+          "51710",
+          "51740",
+          "51800",
+          "51810",
+          "51093",
+          "51175"
+        ],
+        "Southeastern Public Service Authority, eight members. https://www.spsava.gov/Archive.aspx?ADID=73#page=17"
+      ],
+      [
+        "140667",
+        [
+          "51001",
+          "51131",
+          "51550",
+          "51650",
+          "51700",
+          "51710",
+          "51740",
+          "51810"
+        ],
+        "Bridge and tunnel district, two counties and six cities. https://law.lis.virginia.gov/vacode/title33.2/chapter22/section33.2-2201/"
+      ],
+      [
+        "248949",
+        [
+          "51550",
+          "51620",
+          "51650",
+          "51700",
+          "51710",
+          "51735",
+          "51740",
+          "51800",
+          "51810",
+          "51830",
+          "51093",
+          "51095",
+          "51175",
+          "51199"
+        ],
+        "Hampton Roads commission, ten cities and four counties of Planning District 23, excluding overlapping Gloucester and Surry. https://law.lis.virginia.gov/vacode/title33.2/chapter26/section33.2-2602/ https://www.hrpdcva.gov/DocumentCenter/View/18372/HRPDC-FY-2027-Work-Program-PDF#page=14",
+        2019
+      ],
+      [
+        "158743",
+        "city",
+        "City hospital authority, full local share. https://www.cityofchesapeake.net/1283/Chesapeake-Hospital-Authority"
+      ]
+    ],
+    "counties": [],
+    "blank": [
+      [
+        [
+          2019
+        ],
+        "debt",
+        "City debt falls from $555m to $421m then rebounds to $679m. The 2019 number is inconsistent with subsequent returns."
+      ]
+    ]
+  },
+  "Garland": {
+    "state": "TX",
+    "place": "4829000",
+    "pid": "212231",
+    "counties": [
+      "48113"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "excluded_counties": {
+      "48085": "Under 1%"
+    },
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.garlandtx.gov/ArchiveCenter/ViewFile/Item/566",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "214086",
+        [
+          "48085",
+          "48113",
+          "48121",
+          "48439"
+        ],
+        "Collin, Dallas, Denton and Tarrant counties. https://ntta.org/about-us/board-of-directors"
+      ],
+      [
+        "114135",
+        [
+          "48113",
+          "48439",
+          "48139",
+          "48349",
+          "48071",
+          "48001",
+          "48161",
+          "48213",
+          "48225",
+          "48257",
+          "48289",
+          "48291",
+          "48313",
+          "48373",
+          "48407",
+          "48455",
+          "48471"
+        ],
+        "All or part of 17 counties of the Trinity basin. https://sunset.texas.gov/public/uploads/2024-11/~Trinity%20River%20Authority%20of%20Texas%20Staff%20Report_11-15-24.pdf"
+      ]
+    ],
+    "colleges": [
+      [
+        "182915",
+        [
+          "48113"
+        ],
+        "Dallas County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "excluded": {
+      "187713": "North Texas water and sewer operations combined."
+    },
+    "blank": [
+      [
+        [
+          2019,
+          2021,
+          2022,
+          2024
+        ],
+        "debt",
+        "City $878m/$898m/$1,325m/$1,471m vs $1,087m/$1,367m/$1,424m/$1,641m. https://www.garlandtx.gov/ArchiveCenter/ViewFile/Item/566#page=160"
+      ]
+    ]
+  },
+  "Scottsdale": {
+    "state": "AZ",
+    "place": "0465000",
+    "pid": "189585",
+    "counties": [
+      "04013"
+    ],
+    "school_layers": [
+      12,
+      14,
+      16
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/finance/annual-comprehensive-financial-reports/fy2024-annual-comprehensive-financial-report.pdf",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "216109",
+        [
+          "04013"
+        ],
+        "Maricopa County hospital district. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "colleges": [
+      [
+        "100315",
+        [
+          "04013"
+        ],
+        "Maricopa County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "excluded": {
+      "198286": "Scottsdale is outside the airport authority membership."
+    },
+    "schools": [
+      [
+        "188128",
+        [
+          "lea",
+          [
+            "0400790",
+            "0400001",
+            "0401870",
+            "0403040",
+            "0403400",
+            "0404970",
+            "0406810",
+            "0407570",
+            "0408340",
+            "0403780",
+            "0403990"
+          ]
+        ],
+        "East Valley Institute of Technology. Member school districts. https://www.evit.edu/about-evit/frequently-asked-questions/what-is-evit"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "debt",
+        "City balances exceed the audit by $187m–$253m in 2017–22. https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/finance/annual-comprehensive-financial-reports/fy2024-annual-comprehensive-financial-report.pdf#page=209"
+      ]
+    ]
+  },
+  "Boise": {
+    "state": "ID",
+    "place": "1608830",
+    "pid": "162035",
+    "counties": [
+      "16001"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.cityofboise.org/media/19765/fy24-acfr-final.pdf",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "102416",
+        [
+          "16001"
+        ],
+        "Ada County Highway District, countywide. https://www.achdidaho.org/home/showpublisheddocument/1756/638938755112000000#page=3"
+      ],
+      [
+        "144981",
+        [
+          "16001"
+        ],
+        "Joint housing agency serving Ada County, separate legal entities. https://bcacha.org/about/"
+      ],
+      [
+        "201593",
+        [
+          "16001"
+        ],
+        "Joint housing agency serving Ada County, separate legal entities. https://bcacha.org/about/"
+      ],
+      [
+        "144991",
+        [
+          "16001"
+        ],
+        "Ada County proxy for the auditorium district covering Boise and parts of nearby cities. https://www.boiseauditorium.com/wp-content/uploads/2025/01/The-District-RFP-Market-Feasibility-Study.pdf#page=3"
+      ]
+    ],
+    "blank": [
+      [
+        [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2013,
+          2014
+        ],
+        "debt",
+        "Debt differs from city accounts. https://www.cityofboise.org/media/11551/fy14_annual_report.pdf#page=135 https://www.cityofboise.org/media/11548/fy11_annual_report.pdf#page=29"
+      ],
+      [
+        [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2022,
+          2024
+        ],
+        "debt",
+        "Debt differs from city accounts. https://www.cityofboise.org/media/19765/fy24-acfr-final.pdf#page=128"
+      ]
+    ]
+  },
+  "Richmond": {
+    "state": "VA",
+    "place": "5167000",
+    "pid": "194178",
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "dependent_schools": true,
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.rva.gov/sites/default/files/2025-02/FY24%20ACFR%20-%20FINAL_0.pdf Independent city including schools, see https://www2.census.gov/programs-surveys/school-finances/tables/2024/secondary-education-finance/elsec24.txt",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "136088",
+        [
+          "51760",
+          "51041",
+          "51087"
+        ],
+        "Transportation authority, three member jurisdictions. https://www.rmtaonline.org/faqs/"
+      ],
+      [
+        "114595",
+        [
+          "51036",
+          "51041",
+          "51075",
+          "51085",
+          "51087",
+          "51127",
+          "51145",
+          "51149",
+          "51570",
+          "51670",
+          "51730",
+          "51760"
+        ],
+        "Waste authority, twelve county and city members. Ashland is inside Hanover. https://cvwma.com/wp-content/uploads/2026/02/HHW-RFP-26-02.pdf#page=3"
+      ]
+    ],
+    "excluded": {
+      "212282": "No continuing hospital return.",
+      "251599": "Regional agency pays other governments. No direct spending in the survey."
+    },
+    "counties": [],
+    "blank": [
+      [
+        [
+          2019
+        ],
+        "debt",
+        "City debt fell from $1,514m to $946m and rebounded to $1,755m. The survey omits a substantial share of debt in 2019. https://www.rva.gov/sites/default/files/2025-02/FY24%20ACFR%20-%20FINAL_0.pdf#page=186"
+      ]
+    ]
+  },
+  "Frisco": {
+    "state": "TX",
+    "place": "4827684",
+    "pid": "194820",
+    "counties": [
+      "48085",
+      "48121"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.friscotexas.gov/Archive/ViewFile/Item/3656",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "214086",
+        [
+          "48085",
+          "48113",
+          "48121",
+          "48439"
+        ],
+        "Collin, Dallas, Denton and Tarrant counties. https://ntta.org/about-us/board-of-directors"
+      ]
+    ],
+    "colleges": [
+      [
+        "140570",
+        [
+          "48085"
+        ],
+        "Collin County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "excluded": {
+      "187713": "North Texas water and sewer operations combined.",
+      "157278": "Frisco Housing Authority has 20 units and no vouchers. https://www.friscotexas.gov/DocumentCenter/View/33611/Annual-Action-Plan-PY-2024PDF#page=37 Four surveys, maximum $339,000 in 2017."
+    },
+    "blank": [
+      [
+        [
+          2022,
+          2023,
+          2024
+        ],
+        "debt",
+        "City $794m/$1,016m/$896m vs $976m/$1,081m/$1,164m. https://www.friscotexas.gov/Archive/ViewFile/Item/3656#page=185"
+      ]
+    ]
+  },
+  "Cape Coral": {
+    "state": "FL",
+    "place": "1210275",
+    "pid": "161649",
+    "counties": [
+      "12071"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://flauditor.gov/pages/mun_efile%20rpts/2024%20cape%20coral.pdf",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "216818",
+        [
+          "12071"
+        ],
+        "Lee Memorial Hospital District, Lee County. Public through FY2024. https://www.leehealth.org/about-us/media/press-releases/lee-health-marks-one-year-as-a-community-focused-n"
+      ],
+      [
+        "183712",
+        [
+          "12071"
+        ],
+        "County mosquito control. https://leecountymcdfl.gov/commissioners"
+      ]
+    ],
+    "colleges": [
+      [
+        "124394",
+        [
+          "12015",
+          "12021",
+          "12043",
+          "12051",
+          "12071"
+        ],
+        "Florida SouthWestern State College, five counties. https://www.fsw.edu/about"
+      ]
+    ],
+    "excluded": {
+      "102061": "No returns outside the five-year censuses, under $7 per resident when surveyed.",
+      "216970": "Workforce board has intermittent returns across five counties."
+    },
+    "blank": [
+      [
+        [
+          2024
+        ],
+        "debt",
+        "City $753m vs $1,090m in the audit. https://flauditor.gov/pages/mun_efile%20rpts/2024%20cape%20coral.pdf#page=214"
+      ]
+    ]
+  },
+  "McKinney": {
+    "state": "TX",
+    "place": "4845744",
+    "pid": "187646",
+    "counties": [
+      "48085"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/2754",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "214086",
+        [
+          "48085",
+          "48113",
+          "48121",
+          "48439"
+        ],
+        "Collin, Dallas, Denton and Tarrant counties. https://ntta.org/about-us/board-of-directors"
+      ]
+    ],
+    "colleges": [
+      [
+        "140570",
+        [
+          "48085"
+        ],
+        "Collin County. https://www2.census.gov/programs-surveys/gov-finances (hist.zip: Individual State Descriptions 2012)"
+      ]
+    ],
+    "excluded": {
+      "187713": "North Texas water and sewer operations combined.",
+      "192945": "Only four returns, below $5 per resident in a typical survey. Vouchers administered separately. https://www.mckinneytexas.org/DocumentCenter/View/39181/Final-Consolidated-Plan-2025-2029-and-2025-AAP#page=94"
+    },
+    "missing": {
+      "187646": [
+        2006,
+        2008
+      ]
+    },
+    "blank": [
+      [
+        [
+          2006,
+          2008
+        ],
+        "debt",
+        "Municipal returns absent. https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/1533 https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/156"
+      ],
+      [
+        [
+          2024
+        ],
+        "debt",
+        "City $696m vs $810m. https://www.mckinneytexas.org/ArchiveCenter/ViewFile/Item/2754"
+      ]
+    ]
+  },
+  "Huntsville": {
+    "state": "AL",
+    "place": "0137000",
+    "pid": "207520",
+    "counties": [
+      "01083",
+      "01089"
+    ],
+    "school_layers": [
+      12
+    ],
+    "school_population_year": 2021,
+    "county_evidence": "Annual SUMLEV 050 and 157. https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-cities-and-towns.html",
+    "school_evidence": "2020 blocks and district boundaries. https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer . 2021 SAIPE. https://www.census.gov/programs-surveys/saipe/data/datasets.html",
+    "excluded_counties": {
+      "01103": "Under 1%"
+    },
+    "city_evidence": "Municipality, FY2024 Census finance survey. https://www2.census.gov/programs-surveys/gov-finances/tables/2024/ https://www.huntsvilleal.gov/wp-content/uploads/2025/06/Annual-Comprehensive-Financial-Report-09-30-2024-City-of-Huntsvllle-Alabama.pdf",
+    "cite_school_evidence": true,
+    "special": [
+      [
+        "141211",
+        "city",
+        "Huntsville Housing Authority. https://www.huntsvilleal.gov/city-of-huntsville-continuum-of-care-mark-major-progress-in-addressing-homelessness/ No survey in 2009–11 or 2013. See https://hsvha.org/cat_doc/audit-reports/"
+      ],
+      [
+        "205779",
+        [
+          "01089"
+        ],
+        "Huntsville-Madison County Airport Authority. Madison County share. https://cityblog.huntsvilleal.gov/city-county-collaboration-pays-dividends-despite-confusing-geography/"
+      ],
+      [
+        "141213",
+        [
+          "01089"
+        ],
+        "Huntsville-Madison County Mental Health Board. Madison County share. https://cityblog.huntsvilleal.gov/city-county-collaboration-pays-dividends-despite-confusing-geography/"
+      ]
+    ],
+    "excluded": {
+      "189570": "Hospital network extends into Tennessee and across northern Alabama. https://www.huntsvillehospital.org/about",
+      "141201": "Separate Athens-Limestone hospital outside the city. https://www.huntsvillehospital.org/about",
+      "196713": "Separate airport outside the city, below $5 per resident in a typical survey."
+    },
+    "missing": {
+      "141211": [
+        2009,
+        2010,
+        2011,
+        2013
+      ]
+    },
+    "blank": [
+      [
+        [
+          2015,
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023
+        ],
+        "debt",
+        "City balances differ from the audit by $88m–$185m in 2015–23. In 2023 the survey shows $983m vs $1,157m in the audit. https://www.huntsvilleal.gov/wp-content/uploads/2025/06/Annual-Comprehensive-Financial-Report-09-30-2024-City-of-Huntsvllle-Alabama.pdf#page=155"
+      ]
+    ]
   }
 }

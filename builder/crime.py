@@ -146,6 +146,20 @@ def shootings(config, data):
     return result
 
 
+def check_changes(city, changes):
+    message = f"settings.json: invalid omitChange for {city}"
+    require(isinstance(changes, list), message)
+    allowed = {code for code, _ in OFF} | {"ALL", "RPE"}
+    seen = set()
+    for change in changes:
+        require(isinstance(change, dict) and set(change) == {"offense", "since", "reason"}, message)
+        offense, since, reason = change["offense"], change["since"], change["reason"]
+        require(isinstance(offense, str) and offense in allowed and since in (2019, 2024), message)
+        require(isinstance(reason, str) and reason.strip(), message)
+        require((offense, since) not in seen, f"{message}: duplicate {offense} since {since}")
+        seen.add((offense, since))
+
+
 def build(settings, finance, cities):
     fbi = by_city("fbi", settings)
     local = by_city("crime", settings)
@@ -160,6 +174,14 @@ def build(settings, finance, cities):
             "pop": police_population(city, config, fbi[city], finance[city]),
             "v": {code: counts(city, config, fbi[city], checks, code) for code, _ in OFF},
         }
+        if "crimeStart" in config:
+            require(config["crimeStart"] in YEARS, f"settings.json: invalid crimeStart for {city}")
+            record["crimeStart"] = config["crimeStart"]
+        if "omitChange" in config:
+            check_changes(city, config["omitChange"])
+            record["omitChange"] = config["omitChange"]
+        if config.get("policeCountsDiffer"):
+            record["policeCountsDiffer"] = True
         if config.get("localComparison"):
             record["ytd"] = data["localComparison"]
         elif city != "new-york":
@@ -167,7 +189,10 @@ def build(settings, finance, cities):
             if ytd:
                 record["ytd"] = ytd
         if city != "new-york":
-            record["rape"] = rape(city, config, fbi[city]["counts"]["RPE"])
+            # The optional row needs at least one figure to label its first year.
+            annual = rape(city, config, fbi[city]["counts"]["RPE"])
+            if any(value is not None for value in annual):
+                record["rape"] = annual
         if config.get("includeShootings"):
             record["shoot"] = shootings(config, data["shootings"])
         cities["crime"][city] = record
