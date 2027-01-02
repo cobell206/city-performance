@@ -8,7 +8,7 @@ Spending, crime, homelessness, jail, schools, costs and nonprofits in the 100 la
 
 ## Data, not conclusions
 
-This project presents public figures. It doesn’t say why cities differ, which city is run well or what anyone should do about it. One chart goes further than that: New York’s rearrest page estimates the effect of releasing 100 more people, and shows the range of uncertainty around it.
+This project presents public figures. It doesn’t say why cities differ, which city is run well or what anyone should do about it. One chart goes further than that: New York’s rearrest page estimates how many more rearrests follow 100 more releases, and shows the range around it.
 
 - **A rank is an order, not a grade.** It lists cities from the highest figure to the lowest. It doesn’t say the figures were gathered alike: crime reporting differs by place, and some figures are shown without a rank when they can’t be compared.
 - **Timing isn’t cause.** Some charts mark when each mayor took office. A change during a term doesn’t show that the mayor caused it.
