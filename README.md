@@ -8,9 +8,9 @@ Spending, crime, homelessness, jail, schools, costs and nonprofits in the 100 la
 
 ## Data, not conclusions
 
-This project presents public figures. It doesn’t say why they differ, which city is run well or what anyone should do about it.
+This project presents public figures. City comparisons don’t say why figures differ, which city is run well or what anyone should do about it. The one model-based estimate, New York’s release and rearrest chart, is labeled as an estimate with its range.
 
-- **A rank is an order, not a grade.** It lists cities from the highest figure to the lowest. Figures that can’t be compared fairly are shown without a rank.
+- **A rank is an order, not a grade.** It lists cities from the highest figure to the lowest. It doesn’t say the figures were gathered alike: crime reporting differs by place, and some figures are shown without a rank when they can’t be compared.
 - **Timing isn’t cause.** Some charts mark when each mayor took office. A change during a term doesn’t show that the mayor caused it.
 - **Colors are a reading aid.** Green and red mostly mark changes usually seen as better or worse, such as fewer or more reported crimes. They don’t explain the change.
 - **Comparison lines give context.** Some charts set a figure beside a median, private-company pay or, for New York judges, the rate expected from similar cases. A gap has many possible reasons, including ones the data can’t show.
